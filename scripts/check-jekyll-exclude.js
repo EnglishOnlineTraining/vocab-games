@@ -25,16 +25,17 @@ function walk(dir, out) {
   return out;
 }
 
+// One pattern per call, repeated until stable, so a removal can't splice a new comment together.
+const strip = (s, re, to) => { let p; do { p = s; s = s.replace(re, to); } while (s !== p); return s; };
+
 const bad = [];
 for (const f of walk(ROOT, [])) {
   const rel = path.relative(ROOT, f);
   if (res.some((re) => re.test(rel))) continue; // an excluded file is not served
-  let s = fs.readFileSync(f, 'utf8'), prev;
-  do { // repeat until stable, so removing one comment cannot splice a new one together
-    prev = s;
-    s = s.replace(/<!--[\s\S]*?-->/g, '').replace(/\/\*[\s\S]*?\*\//g, '');
-  } while (s !== prev);
-  if (f.endsWith('.js')) s = s.replace(/(^|[^:'"\w])\/\/[^\n]*/g, '$1');
+  let s = fs.readFileSync(f, 'utf8');
+  s = strip(s, /<!--[\s\S]*?-->/g, '');
+  s = strip(s, /\/\*[\s\S]*?\*\//g, '');
+  if (f.endsWith('.js')) s = strip(s, /(^|[^:'"\w])\/\/[^\n]*/g, '$1');
   const refs = [...s.matchAll(/(?:fetch\(\s*|\bsrc\s*=\s*|\bhref\s*=\s*)(['"])([^'"]+)\1/g)].map((m) => m[2]);
   for (const r of refs) {
     if (/^([a-z][a-z0-9+.-]*:|\/\/|#|mailto)/i.test(r)) continue;
