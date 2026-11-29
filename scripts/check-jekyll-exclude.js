@@ -29,7 +29,11 @@ const bad = [];
 for (const f of walk(ROOT, [])) {
   const rel = path.relative(ROOT, f);
   if (res.some((re) => re.test(rel))) continue; // an excluded file is not served
-  let s = fs.readFileSync(f, 'utf8').replace(/<!--[\s\S]*?-->/g, '').replace(/\/\*[\s\S]*?\*\//g, '');
+  let s = fs.readFileSync(f, 'utf8'), prev;
+  do { // repeat until stable, so removing one comment cannot splice a new one together
+    prev = s;
+    s = s.replace(/<!--[\s\S]*?-->/g, '').replace(/\/\*[\s\S]*?\*\//g, '');
+  } while (s !== prev);
   if (f.endsWith('.js')) s = s.replace(/(^|[^:'"\w])\/\/[^\n]*/g, '$1');
   const refs = [...s.matchAll(/(?:fetch\(\s*|\bsrc\s*=\s*|\bhref\s*=\s*)(['"])([^'"]+)\1/g)].map((m) => m[2]);
   for (const r of refs) {
