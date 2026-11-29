@@ -265,6 +265,8 @@ const CHECKERS = [
   // Every <img> carries alt, width and height (layout shift, accessibility, image search).
   { id: 'check-images', run: 'scripts/check-images.js' },
   { id: 'check-grade-table', run: 'scripts/check-grade-table.js' },
+  // _config.yml's Jekyll exclude list must not name anything a served page loads or links.
+  { id: 'check-jekyll-exclude', run: 'scripts/check-jekyll-exclude.js' },
   // Indexable pages keep <meta name="description"> at ≤ 160 characters (Tier 15).
   { id: 'check-meta-descriptions', run: 'scripts/check-meta-descriptions.js' },
   // The IELTS pages' English-only test is written out in schema.js, exercise.js
