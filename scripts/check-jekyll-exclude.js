@@ -15,7 +15,7 @@ const cfg = fs.readFileSync(path.join(ROOT, '_config.yml'), 'utf8');
 const block = cfg.split(/^exclude:\s*$/m)[1] || '';
 const excludes = block.split('\n').map((l) => l.match(/^\s+-\s+(\S+)/)).filter(Boolean).map((m) => m[1]);
 if (!excludes.length) { console.error('✗ no exclude: list found in _config.yml'); process.exit(1); }
-const res = excludes.map((e) => new RegExp('^' + e.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '[^/]*') + '(/|$)'));
+const res = excludes.map((e) => new RegExp('^' + e.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '[^/]*') + '(/|$)'));
 
 function walk(dir, out) {
   for (const n of fs.readdirSync(dir, { withFileTypes: true })) {
