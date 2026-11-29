@@ -154,7 +154,7 @@ function renderHub(hub) {
     ? '  <nav class="hub-jump" aria-label="Jump to a topic" style="display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem">\n'
       + jumps.map(b => '    <a href="#' + b.heading.id + '" style="display:inline-flex;align-items:center;min-height:44px;'
         + 'padding:0 .9rem;border:1.5px solid var(--border,#d6dde6);border-radius:999px;font-size:.9rem;font-weight:600;'
-        + 'color:var(--blue-mid);text-decoration:none;background:#fff">' + b.heading.text + '</a>').join('\n')
+        + 'color:var(--blue-mid);text-decoration:none;background:var(--white,#fff)">' + b.heading.text + '</a>').join('\n')
       + '\n  </nav>\n\n'
     : '';
   return chips + shown.map(b => {
