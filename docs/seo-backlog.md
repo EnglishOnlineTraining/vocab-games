@@ -406,7 +406,7 @@ impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and 
 ### Tier 19 — Search Console audit: activities indexing drop (2026-11-01)
 Activities sitemap 17 of 255 indexed (48 on 10-06); 89 crawled-not-indexed, 155 discovered-not-
 indexed. No technical fault; Google pruned pages that earned nothing. No traffic was lost.
-1. **Pause site-wide template changes on activities · Pause ended 2026-11-29 (Shaun).** The held-back fixes ship in PR #PRNUM (no-JS banner, Jekyll exclude list, hub chips and tap targets, search link). Title pattern and homepage roles are still open.
+1. **Pause site-wide template changes on activities · Pause ended 2026-11-29 (Shaun).** The held-back fixes ship in PR #459 (no-JS banner, Jekyll exclude list, hub chips and tap targets, search link). Title pattern and homepage roles are still open.
    **2026-11-23 (PR #429): recommendation in doc** (`docs/gsc-review-2026-11-24-index-recheck.md`): end the pause after 7 Dec, then batch.
 2. **~20 target pages linked from ranking WordPress posts · CC drafts (P1 #1).** E.g.
    `/using-past-progressive/` → `themen/past-progressive.html` and `gr-past-progressive.html`.
