@@ -71,6 +71,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Shaun | 24.2 |
 | 21 | Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Shaun, CC | 25 |
 | 22 | Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Shaun, Mac | 26 |
+| 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages | Shaun, CC | 28 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -753,3 +754,30 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "example of a poorly written business email" (30, 26.4). The good-vs-bad pages rank 5–8 for the
    "good vs bad" queries. Look up the ranking page before any change; 1167 is frozen until
    2026-12-05 (Tier 12.3). CC.
+
+### Tier 28 — Google's AI attribution page and the November core update (2026-11-29) · Shaun + CC
+Two outside social posts, fact-checked against primary sources. Google's page "Attribution and
+factuality in Search generative AI features" (updated 2026-11-24) says AI Overviews/Mode cite the
+pages that support ("corroborate") the answer, and gives four tips: be included in generative AI
+features in Search Console, show clear sourcing and author/site background, "avoid changing a
+page's date unless the content has substantially changed", and watch the Generative AI report. It
+says nothing about schema; Ahrefs' 1,885-page test found schema didn't move citations (pages
+already cited) and AI fetchers read only visible HTML. Core update: 2026-11-10 → 11-24, December
+update announced. Social posts are not a ranking signal; Google's core-update page does not
+advise deleting pages (and rule 9 forbids it).
+
+1. **Search Console AI inclusion setting · Shaun, once.** Settings on `sc-domain:englishonline.training`
+   and the activities property: confirm "included in generative AI features". Defaults differ by source.
+2. **Visible author line on exercise pages · CC, needs Shaun's OK.** JSON-LD already carries
+   `author` (#shaun) and `publisher`, but AI reads visible HTML: add a one-line "Written by Shaun,
+   English teacher" linking to an About page, via the shared chrome in `exercise.js`, not per page.
+3. **Dates only move on substantial change · done 2026-11-29.** Activities site: `build-lastmod.js`
+   already re-dates only on a content-hash change. Blog: rule added to the `blog-keyword-drafts`
+   task's refresh step (light refresh = no "Updated" date). Any new WordPress refresh follows it.
+4. **Core update read-out · CC, 2026-12-02.** Pre-read (GSC, 12–25 Nov vs 27 Oct–9 Nov): clicks
+   66 → 72, impressions 3,343 → 4,385, position 13.6 → 16.2, CTR 2.0% → 1.6%. Redo page by page
+   after the one-week wait: which pages lost position, where new impressions come from. Rewrite
+   (intent, answer above the fold) only pages that clearly lost; never delete. Finish before the
+   December update. Also log AI-feature impressions as the Tier 10.7 baseline.
+5. **Measure AI visibility on the AI report, not clicks.** It shows impressions only (no clicks or
+   queries); fixing URLs that collect AI impressions (Tier 24) is the cheapest win.
