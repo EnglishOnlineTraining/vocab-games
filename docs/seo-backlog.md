@@ -36,7 +36,8 @@ disagree, the tier wins. Every live WordPress edit needs Shaun's OK (rule 7).
 | 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 |
 | 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 |
 | 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` |
-| Early Dec | Monthly pull: Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow | 10.7, 18.7, 21, 26 |
+| 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 |
+| Early Dec | Monthly pull: Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) | 10.7, 18.7, 21, 26 |
 | 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 |
 
 ### P1 — highest value, do next
@@ -224,8 +225,10 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
 - **C12–C14:** done or false positive (C14: the crawler regex stopped at an apostrophe).
 - **D15 tracking and privacy policy:** done (GTM consent-gated #90; GA after opt-in; policy names
   every tracker).
-- **Still open, Shaun:** under-16 consent wording (P3); the `9g-australia-vocab-practice`
-  description names the textbook (P2 #18). The Make → Excel formula-injection half is tracked in
+- **Still open, Shaun:** under-16 consent wording (P3). **Done 2026-11-23 (PR #426):** the
+  `9g-australia-vocab-practice` description no longer names the textbook (P2 #18; "Australia unit"
+  wording). Still naming it: the description of `9g-australia-vocab-test.html` ("Klett Green Line 5
+  Unit 1"); its own file, unlisted test, left for Shaun. The Make → Excel formula-injection half is tracked in
   `docs/engineering-backlog.md`.
 
 ### Tier 9 — Search Console follow-up (2026-10-06)
@@ -415,6 +418,8 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
    suggestions), ZUM / ZUM-Unterrichten, lehrer-online, a link from each 4teachers and eduki upload
    to its matching exercise, the school's website (if the school agrees), a guest post for
    eltabbjournal.com. Link to a specific exercise or `themen/` page, not only the homepage.
+   **Submission material ready 2026-11-23 (PR #437):** `docs/outside-links-submission-pack-2026-11.md`
+   ranks nine candidates by value and effort, with URL, process, copy and tags each. Shaun submits; none sent.
 4. School-page titles get search terms: done (#132, see 8 A5).
 5. Optional noindex of textbook-unit pages · Shaun names them (rule 9; `10g-cultural-diversity` stays).
 6. **Root cause of "Crawled – not indexed" · 2026-11-23 (PR #431):** `docs/gsc-review-2026-11-24-root-cause.md`. No technical fault; host-level judgment plus no outside links, form-style start screens and near-zero crawl demand. Numbered fixes split into page-content (Shaun picks) and template (wait for the 19.1 pause). Nothing applied.
@@ -465,6 +470,10 @@ Main site only; monthly (positions need weeks). Run on the Mac. A cloud task rem
 >    confirm the link and the rest of the post are intact.
 > 7. Append a changelog here under "Runs" (date, source, anchor, target, WP revision id) so
 >    each edit can be reverted, and note each target's position and impressions as the baseline.
+> 8. For batches of links to the activities site: follow the editing checklist in
+>    `docs/wp-activities-links-draft.md`, add the batch's sources/targets to
+>    `scripts/check-wp-activity-links.js`, run `node scripts/check-wp-activity-links.js`
+>    and paste its output into the batch's implementation record.
 
 **Runs:**
 
@@ -637,6 +646,9 @@ adopted: Tier B merges (rule 9; GitHub Pages has no 301s) and site-wide template
    genuine editorial listings; no mass submissions or link swaps (Not adopted).
 4. **Link the public repository from `/about/` (2224) · Shaun OKs, CC drafts.** It shows a maintained
    educational project. Rule 8 list first; use `context: "edit"`.
+   **Repo side done 2026-11-24:** the GitHub repo now has the website `https://activities.englishonline.training/`,
+   a one-line description (no textbook name, rule 4) and topics (english-exercises, esl, efl, english-grammar,
+   abitur, oer, open-educational-resources, education). It was empty before. The `/about/` link still waits on Shaun.
 
 ### Tier 26 — Search Console and Bing through an API tool (2026-11-23) · Shaun + CC
 Checked the backlog against open-source tools on GitHub; this was the one clear gain. The others
@@ -709,3 +721,35 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
      1214; per 12.6 that's a title/meta fix, neither page frozen. Top gap: "english for real
      estate" (170 impr, pos 22.3): fits the commercial real estate post and the CRE vocabulary
      page (9.4), so a 12.8 repoint, not a new page. Both unchecked; Shaun picks.
+6. **Per-page WordPress text drafted 2026-11-23 (PR #435):** exact titles, metas, one H2 and two links for 12 posts/pages from the `gsc-review-2026-11-24-per-page` rows marked "WordPress, after 5 Dec", in `docs/wp-pending-edits-2026-12-05-per-page.md`. Apply after 5 Dec, one change per page. The "30. April 2027" in post 2520's meta is unconfirmed.
+7. **Long-query pull (added 2026-11-24, from an outside "SEO tricks" list) · CC, at the December pull.**
+   Filter Google queries to 8+ words (regex `^(?:\S+\s+){7,}\S+$`) and, separately, to queries that
+   start with how/what/why/wie/was/warum, over the longest range the API gives (16 months). These
+   are the chat-style questions people type word for word; feed them to Tier 10 (chunk-ready
+   headings) and 15b (AI-citation gaps), answering on the page that already ranks, in its first
+   lines. High impressions + zero clicks = a question we rank for but don't answer. Query scope
+   rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON).
+
+### Tier 27 — Blog keyword loop follow-ups, run of 2026-11-25 · Shaun + CC
+From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
+`blog-loop/reports/2026-11-25-drafts.md`, outside the repo). Snapshot: Search Console, 90 days to
+2026-11-25: 915 queries, 16 clicks, 5,295 impressions. Nothing was drafted: four WordPress drafts
+(2977, 2974, 2849, 2560) wait for Shaun, so the loop's new-post limit was 0. The 2032 refresh and
+"esg terminology" stay under Tier 23.1 and 23.4.
+
+1. **"Past progressive" queries are rising fast · CC, at the next loop run with a free slot.**
+   "past progressive" 63 → 89 impressions (pos 47.7), "past progressive examples" 66 → 81 (40.8),
+   "past progressive tense" 20 → 31 (41.1) in a week; "past continuous" holds at 28 / 17.7. Look up
+   which page ranks (`query=!<q>&breakdown=page`) before choosing between a refresh and a new post
+   that links to the exercise.
+2. **Seasonal post "Learn English in the new year" (learners) · Shaun, then CC.** It has been due
+   since 2026-11-05, with a target publish date of 2026-12-11 (peak 1 Jan). It gets the next free
+   slot, which needs Shaun to publish or decline some of the four waiting drafts. After about
+   2026-12-21 it would land too late; move it to next season then.
+3. **Re-measure the loop's refreshes · CC, monthly blog-keyword-review.** "business verbs" (965) from
+   2026-12-04, "english for real estate" (1506) from 2026-12-09, "false friends german english"
+   (1036) from 2026-12-18. Baselines are in `blog-loop/posts.json`.
+4. **Email cluster: which page ranks for "bad email examples" (56 impr, pos 17.7, rising)?** Also
+   "example of a poorly written business email" (30, 26.4). The good-vs-bad pages rank 5–8 for the
+   "good vs bad" queries. Look up the ranking page before any change; 1167 is frozen until
+   2026-12-05 (Tier 12.3). CC.
