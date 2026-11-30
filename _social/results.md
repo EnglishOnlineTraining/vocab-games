@@ -19,3 +19,11 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   englishonline.training property). Before that, clicks to exercise pages were not tracked at all.
   The "Social campaigns" email (Mondays 07:00, last 28 days by Session campaign) covers both sites.
   Only visitors who accept the cookie banner are counted, so numbers undercount.
+
+## 2026-11-30 — week 1 (posts of 24–27 Nov)
+
+- All 8 posts went out (posted.json). No GA4 "Social campaigns" email found yet, so no campaign data.
+- No new lessons: PR #444's one edit (business emails on LinkedIn too) is already the first lesson.
+- From 2026-11-29 ~11:40 UTC every "Social media posts" and "Rebuild indices" run fails at checkout
+  ("could not read Username"): `ADMIN_PAT` (set 2026-10-30) has most likely expired. No posts go out
+  until it is renewed.
