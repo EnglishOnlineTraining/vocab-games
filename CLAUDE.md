@@ -74,7 +74,7 @@ non-trivial logic — an E2E spec in `tests/` by preference. Imported here so ev
 
 ## The nine learning-design rules — apply to ALL learning material (Shaun, 2026-11-30)
 
-The heart of every project: online pages, printed exams, worksheets, eduki and 4teachers material, slides.
+The heart of every project: online pages, worksheets, eduki and 4teachers material, slides.
 Detail and the self-review checklist: **`docs/learning-design-checks.md`** — read it before building.
 
 1. Open with retrieval, not new input.
@@ -88,8 +88,11 @@ Detail and the self-review checklist: **`docs/learning-design-checks.md`** — r
 9. Accessible by default.
 
 **Printed material:** apply the idea of each rule on paper (e.g. a short recall question first, a marking
-guide or model answer as the feedback). Where a rule doesn't fit the format (e.g. a fixed exam task), say
+guide or model answer as the feedback). Where a rule doesn't fit the format (e.g. a fixed textbook task), say
 which one and why in your summary; never skip one silently.
+
+**Exception: exams.** The nine rules don't apply to exams (online or printed); they follow their own
+format and rule 13.
 
 ---
 
