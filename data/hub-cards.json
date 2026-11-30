@@ -2674,7 +2674,29 @@
           "text": "More practice",
           "id": "unit-more-practice"
         },
-        "cards": []
+        "cards": [
+          {
+            "href": "uni-b2-complaints-practice.html",
+            "icon": "🧾",
+            "title": "Complaints and Customer Service 3: Practice Mix",
+            "meta": "complaints and customer service. Twelve gaps on indirect questions, complaint phrases and collocations, plus a short complaint.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-escalation-case.html",
+            "icon": "⚖️",
+            "title": "Complaints and Customer Service 2: Escalation Case",
+            "meta": "a complaints team decides how to handle a cancelled course, weighs four options, and writes a reply to the customer.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-service-desk-role-play.html",
+            "icon": "📞",
+            "title": "Complaints and Customer Service 1: Service-Desk Role-Play",
+            "meta": "a faulty-delivery role-play. Ask indirect questions to find the facts, then agree a remedy with reasons.",
+            "tag": "Grammar"
+          }
+        ]
       },
       {
         "heading": {

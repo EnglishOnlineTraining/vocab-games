@@ -3331,6 +3331,18 @@
     "blurb": "Mixed practice · Recommend it to a friend"
   },
   {
+    "file": "uni-b2-complaints-practice.html",
+    "title": "Complaints and Customer Service 3: Practice Mix",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Language for complaints · Terms and a complaint"
+  },
+  {
     "file": "uni-b2-email-practice.html",
     "title": "Email Writing 3: Practice Mix",
     "year": "uni",
@@ -3353,6 +3365,18 @@
       "grammar"
     ],
     "blurb": "Neutral or too blunt? · Make it polite · Your own request"
+  },
+  {
+    "file": "uni-b2-escalation-case.html",
+    "title": "Complaints and Customer Service 2: Escalation Case",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Escalation case · Language for replies · Terms and reply to the customer"
   },
   {
     "file": "uni-b2-introduce-yourself.html",
@@ -3437,6 +3461,18 @@
       "grammar"
     ],
     "blurb": "Plan the project · Talking about progress · Status update"
+  },
+  {
+    "file": "uni-b2-service-desk-role-play.html",
+    "title": "Complaints and Customer Service 1: Service-Desk Role-Play",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Service-desk role-play · Language for complaints · Terms and status update"
   },
   {
     "file": "uni-b2-too-enough.html",
