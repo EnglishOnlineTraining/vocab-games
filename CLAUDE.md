@@ -14,6 +14,12 @@ sitemap, `<head>`) come from `node scripts/build.js`. Setup: `npm install` (Play
 **GitHub repo:** `https://github.com/EnglishOnlineTraining/vocab-games`  
 **Teacher email:** `learn@englishonline.training`
 
+## Session start
+1. `git fetch`. Check you are not in the main clone (rule 5).
+2. Read the reference file(s) for your task in "Where things live".
+3. Task vague? Check `docs/backlog.md`, then ask.
+
+## Coding rules
 **Coding rules:** all code follows `AGENTS.md` (Ponytail): reuse before writing, the shortest correct diff,
 a `ponytail:` comment naming any known ceiling, one runnable check for non-trivial logic.
 
@@ -26,11 +32,7 @@ a `ponytail:` comment naming any known ceiling, one runnable check for non-trivi
 - Implementation detail: the matching file in `docs/claude-reference/`.
 - Cloud sessions also get git instructions from the session (which branch to use); they never allow
   pushing to `main`.
-
-## Session start
-1. `git fetch`. Check you are not in the main clone (rule 5).
-2. Read the reference file(s) for your task in "Where things live".
-3. Task vague? Check `docs/backlog.md`, then ask.
+- On a direct conflict, this file wins.
 
 ---
 
@@ -95,6 +97,7 @@ Other files cite these by number: **never renumber them**; add new rules at the 
 
 The heart of every project: online pages, worksheets, eduki and 4teachers material, slides.
 Detail and the self-review checklist: **`docs/learning-design-checks.md`** — read it before building.
+Pages, skills and docs cite these by number ("learning-design check 1"): **never renumber them**.
 
 1. Open with retrieval, not new input.
 2. Include one spaced-recall item from earlier material.
@@ -163,6 +166,7 @@ false-done reports. Test detail: `docs/claude-reference/build-and-sitemaps.md`.
 | Scoring | `node test-scoring.js` |
 | Explanations | `node scripts/validate-explanations.js` |
 | UI | load the page over HTTP and click through it; Playwright specs in `tests/` (`npm test`) |
+| Printable worksheet | `.claude/skills/eduki-worksheet/scripts/check-worksheet.sh <file> --bw` |
 | Submission behaviour | test from a non-localhost host (Known traps) |
 | Before a PR | commit first, then `npm run check` (`--check` fails on uncommitted generated files) |
 
