@@ -137,6 +137,8 @@ function renderCard(c, style) {
   return '    <li><a class="' + style + '" href="' + c.href + '">\n' + f.join('\n') + '\n    </a></li>';
 }
 
+const CLASS_HUB = /^(7|8|9|10)[gc]-activities\.html$/;
+
 function renderHub(hub) {
   const { style, blocks } = hubCards[hub];
   if (style === 'gr-topic-card') {
@@ -145,7 +147,17 @@ function renderHub(hub) {
         + '>' + b.heading.text + '</h3>\n\n'
       : '') + b.cards.map(c => renderCard(c, style)).join('\n\n')).join('\n\n');
   }
-  return blocks.filter(b => b.cards.length).map(b => {
+  const shown = blocks.filter(b => b.cards.length);
+  // Jump chips under the count on class hubs (9g, 10c ...): one per group heading.
+  const jumps = shown.filter(b => b.heading && b.heading.id);
+  const chips = CLASS_HUB.test(hub) && jumps.length >= 3
+    ? '  <nav class="hub-jump" aria-label="Jump to a topic" style="display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem">\n'
+      + jumps.map(b => '    <a href="#' + b.heading.id + '" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center;text-align:center;'
+        + 'padding:0 .9rem;border:1.5px solid var(--border,#d6dde6);border-radius:999px;font-size:.9rem;font-weight:600;'
+        + 'color:var(--blue-mid);text-decoration:none;background:var(--white,#fff)">' + b.heading.text + '</a>').join('\n')
+      + '\n  </nav>\n\n'
+    : '';
+  return chips + shown.map(b => {
     const h = b.heading
       ? '  <h3 class="group-heading"' + (b.heading.id ? ' id="' + b.heading.id + '"' : '')
         + '>' + b.heading.text + '</h3>\n\n'

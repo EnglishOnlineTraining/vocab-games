@@ -48,7 +48,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 |---|---|---|---|
 | 1 | **Links into the activities site from WordPress posts that already rank** (~20 targets: `themen/`, ESL, IELTS, business). The main domain holds the authority; this is the lever CC can draft. 15 Nov round (20 links, 11 posts) done; batch 2 drafted | CC drafts, Shaun OKs per row | 19.2, 20 |
 | 2 | **More links from other sites to `activities.`** (4teachers, LinkedIn, Bildungsserver exist; check which pages they hit, then add more; candidate list in 19.3) | Shaun | 19.3 |
-| 3 | **Decide the template pause on the activities site** (one decision unblocks or settles several items) | Shaun | 19.1 |
+| 3 | ✅ 2026-11-29 **Decide the template pause on the activities site**: ended by Shaun | Shaun | 19.1 |
 | 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Shaun | 8 A2, 19b.4 |
 | 5 | **Keep the Abitur cluster growing**: it is the best-clicked and most-cited group. Next: vocabulary guides for the other three themes; more MSA pages from queries that land | Shaun picks, CC drafts | 17.4, 22 |
 | 6 | **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | CC drafts, Shaun OKs | 12.8, 19, 21 |
@@ -113,7 +113,7 @@ Apply to every item. Most come from earlier tiers; the tier is named so the reas
   except for factual errors. It has been broken twice (2038 modified 10-23, 2032 on 11-05): don't add a third.
 - **Diagnose before fixing a click drop (12.6).** Lost position → better page. Same position, lower
   CTR → better title, or an AI Overview now sits above. Never the same fix for both.
-- **Template pause on the activities site (19.1)** is undecided; until Shaun decides, batch any
+- **Template pause on the activities site (19.1)** ended 2026-11-29 (Shaun); before that, batch any
   site-wide template change and prefer per-page edits (e.g. `seoTitle` in `data/topics.json`).
 - **Roll-out gate (10.7).** Heading and opener changes beyond the pilot pages wait for 4–6 weeks
   of AI-answer data (from 2026-11-06).
@@ -406,7 +406,7 @@ impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and 
 ### Tier 19 — Search Console audit: activities indexing drop (2026-11-01)
 Activities sitemap 17 of 255 indexed (48 on 10-06); 89 crawled-not-indexed, 155 discovered-not-
 indexed. No technical fault; Google pruned pages that earned nothing. No traffic was lost.
-1. **Pause site-wide template changes on activities · Shaun decides (P1 #3).** Batch the ones that must happen.
+1. **Pause site-wide template changes on activities · Pause ended 2026-11-29 (Shaun).** The held-back fixes ship in PR #459 (no-JS banner, Jekyll exclude list, hub chips and tap targets, search link). Title pattern and homepage roles are still open.
    **2026-11-23 (PR #429): recommendation in doc** (`docs/gsc-review-2026-11-24-index-recheck.md`): end the pause after 7 Dec, then batch.
 2. **~20 target pages linked from ranking WordPress posts · CC drafts (P1 #1).** E.g.
    `/using-past-progressive/` → `themen/past-progressive.html` and `gr-past-progressive.html`.
