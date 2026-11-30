@@ -72,6 +72,30 @@ non-trivial logic — an E2E spec in `tests/` by preference. Imported here so ev
 
 ---
 
+## The nine learning-design rules — apply to ALL learning material (Shaun, 2026-11-30)
+
+The heart of every project: online pages, worksheets, eduki and 4teachers material, slides.
+Detail and the self-review checklist: **`docs/learning-design-checks.md`** — read it before building.
+
+1. Open with retrieval, not new input.
+2. Include one spaced-recall item from earlier material.
+3. State the outcome as an action ("By the end, you can …").
+4. One target point per section.
+5. Signal the target language: bold its first 2–3 uses, nothing else.
+6. Cut redundancy: each instruction appears once.
+7. Anchor free writing in a concrete scenario (situation, audience, purpose).
+8. Make feedback specific: show which items were wrong and why.
+9. Accessible by default.
+
+**Printed material:** apply the idea of each rule on paper (e.g. a short recall question first, a marking
+guide or model answer as the feedback). Where a rule doesn't fit the format (e.g. a fixed textbook task), say
+which one and why in your summary; never skip one silently.
+
+**Exception: exams.** The nine rules don't apply to exams (online or printed); they follow their own
+format and rule 13.
+
+---
+
 ## AI authoring workflow — Kimi authors, Claude reviews (added 2026-09-22)
 
 `/kimi fix <task>` on an **issue** → Kimi (author-model) drafts a patch, validates it
