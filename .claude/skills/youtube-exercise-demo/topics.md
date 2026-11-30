@@ -24,7 +24,7 @@ gate is no blocker: checked 2026-11-01 on true-false-not-given and task2-opinion
 (29/29, 19/19). Each needs a `writing.json` answer for `exD-text`. Not yet recorded end to end.
 
 - [x] ielts-reading-true-false-not-given — True / False / Not Given — 2026-11-24, PR #458 (88 s, English UI except the German self-check rubric on the results screen)
-- [ ] ielts-reading-matching-headings — Matching headings
+- [x] ielts-reading-matching-headings — Matching headings — 2026-11-30 (73 s; first recording failed on exD typing timeout, re-recorded with a shorter message)
 - [ ] ielts-reading-sentence-summary-completion — Sentence and summary completion
 - [ ] ielts-writing-task1-describing-trends — Task 1 line graph: describing trends
 - [ ] ielts-writing-task1-tables-bar-charts — Task 1 bar chart and table
