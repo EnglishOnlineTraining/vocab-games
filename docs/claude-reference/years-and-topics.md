@@ -3,8 +3,31 @@
 > Moved out of `CLAUDE.md` on 2026-10-02 so the always-loaded file stays small. Text is unchanged
 > except where marked. Read this when the task touches the topic below.
 > **Superseded status (2026-10-02):** the "paused / active" statements below are history. The classes
-> Shaun teaches until about mid-2027 are **8C, 9G, 9C, 10G, 10C**; `CLAUDE.md` is authoritative for
+> Shaun teaches until about mid-2027 are **8C, 9G, 9C, 10G, 10C**; `CLAUDE.md` ("Current state") is authoritative for
 > which years get new exercises. The textbook pools and CEFR tables below are still the source units.
+
+## Classes, year groups and routing at a glance
+
+> Moved from `CLAUDE.md` on 2026-11-30. Which classes are current: `CLAUDE.md` "Current state".
+> Webhook column: the URLs are in `submission-routing.md`.
+
+| Prefix | Level | Current class? | Webhook |
+|---|---|---|---|
+| `8c-` | Y8 Oberschule, ~A2 | **yes (8C)** | Year 7 |
+| `9g-` | Y9 Gymnasium | **yes (9G)** | Year 9 |
+| `9c-` | Y9 Oberschule | **yes (9C)** | Year 9 |
+| `10g-` | Y10 Gymnasium, ~B2/C1 | **yes (10G)** | Year 9 |
+| `10c-` | Y10 Oberschule, ~B1/B2 | **yes (10C)** | Year 9 |
+| `7g-` `7c-` (`7a-` → treat as `7g-`), `8g-` | Y7, Y8 Gymnasium | no, existing pages only | Year 7 |
+| `msa-c-` | MSA exam practice | not a current class; pages stay live | Year 9 |
+| `abitur-` | Abitur writing packs | not a current class; pages stay live | Abitur (own) |
+| `be-` `uni-` `it-` | Business, University, IT English | not a current class; pages stay live | Apps Script |
+
+`topic-pool.json` has `9g` (built pages registered, plus open ideas drawn from the Green Line 5
+contents pages; CEFR ~B1/B2, confirmed by Shaun 2026-10-06) and `9c` (built pages registered, plus open ideas from the Orange Line 5 contents
+pages; CEFR ~A2/B1, confirmed by Shaun 2026-10-06).
+
+---
 
 ## Year 7 — paused · Year 9 — active again (resumed 2026-08-23)
 

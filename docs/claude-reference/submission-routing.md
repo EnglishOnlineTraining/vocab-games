@@ -3,6 +3,22 @@
 > Moved out of `CLAUDE.md` on 2026-10-02 so the always-loaded file stays small. Text is unchanged
 > except where marked. Read this when the task touches the topic below.
 
+## Quick list — SHEET_URL by prefix
+
+> Moved from `CLAUDE.md` ("Webhooks") on 2026-11-30. Prefix → webhook column: `years-and-topics.md`.
+
+**Webhooks** (used as `SHEET_URL`; the scenarios do no per-unit routing, so the `Unit` column tells rows apart):
+```
+Year 7 / Y8   https://hook.eu1.make.com/1gx46wea33yguetah95oy4j8asbyafqm
+Year 9 / Y10 / MSA   https://hook.eu1.make.com/c7l77qol3rrinfo0qjjol38uy1flvkhj
+Abitur   https://hook.eu1.make.com/wdia5iljcraay8rfqijkacgb5i9jjfod
+```
+Business / IT / ESL / IELTS use the **online** Apps Script sheet. **Every `uni-` page uses the university
+sheet** (Shaun's names; both in `submission-routing.md`; `verify-exercise.js` fails a `uni-` page that doesn't).
+**`_template.html`'s default `SHEET_URL` is the Online sheet, right only for `be-`, `it-`, `esl-` and `ielts-` pages — for any other prefix replace it with the Make webhook for its prefix.** `verify-exercise.js` checks this by prefix.
+
+---
+
 ## Submission routing
 
 All exercises submit answers via `fetch()` with `mode: 'no-cors'` to whatever URL is in `SHEET_URL`. The template code doesn't care whether that URL is a Google Apps Script web app or a Make.com webhook — both accept the same `payload=` form-encoded POST, so swapping the backend is just a URL change, not a template change. Each exercise has a `unit` identifier that the receiving end uses to route the data.

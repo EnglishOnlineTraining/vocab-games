@@ -3,6 +3,28 @@
 > Moved out of `CLAUDE.md` on 2026-10-02 so the always-loaded file stays small. Text is unchanged
 > except where marked. Read this when the task touches the topic below.
 
+## German on English-only pages — deliberate exceptions to the Language rule
+
+> Moved from the Language rule in `CLAUDE.md` on 2026-11-30. The rule itself, and why it exists,
+> stay in `CLAUDE.md`.
+
+**Not covered by this rule** (deliberate):
+the site chrome `exercise.js` and `build-head.js` inject site-wide (breadcrumb,
+footer, practise button, rubric, the German half of the no-JS banner,
+`og:image:alt`, the German names in the JSON-LD), the `themen/` topic pages, and
+the ten `gr-*` pages — those target German search traffic and are marked `lang="de"`.
+The **grade scale is also exempt**: `Note 1 (Sehr gut)` … is the official German
+scale, it lives in `exercise.js`, and `scripts/check-grade-table.js` fails the build
+if a page's copy diverges.
+
+Audited 2026-09-03: the only page in the corpus that broke this was
+`9g-summer-revision.html` (a German glossary under a reading text), now English.
+`7c-dictionary-skills.html`, `msa-c-american-dream.html` and
+`msa-c-speaking-discussion.html` still carry German — all Oberschule, and in the
+dictionary-skills page the German *is* the exercise. Ask before changing those.
+
+---
+
 ## Standard features — every exercise must have these
 
 ### 1. Sticky header with back-link
