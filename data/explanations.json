@@ -23388,5 +23388,183 @@
     }
    }
   }
+ },
+ "uni-b2-service-desk-role-play": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. I’d like to know ___ the replacement is in stock before I send the laptop back.",
+     "correct": "whether",
+     "why": "After would like to know, an indirect question about yes or no uses whether."
+    },
+    "g2": {
+     "label": "2. Choose the correct question: ___",
+     "correct": "Do you know how much the delivery costs?",
+     "why": "An indirect question keeps statement word order, with no extra do or does."
+    },
+    "g3": {
+     "label": "3. We apologise for any inconvenience ___ by the delay.",
+     "correct": "caused",
+     "why": "Any inconvenience caused is a fixed phrase with a past participle."
+    },
+    "g4": {
+     "label": "4. Under the warranty, you are ___ a free repair if the fault appears within two years.",
+     "correct": "entitled to",
+     "why": "Entitled to means having the right to something."
+    },
+    "g5": {
+     "label": "5. The company accepted ___ for the damage and paid for the repair.",
+     "correct": "liability",
+     "why": "Accept liability means accept legal responsibility for harm or damage."
+    },
+    "g6": {
+     "label": "6. Could you tell me ___ send the receipt?",
+     "correct": "where I should",
+     "why": "Indirect questions use statement order: where I should, not where should I."
+    },
+    "g7": {
+     "label": "7. I am writing ___ the late delivery of my order.",
+     "correct": "to complain about",
+     "why": "To complain about is followed directly by the thing you are unhappy with."
+    },
+    "g8": {
+     "label": "8. I would appreciate ___ you could refund the full amount.",
+     "correct": "it if",
+     "why": "I would appreciate it if you could … needs it, unlike I would be grateful if."
+    },
+    "g9": {
+     "label": "9. Which sentence is the most professional? ___",
+     "correct": "I am disappointed with the quality and would like a full refund.",
+     "why": "A formal complaint states the problem and the request calmly, without insults or threats."
+    },
+    "g10": {
+     "label": "10. By the time the courier collects the laptop tomorrow, I ___ all my files to the cloud.",
+     "correct": "’ll have copied",
+     "why": "By the time plus a future point takes the future perfect for a finished action."
+    }
+   }
+  }
+ },
+ "uni-b2-escalation-case": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Choose the correct sentence: ___",
+     "correct": "Could you explain why the fee was charged?",
+     "why": "Explain takes no indirect object here, and the indirect question keeps statement word order."
+    },
+    "g2": {
+     "label": "2. I understand your frustration, but I’m afraid we can’t ___ an exception to the policy.",
+     "correct": "make",
+     "why": "Make an exception is the fixed collocation for allowing something outside the rules."
+    },
+    "g3": {
+     "label": "3. We would prefer to resolve this matter in a friendly way ___ taking it further.",
+     "correct": "without",
+     "why": "Without plus -ing means we avoid that action; instead and unless do not fit."
+    },
+    "g4": {
+     "label": "4. Although the policy is clear, we ___ a partial refund as a goodwill gesture.",
+     "correct": "are prepared to offer",
+     "why": "Be prepared to + verb means be willing to do something."
+    },
+    "g5": {
+     "label": "5. Which reply is a polite refusal? ___",
+     "correct": "I’m afraid we are unable to offer a full refund in this case.",
+     "why": "I’m afraid plus unable to is a soft, polite way to say no."
+    },
+    "g6": {
+     "label": "6. If the school ___ students earlier, none of this would have happened.",
+     "correct": "had told",
+     "why": "A past unreal condition (third conditional) takes the past perfect in the if-clause."
+    },
+    "g7": {
+     "label": "7. After the third call, the customer decided to ___ a formal complaint.",
+     "correct": "make",
+     "why": "Make a complaint is the usual collocation."
+    },
+    "g8": {
+     "label": "8. Your complaint will be dealt ___ within five working days.",
+     "correct": "with",
+     "why": "Deal with is the phrasal verb meaning handle a problem."
+    },
+    "g9": {
+     "label": "9. The customer said that she ___ about the cancellation until the second session.",
+     "correct": "hadn’t known",
+     "why": "Reporting an earlier state in the past takes the past perfect after said that."
+    },
+    "g10": {
+     "label": "10. In January we ___ customer data all month, so replies may be slow.",
+     "correct": "’ll be collecting",
+     "why": "An action in progress over a future period takes the future continuous."
+    }
+   }
+  }
+ },
+ "uni-b2-complaints-practice": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. Excuse me, do you know ___ the gym closes on Sundays?",
+     "correct": "what time",
+     "why": "Indirect questions keep statement order, so no does after what time."
+    },
+    "g2": {
+     "label": "2. I wonder ___ it would be possible to change my room.",
+     "correct": "whether",
+     "why": "Wonder plus whether introduces a yes/no indirect question."
+    },
+    "g3": {
+     "label": "3. Could you check ___ the booking was cancelled by mistake?",
+     "correct": "if",
+     "why": "Check if introduces what you want to find out; what and which do not fit."
+    },
+    "g4": {
+     "label": "4. Choose the correct sentence: ___",
+     "correct": "I’d like to know where the manager’s office is.",
+     "why": "The verb comes after the subject in an indirect question."
+    },
+    "g5": {
+     "label": "5. My flight was delayed by six hours, so I’m claiming ___ for the cost of my hotel room.",
+     "correct": "compensation",
+     "why": "Compensation is uncountable in this meaning, so it takes no article or plural."
+    },
+    "g6": {
+     "label": "6. The shop assistant was very helpful and ___ every effort to solve the problem.",
+     "correct": "made",
+     "why": "Make every effort is a fixed collocation."
+    },
+    "g7": {
+     "label": "7. We ___ to inform you that your application has been unsuccessful.",
+     "correct": "regret",
+     "why": "We regret to inform you is the standard formal phrase for bad news."
+    },
+    "g8": {
+     "label": "8. Which email is in the right register? ___",
+     "correct": "I am writing to complain about the condition of my room, which was not as described on your website.",
+     "why": "A formal complaint is polite, specific and complete in its grammar."
+    },
+    "g9": {
+     "label": "9. The product stopped working a month after I bought it, so it is still ___ warranty.",
+     "correct": "under",
+     "why": "Under warranty is the fixed phrase for covered by a warranty."
+    },
+    "g10": {
+     "label": "10. Had I known about the extra charges, I ___ the ticket.",
+     "correct": "wouldn’t have bought",
+     "why": "Had I known is an inverted third conditional and takes would have plus a participle."
+    },
+    "g11": {
+     "label": "11. The airline refused to refund my ticket, ___ it was not their fault.",
+     "correct": "claiming",
+     "why": "Claiming is a participle clause that adds the airline’s reason."
+    },
+    "g12": {
+     "label": "12. This hotel is ___ more expensive than the one we stayed at last year.",
+     "correct": "far",
+     "why": "Far strengthens a comparative; very cannot."
+    }
+   }
+  }
  }
 }
