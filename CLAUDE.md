@@ -65,6 +65,10 @@ non-trivial logic — an E2E spec in `tests/` by preference. Imported here so ev
     a Payhip pack, an eduki listing), linked from the new page. Backlog Tier 12.1 in `docs/seo-backlog.md`.
 12. **Publishing cap: 2 new indexable SEO-driven pages a week across both sites, no batches.** Lesson pages
     are exempt (Shaun, 2026-10-15). Backlog Tier 12.2 in `docs/seo-backlog.md`.
+13. **Printed exams: the task box goes at the start**, before the text. **LRS papers** (Shaun, 2026-11-30):
+    a number on every text line, portrait, 60–70 characters per line (BDA guidance), sans-serif ≥ 12 pt,
+    1.5 line spacing. LRS line breaks differ from the standard paper, so the marking guide gives both line
+    references. With LRS NTA, spelling is not assessed.
 
 ---
 
