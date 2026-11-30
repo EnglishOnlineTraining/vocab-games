@@ -1,0 +1,735 @@
+{
+ "unit": "8c-new-york-past-simple",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "Leipzig",
+     "accept": [
+      "Leipzig"
+     ],
+     "label": "1. The class came from ___ .",
+     "why": "The text says Mia's class from Leipzig flew to New York."
+    },
+    "g2": {
+     "correct": "Central Park",
+     "accept": [
+      "Central Park"
+     ],
+     "label": "2. They stayed in a hostel near ___ .",
+     "why": "The text says they stayed in a hostel near Central Park."
+    },
+    "g3": {
+     "correct": "the Statue of Liberty",
+     "accept": [
+      "the Statue of Liberty"
+     ],
+     "label": "3. On Monday they visited ___ .",
+     "why": "On Monday they visited the Statue of Liberty."
+    },
+    "g4": {
+     "correct": "she had never been on a big boat",
+     "accept": [
+      "she had never been on a big boat"
+     ],
+     "label": "4. Mia was nervous on the ferry because ___ .",
+     "why": "She was nervous because she had never been on a big boat."
+    },
+    "g5": {
+     "correct": "a museum",
+     "accept": [
+      "a museum"
+     ],
+     "label": "5. On Tuesday the class went to ___ .",
+     "why": "It rained on Tuesday, so they went to a museum, not Coney Island."
+    },
+    "g6": {
+     "correct": "the show had already started",
+     "accept": [
+      "the show had already started"
+     ],
+     "label": "6. When the class arrived at the theatre, ___ .",
+     "why": "The show had already started, so they waited outside for ten minutes."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "stopped",
+     "accept": [
+      "stopped"
+     ],
+     "label": "1. We ___ (stop) at a hot dog stand.",
+     "why": "One vowel + one consonant: double the consonant. stop → stopped."
+    },
+    "g2": {
+     "correct": "studied",
+     "accept": [
+      "studied"
+     ],
+     "label": "2. Mia ___ (study) the subway map.",
+     "why": "Consonant + y changes to -ied: study → studied."
+    },
+    "g3": {
+     "correct": "planned",
+     "accept": [
+      "planned"
+     ],
+     "label": "3. Ben ___ (plan) a surprise for his friends.",
+     "why": "Double the final consonant: plan → planned."
+    },
+    "g4": {
+     "correct": "arrived",
+     "accept": [
+      "arrived"
+     ],
+     "label": "4. The bus ___ (arrive) late.",
+     "why": "Verbs ending in -e only add -d: arrive → arrived."
+    },
+    "g5": {
+     "correct": "carried",
+     "accept": [
+      "carried"
+     ],
+     "label": "5. We ___ (carry) our bags up the stairs.",
+     "why": "Consonant + y changes to -ied: carry → carried."
+    },
+    "g6": {
+     "correct": "danced",
+     "accept": [
+      "danced"
+     ],
+     "label": "6. Some boys ___ (dance) on the street.",
+     "why": "Verbs ending in -e only add -d: dance → danced."
+    },
+    "g7": {
+     "correct": "tried",
+     "accept": [
+      "tried"
+     ],
+     "label": "7. I ___ (try) a New York pretzel.",
+     "why": "Consonant + y changes to -ied: try → tried."
+    },
+    "g8": {
+     "correct": "wanted",
+     "accept": [
+      "wanted"
+     ],
+     "label": "8. We ___ (want) to stay longer.",
+     "why": "Most verbs just add -ed: want → wanted."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "wore",
+     "accept": [
+      "wore"
+     ],
+     "label": "1. Mia ___ (wear) a big coat because it was cold.",
+     "why": "'Wear' is irregular: wear → wore."
+    },
+    "g2": {
+     "correct": "forgot",
+     "accept": [
+      "forgot"
+     ],
+     "label": "2. Ben ___ (forget) his camera at the hostel.",
+     "why": "'Forget' is irregular: forget → forgot."
+    },
+    "g3": {
+     "correct": "caught",
+     "accept": [
+      "caught"
+     ],
+     "label": "3. We ___ (catch) the subway at eight o'clock.",
+     "why": "'Catch' is irregular: catch → caught."
+    },
+    "g4": {
+     "correct": "heard",
+     "accept": [
+      "heard"
+     ],
+     "label": "4. I ___ (hear) a street musician in Times Square.",
+     "why": "'Hear' is irregular: hear → heard."
+    },
+    "g5": {
+     "correct": "sent",
+     "accept": [
+      "sent"
+     ],
+     "label": "5. Mia ___ (send) a postcard to her grandma.",
+     "why": "'Send' is irregular: send → sent."
+    },
+    "g6": {
+     "correct": "told",
+     "accept": [
+      "told"
+     ],
+     "label": "6. The guide ___ (tell) us a funny story.",
+     "why": "'Tell' is irregular: tell → told."
+    },
+    "g7": {
+     "correct": "won",
+     "accept": [
+      "won"
+     ],
+     "label": "7. Our team ___ (win) the quiz at the hostel.",
+     "why": "'Win' is irregular: win → won."
+    },
+    "g8": {
+     "correct": "fell",
+     "accept": [
+      "fell"
+     ],
+     "label": "8. A boy ___ (fall) off his skateboard.",
+     "why": "'Fall' is irregular: fall → fell."
+    }
+   }
+  },
+  "exD": {
+   "prefix": "exD-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "brought",
+     "accept": [
+      "brought"
+     ],
+     "label": "1. Ben ___ (bring) his own water bottle.",
+     "why": "'Bring' is irregular: bring → brought."
+    },
+    "g2": {
+     "correct": "knew",
+     "accept": [
+      "knew"
+     ],
+     "label": "2. Mia ___ (know) the name of the bridge.",
+     "why": "'Know' is irregular: know → knew."
+    },
+    "g3": {
+     "correct": "said",
+     "accept": [
+      "said"
+     ],
+     "label": "3. \"It's too expensive,\" the boy ___ (say).",
+     "why": "'Say' is irregular: say → said."
+    },
+    "g4": {
+     "correct": "sold",
+     "accept": [
+      "sold"
+     ],
+     "label": "4. The shop ___ (sell) I ♥ NY caps.",
+     "why": "'Sell' is irregular: sell → sold."
+    },
+    "g5": {
+     "correct": "stood",
+     "accept": [
+      "stood"
+     ],
+     "label": "5. We ___ (stand) in line for an hour.",
+     "why": "'Stand' is irregular: stand → stood."
+    },
+    "g6": {
+     "correct": "flew",
+     "accept": [
+      "flew"
+     ],
+     "label": "6. Our plane ___ (fly) over the Statue of Liberty.",
+     "why": "'Fly' is irregular: fly → flew."
+    },
+    "g7": {
+     "correct": "paid",
+     "accept": [
+      "paid"
+     ],
+     "label": "7. Ben ___ (pay) with dollars, not euros.",
+     "why": "'Pay' is irregular: pay → paid."
+    },
+    "g8": {
+     "correct": "kept",
+     "accept": [
+      "kept"
+     ],
+     "label": "8. Mia ___ (keep) the ticket as a souvenir.",
+     "why": "'Keep' is irregular: keep → kept."
+    }
+   },
+   "typed": true
+  },
+  "exE": {
+   "prefix": "exE-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "was",
+     "accept": [
+      "was"
+     ],
+     "label": "1. The hostel ___ very clean.",
+     "why": "The simple past of 'be' with a singular subject is 'was'."
+    },
+    "g2": {
+     "correct": "were",
+     "accept": [
+      "were"
+     ],
+     "label": "2. We ___ tired after the long flight.",
+     "why": "With 'we', the simple past of 'be' is 'were'."
+    },
+    "g3": {
+     "correct": "Were",
+     "accept": [
+      "Were"
+     ],
+     "label": "3. ___ you in Brooklyn on Saturday?",
+     "why": "'Be' makes its own questions: Were you …? No 'did' needed."
+    },
+    "g4": {
+     "correct": "wasn't",
+     "accept": [
+      "wasn't"
+     ],
+     "label": "4. Mia ___ at the museum on Tuesday. She had a cold.",
+     "why": "Negative of 'was' is 'wasn't'; 'be' does not use 'didn't'."
+    },
+    "g5": {
+     "correct": "were",
+     "accept": [
+      "were"
+     ],
+     "label": "5. Where ___ the others at lunchtime?",
+     "why": "'The others' is plural, so: Where were the others?"
+    },
+    "g6": {
+     "correct": "was",
+     "accept": [
+      "was"
+     ],
+     "label": "6. The pizza ___ delicious!",
+     "why": "'The pizza' is singular and the story is in the past: was."
+    },
+    "g7": {
+     "correct": "Was",
+     "accept": [
+      "Was"
+     ],
+     "label": "7. ___ Ben happy with his photos?",
+     "why": "Singular subject (Ben): Was Ben …? No 'did' with 'be'."
+    },
+    "g8": {
+     "correct": "were",
+     "accept": [
+      "were"
+     ],
+     "label": "8. There ___ no free seats on the bus, so we stood.",
+     "why": "'No free seats' is plural: there were."
+    }
+   }
+  },
+  "exF": {
+   "prefix": "exF-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "didn't cross",
+     "accept": [
+      "didn't cross"
+     ],
+     "label": "1. We ___ the bridge because of the rain.",
+     "why": "After didn't, use the base form: didn't cross."
+    },
+    "g2": {
+     "correct": "didn't have",
+     "accept": [
+      "didn't have"
+     ],
+     "label": "2. Mia ___ breakfast, so she was hungry at ten.",
+     "why": "After didn't, use the base form: didn't have, not didn't had."
+    },
+    "g3": {
+     "correct": "didn't use",
+     "accept": [
+      "didn't use"
+     ],
+     "label": "3. Ben ___ his phone because the battery was empty.",
+     "why": "After didn't, the verb has no -d: didn't use."
+    },
+    "g4": {
+     "correct": "didn't understand",
+     "accept": [
+      "didn't understand"
+     ],
+     "label": "4. The guide ___ our questions.",
+     "why": "After didn't, use the base form: didn't understand."
+    },
+    "g5": {
+     "correct": "didn't stay",
+     "accept": [
+      "didn't stay"
+     ],
+     "label": "5. The girls ___ in the hostel on Friday night.",
+     "why": "After didn't, the verb has no -ed: didn't stay."
+    },
+    "g6": {
+     "correct": "didn't spend",
+     "accept": [
+      "didn't spend"
+     ],
+     "label": "6. We ___ much money in the gift shop.",
+     "why": "After didn't, use the base form: didn't spend."
+    },
+    "g7": {
+     "correct": "wasn't",
+     "accept": [
+      "wasn't"
+     ],
+     "label": "7. The museum ___ open on Monday.",
+     "why": "'Be' makes its own negative (wasn't); it does not use didn't."
+    },
+    "g8": {
+     "correct": "didn't",
+     "accept": [
+      "didn't"
+     ],
+     "label": "8. Mia: \"I ___ see the Empire State Building. It was too busy.\"",
+     "why": "Past negative with a full verb (see): didn't + base form."
+    }
+   }
+  },
+  "exG": {
+   "prefix": "exG-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "Did",
+     "accept": [
+      "Did"
+     ],
+     "label": "1. ___ you like the musical?",
+     "why": "Past yes/no question with a full verb: Did + subject + base form."
+    },
+    "g2": {
+     "correct": "did",
+     "accept": [
+      "did"
+     ],
+     "label": "2. What ___ you buy in the gift shop?",
+     "why": "Question word + did + subject + base form: What did you buy?"
+    },
+    "g3": {
+     "correct": "did the class",
+     "accept": [
+      "did the class"
+     ],
+     "label": "3. Where ___ eat lunch on Monday?",
+     "why": "Question word + did + subject + base form: Where did the class eat?"
+    },
+    "g4": {
+     "correct": "did you get",
+     "accept": [
+      "did you get"
+     ],
+     "label": "4. How ___ to Brooklyn?",
+     "why": "After did, use the base form (get), not the past (got)."
+    },
+    "g5": {
+     "correct": "Was",
+     "accept": [
+      "Was"
+     ],
+     "label": "5. ___ the weather good on Monday?",
+     "why": "'Be' makes its own question: Was the weather …? Singular, so 'was'."
+    },
+    "g6": {
+     "correct": "lose",
+     "accept": [
+      "lose"
+     ],
+     "label": "6. Did Ben ___ his ticket in the museum?",
+     "why": "After Did + subject, use the base form: Did Ben lose …?"
+    },
+    "g7": {
+     "correct": "did",
+     "accept": [
+      "did"
+     ],
+     "label": "7. Why ___ you leave the show early?",
+     "why": "Question word + did + subject + base form: Why did you leave?"
+    },
+    "g8": {
+     "correct": "did",
+     "accept": [
+      "did"
+     ],
+     "label": "8. When ___ your plane land in Leipzig?",
+     "why": "Question word + did + subject + base form: When did your plane land?"
+    }
+   }
+  },
+  "exH": {
+   "prefix": "exH-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "We visited the museum yesterday.",
+     "accept": [
+      "We visited the museum yesterday."
+     ],
+     "label": "1. Spot the correct sentence",
+     "why": "A finished time ('yesterday') needs the simple past: visited."
+    },
+    "g2": {
+     "correct": "She didn't go to the show.",
+     "accept": [
+      "She didn't go to the show."
+     ],
+     "label": "2. Spot the correct sentence",
+     "why": "After didn't, use the base form: go, not went."
+    },
+    "g3": {
+     "correct": "Did you see the Statue of Liberty?",
+     "accept": [
+      "Did you see the Statue of Liberty?"
+     ],
+     "label": "3. Spot the correct sentence",
+     "why": "Did already shows the past, so the verb stays in the base form: see."
+    },
+    "g4": {
+     "correct": "Ben bought a cap.",
+     "accept": [
+      "Ben bought a cap."
+     ],
+     "label": "4. Spot the correct sentence",
+     "why": "'Buy' is irregular: buy → bought."
+    },
+    "g5": {
+     "correct": "Where did you go on Friday?",
+     "accept": [
+      "Where did you go on Friday?"
+     ],
+     "label": "5. Spot the correct sentence",
+     "why": "Question word + did + subject + base form: Where did you go?"
+    },
+    "g6": {
+     "correct": "The shop was closed at six.",
+     "accept": [
+      "The shop was closed at six."
+     ],
+     "label": "6. Spot the correct sentence",
+     "why": "'Shop' is singular, so 'was'; 'closed' describes the shop."
+    }
+   }
+  },
+  "exI": {
+   "prefix": "exI-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "We visited the museum on Monday.",
+     "accept": [
+      "We visited the museum on Monday."
+     ],
+     "label": "1. We visit the museum on Monday.",
+     "why": "Regular verb: visit → visited."
+    },
+    "g2": {
+     "correct": "Ben didn't like the subway.",
+     "accept": [
+      "Ben didn't like the subway."
+     ],
+     "label": "2. Ben doesn't like the subway.",
+     "why": "doesn't → didn't; the verb stays in the base form."
+    },
+    "g3": {
+     "correct": "Did you take photos in the park?",
+     "accept": [
+      "Did you take photos in the park?"
+     ],
+     "label": "3. Do you take photos in the park?",
+     "why": "Do → Did; take stays in the base form."
+    },
+    "g4": {
+     "correct": "The shop opened at nine.",
+     "accept": [
+      "The shop opened at nine."
+     ],
+     "label": "4. The shop opens at nine.",
+     "why": "Regular verb: open → opened."
+    },
+    "g5": {
+     "correct": "Mia was nervous on the ferry.",
+     "accept": [
+      "Mia was nervous on the ferry."
+     ],
+     "label": "5. Mia is nervous on the ferry.",
+     "why": "is → was: 'be' changes its own form in the past."
+    },
+    "g6": {
+     "correct": "We didn't see the Empire State Building.",
+     "accept": [
+      "We didn't see the Empire State Building."
+     ],
+     "label": "6. We don't see the Empire State Building.",
+     "why": "don't → didn't; the verb stays in the base form."
+    }
+   },
+   "typed": true
+  },
+  "exJ": {
+   "prefix": "exJ-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "had already left",
+     "accept": [
+      "had already left"
+     ],
+     "label": "1. When we got to the airport, the plane ___ .",
+     "why": "'Leave' is irregular: had left. The plane left before we arrived."
+    },
+    "g2": {
+     "correct": "had never flown",
+     "accept": [
+      "had never flown"
+     ],
+     "label": "2. Mia was nervous because she ___ on a plane before.",
+     "why": "Past perfect = had + past participle. fly → flown."
+    },
+    "g3": {
+     "correct": "had forgotten",
+     "accept": [
+      "had forgotten"
+     ],
+     "label": "3. Ben ___ his wallet at the hostel, so he could not pay.",
+     "why": "Past perfect = had + past participle. forget → forgotten."
+    },
+    "g4": {
+     "correct": "had already eaten",
+     "accept": [
+      "had already eaten"
+     ],
+     "label": "4. When the teacher came, the students ___ breakfast.",
+     "why": "Past perfect = had + past participle. eat → eaten."
+    },
+    "g5": {
+     "correct": "hadn't had",
+     "accept": [
+      "hadn't had"
+     ],
+     "label": "5. We were hungry because we ___ lunch.",
+     "why": "Negative past perfect: hadn't + past participle. have → had."
+    },
+    "g6": {
+     "correct": "had written",
+     "accept": [
+      "had written"
+     ],
+     "label": "6. Before Mia went to bed, she ___ a postcard to her grandma.",
+     "why": "Past perfect = had + past participle. write → written."
+    }
+   }
+  },
+  "exK": {
+   "prefix": "exK-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "flew",
+     "accept": [
+      "flew"
+     ],
+     "label": "1. On Friday the class ___ home.",
+     "why": "'On Friday' is a finished time and the main event: simple past, flew."
+    },
+    "g2": {
+     "correct": "had already stopped",
+     "accept": [
+      "had already stopped"
+     ],
+     "label": "2. When we got to the park, the rain ___ .",
+     "why": "The rain stopped before we arrived: past perfect, had stopped."
+    },
+    "g3": {
+     "correct": "took",
+     "accept": [
+      "took"
+     ],
+     "label": "3. Last Monday, Mia ___ a photo of the bridge.",
+     "why": "'Last Monday' is a finished time and the main event: simple past, took."
+    },
+    "g4": {
+     "correct": "had left",
+     "accept": [
+      "had left"
+     ],
+     "label": "4. Ben was sad because he ___ his phone in the taxi.",
+     "why": "Leaving the phone happened before he was sad: past perfect, had left."
+    },
+    "g5": {
+     "correct": "ate",
+     "accept": [
+      "ate"
+     ],
+     "label": "5. We ___ pizza in Brooklyn on our last night.",
+     "why": "A finished event in the story: simple past, ate."
+    },
+    "g6": {
+     "correct": "had already gone",
+     "accept": [
+      "had already gone"
+     ],
+     "label": "6. By the time we got back, our friends ___ to bed.",
+     "why": "'By the time' + an earlier action: had already gone."
+    }
+   }
+  },
+  "exL": {
+   "prefix": "exL-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "bigger",
+     "accept": [
+      "bigger"
+     ],
+     "label": "1. New York is ___ than Leipzig.",
+     "why": "Review from 8c-northeast-comparatives: short adjective + -er: big → bigger."
+    },
+    "g2": {
+     "correct": "faster",
+     "accept": [
+      "faster"
+     ],
+     "label": "2. The subway is ___ than a taxi in the rush hour.",
+     "why": "Review from 8c-northeast-comparatives: short adjective + -er: fast → faster."
+    },
+    "g3": {
+     "correct": "taking",
+     "accept": [
+      "taking"
+     ],
+     "label": "3. Mia loves ___ photos of tall buildings.",
+     "why": "Review from 8c-going-west-gerunds: after love, use the -ing form: taking."
+    },
+    "g4": {
+     "correct": "meeting",
+     "accept": [
+      "meeting"
+     ],
+     "label": "4. Ben is good at ___ new people.",
+     "why": "Review from 8c-going-west-gerunds: after a preposition (at), use the -ing form."
+    }
+   }
+  }
+ }
+}
