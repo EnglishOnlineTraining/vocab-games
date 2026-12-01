@@ -721,16 +721,16 @@ function slugWords(file) {
  * school type, which is what its hub lists), ranked by how many words their
  * filenames share with this one. That is what groups an Abitur pack with the
  * same theme under the other task types and the same task type under the other
- * themes, and a Year 9 Australia page with the other Australia pages. Ties keep
- * exercises.json order.
+ * themes, and a Year 9 Australia page with the other Australia pages. Ties go to
+ * the newer page (first-publication date in data/lastmod.json), then file name.
  */
 function siblingBlock(file, ex) {
   const mine = new Set(slugWords(file));
   const picks = exercises
     .filter((c) => c.file.toLowerCase() !== file.toLowerCase()
       && String(c.year) === String(ex.year) && c.schoolType === ex.schoolType)
-    .map((c, i) => ({ c, i, score: slugWords(c.file).filter((w) => mine.has(w)).length }))
-    .sort((a, b) => b.score - a.score || a.i - b.i)
+    .map((c) => ({ c, score: slugWords(c.file).filter((w) => mine.has(w)).length, pub: (LASTMOD[c.file] || {}).p || '' }))
+    .sort((a, b) => b.score - a.score || b.pub.localeCompare(a.pub) || a.c.file.localeCompare(b.c.file))
     .slice(0, 4)
     .map((x) => x.c);
   if (!picks.length) return '';
