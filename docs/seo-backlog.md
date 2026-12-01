@@ -750,7 +750,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "past progressive tense" 20 → 31 (41.1) in a week; "past continuous" holds at 28 / 17.7. Look up
    which page ranks (`query=!<q>&breakdown=page`) before choosing between a refresh and a new post
    that links to the exercise.
-2. **Seasonal post "Learn English in the new year" (learners) · Shaun, then CC.** It has been due
+2. **[x] Seasonal post "Learn English in the new year" (learners) · Shaun, then CC. Drafted 2026-12-01: WordPress draft 3122, not scheduled (proposed slot 2026-12-17 10:54); money page `/english-for-students/#packs`; PR below.** It has been due
    since 2026-11-05, with a target publish date of 2026-12-11 (peak 1 Jan). It gets the next free
    slot, which needs Shaun to publish or decline some of the four waiting drafts. After about
    2026-12-21 it would land too late; move it to next season then.
