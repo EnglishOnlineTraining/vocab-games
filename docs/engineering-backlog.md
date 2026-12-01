@@ -22,6 +22,11 @@ text: `git show dda0f4a1:docs/engineering-backlog.md` and `…:docs/eol-backlog-
 | 16 | **Test the `fact-check-blogs` skill** | Written 2026-10-06, used on live work, never run through the skill-creator test loop | 2–3 test prompts, then description optimisation | CC |
 | 17 | **Duplicate "… 2.*" files from Documents sync** (done 2026-11-17, #399) | 24 appeared in a worktree on 2026-10-16 (e.g. `scripts/build-head 2.js`); the build treated one as a page. Nothing tracked on `origin/main` matches on 2026-11-17 | Done: `scripts/check-syntax.js` (run by `build.js --check`) fails on a tracked `name 2.ext` file; untracked copies are already ignored by `.gitignore` | — |
 | 18 | **Submit `sitemap-index.xml` in Search Console** | Split is live (six section sitemaps since 2026-10-13, #139; `sitemap-index.xml` returns 200, checked 2026-11-23) | Only Shaun's Search Console submission is left, then read indexing per section | Shaun |
+| 19 | **GA4 property clean-up (2026-12-01 report)**: 343028725 is the live property; 348756192 is in the Bin and is deleted 35 days after binning | Report of 1 Dec 2026 | Let it go, or restore it if binning was a mistake | Shaun decides |
+| 20 | **GA4 key events in 343028725**: mark `file_download` as a key event; send `payhip_click` and `mailerlite_click` to 343028725 (neither has ever fired there), then mark both | Report of 1 Dec 2026 | Shaun marks in GA admin; CC checks where the two events are sent (gtag config / property ID in the site code and WordPress) and fixes the target | Shaun, CC |
+| 21 | **Is `ads_conversion_Book_appointment_1` still wanted?** The booking page now returns a 404 (see `seo-backlog.md` Tier 29.6) | Report of 1 Dec 2026 | Keep or remove the conversion; do not change before the `/book-a-lesson/` redirect is decided | Shaun |
+| 22 | **"Internal Traffic" data filter is still on Testing** | Report of 1 Dec 2026; today's home IP was 176.0.73.6 | Set the filter to Active; first check the "Shaun home" IP rule from home (the IP is dynamic) | Shaun |
+| 23 | Optional: **Ahrefs keyword alert is set to US** | Report of 1 Dec 2026 | Change the country to Germany, or add a Germany alert | Shaun |
 
 ## Decisions and constraints (don't re-propose)
 

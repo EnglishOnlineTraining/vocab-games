@@ -72,6 +72,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 21 | Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Shaun, CC | 25 |
 | 22 | Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Shaun, Mac | 26 |
 | 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages | Shaun, CC | 28 |
+| 24 | November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Shaun OKs, CC | 29 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -787,3 +788,32 @@ advise deleting pages (and rule 9 forbids it).
    December update. Also log AI-feature impressions as the Tier 10.7 baseline.
 5. **Measure AI visibility on the AI report, not clicks.** It shows impressions only (no clicks or
    queries); fixing URLs that collect AI impressions (Tier 24) is the cheapest win.
+
+### Tier 29 — November 2026 website report (2026-12-01) · Shaun + CC
+From the Nov 2026 website report. Every live WordPress edit needs Shaun's OK (rule 7); redirecting or
+removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Shaun names the page).
+1167 and 2032 sit inside the freeze to 2026-12-05 (Tier 12.3); check any page ID against it first.
+
+1. **Zusammenfassung post (2032): 1,644 impressions, CTR 0.5%, position 11.3 · CC drafts.** Rewrite
+   title and meta description. Same page as P1 #6 and Tier 23.1: do it in that rewrite, after 12-05.
+2. **Good vs bad emails (1167): six new Ahrefs keywords at positions 4–9 · CC drafts.** "bad email",
+   "bad email examples for students", "example of a bad email", "bad email examples pdf" and two more.
+   Add a downloadable "bad email examples" PDF (keep it a separate file, not a rewrite of the page) and
+   use the phrases in H2s and the FAQ. Frozen to 12-05. Ties to Tier 27.4 and the P3 worksheet idea.
+3. **Low-CTR pages at positions 5–10 · CC drafts.** Rewrite title and meta description for
+   `mediation-englisch-abitur-verstehen` (613 impr, 1.0%), `abitur-englisch-2027-aenderungen` (581, 1.4%;
+   this is post 2520, P1 #6), `afb-123-explained` (402, 1.2%), `englisch-aufsatz-fehler-vermeiden`
+   (202, 1.0%). Check the live page and the 12-05 freeze for each.
+4. **Old 2023 posts, impressions but no clicks · Shaun picks update or redirect.**
+   `/willkommen/vor-und-nachteile-des-online-englischlernens…` (193 impr, pos 5.6) and
+   `/welcome/blog-posts/pros-cons…` (147, pos 9.7). Overlaps P2 #20 and Tier 24.2 (the `/wilkommen/`
+   404). Rule 9 applies: no delete without a named page.
+5. **Possible duplicate URLs in Search Console · CC checks, Shaun OKs.** `/mediation-englisch-abitur-verstehen-2/`,
+   `/abitur-task-decoding-warm-up/`, `/interrupt-politely-english-meetings/`, each beside a dated post.
+   Check which is live, then a 301 or a canonical tag. Same pattern as Tier 24.
+6. **404s · Shaun (Redirection plugin).** `/book-a-lesson/` (from Bing) and `/welcome/book-a-lesson/`
+   (from Facebook): 301 to a live corporate-training or contact page.
+7. **Activities site, Ahrefs Site Audit of 27 Nov · CC.** One slow page (also slow for AI crawlers);
+   47 changed pages not submitted to IndexNow (Tier 18); 291 pages listed in more than one sitemap;
+   the 20 Nov audit also found an orphan page and a page that became noindex: confirm both are
+   intended (`data/noindex.json`). Do not "fix" sitemap aggregates on a branch (Known traps).
