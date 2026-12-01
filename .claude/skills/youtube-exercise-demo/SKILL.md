@@ -124,8 +124,11 @@ Base every claim on what the video shows: `timeline.json` and the stills, not th
 `explanationShown` is false, don't mention explanations anywhere.
 
 **Short (default):**
-- **Title** — ≤ 60 characters so it doesn't truncate in the feed; main search phrase first,
-  no clickbait beyond what the video shows: `Still mixing up a and an? Fix it in 2 minutes`.
+- **Title** — ≤ 60 characters so it doesn't truncate in the feed; **default to a question
+  that names the pain point** (channel analytics 2026-11: the question-title Short
+  outperformed statement titles ~20× on feed distribution), main search phrase first, 2–3
+  hashtags at the end (e.g. `#englishgrammar #learnenglish`), no clickbait beyond what the
+  video shows: `Still mixing up a and an? #englishgrammar #learnenglish`.
 - **Description** — first ~100 characters: what it practises + the page link
   `https://activities.englishonline.training/<unit>.html` (Shorts show little text; the link
   must come first). 1–2 sentences on how the exercise works, link to
