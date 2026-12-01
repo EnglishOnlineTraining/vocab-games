@@ -499,7 +499,7 @@ Main site only; monthly (positions need weeks). Run on the Mac. A cloud task rem
   real-estate pages; the MSA 2027 dates page from every `msa-c-` page and the 10C hub; the operators page from three Abitur
   pages; the business-email phrases button on the business hub. **Left out (Tier 19.1 pause):** the `siblingBlock` tie-break
   in `scripts/build-head.js` and the regenerated "More from this course" lists it produced; re-apply after the pause lifts.
-  **Done 2026-12-01 (Shaun's rule: newest first by `p` in `data/lastmod.json`, then file name), PR #PRNUM.** `siblingBlock` ties changed; the lists regenerated on 151 pages.
+  **Done 2026-12-01 (Shaun's rule: newest first by `p` in `data/lastmod.json`, then file name), PR #478.** `siblingBlock` ties changed; the lists regenerated on 151 pages.
 
 ### Tier 21 — Bing queries as a second demand signal (2026-11-07)
 Bing shows query rows Search Console hides. CC analyses and proposes; Shaun approves every live edit.
