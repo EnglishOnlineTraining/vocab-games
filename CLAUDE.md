@@ -18,10 +18,8 @@ sitemap, `<head>`) come from `node scripts/build.js`. Setup: `npm install` (Play
 1. `git fetch`. Check you are not in the main clone (rule 5).
 2. Read the reference file(s) for your task in "Where things live".
 3. Task vague? Check `docs/backlog.md`, then ask.
-
-## Coding rules
-**Coding rules:** all code follows `AGENTS.md` (Ponytail): reuse before writing, the shortest correct diff,
-a `ponytail:` comment naming any known ceiling, one runnable check for non-trivial logic.
+4. **Coding rules:** all code follows `AGENTS.md` (Ponytail): reuse before writing, the shortest correct
+   diff, a `ponytail:` comment naming any known ceiling, one runnable check for non-trivial logic.
 
 @AGENTS.md
 
@@ -33,8 +31,6 @@ a `ponytail:` comment naming any known ceiling, one runnable check for non-trivi
 - Cloud sessions also get git instructions from the session (which branch to use); they never allow
   pushing to `main`.
 - On a direct conflict, this file wins.
-
----
 
 ## Rules that keep getting missed
 
@@ -57,15 +53,10 @@ Other files cite these by number: **never renumber them**; add new rules at the 
 4. **No public copy names Klett** (Shaun, 2026-11-30: exercise pages, outreach, listings, descriptions,
    social posts). Describe content as aligned to the German school curriculum and used or tested in
    real classrooms. Internal files (the topic pools, `docs/`) may keep the textbook names.
-5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15):
-   - Work in your own worktree on a new branch from `origin/main`. Never switch, create or commit on a
-     branch in the main clone: another session's uncommitted work may be there (on 2026-11-12 two
-     sessions switched it between their branches twice in an hour).
-   - A session the desktop app or `/coordinate` starts already has a worktree. Any other desktop
-     session enters one with the app's `EnterWorktree`. Cloud sessions use their own fresh clone.
-   - Do not create git worktrees or new clones by hand.
-   - A read-only look at main needs no branch: `git fetch`, then `git show origin/main:<path>`.
-   - Do not use the old clone at `Claude Files/vocab-games`; it can be far behind.
+5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15): work in your own
+   worktree on a new branch from `origin/main`; never switch, create or commit on a branch in the main
+   clone (two sessions clobbered each other there on 2026-11-12). Don't create worktrees or clones by hand;
+   don't use the old clone at `Claude Files/vocab-games`. Details: `docs/claude-reference/worktrees.md`.
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).
    Never push to `main`. Open a PR only when Shaun asks (`/kimi fix` opens its own labelled PR).
@@ -91,8 +82,6 @@ Other files cite these by number: **never renumber them**; add new rules at the 
     1.5 line spacing. LRS line breaks differ from the standard paper, so the marking guide gives both line
     references. Spelling: rule 2.
 
----
-
 ## The nine learning-design rules — apply to ALL learning material (Shaun, 2026-11-30)
 
 The heart of every project: online pages, worksheets, eduki and 4teachers material, slides.
@@ -116,33 +105,19 @@ which one and why in your summary; never skip one silently.
 **Exception: exams.** The nine rules don't apply to exams (online or printed); they follow their own
 format and rule 13.
 
----
-
 ## Language rule — English-only task content (Shaun, 2026-09-03)
 
 **Gymnasium work never contains German. Oberschule work contains German only when
-Shaun specifically asks for it.** This covers everything a student is asked to work
-with: word lists, definitions, glossaries, task instructions, answer options,
-explanations. A German gloss lets a student match two strings and move on without
-processing the English, which is the one thing these pages exist to make them do —
-so define an English word with simpler English words instead of translating it.
-
-Applies whatever language the source material is in. Klett word lists are
-English–German; read the German to be sure which sense is meant, then write the
-English definition for that sense and drop the German.
+Shaun specifically asks for it.** This covers everything a student is asked to work with: word lists,
+definitions, glossaries, task instructions, answer options, explanations. Define an English word with
+simpler English words instead of translating it, whatever language the source material is in.
 
 **University (`uni-`) pages contain no German at all** (Shaun, 2026-10-27): not in the task, the
-site chrome, the score card or the backup email. The level is too high for glosses, and many
-university learners don't speak German. Like `ielts-`, they are English-only pages
-(`eolEnglishOnly()` / `englishOnly()` / consent.js `EN`, kept in step by
-`scripts/check-english-only.js`), and they send no German `Note`.
+site chrome, the score card, the backup email or a `Note`. Like `ielts-`, they are English-only pages.
 
-**Deliberate exceptions** (site chrome, `themen/`, the `gr-*` pages, the German grade scale) and the
-2026-09-03 audit: `docs/claude-reference/exercise-framework.md`. Three Oberschule pages still carry German
-(`7c-dictionary-skills.html`, `msa-c-american-dream.html`, `msa-c-speaking-discussion.html`): ask before
-changing them.
-
----
+Reasons, the checker, the **deliberate exceptions** (site chrome, `themen/`, the `gr-*` pages, the German
+grade scale), the 2026-09-03 audit and the three Oberschule pages that still carry German (ask before
+changing them): `docs/claude-reference/exercise-framework.md`.
 
 ## AI authoring workflow — Kimi authors, Claude reviews (added 2026-09-22)
 
@@ -150,14 +125,10 @@ changing them.
 subagent reviews it against `STYLE.md` when Shaun asks. Humans merge. Setup and guardrails:
 `docs/ai-workflow.md`.
 
----
-
 ## Definition of done
 
-State a success criterion per step before doing it, and check it before moving on: "add scoring" becomes
-"pass a `scoreKey`, confirm `#score-display` renders, confirm the payload carries `score`/`grade`"; "fix the
-bug" becomes "reproduce it, then confirm the fix removes it." Weak criteria ("make it work") lead to
-false-done reports. Test detail: `docs/claude-reference/build-and-sitemaps.md`.
+State a success criterion per step before doing it, and check it before moving on; weak criteria
+("make it work") lead to false-done reports. Examples: `docs/claude-reference/build-and-sitemaps.md`.
 
 | Change | Check |
 |---|---|
@@ -173,31 +144,20 @@ false-done reports. Test detail: `docs/claude-reference/build-and-sitemaps.md`.
 **Never call a task done if a required check was skipped, failed or could not run.** Say which, and why.
 Report the checks you ran, their results, and anything not tested.
 
----
-
 ## Known traps
 
-Each has cost real time or broken live pages. Full detail: `docs/claude-reference/traps.md`.
+Each has cost real time or broken live pages. Full detail and the longer wording: `docs/claude-reference/traps.md`.
 
 - **WP pages 1763 (`/activities/`) and 1997 (`/it-english/`):** never open them in the block editor; edit
-  through the API (`pages.update`). Never send back `content` fetched without `context: "edit"`. Verify after
-  every write; spot-check 1763's button counts.
-- **`isTestMode()` makes submissions silently no-op on localhost.** A submission test on `localhost`
-  proves nothing — serve it from a non-localhost host.
-- **`nextStep()` overwrites any message `validateStep()` sets** in `#step<n>-error`. Give a custom
-  message its own element id.
-- **`_template.html`'s default `SHEET_URL` is the Online sheet, right only for `be-`, `it-`, `esl-` and
-  `ielts-` pages.** Every other prefix needs its own webhook (`submission-routing.md`); every `uni-` page
-  uses the university sheet. `verify-exercise.js` checks this by prefix.
-- **On a branch, `build.js` leaves the shared aggregates (sitemaps, hubs, `exercises.json`) at the
-  merge-base; `main`'s bot rebuilds them after the merge.** So a new page is missing from the local
-  hub: that is expected, don't "fix" it or commit `--full` output. After merging `main` into a
-  branch, still run `node scripts/build.js` and commit. Details: `build-and-sitemaps.md`.
-- **The Make webhook payload arrives as ONE field called `payload`.** Read "The webhook payload
-  arrives as ONE field…" in `submission-routing.md` before touching either Make scenario; getting it
-  wrong silently wrote blank rows and dropped most submissions from June to 2026-09-04.
-
----
+  through the API (`pages.update`), never send back `content` fetched without `context: "edit"`, verify every write.
+- **`isTestMode()` makes submissions silently no-op on localhost:** test submissions from a non-localhost host.
+- **`nextStep()` overwrites any message `validateStep()` sets** in `#step<n>-error`: use your own element id.
+- **`_template.html`'s default `SHEET_URL` is right only for `be-`, `it-`, `esl-`, `ielts-`:** other prefixes
+  need their own webhook (`submission-routing.md`); `uni-` uses the university sheet.
+- **On a branch, `build.js` leaves shared aggregates at the merge-base:** a new page missing from the local hub
+  is expected; don't commit `--full` output; after merging `main`, rerun `node scripts/build.js` and commit.
+- **The Make webhook payload arrives as ONE field called `payload`:** read `submission-routing.md` before
+  touching either Make scenario (blank rows and dropped submissions, June to 2026-09-04).
 
 ## Current state — check the date before relying on it
 
@@ -209,8 +169,6 @@ Each has cost real time or broken live pages. Full detail: `docs/claude-referenc
   request only. The `daily-exercise-draft` skill can still be used on request.
 - **Six live `uni-*` pages submit to a personal Proton address, not the teacher email** (confirmed
   2026-08-29). Open discrepancy — don't "fix" it without asking. List: `traps.md` #4.
-
----
 
 ## Where things live
 
@@ -226,6 +184,7 @@ column names it and the left-hand column says which file now holds it.
 | `docs/claude-reference/exercise-framework.md` | German exceptions to the Language rule, "Standard features", Score + Note, "Review-page explanations", practise mode, accessibility, writing rubric, spaced-review pages, shared `<head>`, hub cards, WordPress hub, build graph, `exercise.js`, structured data |
 | `docs/claude-reference/build-and-sitemaps.md` | Generated files and what to edit instead, the `<!-- NAME:START -->` blocks in pages, merging `main` into a branch, sitemaps and `robots.txt`, `build.js --check` / `--write-graph` |
 | `docs/claude-reference/hubs-seo-and-tests.md` | "Class review tests", unlisted tests, timed tests' shared files (`exam.js`, `exam.css`, `class-test.css`, `vocab-test.css`) and dyslexia box, breadcrumb/footer, filterable index, `index.html`, `themen/`, auto-rebuild, `data/noindex.json`, internal links, IndexNow (not Google), marking handouts |
+| `docs/claude-reference/worktrees.md` | Rule 5 detail: worktrees, the main clone, read-only look at main |
 | `docs/claude-reference/state-machines.md` | Changing a page lifecycle: steps, submit, practise results, drafts, a timed test's start/stop (`examPhase`) |
 | `docs/learning-design-checks.md` | The nine learning-design rules in detail, with the self-review checklist |
 | `STYLE.md` | The style contract for AI-generated work |

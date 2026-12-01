@@ -505,3 +505,22 @@ found by hand and are worth not reintroducing — `email` takes a bare address, 
 and `availableLanguage` is not an `Organization` property (`knowsLanguage` is).
 
 `head` now declares a real data edge to `exercise-data`; both static graph checks still pass.
+
+---
+
+## Moved from CLAUDE.md "Language rule" (2026-12-01)
+
+The rule (Shaun, 2026-09-03) stays in `CLAUDE.md`. Detail it carried before:
+
+- Applies whatever language the source material is in. Klett word lists are English–German; read the
+  German to be sure which sense is meant, then write the English definition for that sense and drop the German.
+- A German gloss lets a student match two strings and move on without processing the English, which is
+  the one thing these pages exist to make them do, so define an English word with simpler English words
+  instead of translating it.
+- **University (`uni-`) pages contain no German at all** (Shaun, 2026-10-27): not in the task, the site
+  chrome, the score card or the backup email. The level is too high for glosses, and many university
+  learners don't speak German. Like `ielts-`, they are English-only pages (`eolEnglishOnly()` /
+  `englishOnly()` / consent.js `EN`, kept in step by `scripts/check-english-only.js`), and they send no
+  German `Note`.
+- Three Oberschule pages still carry German (`7c-dictionary-skills.html`, `msa-c-american-dream.html`,
+  `msa-c-speaking-discussion.html`): ask before changing them.
