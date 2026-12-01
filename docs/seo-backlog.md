@@ -750,7 +750,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "past progressive tense" 20 → 31 (41.1) in a week; "past continuous" holds at 28 / 17.7. Look up
    which page ranks (`query=!<q>&breakdown=page`) before choosing between a refresh and a new post
    that links to the exercise.
-   **Lookup 2026-12-01 (PR #TBD):** no "past progressive" row in docs/. The closest data is 28 days to
+   **Lookup 2026-12-01 (PR #476):** no "past progressive" row in docs/. The closest data is 28 days to
    2026-11-21 (`gsc-review-2026-11-24-per-page.md`, PR #432): "past continuous" (24 impr, pos 18.4, 1 click)
    lands on `/using-past-progressive/` (page: 403 impr, 1 click, 0.2%, pos 31.2). That page is the only
    one for the term (live check: 200). Right page: yes. Next step: **refresh, not a new post**: lead the
@@ -768,7 +768,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "example of a poorly written business email" (30, 26.4). The good-vs-bad pages rank 5–8 for the
    "good vs bad" queries. Look up the ranking page before any change; 1167 is frozen until
    2026-12-05 (Tier 12.3). CC.
-   **Lookup 2026-12-01 (PR #TBD):** docs/ shows "bad email examples" (31 impr, pos 11.8) on
+   **Lookup 2026-12-01 (PR #476):** docs/ shows "bad email examples" (31 impr, pos 11.8) on
    `/good-vs-bad-when-writing-emails-in-english/` (1167; page: 610 impr, 16 clicks, 2.6%, pos 8.3; 28 days to
    2026-11-21, `gsc-review-2026-11-24-per-page.md`, PR #432). The 56 impr / pos 17.7 above is from the weekly
    snapshot, not in docs/, so the windows differ. Right page: yes, its bad-vs-good rewrites match the intent.
