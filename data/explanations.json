@@ -24082,5 +24082,455 @@
     }
    }
   }
+ },
+ "9c-australia-jobs-modals-revision": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. Sunny Creek Farm is in ___.",
+     "correct": "Queensland",
+     "why": "The ad says: \"Sunny Creek Farm, Queensland\"."
+    },
+    "g2": {
+     "label": "2. A helper can stay for ___.",
+     "correct": "three months",
+     "why": "The ad says helpers can start in December and stay for three months."
+    },
+    "g3": {
+     "label": "3. Helpers must be at least ___ years old.",
+     "correct": "18",
+     "why": "The ad says: \"You must be 18 or older.\""
+    },
+    "g4": {
+     "label": "4. Helpers have to have a working holiday ___.",
+     "correct": "visa",
+     "why": "The ad says helpers have to have a working holiday visa."
+    },
+    "g5": {
+     "label": "5. Helpers don't have to speak ___ English.",
+     "correct": "perfect",
+     "why": "The ad says: \"You don't have to speak perfect English.\" They only need to understand simple instructions."
+    },
+    "g6": {
+     "label": "6. Helpers can sleep in the staff house or in their own ___.",
+     "correct": "tent",
+     "why": "The ad says: \"You may bring your own tent, or you can sleep in our staff house.\""
+    },
+    "g7": {
+     "label": "7. In the sun, helpers should wear a ___.",
+     "correct": "hat",
+     "why": "The ad says: \"Helpers should wear a hat in the sun.\""
+    },
+    "g8": {
+     "label": "8. Lena is ___ years old.",
+     "correct": "19",
+     "why": "Lena writes: \"I am 19\"."
+    },
+    "g9": {
+     "label": "9. Last summer, Lena worked on a farm in ___.",
+     "correct": "Germany",
+     "why": "Lena writes: \"Last summer I worked on a farm in Germany\"."
+    },
+    "g10": {
+     "label": "10. Lena can ___ a tractor.",
+     "correct": "drive",
+     "why": "Lena writes: \"I can drive a tractor\"."
+    },
+    "g11": {
+     "label": "11. Lena is able to start on ___.",
+     "correct": "1 December",
+     "why": "Lena writes: \"I am able to start on 1 December.\""
+    },
+    "g12": {
+     "label": "12. Lena asks if she may ___ Mrs Clarke on Friday.",
+     "correct": "call",
+     "why": "Lena writes: \"May I call you on Friday?\""
+    }
+   }
+  },
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Tom is a chef. He ___ cook for fifty people at once.",
+     "correct": "can",
+     "why": "\"Can\" shows ability: Tom is able to cook for fifty people."
+    },
+    "g2": {
+     "label": "2. You ___ leave early today. I am happy for you to go.",
+     "correct": "may",
+     "why": "\"May\" gives permission. The boss says it is fine to go."
+    },
+    "g3": {
+     "label": "3. When Mia was five, she ___ swim. Now she is a lifeguard.",
+     "correct": "couldn't",
+     "why": "\"Couldn't\" is the past of \"can't\". Mia was five years ago."
+    },
+    "g4": {
+     "label": "4. Visitors ___ take photos at the wildlife park, but not with a flash.",
+     "correct": "may",
+     "why": "\"May\" shows that something is allowed."
+    },
+    "g5": {
+     "label": "5. Our manager speaks German, so she ___ help you with your German email.",
+     "correct": "can",
+     "why": "\"Can\" shows ability. She speaks German, so she is able to help."
+    },
+    "g6": {
+     "label": "6. I'm sorry, I ___ come to the interview on Monday. I am ill.",
+     "correct": "can't",
+     "why": "\"Can't\" shows that something is not possible. Being ill is the reason."
+    },
+    "g7": {
+     "label": "7. Ben hurt his arm. He ___ work this week.",
+     "correct": "can't",
+     "why": "\"Can't\" shows that Ben is not able to work with a hurt arm."
+    },
+    "g8": {
+     "label": "8. Sorry, you ___ park here. This space is only for the boss.",
+     "correct": "can't",
+     "why": "\"Can't\" says something is not allowed."
+    },
+    "g9": {
+     "label": "9. I hope I ___ speak English like a native speaker next year.",
+     "correct": "will be able to",
+     "why": "\"Can\" has no future form. Use \"will be able to\" for future ability."
+    },
+    "g10": {
+     "label": "10. Last year Dan ___ not find a job, but this year he has two offers.",
+     "correct": "could",
+     "why": "\"Could\" is the past of \"can\". It shows past ability."
+    },
+    "g11": {
+     "label": "11. \"You ___ use the staff kitchen,\" said the manager. \"Help yourself to coffee.\"",
+     "correct": "may",
+     "why": "\"May\" gives permission. The manager says it is fine to use the kitchen."
+    },
+    "g12": {
+     "label": "12. Is it true that kangaroos ___ jump three metres high?",
+     "correct": "can",
+     "why": "\"Can\" asks about ability: are kangaroos able to jump that high?"
+    }
+   }
+  },
+  "exC": {
+   "gaps": {
+    "g1": {
+     "label": "1. All farm workers ___ wear a hat in the sun. It is a farm rule.",
+     "correct": "must",
+     "why": "\"Must\" shows a rule: wearing a hat is necessary."
+    },
+    "g2": {
+     "label": "2. You ___ smoke near the barn. It is very dangerous.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". Smoking near the barn is not allowed."
+    },
+    "g3": {
+     "label": "3. You ___ bring your own food. The farm gives you lunch.",
+     "correct": "don't have to",
+     "why": "\"Don't have to\" means \"it is not necessary\". You can bring food, but you don't need to."
+    },
+    "g4": {
+     "label": "4. In Australia, you ___ have a visa to work. Without a visa it is illegal.",
+     "correct": "have to",
+     "why": "\"Have to\" shows that something is necessary by law."
+    },
+    "g5": {
+     "label": "5. We ___ be at the farm before 6 a.m. The animals need food early.",
+     "correct": "have to",
+     "why": "\"Have to\" shows that it is necessary. The animals need food early."
+    },
+    "g6": {
+     "label": "6. You ___ tell the boss if you are ill. Please always call him.",
+     "correct": "must",
+     "why": "\"Must\" shows something important that you need to do."
+    },
+    "g7": {
+     "label": "7. Lena ___ wear a suit to the interview. It is a farm job, so jeans are fine.",
+     "correct": "needn't",
+     "why": "\"Needn't\" means \"it is not necessary\". Jeans are fine, so a suit is not needed."
+    },
+    "g8": {
+     "label": "8. Visitors ___ touch the snakes. They can bite.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". Snakes can bite, so touching them is not allowed."
+    },
+    "g9": {
+     "label": "9. Do you ___ wear a uniform at your new job?",
+     "correct": "have to",
+     "why": "With \"do\" in a question, use \"have to\" without \"-s\". \"Must\" does not work with \"do\"."
+    },
+    "g10": {
+     "label": "10. Tom ___ work on Sundays. He has the day off.",
+     "correct": "doesn't have to",
+     "why": "\"Doesn't have to\" means \"it is not necessary\". Tom has the day off."
+    },
+    "g11": {
+     "label": "11. You ___ pay for the bus. The farm sends a free bus.",
+     "correct": "needn't",
+     "why": "\"Needn't\" means \"it is not necessary\". The bus is free."
+    },
+    "g12": {
+     "label": "12. When the red light is on, you ___ enter the room.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". A red light means stop."
+    }
+   }
+  },
+  "exD": {
+   "gaps": {
+    "g1": {
+     "label": "1. You ___ read the job ad carefully before you apply.",
+     "correct": "should",
+     "why": "\"Should\" gives good advice. Reading the ad helps you apply well."
+    },
+    "g2": {
+     "label": "2. You ___ send an email with spelling mistakes.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against something. Spelling mistakes look bad."
+    },
+    "g3": {
+     "label": "3. Applicants ___ arrive ten minutes early for an interview.",
+     "correct": "ought to",
+     "why": "After \"ought\" you need \"to\": \"ought to + verb\". \"Should\" has no \"to\"."
+    },
+    "g4": {
+     "label": "4. You ___ wear jeans to an interview at a bank.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against it. Jeans are too casual for a bank."
+    },
+    "g5": {
+     "label": "5. \"I am nervous about my interview.\" \"You ___ practise answers with a friend.\"",
+     "correct": "should",
+     "why": "\"Should\" gives helpful advice. Practising makes you less nervous."
+    },
+    "g6": {
+     "label": "6. A CV ___ be longer than two pages.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against something. A short CV is easier to read."
+    },
+    "g7": {
+     "label": "7. If you don't understand a question, you ___ ask the interviewer to repeat it.",
+     "correct": "ought to",
+     "why": "\"Ought to\" gives advice. Asking is better than guessing. \"Ought\" needs \"to\"."
+    },
+    "g8": {
+     "label": "8. Tourists ___ drink plenty of water in the Australian summer.",
+     "correct": "should",
+     "why": "\"Should\" gives advice. It is very hot in summer."
+    },
+    "g9": {
+     "label": "9. You ___ be late for work on your first day.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against being late. It makes a bad first impression."
+    },
+    "g10": {
+     "label": "10. Do you think I ___ take the job on the farm or the job in the hotel?",
+     "correct": "should",
+     "why": "\"Should\" is used in questions for advice. \"Ought\" needs \"to\"."
+    },
+    "g11": {
+     "label": "11. Candidates ___ say bad things about their old boss.",
+     "correct": "ought not to",
+     "why": "The negative is \"ought not to\". It is not a good idea to say bad things."
+    },
+    "g12": {
+     "label": "12. \"What ___ I do if I get lost in the bush?\" \"Stay where you are and call for help.\"",
+     "correct": "should",
+     "why": "\"What should I do?\" asks for advice. \"Ought\" would need \"to\"."
+    }
+   }
+  },
+  "exE": {
+   "gaps": {
+    "g1": {
+     "label": "1. At 14, Lena ___ work in a café. The law said she was too young.",
+     "correct": "wasn't allowed to",
+     "why": "\"Wasn't allowed to\" is the past of \"mustn't\". The law forbade it."
+    },
+    "g2": {
+     "label": "2. The bus broke down, so Tom ___ walk to the farm.",
+     "correct": "had to",
+     "why": "\"Must\" has no past form. Use \"had to\" for past necessity."
+    },
+    "g3": {
+     "label": "3. After three interviews, Amy ___ get the job.",
+     "correct": "was able to",
+     "why": "For one success in the past, use \"was able to\". \"Could\" is for general ability."
+    },
+    "g4": {
+     "label": "4. Last year the farm helpers ___ wear shorts. The boss said it was too hot for trousers.",
+     "correct": "were allowed to",
+     "why": "\"Were allowed to\" is the past of \"may\". The boss gave permission."
+    },
+    "g5": {
+     "label": "5. Sam ___ come to work yesterday. He had the day off.",
+     "correct": "didn't have to",
+     "why": "\"Didn't have to\" means \"it was not necessary\". Sam had the day off."
+    },
+    "g6": {
+     "label": "6. Next year I ___ talk to Australian customers without problems.",
+     "correct": "will be able to",
+     "why": "For ability in the future, use \"will be able to\"."
+    },
+    "g7": {
+     "label": "7. Mia worked all night, and in the morning she ___ finish the report.",
+     "correct": "was able to",
+     "why": "\"Was able to\" shows that she managed to do it. She worked hard to finish."
+    },
+    "g8": {
+     "label": "8. In my grandmother's time, many women ___ leave their jobs when they got married.",
+     "correct": "had to",
+     "why": "\"Had to\" shows it was necessary in the past. Many women had no choice then."
+    },
+    "g9": {
+     "label": "9. Last summer we ___ camp on the farm. The boss said yes.",
+     "correct": "were allowed to",
+     "why": "\"Were allowed to\" shows permission in the past. The boss said yes."
+    },
+    "g10": {
+     "label": "10. Lena ___ drive in Australia at first. It was against the law without a licence.",
+     "correct": "wasn't allowed to",
+     "why": "\"Wasn't allowed to\" means it was forbidden. It was against the law."
+    },
+    "g11": {
+     "label": "11. Were you ___ to find a hotel in Sydney in the end?",
+     "correct": "able",
+     "why": "\"Were you able to\" asks if you managed to do it. \"Allowed\" is about permission."
+    },
+    "g12": {
+     "label": "12. Next week the students ___ visit the farm. The teacher said yes.",
+     "correct": "will be allowed to",
+     "why": "For permission in the future, use \"will be allowed to\"."
+    }
+   }
+  },
+  "exF": {
+   "gaps": {
+    "g1": {
+     "label": "1. Mrs Clarke: Good morning, Lena. ___ I get you a glass of water?",
+     "correct": "Shall",
+     "why": "\"Shall I ...?\" is a polite way to offer to do something."
+    },
+    "g2": {
+     "label": "2. Lena: Yes, please. ___ you tell me where the toilet is?",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request."
+    },
+    "g3": {
+     "label": "3. Mrs Clarke: Of course. ___ you like to sit down first?",
+     "correct": "Would",
+     "why": "\"Would you like to ...?\" is the usual polite offer."
+    },
+    "g4": {
+     "label": "4. Lena: Thank you. ___ I ask about the working hours?",
+     "correct": "May",
+     "why": "\"May I ...?\" is a polite way to ask for permission."
+    },
+    "g5": {
+     "label": "5. Mrs Clarke: You work from 6 a.m. to 2 p.m. ___ you mind getting up early?",
+     "correct": "Would",
+     "why": "\"Would you mind ...?\" is polite and is followed by the -ing form."
+    },
+    "g6": {
+     "label": "6. Lena: No problem. ___ you speak a bit more slowly, please?",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request to another person."
+    },
+    "g7": {
+     "label": "7. Mrs Clarke: Sure. ___ we start with a tour of the farm?",
+     "correct": "Shall",
+     "why": "\"Shall we ...?\" is used to suggest an idea."
+    },
+    "g8": {
+     "label": "8. Lena: Great idea. ___ I borrow a hat? It is very sunny.",
+     "correct": "Could",
+     "why": "\"Could I ...?\" is a polite request for permission."
+    },
+    "g9": {
+     "label": "9. Lena: ___ I help you carry the boxes?",
+     "correct": "Can",
+     "why": "\"Can I help you?\" is a friendly offer."
+    },
+    "g10": {
+     "label": "10. Mrs Clarke: Thanks, that's kind. ___ we meet again on Friday?",
+     "correct": "Could",
+     "why": "\"Could we ...?\" is a polite suggestion."
+    },
+    "g11": {
+     "label": "11. Lena: Friday is good. ___ you send me an email to confirm?",
+     "correct": "Would",
+     "why": "\"Would you ...?\" is a polite request."
+    },
+    "g12": {
+     "label": "12. Mrs Clarke: Of course. ___ I have your phone number, too?",
+     "correct": "May",
+     "why": "\"May I have ...?\" is a polite request."
+    }
+   }
+  },
+  "exG": {
+   "gaps": {
+    "g1": {
+     "label": "1. The boss says: \"You ___ wear a hat outside. It is a farm rule.\"",
+     "correct": "must",
+     "why": "\"Must\" shows a rule that you need to follow."
+    },
+    "g2": {
+     "label": "2. \"You ___ work on Sunday,\" said the boss. \"Enjoy your day off.\"",
+     "correct": "don't have to",
+     "why": "\"Don't have to\" means \"it is not necessary\". The boss gives Lena the day off."
+    },
+    "g3": {
+     "label": "3. Lena learned fast and ___ drive the tractor after one lesson.",
+     "correct": "was able to",
+     "why": "\"Was able to\" shows she managed to do it. Learning fast explains why."
+    },
+    "g4": {
+     "label": "4. Mia asked: \"___ you help me with the sheep?\" \"Of course!\"",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request."
+    },
+    "g5": {
+     "label": "5. Lena was tired. Her friend said: \"You ___ go to bed early tonight.\"",
+     "correct": "should",
+     "why": "\"Should\" gives advice. A tired person needs sleep."
+    },
+    "g6": {
+     "label": "6. Lena wanted to call home. \"___ I use the farm phone?\"",
+     "correct": "May",
+     "why": "\"May I ...?\" asks for permission politely."
+    },
+    "g7": {
+     "label": "7. Snakes live near the river. Workers ___ go there alone.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". It is dangerous to go there alone."
+    },
+    "g8": {
+     "label": "8. When Lena arrived, she ___ speak much English, but now she talks to everyone.",
+     "correct": "couldn't",
+     "why": "\"Couldn't\" shows past inability. \"Now\" shows that things have changed."
+    },
+    "g9": {
+     "label": "9. Next month Lena ___ visit the Great Barrier Reef. Her boss gave her a week off.",
+     "correct": "will be allowed to",
+     "why": "\"Will be allowed to\" shows future permission. The boss gave her time off."
+    },
+    "g10": {
+     "label": "10. If you have a problem at work, you ___ talk to the boss. She is nice.",
+     "correct": "should",
+     "why": "\"Should\" gives advice. Talking to a nice boss is a good idea."
+    },
+    "g11": {
+     "label": "11. Look back: Lena ___ on a farm in Germany last summer.",
+     "correct": "worked",
+     "why": "Earlier unit (work experience): \"last summer\" is a finished time, so use the simple past."
+    },
+    "g12": {
+     "label": "12. Look back: She ___ in Australia for two weeks now.",
+     "correct": "has been",
+     "why": "Earlier unit (work experience): \"for two weeks now\" starts in the past and continues, so use the present perfect."
+    }
+   }
+  }
  }
 }
