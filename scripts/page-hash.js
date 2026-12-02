@@ -21,7 +21,7 @@ const { stripKeyword } = require('./title-keyword');
 
 // Every block build-head.js owns. build-head strips exactly this list before
 // regenerating, so a block added there must be added here or its pages churn.
-const GENERATED_BLOCKS = ['HEAD', 'GTM', 'NOSCRIPT', 'SKIP', 'CRUMB', 'OVERVIEW', 'RELATED', 'TIP', 'FAQ', 'EXPLAIN', 'COUNT'];
+const GENERATED_BLOCKS = ['HEAD', 'GTM', 'NOSCRIPT', 'SKIP', 'CRUMB', 'OVERVIEW', 'RELATED', 'TIP', 'FAQ', 'EXPLAIN', 'COUNT', 'VIDEO'];
 
 // Blocks another generator owns that the hash must also skip. Kept apart from
 // GENERATED_BLOCKS because build-head.js strips that list and would delete
