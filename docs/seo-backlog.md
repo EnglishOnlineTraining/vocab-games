@@ -29,8 +29,8 @@ disagree, the tier wins. Every live WordPress edit needs Shaun's OK (rule 7).
 
 | Date | What | Tier |
 |---|---|---|
-| ~2026-11-21 | Bing keyword and page export vs the 17 Oct baseline CTR: simple past 0.8%, linking words 0.9%, passive 0%, good vs bad email 0% | 17b |
-| 2026-11-23 | Re-export the Bing AI-topics opportunity queries; compare bands | 15b.8 |
+| ~~2026-11-21~~ | Folded into the Tier 26 December pull (2026-12-01): Bing keyword and page export vs the 17 Oct baseline CTR: simple past 0.8%, linking words 0.9%, passive 0%, good vs bad email 0% | 17b |
+| ~~2026-11-23~~ | Folded into the Tier 26 December pull (2026-12-01): re-export the Bing AI-topics opportunity queries; compare bands | 15b.8 |
 | 2026-11-24 | Preview test: recheck the 10 pages *or* accept the 11-10 result and remove the `PREVIEW` blocks (Shaun) | 9.9 |
 | 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 |
 | 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 |
@@ -57,17 +57,17 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 
 | # | Item | Waits on | Tier |
 |---|---|---|---|
-| 7 | Page 842 (draft since 22 Sep, old URL still had 73 impr): republish or 301 | Shaun | 19 |
-| 8 | 301 the `/welcome/` copy of the Business English Skills article (1019) and trim the duplicate paragraph | Shaun OK, CC | 17.1 |
+| 7 | ✅ 2026-11-15 Page 842 republished (live 2026-12-01 at `/blog-posts/pros-cons-of-learning-english-online-compared-to-traditional-classes/`; `/?p=842` 301s there) | done | 19 |
+| 8 | ✅ 2026-12-01 `/welcome/` copies of the Business English Skills article (1019) 301 to `/essential-business-english-skills-to-acquire-today/` (curl, both `/welcome/…` and `/welcome/blog-posts/…`) | done | 17.1 |
 | 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | CC, after freeze | 19, 21 |
 | 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | Shaun picks | 17.2 |
 | 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | Shaun | 9.4 |
-| 13 | Tutoring-search impressions on `/welcome/about-me/wilkommen/`: point at an adult-learner page or `/business-english/` (they're welcome: don't shed them) | Shaun | 9.3 |
+| 13 | ✅ 2026-12-01 (9.3) `/wilkommen/` is live and `/welcome/about-me/wilkommen/` 301s to it. Was: tutoring-search impressions on `/welcome/about-me/wilkommen/`: point at an adult-learner page or `/business-english/` (they're welcome: don't shed them) | Shaun | 9.3 |
 | 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Shaun | 8 B10 |
-| 15 | Main-site page fixes: homepage title says "Teams", H1 doesn't; `/english-for-students/` and `/fuer-eltern/` opener + FAQ (rule 8 list first); empty `alt` on `/common-questions-about-learning-english/` | Shaun | 19b.3, 19b.5, 19b.7 |
+| 15 | ✅ 2026-12-01 (checked live: homepage title and H1 no longer disagree; both pages have `FAQPage` and no star; no empty `alt` on the content page). Was: main-site page fixes: homepage title says "Teams", H1 doesn't; `/english-for-students/` and `/fuer-eltern/` opener + FAQ (rule 8 list first); empty `alt` on `/common-questions-about-learning-english/` | Shaun | 19b.3, 19b.5, 19b.7 |
 | 16 | LinkedIn article "what to check before booking" (drafted in `docs/linkedin/`): Shaun posts; re-run the item-1 questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | Shaun | 8 |
-| 19 | Image-slug clashes: **fixed in the theme 2026-11-19** (1.3.13 redirect prefers a same-slug post); re-checked 2026-11-23 (PR #419): 4 of 5 bare slugs land on their post. **Left, Shaun in wp-admin:** one Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (still returns the PNG). Detail: `docs/wp-fixes-2026-11-19.md` §2 | Shaun | 24.1 |
+| 19 | ✅ 2026-12-01 all four bare slugs land on their posts (curl; `/interactive-exercises-in-class-screens/` now 301s to the post). Image-slug clashes: **fixed in the theme 2026-11-19** (1.3.13 redirect prefers a same-slug post); re-checked 2026-11-23 (PR #419): 4 of 5 bare slugs land on their post. **Left, Shaun in wp-admin:** one Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (still returns the PNG). Detail: `docs/wp-fixes-2026-11-19.md` §2 | Shaun | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Shaun | 24.2 |
 | 21 | Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Shaun, CC | 25 |
 | 22 | Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Shaun, Mac | 26 |
@@ -77,9 +77,9 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 ### P3 — parked (low value now, or blocked)
 
 - **AI Overview targeting** (Tier 11): blocked on a capture source (Ahrefs "Insufficient plan").
-- **Search Console "AI performance" report** (13.1): open it once and baseline it.
+- **Search Console "AI performance" report** (13.1): open it once and baseline it. Folded into the Tier 26 December pull (with 18.3, 18.7, 15b.8, 17b).
 - **ChatGPT referrals vs sign-ups** (13.4); **unlinked mentions and old-domain links** (12.13);
-  **honest roundup page** (12.14); **video layer** (12.16); **self-qualify step on 1965** (12.9).
+  **honest roundup page** (12.14; ✅ WP draft 2921 scheduled for 2027-01-09 10:54, checked 2026-12-01); **video layer** (12.16); ✅ **self-qualify step on 1965** (12.9: `/business-english-fit-check/` live, linked from `/business-english/`, 2026-12-01).
 - **Google Business Profiles**: two old ones; Shaun checks both before anything (12.11).
 - **Own-data asset** from grader errors: needs school OK and a DSGVO check (12.12).
 - **Industry-vocabulary pages** beyond property/CRE/ESG: Shaun names which qualify (12.10, 17.3).
@@ -88,7 +88,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 - **Good-vs-bad email page (1167):** a side-by-side image per pair with alt text, and a printable
   worksheet (image search is a second way in). Frozen until 12-05 (17b).
 - **Bing URL lists**: tag-page meta fallback, multiple-H1/alt flags, the 33 crawled-not-indexed
-  activities pages (18.2, 18.3, 18.7).
+  activities pages (18.2, 18.3, 18.7). 18.3 and 18.7 are folded into the Tier 26 December pull.
 - **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed.
 - **Under-16 consent wording**: specialist advice if analytics numbers matter (8).
 - **Optional noindex of textbook-unit pages** reached by direct link only; Shaun names pages (19.5).
@@ -654,10 +654,10 @@ adopted: Tier B merges (rule 9; GitHub Pages has no 301s) and site-wide template
    OER directories, ESL teacher resource lists and German school link collections are a real fit. Only
    genuine editorial listings; no mass submissions or link swaps (Not adopted).
 4. **Link the public repository from `/about/` (2224) · Shaun OKs, CC drafts.** It shows a maintained
-   educational project. Rule 8 list first; use `context: "edit"`.
+   educational project. Rule 8 list first; use `context: "edit"`. **Done (checked live 2026-12-01): `/about/` links `github.com/EnglishOnlineTraining/vocab-games`.**
    **Repo side done 2026-11-24:** the GitHub repo now has the website `https://activities.englishonline.training/`,
    a one-line description (no textbook name, rule 4) and topics (english-exercises, esl, efl, english-grammar,
-   abitur, oer, open-educational-resources, education). It was empty before. The `/about/` link still waits on Shaun.
+   abitur, oer, open-educational-resources, education). It was empty before. The `/about/` link is live (checked 2026-12-01).
 
 ### Tier 26 — Search Console and Bing through an API tool (2026-11-23) · Shaun + CC
 Checked the backlog against open-source tools on GitHub; this was the one clear gain. The others
