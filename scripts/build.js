@@ -274,6 +274,17 @@ function branchBase() {
     return null;
   }
 }
+// index.html mixes generated blocks (<!-- NAME:START ... NAME:END -->) with hand-written
+// copy (title, meta, H1, top bar, intro). Reset only the blocks to the base; keep the
+// branch's own file elsewhere, so a hand edit can land in a PR. ponytail: blocks are
+// matched by name and must not nest; a block missing at base is left as built.
+const HOME = 'index.html';
+const BLOCK = /<!-- (\w+):START[\s\S]*?<!-- \1:END -->/g;
+function keepHandEdits(abs, baseText) {
+  const atBase = Object.fromEntries((baseText.match(BLOCK) || []).map((b) => [b.match(/^<!-- (\w+):/)[1], b]));
+  const mine = fs.readFileSync(abs, 'utf8');
+  fs.writeFileSync(abs, mine.replace(BLOCK, (b, n) => atBase[n] || b));
+}
 function restoreShared(base) {
   const res = SHARED.map(toRe);
   const atBase = git('ls-tree', '-r', '--name-only', base).split('\n').filter(Boolean);
@@ -281,7 +292,8 @@ function restoreShared(base) {
   const baseFile = (f) => execFileSync('git', ['show', `${base}:${f}`], { cwd: ROOT, maxBuffer: 1 << 28 });
   files.forEach((f) => {
     const abs = path.join(ROOT, f);
-    if (atBase.includes(f)) fs.writeFileSync(abs, baseFile(f));
+    if (f === HOME) keepHandEdits(abs, baseFile(f).toString('utf8'));
+    else if (atBase.includes(f)) fs.writeFileSync(abs, baseFile(f));
     else fs.rmSync(abs, { force: true });
   });
   const json = (f, from) => JSON.parse(from ? baseFile(f) : fs.readFileSync(path.join(ROOT, f), 'utf8'));
