@@ -571,8 +571,12 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
 - [x] **Vocabulary by theme: media impact · 2026-11-15** — draft 2920 (not scheduled; Shaun picks the
   slot, after 2837 goes live on 8 Dec because it links 2837). PR #379. Theme, 4. Kurshalbjahr and
   the US focus checked against Fachbrief Englisch Nr. 9 and PS Englisch LK 2027 (Brandenburg).
-- **Next themes (P1 #5):** "Vocabulary by theme" exists for science and technology (2837) and media
-  impact (draft 2920); aims and ambitions, and nations are open. Skip closed reading/listening formats
+- [x] **Vocabulary by theme: aims and ambitions · 2026-12-02** — draft 3125 (not scheduled; proposed
+  slot 18 Jan 2027, 10:54, after 2977 on 15 Jan). PR #482. Money page: Payhip Interaktives
+  Kommentar-Training (`payhip.com/b/wXjUl`). YouGov figures re-checked against the article. No
+  featured image yet (waits for Shaun's approval).
+- **Next themes (P1 #5):** "Vocabulary by theme" exists for science and technology (2837), media
+  impact (2920, scheduled 6 Jan 2027) and aims and ambitions (draft 3125); nations is open. Skip closed reading/listening formats
   (not in the Brandenburg written exam).
 
 ### Tier 23 — Blog keyword loop follow-ups (2026-11-13) · Shaun + CC
