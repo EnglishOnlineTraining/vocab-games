@@ -378,6 +378,36 @@ Scope: Business English team training only. Source figures are direction only.
 5. **Done 2026-11-15 (PR #387).** Business-page internal links: proposal in `docs/business-english-link-edits.md`. Live check: 965, 1061 and 1019 already link to `/business-english/`; only 1167 needs one link (new sentence, apply after 5 Dec, Shaun OK). No live edit made.
 6. **"ielts" query** re-check once the IELTS hub article ships (not live; 0.7% CTR on 141 impr).
 
+### Tier 17.4 — Next Abitur or MSA page, ranked (2026-12-02) · Shaun picks, CC drafts
+Research only, nothing built. Sources: `docs/gsc-review-2026-10-06.md`, `docs/gsc-review-2026-11-24-per-page.md`,
+`docs/gsc-review-2026-11-07-ai-answers.md`, Tiers 17, 22 and 29. Excluded as built, drafted or scheduled: `abitur-*`
+and `msa-c-*` pages in the repo, the MSA Online Safety Workshop (PR #427), Tier 22 guides 2854–2856, 2837, 2920, 3125.
+**Confidence is low.** The activities host gets 1 impression in Google (Tier 26 window), so any new repo page starts
+with no measured demand. No Abitur or MSA query in the exports has more than 13 impressions without an existing page.
+
+1. **MSA full sample test (activities exercise page).** Query: "msa english test sample" and "msa english test"
+   (pos 8–9, source: 2026-10-06 review, row `/2026/08/08/msa-english-practice-exam-familiarity/`: 209 impr, 1.0% CTR).
+   Gap: `msa-review.html` is a revision page and the `msa-c-*` pages are single tasks; nothing is a whole sample paper
+   in exam order. Page type: activities exercise page (Listening, Reading, Writing; msa-exercise-draft). Money page:
+   **none identified in the repo; Shaun names one before the build (rule 11).** Beats 2 and 3: the only query with a
+   clear "wants a whole test" intent and a page-1 position. Caveat: the query data is from October, not the 28-day window.
+2. **Vocabulary by theme: nations and tradition (WordPress guide).** Query: none measured in the exports; demand is
+   inferred from the cluster (Abitur is the most-cited group, ~129 citations, 2026-11-07 AI-answers review). Gap: Tier 22
+   names "nations" as the one open theme (science, media and aims are drafted or scheduled). Page type: WP guide, draft via
+   the Tier 22 process. Money page: Payhip Interaktives Kommentar-Training (`payhip.com/b/wXjUl`), as in draft 3125.
+   Beats 3 because it is already scoped and needs no new query research; the risk is that demand is unmeasured.
+3. **Englisch Aufsatz (WordPress guide or snippet).** Query: "englisch aufsatz" (7 impr, pos 16.6; the post
+   `/2026/11/02/englisch-aufsatz-fehler-vermeiden/` gets 155 page impr, 1.3%). A new guide would overlap the
+   Zusammenfassung and Kommentar guides, so the first step is the snippet fix already in the per-page review (row 8),
+   not a new page. Page type: WP guide only if the snippet fix does not lift it. Money page: Payhip Kommentar-Training.
+
+**Not ranked:** "iqb themenfelder ab abitur 2027" (12 impr), "iqb operatoren englisch" (5) and "afb 123" (13): each is served by
+an existing post or page, so the action is a title or meta edit (after 5 Dec), not a new page. "Kommentar" (197 impr, pos 8.2):
+covered by the 2026-07-09 post; snippet only.
+
+**Ask Shaun:** pick 1, 2 or 3; name the MSA money page for option 1 (or confirm Payhip); say whether the Oct MSA query data is
+enough, or whether a fresh Google pull for "msa" and "abitur" queries should run first (Tier 26 tool, 28 days).
+
 ### Tier 17b — Bing keyword review and title plan (2026-10-17) · folded in 2026-11-15
 Was `docs/seo-todo.md` and `docs/seo-titles-plan.md`. Bing keyword reports (main 484 queries / 833
 impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and meta plan.
