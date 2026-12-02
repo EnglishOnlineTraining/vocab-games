@@ -122,3 +122,27 @@ instead of the canonical teacher inbox. **This is an open discrepancy, not yet r
 changing production email routing on six live pages is a real behaviour change and needs Shaun's
 decision (keep it, e.g. if these are deliberately his own personal-tutoring pages, or repoint to
 the canonical address). Do not "fix" this without asking first.
+
+---
+
+## Moved from CLAUDE.md "Known traps" (2026-12-01)
+
+CLAUDE.md now keeps one line per trap. The fuller wording it carried before, unchanged:
+
+- **WP pages 1763 (`/activities/`) and 1997 (`/it-english/`):** never open them in the block editor; edit
+  through the API (`pages.update`). Never send back `content` fetched without `context: "edit"`. Verify after
+  every write; spot-check 1763's button counts. (Full story: trap 1 above.)
+- **`isTestMode()` makes submissions silently no-op on localhost.** A submission test on `localhost`
+  proves nothing — serve it from a non-localhost host. (Trap 2 above.)
+- **`nextStep()` overwrites any message `validateStep()` sets** in `#step<n>-error`. Give a custom
+  message its own element id. (Trap 3 above.)
+- **`_template.html`'s default `SHEET_URL` is the Online sheet, right only for `be-`, `it-`, `esl-` and
+  `ielts-` pages.** Every other prefix needs its own webhook (`submission-routing.md`); every `uni-` page
+  uses the university sheet. `verify-exercise.js` checks this by prefix.
+- **On a branch, `build.js` leaves the shared aggregates (sitemaps, hubs, `exercises.json`) at the
+  merge-base; `main`'s bot rebuilds them after the merge.** So a new page is missing from the local
+  hub: that is expected, don't "fix" it or commit `--full` output. After merging `main` into a
+  branch, still run `node scripts/build.js` and commit. Details: `build-and-sitemaps.md`.
+- **The Make webhook payload arrives as ONE field called `payload`.** Read "The webhook payload
+  arrives as ONE field…" in `submission-routing.md` before touching either Make scenario; getting it
+  wrong silently wrote blank rows and dropped most submissions from June to 2026-09-04.

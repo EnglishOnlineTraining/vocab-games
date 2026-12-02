@@ -97,3 +97,12 @@ Pages that should not be indexed go in `data/noindex.json`; see
 If `--check` fails, read the files it lists. If a rebuild changes them, commit
 the rebuild. If a second build still changes them, the generator is not
 deterministic: fix the script, not the output.
+
+---
+
+## Moved from CLAUDE.md "Definition of done" (2026-12-01)
+
+State a success criterion per step before doing it, and check it before moving on: "add scoring" becomes
+"pass a `scoreKey`, confirm `#score-display` renders, confirm the payload carries `score`/`grade`"; "fix the
+bug" becomes "reproduce it, then confirm the fix removes it." Weak criteria ("make it work") lead to
+false-done reports.
