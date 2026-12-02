@@ -50,13 +50,20 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    2026-10-16). MailerLite emails send from it (domain verified 2026-10-15); use no other
    sender. The school address (`@docemus.de`) is private: never on the website, public pages,
    outreach or marketplace listings. Personal addresses neither.
-4. **No public copy names Klett** (Shaun, 2026-11-30: exercise pages, outreach, listings, descriptions,
+4. **No public copy names Klett** (Shaun, 2026-11-30; picture/photo source credits are the one exception, 2026-12-01: exercise pages, outreach, listings, descriptions,
    social posts). Describe content as aligned to the German school curriculum and used or tested in
    real classrooms. Internal files (the topic pools, `docs/`) may keep the textbook names.
-5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15): work in your own
-   worktree on a new branch from `origin/main`; never switch, create or commit on a branch in the main
-   clone (two sessions clobbered each other there on 2026-11-12). Don't create worktrees or clones by hand;
-   don't use the old clone at `Claude Files/vocab-games`. Details: `docs/claude-reference/worktrees.md`.
+   Exception (Shaun, 2026-12-01): a photo or image source credit keeps the textbook name
+   (e.g. "Photo source: Klett, *Orange Line 4*, Unit 1"); text and task credits do not.
+5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15):
+   - Work in your own worktree on a new branch from `origin/main`. Never switch, create or commit on a
+     branch in the main clone: another session's uncommitted work may be there (on 2026-11-12 two
+     sessions switched it between their branches twice in an hour).
+   - A session the desktop app or `/coordinate` starts already has a worktree. Any other desktop
+     session enters one with the app's `EnterWorktree`. Cloud sessions use their own fresh clone.
+   - Do not create git worktrees or new clones by hand.
+   - A read-only look at main needs no branch: `git fetch`, then `git show origin/main:<path>`.
+   - Do not use the old clone at `Claude Files/vocab-games`; it can be far behind.
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).
    Never push to `main`. Open a PR only when Shaun asks (`/kimi fix` opens its own labelled PR).
