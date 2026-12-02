@@ -1,7 +1,8 @@
 # Homepage roles: englishonline.training vs activities.englishonline.training
 
-**Status:** proposal v2, 2026-12-01. Nothing here is live. No WordPress writes and no `index.html` edits
-were made. Shaun approves each step before it ships (rules 7 and 8).
+**Status:** proposal v2, 2026-12-01; **approved 2026-12-02** (Shaun: all three decisions as recommended,
+see the end). Nothing is live yet: WordPress edits are Shaun's, and the `index.html` change has to land
+on `main` directly, because a branch build resets `index.html` (it is in `pipeline.js` `SHARED`).
 **Source:** `docs/seo-backlog.md` Tier 8 A4 ("Two homepages compete for one query"); v1 of this file
 (2026-10-29, PR #268, Shaun: "Needs more work"); `docs/wp-hero-button-proposal.md` (PR #430). The
 activities template pause (Tier 19.1) ended 2026-11-29, so the repo half can ship.
@@ -151,7 +152,11 @@ Checks for that PR: `node scripts/build.js`, load the page over HTTP, `npm test`
 ## 6. Rollout order
 
 1. Shaun decides the three questions below.
-2. **Activities homepage (4b):** one repo PR. Reversible, measurable on its own.
+2. **Activities homepage (4b):** reversible, measurable on its own. `index.html` is a shared aggregate, so
+   a branch can't carry it (the last hand edit, `e31acfa6`, went to `main` the same way). The `<title>`,
+   meta, H1, top-bar and packs-link edit is a ready patch; `og:title` and the `CollectionPage` name follow
+   from the `<title>` when the bot rebuilds. The `&amp;` decoding fix and the `alternateName` change are a
+   separate `schema.js` PR.
 3. **WP homepage title and meta (4a):** Jetpack SEO fields. Record the homepage's queries in Search
    Console the day before.
 4. **WP homepage body (4a):** API with `context: "edit"`. The Für Eltern box waits for the welcome
@@ -160,7 +165,8 @@ Checks for that PR: `node scripts/build.js`, load the page over HTTP, `npm test`
 6. **Measure 4–6 weeks after step 4** (Tier 12.6): WP homepage brand and teacher-query impressions and
    CTR; activities homepage coverage state and impressions once the host is indexed.
 
-## Decisions for Shaun
+## Decisions (Shaun, 2026-12-02: yes to all three, as recommended)
+
 
 1. **WP homepage lead (title and H1).** Recommended: "Berlin English teacher, school and business", which
    drops the free-exercise phrase and keeps the tutor signal. Alternative: keep "Free English practice" and
