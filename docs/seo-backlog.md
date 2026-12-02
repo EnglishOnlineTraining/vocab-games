@@ -213,8 +213,12 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   "Koloniestrasse"; display name (Users → Profile) "Shaun Trezise". Site Title change is Shaun's
   call (it changes every `<title>`). If no setting exposes the node, it needs a code change.
 - **A3. German posts marked English:** done (1.3.8, verified 10-21).
-- **A4. Two homepages compete for one query · Shaun · parked.** Activities homepage rebuilt 10-09
-  (#116); `docs/homepage-roles-proposal.md` is unmeasured until hubs are indexed.
+- **A4. Two homepages compete for one query · Shaun · proposal v2 2026-12-01 (PR #PRNUM).** Activities
+  homepage rebuilt 10-09 (#116). `docs/homepage-roles-proposal.md` v2: WP = who is behind the site and
+  the only page that sells (brand + "english teacher berlin", money page `/business-english/`);
+  activities = class picker ("free English exercises" / "Englisch Übungen Klasse 7–10", money link to the
+  Payhip packs). WP's title, H1 and meta still lead with "Free English practice". Three decisions for
+  Shaun at the end of the doc; repo half (`index.html`, `schema.js`) is a follow-up PR.
 - **A5. Search terms in titles:** done. Hubs in #86; exercises get "– Englisch Klasse N" (#132,
   merged 2026-11-12). Measure at the December re-pull.
 - **B6 `/wilkommen/`:** leave (2272 is the 301 target of the old URL).
