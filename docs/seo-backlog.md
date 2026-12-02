@@ -571,7 +571,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
   slot, after 2837 goes live on 8 Dec because it links 2837). PR #379. Theme, 4. Kurshalbjahr and
   the US focus checked against Fachbrief Englisch Nr. 9 and PS Englisch LK 2027 (Brandenburg).
 - [x] **Vocabulary by theme: aims and ambitions · 2026-12-02** — draft 3125 (not scheduled; proposed
-  slot 18 Jan 2027, 10:54, after 2977 on 15 Jan). PR PRNUM. Money page: Payhip Interaktives
+  slot 18 Jan 2027, 10:54, after 2977 on 15 Jan). PR #482. Money page: Payhip Interaktives
   Kommentar-Training (`payhip.com/b/wXjUl`). YouGov figures re-checked against the article. No
   featured image yet (waits for Shaun's approval).
 - **Next themes (P1 #5):** "Vocabulary by theme" exists for science and technology (2837), media
