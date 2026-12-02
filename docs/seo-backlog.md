@@ -751,6 +751,13 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "past progressive tense" 20 → 31 (41.1) in a week; "past continuous" holds at 28 / 17.7. Look up
    which page ranks (`query=!<q>&breakdown=page`) before choosing between a refresh and a new post
    that links to the exercise.
+   **Lookup 2026-12-01 (PR #476):** no "past progressive" row in docs/. The closest data is 28 days to
+   2026-11-21 (`gsc-review-2026-11-24-per-page.md`, PR #432): "past continuous" (24 impr, pos 18.4, 1 click)
+   lands on `/using-past-progressive/` (page: 403 impr, 1 click, 0.2%, pos 31.2). That page is the only
+   one for the term (live check: 200). Right page: yes. Next step: **refresh, not a new post**: lead the
+   title with "Past Continuous" and link `themen/past-progressive.html`, as proposed in
+   `wp-pending-edits-2026-12-05-per-page.md`. WordPress edit, Shaun's OK first (rule 7). The 89-impr figure
+   above is from the loop report outside the repo, so it is not checked here.
 2. **Seasonal post "Learn English in the new year" (learners) · Shaun, then CC.** It has been due
    since 2026-11-05, with a target publish date of 2026-12-11 (peak 1 Jan). It gets the next free
    slot, which needs Shaun to publish or decline some of the four waiting drafts. After about
@@ -762,6 +769,14 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    "example of a poorly written business email" (30, 26.4). The good-vs-bad pages rank 5–8 for the
    "good vs bad" queries. Look up the ranking page before any change; 1167 is frozen until
    2026-12-05 (Tier 12.3). CC.
+   **Lookup 2026-12-01 (PR #476):** docs/ shows "bad email examples" (31 impr, pos 11.8) on
+   `/good-vs-bad-when-writing-emails-in-english/` (1167; page: 610 impr, 16 clicks, 2.6%, pos 8.3; 28 days to
+   2026-11-21, `gsc-review-2026-11-24-per-page.md`, PR #432). The 56 impr / pos 17.7 above is from the weekly
+   snapshot, not in docs/, so the windows differ. Right page: yes, its bad-vs-good rewrites match the intent.
+   Next step: **refresh 1167 after 12-05, no new post**: first H2 "Bad email examples", as proposed in
+   `wp-pending-edits-2026-12-05-per-page.md`. Live title already matches that proposal ("Good vs Bad Email
+   Examples: Poorly Written Emails Fixed", checked 2026-12-01): confirm whether it was applied. Shaun's OK
+   needed.
 
 ### Tier 28 — Google's AI attribution page and the November core update (2026-11-29) · Shaun + CC
 Two outside social posts, fact-checked against primary sources. Google's page "Attribution and
