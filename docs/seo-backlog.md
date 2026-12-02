@@ -452,6 +452,12 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
   English", `isSelfProfile=true` still in the homepage markup); 5 half live (`/english-for-students/`
   has `FAQPage`, no star; `/fuer-eltern/` has none yet); 7 not re-checked (`<img alt="">` is lightbox
   markup, not the content image).
+- **Gap 5, stale Speakable (audit numbering) · Done 2026-12-02, no PR needed.** Checked for the audit's
+  "stale Speakable lines" gap, not the item 5 above. Repo: no `speakable` or `SpeakableSpecification` in
+  `scripts/`, the generated heads, `themen/` or the docs; the only mentions are the "removed" notes in
+  Tier 7 (`speakable` removed 10-23, "don't re-add"). Live (curl, 12-02): `englishonline.training/`,
+  `/about/`, `/english-for-students/`, `/fuer-eltern/` and `activities.englishonline.training/` each carry
+  0 `speakable` nodes. Nothing stale to fix; do not re-add Speakable (the activities deindexing, Tier 7).
 
 ### Tier 20 — Monthly internal-link pass on the main site (2026-11-06)
 Main site only; monthly (positions need weeks). Run on the Mac. A cloud task reminds on the 3rd at
