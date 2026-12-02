@@ -6,80 +6,18 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "is protected",
-     "accept": [
-      "is protected"
-     ],
-     "label": "1. Multiculturalism"
-    },
-    "g2": {
-     "correct": "gap",
-     "accept": [
-      "gap"
-     ],
-     "label": "2. take a"
-    },
-    "g3": {
-     "correct": "platypus",
-     "accept": [
-      "platypus"
-     ],
-     "label": "3. It lays eggs"
-    },
-    "g4": {
-     "correct": "drink",
-     "accept": [
-      "drink"
-     ],
-     "label": "4. if you"
-    },
-    "g5": {
-     "correct": "wrote",
-     "accept": [
-      "wrote"
-     ],
-     "label": "5. He"
-    },
-    "g6": {
-     "correct": "lawyer",
-     "accept": [
-      "lawyer"
-     ],
-     "label": "6. he became a"
-    },
-    "g7": {
      "correct": "carpenter",
      "accept": [
       "carpenter"
      ],
-     "label": "7. Builds things out of wood"
-    },
-    "g8": {
-     "correct": "released",
-     "accept": [
-      "released"
-     ],
-     "label": "8. A farmer"
-    }
-   }
-  },
-  "exB": {
-   "prefix": "exB-",
-   "multi": false,
-   "gaps": {
-    "g1": {
-     "correct": "has to",
-     "accept": [
-      "has to"
-     ],
-     "label": "1. Everyone"
+     "label": "1. Builds things out of wood"
     },
     "g2": {
-     "correct": "did they",
+     "correct": "wrote",
      "accept": [
-      "did they"
+      "wrote"
      ],
-     "label": "2. Nobody called,"
+     "label": "2. He"
     },
     "g3": {
      "correct": "was",
@@ -89,39 +27,101 @@
      "label": "3. she said she"
     },
     "g4": {
-     "correct": "company",
+     "correct": "platypus",
      "accept": [
-      "company"
+      "platypus"
      ],
-     "label": "4. work in a real"
+     "label": "4. It lays eggs"
     },
     "g5": {
+     "correct": "drink",
+     "accept": [
+      "drink"
+     ],
+     "label": "5. if you"
+    },
+    "g6": {
+     "correct": "lawyer",
+     "accept": [
+      "lawyer"
+     ],
+     "label": "6. he became a"
+    },
+    "g7": {
      "correct": "to let",
      "accept": [
       "to let"
      ],
-     "label": "5. My parents refuse"
+     "label": "7. My parents refuse"
     },
-    "g6": {
+    "g8": {
+     "correct": "gap",
+     "accept": [
+      "gap"
+     ],
+     "label": "8. take a"
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "released",
+     "accept": [
+      "released"
+     ],
+     "label": "1. A farmer"
+    },
+    "g2": {
      "correct": "disguise",
      "accept": [
       "disguise"
      ],
-     "label": "6. His mask was a clever …"
+     "label": "2. His mask was a clever …"
+    },
+    "g3": {
+     "correct": "has to",
+     "accept": [
+      "has to"
+     ],
+     "label": "3. Everyone"
+    },
+    "g4": {
+     "correct": "is protected",
+     "accept": [
+      "is protected"
+     ],
+     "label": "4. Multiculturalism"
+    },
+    "g5": {
+     "correct": "did they",
+     "accept": [
+      "did they"
+     ],
+     "label": "5. Nobody called,"
+    },
+    "g6": {
+     "correct": "May",
+     "accept": [
+      "May"
+     ],
+     "label": "6. Mrs Clarke: Of course."
     },
     "g7": {
-     "correct": "were invited",
+     "correct": "company",
      "accept": [
-      "were invited"
+      "company"
      ],
-     "label": "7. The new citizens"
+     "label": "7. work in a real"
     },
     "g8": {
-     "correct": "tests",
+     "correct": "travel agent",
      "accept": [
-      "tests"
+      "travel agent"
      ],
-     "label": "8. free"
+     "label": "8. Books holidays and flights"
     }
    }
   },
@@ -130,60 +130,60 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "leaves",
-     "accept": [
-      "leaves"
-     ],
-     "label": "1. Eat only eucalyptus"
-    },
-    "g2": {
-     "correct": "were",
-     "accept": [
-      "were"
-     ],
-     "label": "2. if I"
-    },
-    "g3": {
      "correct": "didn't use to",
      "accept": [
       "didn't use to"
      ],
-     "label": "3. Students"
+     "label": "1. Students"
+    },
+    "g2": {
+     "correct": "was posting",
+     "accept": [
+      "was posting"
+     ],
+     "label": "2. he"
+    },
+    "g3": {
+     "correct": "leaves",
+     "accept": [
+      "leaves"
+     ],
+     "label": "3. Eat only eucalyptus"
     },
     "g4": {
+     "correct": "were",
+     "accept": [
+      "were"
+     ],
+     "label": "4. if I"
+    },
+    "g5": {
      "correct": "whose",
      "accept": [
       "whose"
      ],
-     "label": "4. families"
-    },
-    "g5": {
-     "correct": "travel agent",
-     "accept": [
-      "travel agent"
-     ],
-     "label": "5. Books holidays and flights"
+     "label": "5. families"
     },
     "g6": {
+     "correct": "watching",
+     "accept": [
+      "watching"
+     ],
+     "label": "6. I really enjoy"
+    },
+    "g7": {
+     "correct": "tests",
+     "accept": [
+      "tests"
+     ],
+     "label": "7. free"
+    },
+    "g8": {
      "correct": "True",
      "accept": [
       "True"
      ],
-     "label": "6. Coral can die when the ocean is too warm"
-    },
-    "g7": {
-     "correct": "shouldn't",
-     "accept": [
-      "shouldn't"
-     ],
-     "label": "7. You"
-    },
-    "g8": {
-     "correct": "can they",
-     "accept": [
-      "can they"
-     ],
-     "label": "8. They can't come tonight,"
+     "label": "8. Coral can die when the ocean is too warm"
     }
    }
   }
