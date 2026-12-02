@@ -26,11 +26,11 @@ reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.
 |---|---|---|---|
 | 1 | Links into the activities site from WordPress posts that already rank (main lever for indexing: 17 of 255 pages indexed) | CC drafts, Shaun OKs | SEO P1 #1 |
 | 2 | More links from other sites to `activities.` (candidate list in Tier 19.3) | Shaun | SEO P1 #2 |
-| 3 | Decide the template pause on the activities site (unblocks the no-JS banner fix and others) | Shaun | SEO P1 #3 |
-| 4 | Retire `englishonlinetraining@pm.me`: WordPress Organization node, MailerLite reply-to (10 emails), Apps Script result emails, main-site `/llms.txt` | Shaun | Content Open #1, SEO P1 #4, Engineering #8 |
+| 3 | ✅ 2026-11-29 Template pause on the activities site ended (Shaun); no-JS banner fixed (#459) | done | SEO P1 #3 |
+| 4 | Retire `englishonlinetraining@pm.me`: MailerLite reply-to, Apps Script and main-site `/llms.txt` done 2026-11-29 / 2026-12-01; only the WordPress Organization node is left | Shaun | SEO P1 #4 (Tier 8 A2) |
 | 5 | Grow the Abitur cluster (best-clicked, most-cited): next vocabulary guides, MSA pages | Shaun picks, CC drafts | SEO P1 #5 |
 | 6 | Snippet and repoint rewrites after the freeze ends on 5 Dec | CC drafts, Shaun OKs | SEO P1 #6 |
-| 7 | ~~Own 404 page~~ done (#394, restyled #414). Left: "Search all exercises" still opens `activities.html` above the search box (`index.html` line 131) | CC | UX P1 |
+| 7 | ✅ Own 404 page (#394, restyled #414); "Search all exercises" now links `activities.html#hub-q` (e31acfa6, 2026-11-29) | done | UX P1 |
 | 8 | Switch on the MailerLite delivery automations after a test signup each | Shaun | Content Open #3 |
 | 9 | ✅ 2026-11-15 branch clean-up: auto-delete on merge is on (checked 2026-11-23), 202 refs pruned | done | Engineering #6 |
 | 10 | ✅ 2026-11-15 (#375) al-munir audio placeholder: listening step dropped | done | Content Open #2 |
