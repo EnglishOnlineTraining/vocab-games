@@ -86,7 +86,8 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 - **IELTS hub article** on the main site; "ielts" CTR 0.7% (17.6).
 - **Cut list** of zero-click WordPress posts (12.7).
 - **Good-vs-bad email page (1167):** a side-by-side image per pair with alt text, and a printable
-  worksheet (image search is a second way in). Frozen until 12-05 (17b).
+  worksheet (image search is a second way in). Frozen until 12-05 (17b). Images, alt text and insertion
+  plan prepared 2026-12-02 (PR pending number): `docs/good-vs-bad-email-images.md`; Shaun uploads after 12-05.
 - **Bing URL lists**: tag-page meta fallback, multiple-H1/alt flags, the 33 crawled-not-indexed
   activities pages (18.2, 18.3, 18.7).
 - **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed.
