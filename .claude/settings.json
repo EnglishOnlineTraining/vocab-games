@@ -12,16 +12,27 @@
   },
   "permissions": {
     "allow": [
-      "Bash(node scripts/build.js)",
       "Bash(node scripts/build.js --check)",
       "Bash(node scripts/build.js --explain)",
       "Bash(node scripts/verify-exercise.js:*)",
       "Bash(node scripts/validate-explanations.js)",
       "Bash(node test-*.js)",
+      "Bash(node scripts/test-wp-trap-guard.js)",
       "Bash(npm test)",
       "Bash(npm run check)",
       "Bash(npx playwright test:*)",
-      "Bash(node scripts/test-wp-trap-guard.js)"
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(git fetch:*)",
+      "Bash(git ls-tree:*)",
+      "Bash(git branch --show-current)",
+      "Bash(gh pr view:*)",
+      "Bash(gh pr list:*)",
+      "Bash(gh pr checks:*)",
+      "Bash(gh run list:*)",
+      "Bash(gh run view:*)"
     ]
   },
   "hooks": {
