@@ -35,3 +35,22 @@ html.exam-dyslexia main :is(input, textarea, select, button), html.eol-dyslexia 
 /* Answer tables (radio grids) keep normal spacing: their cells are short labels, and
    the extra spacing pushed 9g-class-test-9ab's Section 5 table off a 360px phone. */
 html.exam-dyslexia main :is(th, td), html.eol-dyslexia body > .step :is(th, td) { letter-spacing: normal; word-spacing: normal; padding-inline: .4rem; }
+
+/* Phones, "Easier to read" on (practice pages): the larger text pushed the welcome card's
+   Start button to ~1,300px. Tighten the hero (decorative flag hidden) and show the Ex A–D
+   overview as one-line rows: the description is a bare text node, so font-size:0 hides it
+   visually while screen readers still read it (the same text is in the "At a glance" box
+   below). Setting off and wider screens keep the style.css layout. */
+@media (max-width: 480px) {
+  html.eol-dyslexia body > .step .welcome-hero { padding: .5rem .5rem .25rem; }
+  html.eol-dyslexia body > .step .welcome-flag { display: none; }
+  html.eol-dyslexia body > .step .welcome-hero * { line-height: 1.4; }
+  html.eol-dyslexia body > .step .exercise-overview { grid-template-columns: 1fr; gap: .35rem; margin-bottom: 1rem; }
+  html.eol-dyslexia body > .step .ov-card { font-size: 0; padding: 0 .7rem; min-height: 44px; display: flex; align-items: center; gap: .5rem; }
+  html.eol-dyslexia body > .step .ov-card * { line-height: 1.35; }
+  html.eol-dyslexia body > .step .ov-icon { margin: 0; font-size: 1.1rem; }
+  html.eol-dyslexia body > .step .ov-card strong { margin: 0; font-size: .88rem; }
+  html.eol-dyslexia body > .step .welcome-sub { margin-bottom: .5rem; }
+  html.eol-dyslexia body > .step .card .form-group { margin-bottom: .6rem; }
+  html.eol-dyslexia body > .step .card .btn-block { margin-top: .5rem; }
+}
