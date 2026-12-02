@@ -791,7 +791,7 @@ advise deleting pages (and rule 9 forbids it).
 
 1. **Search Console AI inclusion setting · Shaun, once.** Settings on `sc-domain:englishonline.training`
    and the activities property: confirm "included in generative AI features". Defaults differ by source.
-2. **Visible author line on exercise pages · CC, needs Shaun's OK.** JSON-LD already carries
+2. **Visible author line on exercise pages · done 2026-12-02 (PR #PRNUM), Shaun OK'd.** Built in the `exercise.js` footer: "By Shaun Trezise, English teacher in Berlin" linked to /about/; timed tests don't load `exercise.js`, so none there. Original plan: JSON-LD already carries
    `author` (#shaun) and `publisher`, but AI reads visible HTML: add a one-line "Written by Shaun,
    English teacher" linking to an About page, via the shared chrome in `exercise.js`, not per page.
 3. **Dates only move on substantial change · done 2026-11-29.** Activities site: `build-lastmod.js`
