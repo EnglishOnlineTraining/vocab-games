@@ -2044,6 +2044,7 @@ function eolInjectChrome() {
     + '.eol-footer a{color:var(--teal,#2b7a78);text-decoration:none;font-weight:600}'
     + '.eol-footer a:hover{text-decoration:underline}'
     + '.eol-footer .legal{opacity:.85;font-weight:400}'
+    + '.eol-footer .eol-byline{margin:0 0 .7rem}'
     /* --- accessibility + rubric (self-contained: 15 framework pages never load style.css) --- */
     + '.eol-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;'
       + 'clip:rect(0 0 0 0);white-space:nowrap;border:0}'
@@ -2121,8 +2122,10 @@ function eolInjectChrome() {
     var f = document.createElement('footer');
     f.id = 'eol-footer';
     f.className = 'eol-footer';
+    // Visible author line (SEO backlog 28.2): same name and About URL as the Person node in scripts/schema.js.
+    var by = '<p class="eol-byline" id="eol-byline">By <a href="https://englishonline.training/about/">Shaun Trezise</a>, English teacher in Berlin</p>';
     if (eolEnglishOnly()) {
-      f.innerHTML =
+      f.innerHTML = by +
         '<nav aria-label="Pages">'
         + '<a href="' + eolEnglishHub()[0] + '">' + eolEnglishHub()[1] + ' practice</a>'
         + '<a href="activities.html">All exercises</a>'
@@ -2137,7 +2140,7 @@ function eolInjectChrome() {
       return;
     }
     f.setAttribute('lang', 'de');   // German chrome inside a lang="en" page
-    f.innerHTML =
+    f.innerHTML = by.replace('By <a','<span lang="en">By <a').replace('Berlin</p>','Berlin</span></p>') +
       '<nav aria-label="Seiten">'
       + '<a href="activities.html">Alle Übungen</a>'
       + '<a href="grammar-activities.html">Grammatik-Übungen</a>'
