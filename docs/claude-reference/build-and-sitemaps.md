@@ -37,7 +37,8 @@ then resets the aggregate outputs every page touches (the `SHARED` list in
 and review hubs, `themen/`, `data/exercises.json`, the hub pages' entries in
 `data/lastmod.json`, and cards derived for new pages in `data/hub-cards.json`)
 to the branch's merge-base. A PR commits only its own pages and data, so two
-page PRs no longer conflict in generated files. `rebuild-indices.yml` runs
+page PRs no longer conflict in generated files. `index.html` is the exception: only its
+`<!-- NAME:START -->` blocks go back to the base, so a hand edit to its title, meta, H1 or intro lands in a PR. `rebuild-indices.yml` runs
 `build.js --full` on `main` after each merge and commits the aggregates.
 
 - On a branch, the local hub and sitemap don't list a new page. That is expected;
