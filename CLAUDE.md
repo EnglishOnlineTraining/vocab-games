@@ -54,7 +54,7 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    2026-10-16). MailerLite emails send from it (domain verified 2026-10-15); use no other
    sender. The school address (`@docemus.de`) is private: never on the website, public pages,
    outreach or marketplace listings. Personal addresses neither.
-4. **No public copy names Klett** (Shaun, 2026-11-30: exercise pages, outreach, listings, descriptions,
+4. **No public copy names Klett** (Shaun, 2026-11-30; picture/photo source credits are the one exception, 2026-12-01: exercise pages, outreach, listings, descriptions,
    social posts). Describe content as aligned to the German school curriculum and used or tested in
    real classrooms. Internal files (the topic pools, `docs/`) may keep the textbook names.
    Exception (Shaun, 2026-12-01): a photo or image source credit keeps the textbook name
