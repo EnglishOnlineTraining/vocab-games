@@ -57,6 +57,8 @@ Other files cite these by number: **never renumber them**; add new rules at the 
 4. **No public copy names Klett** (Shaun, 2026-11-30: exercise pages, outreach, listings, descriptions,
    social posts). Describe content as aligned to the German school curriculum and used or tested in
    real classrooms. Internal files (the topic pools, `docs/`) may keep the textbook names.
+   Exception (Shaun, 2026-12-01): a photo or image source credit keeps the textbook name
+   (e.g. "Photo source: Klett, *Orange Line 4*, Unit 1"); text and task credits do not.
 5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15):
    - Work in your own worktree on a new branch from `origin/main`. Never switch, create or commit on a
      branch in the main clone: another session's uncommitted work may be there (on 2026-11-12 two
