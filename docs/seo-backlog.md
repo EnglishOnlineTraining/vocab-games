@@ -385,7 +385,7 @@ and `msa-c-*` pages in the repo, the MSA Online Safety Workshop (PR #427), Tier 
 **Confidence is low.** The activities host gets 1 impression in Google (Tier 26 window), so any new repo page starts
 with no measured demand. No Abitur or MSA query in the exports has more than 13 impressions without an existing page.
 
-1. **MSA full sample test (activities exercise page).** Query: "msa english test sample" and "msa english test"
+1. **Done 2026-12-03 (PR to be numbered): `msa-sample-test.html` drafted** (modelled on published descriptions of the Berlin paper, not an official paper; money page `msa-activities.html`). Rule 12 cap: count it in the week of its merge. **MSA full sample test (activities exercise page).** Query: "msa english test sample" and "msa english test"
    (pos 8–9, source: 2026-10-06 review, row `/2026/08/08/msa-english-practice-exam-familiarity/`: 209 impr, 1.0% CTR).
    Gap: `msa-review.html` is a revision page and the `msa-c-*` pages are single tasks; nothing is a whole sample paper
    in exam order. Page type: activities exercise page (Listening, Reading, Writing; msa-exercise-draft). Money page:
