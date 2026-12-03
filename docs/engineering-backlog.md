@@ -27,6 +27,7 @@ text: `git show dda0f4a1:docs/engineering-backlog.md` and `…:docs/eol-backlog-
 | 21 | **Is `ads_conversion_Book_appointment_1` still wanted?** The booking page now returns a 404 (see `seo-backlog.md` Tier 29.6) | Report of 1 Dec 2026 | Keep or remove the conversion; do not change before the `/book-a-lesson/` redirect is decided | Shaun |
 | 22 | **"Internal Traffic" data filter is still on Testing** | Report of 1 Dec 2026; today's home IP was 176.0.73.6 | Set the filter to Active; first check the "Shaun home" IP rule from home (the IP is dynamic) | Shaun |
 | 23 | Optional: **Ahrefs keyword alert is set to US** | Report of 1 Dec 2026 | Change the country to Germany, or add a Germany alert | Shaun |
+| 24 | ✅ 2026-12-03 **`build-check.spec.js` ran `git checkout -- .` and wiped uncommitted work** | The spec's `finally` restored the whole tree | Restore only files the test dirtied; ceiling: `--check` still rewrites `10g-scottish-history.html` and its answer key, so commit those before running the spec | CC |
 
 ## Decisions and constraints (don't re-propose)
 
