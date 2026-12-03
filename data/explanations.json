@@ -24532,5 +24532,147 @@
     }
    }
   }
+ },
+ "msa-sample-test": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {
+     "label": "1. When does the main pool close on Wednesday?",
+     "correct": "At 6 o'clock",
+     "why": "The announcer says the main pool closes at six o'clock instead of nine. Seven o'clock is only the time for the evening sessions."
+    },
+    "g2": {
+     "label": "2. Why does the main pool close early?",
+     "correct": "There is a swimming competition.",
+     "why": "The announcer gives the reason: a swimming competition."
+    },
+    "g3": {
+     "label": "3. What is closed on Friday morning?",
+     "correct": "The sauna",
+     "why": "The sauna is out of order on Friday morning. The cafe is open as usual and the small pool keeps its normal times."
+    },
+    "g4": {
+     "label": "4. Why can Jonas not go in the morning?",
+     "correct": "He has football training.",
+     "why": "Jonas says he has football training until eleven."
+    },
+    "g5": {
+     "label": "5. Where do the friends meet?",
+     "correct": "At the bus stop",
+     "why": "Mia says they meet at one o'clock at the bus stop. The lake is where they are going."
+    },
+    "g6": {
+     "label": "6. Who is making food for the group?",
+     "correct": "The mother of a friend",
+     "why": "Mia says Lena's mother is making a big salad, so nobody else needs to bring food."
+    },
+    "g7": {
+     "label": "7. What did the shop repair?",
+     "correct": "The tyre and the brakes",
+     "why": "The message says they changed the back tyre and fixed the brakes. They did not need a new chain."
+    },
+    "g8": {
+     "label": "8. How much does Mr Weber have to pay?",
+     "correct": "45 euros",
+     "why": "The price is five euros less than the first price of fifty euros, so it is forty-five euros."
+    },
+    "g9": {
+     "label": "9. How long is the shop open on Saturdays?",
+     "correct": "Until 2 o'clock",
+     "why": "The shop is open until two on Saturdays. Six o'clock is the closing time from Monday to Friday."
+    },
+    "g10": {
+     "label": "10. Why did Ben start working at the shelter?",
+     "correct": "His cat had died.",
+     "why": "Ben says he started after his cat died and wanted to do something useful with animals."
+    },
+    "g11": {
+     "label": "11. How often does Ben walk the dogs?",
+     "correct": "Three days a week",
+     "why": "He walks the dogs three days a week. On Saturdays he cleans the cat room."
+    },
+    "g12": {
+     "label": "12. What does Ben find difficult?",
+     "correct": "Saying goodbye to the dogs",
+     "why": "Ben says saying goodbye is difficult because he gets attached to the dogs."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {
+     "label": "1. Hannah wants to learn how to make her own computer game.",
+     "correct": "D – Coding Camp",
+     "why": "Coding Camp: you build your own game on a computer."
+    },
+    "g2": {
+     "label": "2. Yusuf wants to play a team sport outside with other teenagers.",
+     "correct": "B – Street Football",
+     "why": "Street Football offers outdoor matches for all levels."
+    },
+    "g3": {
+     "label": "3. Clara loves being on stage and wants her family to see her.",
+     "correct": "E – Drama Group",
+     "why": "In the Drama Group you act in a play for your parents on Friday evening."
+    },
+    "g4": {
+     "label": "4. Tom has never cooked before and wants to learn to make dinner.",
+     "correct": "C – Cooking for Beginners",
+     "why": "Cooking for Beginners needs no experience."
+    },
+    "g5": {
+     "label": "5. Mei wants to take better holiday photos with her phone.",
+     "correct": "A – Photography Basics",
+     "why": "Photography Basics teaches better pictures with your phone. Skate Park Lessons (F) matches nobody."
+    },
+    "g6": {
+     "label": "6. What does the sign tell you?",
+     "correct": "Feeding the ducks with bread is bad for them.",
+     "why": "The sign asks visitors not to feed the ducks because bread makes them ill."
+    },
+    "g7": {
+     "label": "7. What has changed?",
+     "correct": "The time of the practice",
+     "why": "The practice is moved to 5 pm. The hall is the reason, not a new place."
+    },
+    "g8": {
+     "label": "8. What is new?",
+     "correct": "You can return books when the library is closed.",
+     "why": "The new box outside lets you return books when the library is closed. The late fee still exists."
+    },
+    "g9": {
+     "label": "9. What does the sign say?",
+     "correct": "The third T-shirt costs less.",
+     "why": "The third T-shirt is half price, so it costs less. It is not free, and the offer ends on Sunday."
+    },
+    "g10": {
+     "label": "10. Why did Ms Carter have the idea?",
+     "correct": "Students at lunch looked at screens and did not talk.",
+     "why": "The text says she saw students at lunch, each looking at a screen and saying nothing."
+    },
+    "g11": {
+     "label": "11. What happened to the phones during the day?",
+     "correct": "Students handed them in until half past three.",
+     "why": "Students handed their phones in at eight in the morning and got them back at half past three."
+    },
+    "g12": {
+     "label": "12. How did Aylin feel about the day?",
+     "correct": "She enjoyed lunch with her friends.",
+     "why": "Aylin says she expected to be bored but played cards at lunch and laughed a lot."
+    },
+    "g13": {
+     "label": "13. What was Max's problem?",
+     "correct": "He missed his music on the bus.",
+     "why": "Max, sixteen, missed his music on the bus ride. The parent worry belonged to other students."
+    },
+    "g14": {
+     "label": "14. What do we learn about the opinion survey?",
+     "correct": "Most students wanted to do it again.",
+     "why": "Sixty per cent said they would like to do it again."
+    }
+   }
+  }
  }
 }

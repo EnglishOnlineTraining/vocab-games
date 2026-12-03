@@ -1,0 +1,225 @@
+{
+ "unit": "msa-sample-test",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "At 6 o'clock",
+     "accept": [
+      "At 6 o'clock"
+     ],
+     "label": "1. When does the main pool close on Wednesday?",
+     "why": "The announcer says the main pool closes at six o'clock instead of nine. Seven o'clock is only the time for the evening sessions."
+    },
+    "g2": {
+     "correct": "There is a swimming competition.",
+     "accept": [
+      "There is a swimming competition."
+     ],
+     "label": "2. Why does the main pool close early?",
+     "why": "The announcer gives the reason: a swimming competition."
+    },
+    "g3": {
+     "correct": "The sauna",
+     "accept": [
+      "The sauna"
+     ],
+     "label": "3. What is closed on Friday morning?",
+     "why": "The sauna is out of order on Friday morning. The cafe is open as usual and the small pool keeps its normal times."
+    },
+    "g4": {
+     "correct": "He has football training.",
+     "accept": [
+      "He has football training."
+     ],
+     "label": "4. Why can Jonas not go in the morning?",
+     "why": "Jonas says he has football training until eleven."
+    },
+    "g5": {
+     "correct": "At the bus stop",
+     "accept": [
+      "At the bus stop"
+     ],
+     "label": "5. Where do the friends meet?",
+     "why": "Mia says they meet at one o'clock at the bus stop. The lake is where they are going."
+    },
+    "g6": {
+     "correct": "The mother of a friend",
+     "accept": [
+      "The mother of a friend"
+     ],
+     "label": "6. Who is making food for the group?",
+     "why": "Mia says Lena's mother is making a big salad, so nobody else needs to bring food."
+    },
+    "g7": {
+     "correct": "The tyre and the brakes",
+     "accept": [
+      "The tyre and the brakes"
+     ],
+     "label": "7. What did the shop repair?",
+     "why": "The message says they changed the back tyre and fixed the brakes. They did not need a new chain."
+    },
+    "g8": {
+     "correct": "45 euros",
+     "accept": [
+      "45 euros"
+     ],
+     "label": "8. How much does Mr Weber have to pay?",
+     "why": "The price is five euros less than the first price of fifty euros, so it is forty-five euros."
+    },
+    "g9": {
+     "correct": "Until 2 o'clock",
+     "accept": [
+      "Until 2 o'clock"
+     ],
+     "label": "9. How long is the shop open on Saturdays?",
+     "why": "The shop is open until two on Saturdays. Six o'clock is the closing time from Monday to Friday."
+    },
+    "g10": {
+     "correct": "His cat had died.",
+     "accept": [
+      "His cat had died."
+     ],
+     "label": "10. Why did Ben start working at the shelter?",
+     "why": "Ben says he started after his cat died and wanted to do something useful with animals."
+    },
+    "g11": {
+     "correct": "Three days a week",
+     "accept": [
+      "Three days a week"
+     ],
+     "label": "11. How often does Ben walk the dogs?",
+     "why": "He walks the dogs three days a week. On Saturdays he cleans the cat room."
+    },
+    "g12": {
+     "correct": "Saying goodbye to the dogs",
+     "accept": [
+      "Saying goodbye to the dogs"
+     ],
+     "label": "12. What does Ben find difficult?",
+     "why": "Ben says saying goodbye is difficult because he gets attached to the dogs."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "D – Coding Camp",
+     "accept": [
+      "D – Coding Camp"
+     ],
+     "label": "1. Hannah wants to learn how to make her own computer game.",
+     "why": "Coding Camp: you build your own game on a computer."
+    },
+    "g2": {
+     "correct": "B – Street Football",
+     "accept": [
+      "B – Street Football"
+     ],
+     "label": "2. Yusuf wants to play a team sport outside with other teenagers.",
+     "why": "Street Football offers outdoor matches for all levels."
+    },
+    "g3": {
+     "correct": "E – Drama Group",
+     "accept": [
+      "E – Drama Group"
+     ],
+     "label": "3. Clara loves being on stage and wants her family to see her.",
+     "why": "In the Drama Group you act in a play for your parents on Friday evening."
+    },
+    "g4": {
+     "correct": "C – Cooking for Beginners",
+     "accept": [
+      "C – Cooking for Beginners"
+     ],
+     "label": "4. Tom has never cooked before and wants to learn to make dinner.",
+     "why": "Cooking for Beginners needs no experience."
+    },
+    "g5": {
+     "correct": "A – Photography Basics",
+     "accept": [
+      "A – Photography Basics"
+     ],
+     "label": "5. Mei wants to take better holiday photos with her phone.",
+     "why": "Photography Basics teaches better pictures with your phone. Skate Park Lessons (F) matches nobody."
+    },
+    "g6": {
+     "correct": "Feeding the ducks with bread is bad for them.",
+     "accept": [
+      "Feeding the ducks with bread is bad for them."
+     ],
+     "label": "6. What does the sign tell you?",
+     "why": "The sign asks visitors not to feed the ducks because bread makes them ill."
+    },
+    "g7": {
+     "correct": "The time of the practice",
+     "accept": [
+      "The time of the practice"
+     ],
+     "label": "7. What has changed?",
+     "why": "The practice is moved to 5 pm. The hall is the reason, not a new place."
+    },
+    "g8": {
+     "correct": "You can return books when the library is closed.",
+     "accept": [
+      "You can return books when the library is closed."
+     ],
+     "label": "8. What is new?",
+     "why": "The new box outside lets you return books when the library is closed. The late fee still exists."
+    },
+    "g9": {
+     "correct": "The third T-shirt costs less.",
+     "accept": [
+      "The third T-shirt costs less."
+     ],
+     "label": "9. What does the sign say?",
+     "why": "The third T-shirt is half price, so it costs less. It is not free, and the offer ends on Sunday."
+    },
+    "g10": {
+     "correct": "Students at lunch looked at screens and did not talk.",
+     "accept": [
+      "Students at lunch looked at screens and did not talk."
+     ],
+     "label": "10. Why did Ms Carter have the idea?",
+     "why": "The text says she saw students at lunch, each looking at a screen and saying nothing."
+    },
+    "g11": {
+     "correct": "Students handed them in until half past three.",
+     "accept": [
+      "Students handed them in until half past three."
+     ],
+     "label": "11. What happened to the phones during the day?",
+     "why": "Students handed their phones in at eight in the morning and got them back at half past three."
+    },
+    "g12": {
+     "correct": "She enjoyed lunch with her friends.",
+     "accept": [
+      "She enjoyed lunch with her friends."
+     ],
+     "label": "12. How did Aylin feel about the day?",
+     "why": "Aylin says she expected to be bored but played cards at lunch and laughed a lot."
+    },
+    "g13": {
+     "correct": "He missed his music on the bus.",
+     "accept": [
+      "He missed his music on the bus."
+     ],
+     "label": "13. What was Max's problem?",
+     "why": "Max, sixteen, missed his music on the bus ride. The parent worry belonged to other students."
+    },
+    "g14": {
+     "correct": "Most students wanted to do it again.",
+     "accept": [
+      "Most students wanted to do it again."
+     ],
+     "label": "14. What do we learn about the opinion survey?",
+     "why": "Sixty per cent said they would like to do it again."
+    }
+   }
+  }
+ }
+}
