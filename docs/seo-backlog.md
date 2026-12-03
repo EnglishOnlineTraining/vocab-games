@@ -79,7 +79,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 - **AI Overview targeting** (Tier 11): blocked on a capture source (Ahrefs "Insufficient plan").
 - **Search Console "AI performance" report** (13.1): open it once and baseline it. Folded into the Tier 26 December pull (with 18.3, 18.7, 15b.8, 17b).
 - **ChatGPT referrals vs sign-ups** (13.4); **unlinked mentions and old-domain links** (12.13);
-  **honest roundup page** (12.14; ✅ WP draft 2921 scheduled for 2027-01-09 10:54, checked 2026-12-01); **video layer** (12.16); ✅ **self-qualify step on 1965** (12.9: `/business-english-fit-check/` live, linked from `/business-english/`, 2026-12-01).
+  **honest roundup page** (12.14; ✅ WP draft 2921 scheduled for 2027-01-09 10:54, checked 2026-12-01); **video layer** (12.16; ✅ first video embedded 2026-12-03: click-to-load YouTube + VideoObject on the IELTS true/false/not-given page, PR PRNUM; 3 Shorts and further topics still open); ✅ **self-qualify step on 1965** (12.9: `/business-english-fit-check/` live, linked from `/business-english/`, 2026-12-01).
 - **Google Business Profiles**: two old ones; Shaun checks both before anything (12.11).
 - **Own-data asset** from grader errors: needs school OK and a DSGVO check (12.12).
 - **Industry-vocabulary pages** beyond property/CRE/ESG: Shaun names which qualify (12.10, 17.3).
@@ -327,7 +327,7 @@ Source is a sales piece; only what fits this site.
       (WordPress draft 2921, five providers, sourced; waits on Shaun's review and featured image; PR #378). Outreach not started.
   15. **GEO queries** ("beste <query> 2026", "<query> Erfahrungen", "englishonline.training
       Erfahrungen") join the 10.7 log; check by hand, logged out.
-  16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability.
+  16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability. ✅ First video live as click-to-load embed + VideoObject on `ielts-reading-true-false-not-given.html` (2026-12-03, PR PRNUM); Shorts and other topics open.
 
 ### Tier 13 — Lessons from the "everywhere engine" post (2026-10-10)
 1. **Open the Search Console "AI performance" report · Shaun · open.** Baseline it in `docs/gsc-review-*.md`.
