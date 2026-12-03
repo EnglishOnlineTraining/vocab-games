@@ -3238,6 +3238,20 @@
     "blurb": "Mixed Revision A · Mixed Revision B · Mixed Revision C"
   },
   {
+    "file": "msa-sample-test.html",
+    "title": "MSA English Test Sample: Full Practice Paper",
+    "year": "msa",
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "listening",
+      "reading",
+      "writing"
+    ],
+    "blurb": "Listening · Reading · Writing"
+  },
+  {
     "file": "quiz-grammar-easy.html",
     "title": "English Grammar Quiz — Easy",
     "year": "quiz",

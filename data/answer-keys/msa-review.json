@@ -117,11 +117,11 @@
      "label": "7. Competition at lunchtime"
     },
     "g8": {
-     "correct": "False",
+     "correct": "Three days a week",
      "accept": [
-      "False"
+      "Three days a week"
      ],
-     "label": "8. Members pay a fee"
+     "label": "8. How often does Ben walk the dogs?"
     }
    }
   },
@@ -130,60 +130,60 @@
    "multi": false,
    "gaps": {
     "g1": {
+     "correct": "False",
+     "accept": [
+      "False"
+     ],
+     "label": "1. Members pay a fee"
+    },
+    "g2": {
      "correct": "Freedom",
      "accept": [
       "Freedom"
      ],
-     "label": "1. Robert"
-    },
-    "g2": {
-     "correct": "True",
-     "accept": [
-      "True"
-     ],
-     "label": "2. Bins checked every Friday"
+     "label": "2. Robert"
     },
     "g3": {
      "correct": "True",
      "accept": [
       "True"
      ],
-     "label": "3. Strong password recommended"
+     "label": "3. Bins checked every Friday"
     },
     "g4": {
-     "correct": "They will write down their views for the school",
-     "accept": [
-      "They will write down their views for the school"
-     ],
-     "label": "4. What do they agree to do?"
-    },
-    "g5": {
-     "correct": "PEGI 18",
-     "accept": [
-      "PEGI 18"
-     ],
-     "label": "5. Realistic war, graphic combat"
-    },
-    "g6": {
      "correct": "True",
      "accept": [
       "True"
      ],
-     "label": "6. ID needed to collect an item"
+     "label": "4. Strong password recommended"
+    },
+    "g5": {
+     "correct": "They will write down their views for the school",
+     "accept": [
+      "They will write down their views for the school"
+     ],
+     "label": "5. What do they agree to do?"
+    },
+    "g6": {
+     "correct": "PEGI 18",
+     "accept": [
+      "PEGI 18"
+     ],
+     "label": "6. Realistic war, graphic combat"
     },
     "g7": {
+     "correct": "True",
+     "accept": [
+      "True"
+     ],
+     "label": "7. ID needed to collect an item"
+    },
+    "g8": {
      "correct": "False",
      "accept": [
       "False"
      ],
-     "label": "7. Flights included in fee"
-    },
-    "g8": {
-     "correct": "Something typical from Germany, like chocolate",
-     "accept": [
-      "Something typical from Germany, like chocolate"
-     ],
-     "label": "8. Gift suggestion for host family?"
+     "label": "8. Flights included in fee"
     }
    }
   }
