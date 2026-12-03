@@ -2275,6 +2275,13 @@
         "heading": null,
         "cards": [
           {
+            "href": "msa-sample-test.html",
+            "icon": "📝",
+            "title": "Full Sample Test",
+            "meta": "A complete MSA-style paper: four recordings, reading &amp; writing",
+            "tag": "Listening, Reading &amp; Writing"
+          },
+          {
             "href": "msa-c-school-trip-announcement.html",
             "icon": "🎒",
             "title": "School Trip",
@@ -2426,13 +2433,6 @@
             "icon": "🔒",
             "title": "MSA Practice: Online Safety Workshop",
             "meta": "Free Oberschule MSA exam practice built around an Online Safety Workshop, covering Listening, Reading and Writing exam-style tasks.",
-            "tag": "Listening & Reading"
-          },
-          {
-            "href": "msa-sample-test.html",
-            "icon": "📝",
-            "title": "MSA English Test Sample: Full Practice Paper",
-            "meta": "a full practice paper with Listening, Reading and Writing, instant feedback and your Note on the Berlin and Brandenburg scales.",
             "tag": "Listening & Reading"
           }
         ]
