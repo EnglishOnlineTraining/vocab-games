@@ -67,13 +67,24 @@ jobs:
         run: |
           git config user.name "eol-index-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "Generated files already up to date — nothing to commit."
-          else
+          # A merge can land between the checkout and this push (2026-12-03: the
+          # rebuilds for #490 and #491 were rejected "fetch first" and main's
+          # indices went stale). On rejection, start again from the new tip of
+          # main and rebuild: rebasing generated files could conflict, a rebuild can't.
+          # ponytail: 3 attempts, then fail loudly; upgrade path is a queue.
+          for attempt in 1 2 3; do
+            git add -A
+            if git diff --cached --quiet; then
+              echo "Generated files already up to date — nothing to commit."
+              break
+            fi
             git commit -m "Auto-rebuild generated indices [skip ci]"
-            git push origin HEAD:main
-          fi
+            git push origin HEAD:main && break
+            if [ "$attempt" = 3 ]; then echo "Push rejected 3 times"; exit 1; fi
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/build.js --full
+          done
 
       # Ping IndexNow with whatever changed in this push, including anything
       # the rebuild step just committed (HEAD is that commit when it ran).
