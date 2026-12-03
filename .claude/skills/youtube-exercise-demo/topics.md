@@ -79,3 +79,5 @@ can stay English (it tests English). No explanations on the results screen.
 School-class pages (`8c-` … `10g-`, `msa-c-`, `abitur-`) follow the school curriculum and are
 used by Shaun's own classes; ask Shaun before making videos of them. Timed tests and vocab tests
 are excluded (anti-cheat; a video would give the answers away).
+
+- [x] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending)
