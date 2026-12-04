@@ -44,3 +44,17 @@ top of `seo-backlog.md`.
 - Mark done items as one line with the PR or date; the history lives in git, not in the file.
 - Keep tier and item numbers: code comments, skills and other docs cite them.
 - No student names or identifying detail in any backlog (`CLAUDE.md` rule 1).
+- **Status sync.** When you mark an item done, move it to the file's done section, `grep` `docs/` for
+  its ID and update every cross-reference (the index top table, other files' "waits on" columns), and
+  set the re-measure date if one applies.
+- **No ✅ in an open table.** Partial work is split (`6a` done, `6b` open), never marked done with a
+  trailing "open for …" sentence.
+- **Every open item has Owner, Status and Next action.** Status values: `Open` · `Blocked: Shaun` ·
+  `In progress` · `Verify` · `Parked` (with a revisit date). Tag items blocked on Shaun `[S]`.
+- **Last reviewed date in each file header.**
+- **Superseded rules are struck and dated** (`~~old~~ — superseded by …, YYYY-MM-DD`); never leave two
+  contradictory lines.
+- **Parked and P3 items carry a revisit-by date.**
+
+Templates. Open item: `| # | Item | Owner | Status | Next action | Waits on | Tier/Ref |`. Done line:
+`✅ YYYY-MM-DD — short description (PR #, tier/ref).`
