@@ -885,12 +885,43 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    `/willkommen/vor-und-nachteile-des-online-englischlernens…` (193 impr, pos 5.6) and
    `/welcome/blog-posts/pros-cons…` (147, pos 9.7). Overlaps P2 #20 and Tier 24.2 (the `/wilkommen/`
    404). Rule 9 applies: no delete without a named page.
-5. **Possible duplicate URLs in Search Console · CC checks, Shaun OKs.** `/mediation-englisch-abitur-verstehen-2/`,
-   `/abitur-task-decoding-warm-up/`, `/interrupt-politely-english-meetings/`, each beside a dated post.
-   Check which is live, then a 301 or a canonical tag. Same pattern as Tier 24.
+5. **Possible duplicate URLs in Search Console · CC checked 2026-12-04 (PR #508), nothing to change.**
+   All three `-2` / bare URLs already return **301 to the dated post** (WordPress's own redirect), and each
+   dated post has a self canonical, no noindex and status 200. No 301 or canonical edit is needed.
+
+   | Search Console URL | 301 target (live post) | Post ID | Words |
+   |---|---|---|---|
+   | `/mediation-englisch-abitur-verstehen-2/` (bare slug too) | `/2026/11/11/mediation-englisch-abitur-verstehen/` | 2559 | 627 |
+   | `/abitur-task-decoding-warm-up/` | `/2026/10/30/abitur-task-decoding-warm-up/` | 2379 | 479 |
+   | `/interrupt-politely-english-meetings/` | `/2026/11/17/interrupt-politely-english-meetings/` | 2563 | 470 |
+
+   The `-2` forms of the other two return 404, so Search Console saw them only as old signals; the dated
+   URL is the only live one. Recommendation: leave as is (a 301 exists; adding a plugin redirect
+   duplicates it). Rule 9 is moot: no page is removed. Recheck in Search Console in ~2 weeks; if the
+   `-2` URL still shows as "Duplicate, Google chose different canonical", that is the redirect being
+   processed, not a fault.
 6. **404s · Shaun (Redirection plugin).** `/book-a-lesson/` (from Bing) and `/welcome/book-a-lesson/`
    (from Facebook): 301 to a live corporate-training or contact page.
-7. **Activities site, Ahrefs Site Audit of 27 Nov · CC.** One slow page (also slow for AI crawlers);
-   47 changed pages not submitted to IndexNow (Tier 18); 291 pages listed in more than one sitemap;
-   the 20 Nov audit also found an orphan page and a page that became noindex: confirm both are
-   intended (`data/noindex.json`). Do not "fix" sitemap aggregates on a branch (Known traps).
+7. **Activities site, Ahrefs Site Audit of 27 Nov · CC checked 2026-12-04 (PR #508).**
+   - **Slow page:** not confirmed. PageSpeed Insights was rate-limited (no API key) and Ahrefs has 0
+     units. Timing from here: `activities.html` is the heaviest page (230 KB, 0.37 s, no images),
+     the next is 89 KB; no page is slow server-side. Best guess is `activities.html` (largest DOM).
+     Next step: open it in PageSpeed Insights by hand, or set `PAGESPEED_API_KEY`. Fix candidate:
+     split the card grid or lazy-render below-the-fold cards.
+   - **IndexNow, 47 pages not sent:** the workflow works (`rebuild-indices.yml`, HTTP 200 on every
+     recent push). It skips by design when a push changes more than 50 pages
+     (`MAX_CHANGED_PAGES`, `indexnow-submit.js`), and on 2026-11-30 a push changed 291 pages and was
+     skipped. That is the likely source of the 47. No bug, no repo change. Optional: Shaun OKs
+     a one-off `node scripts/indexnow-submit.js --all` (Bing/Yandex only, not Google).
+   - **291 pages in more than one sitemap:** by design. `sitemap.xml` (297 URLs, flat) and the five
+     per-section children (`build-sitemap-index.js`, 297 URLs in total) hold the same pages; eight
+     scripts read the flat file, so it stays. `robots.txt` points only at `sitemap-index.xml`. The
+     overlap exists only if `sitemap.xml` is also submitted in Search Console or found by Ahrefs.
+     Fix, no repo change: remove `sitemap.xml` from Search Console's sitemap list (Shaun). Do not
+     touch the aggregates on a branch (Known traps).
+   - **Orphan page:** every sitemap page has an inbound link. Only the two `class-page` entries in
+     `data/noindex.json`, `year-7-class-wall.html` and `hansapark-ride-checklist.html`, have none, and
+     both are noindex, so intended (class-only, shared by link). The 15 `test` pages are linked only
+     from `teacher-tests.html`, also intended (rule: unlisted).
+   - **Page that became noindex:** the only addition since 2026-11-20 is `10c-canada-vocab-test-print.html`
+     (group `test`, #454, 2026-11-27): intended, a paper-test companion that should stay unlisted.
