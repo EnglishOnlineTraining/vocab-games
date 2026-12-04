@@ -125,6 +125,14 @@ so a submit alone only sends MailerLite's confirmation email; the group join (an
 
 No popup forms exist. Next (Shaun): open the confirmation emails in `learn@`, click each link, then check the delivery email arrives per form.
 
+**ESL welcome email, 2026-12-04.** Lead Magnet Delivery — all groups (201426472817133336) now also triggers on joining
+EOL – ESL (205724954905281784). The ESL group is filled by the MailerLite connector (source `api`, no `freebie`, no double
+opt-in record); no repo code adds to it. The old last "no" branch was the General email, so a no-`freebie` ESL subscriber
+would have got it: a new check sits in front of it (member of EOL – ESL **and** `freebie` not provided → "Free English
+grammar practice, as you asked", English, from learn@, no frequency promise). Otherwise → General, as before. The five
+`freebie` branches are unchanged. Dry run clean (13 steps). **Not done yet:** re-trigger the 3 existing ESL subscribers
+(remove and re-add to the group, one at a time) and confirm exactly 3 sends in the activity log.
+
 ### Exam material (Abitur) · mostly done
 `abitur-englisch-2027.html` checked against the Berlin Prüfungsschwerpunkte, Fachbrief 9 and the
 Brandenburg calendar (#112); invented statistics in 14 packs replaced with sourced ones, refreshed to
