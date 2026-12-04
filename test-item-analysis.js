@@ -4,7 +4,7 @@
  *
  * Pins:
  *   - scripts/item-analysis.js counts a Make/Excel export and an Abitur export
- *     correctly, and its flags fire on the rules in docs/agent-backlog.md;
+ *     correctly, and its flags fire on the rules in docs/agent-item-analysis-spec.md;
  *   - apps-script.gs's itemStats finds the tab for each unit (incl. the shared
  *     IELTS tab), honours since=, and returns exactly what the Node side computes
  *     for the same submissions;

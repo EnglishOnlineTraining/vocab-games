@@ -178,7 +178,7 @@ function appendDynamic(ss, tabName, fixedHeaders, fixedValues, data, skip) {
 }
 
 /* ============================================================
-   ITEM STATS — agent #11 (docs/agent-backlog.md)
+   ITEM STATS — agent #11 (docs/agent-item-analysis-spec.md)
    GET <exec URL>?action=itemstats&token=<ITEMSTATS_TOKEN>[&since=YYYY-MM-DD]
    Returns per-gap counts for every unit that has an answer key and a tab here.
    Never returns a name, class, email, timestamp or free text: a wrong answer is

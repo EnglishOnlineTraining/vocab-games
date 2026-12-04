@@ -1,6 +1,6 @@
 name: Item analysis
 
-# Agent #11 (docs/agent-backlog.md): once a week, fetches per-gap counts from the
+# Agent #11 (docs/agent-item-analysis-spec.md): once a week, fetches per-gap counts from the
 # Apps Script sheets (itemstats) and keeps one open issue listing flagged gaps and
 # writing fields. Counts only: itemstats never returns names or free text.
 # Does nothing until the ITEMSTATS_* secrets exist (the Apps Script redeploy).
@@ -52,7 +52,7 @@ jobs:
         run: |
           {
             echo "Weekly item analysis, $(date -u +%Y-%m-%d). Counts only, from the Apps Script sheets."
-            echo "Rules and the fix loop: docs/agent-backlog.md, #11."
+            echo "Rules and the fix loop: docs/agent-item-analysis-spec.md, #11."
             echo
             echo '```'
             cat report.txt

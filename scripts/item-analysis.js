@@ -1,6 +1,6 @@
 /*
  * item-analysis.js — per-gap statistics for the quality loop (agent #11,
- * docs/agent-backlog.md). Finds gaps that are too easy, too hard, ambiguous or
+ * docs/agent-item-analysis-spec.md). Finds gaps that are too easy, too hard, ambiguous or
  * dominated by one wrong answer, and writing prompts that learners skip.
  *
  *   node scripts/item-analysis.js --csv <export.csv>   Make/Excel or Abitur export
@@ -390,7 +390,7 @@ const CHANGES = path.join(__dirname, '..', 'data', 'item-changes.json');
 
 /* changes: data/item-changes.json. afterFor(date): report() over rows on or after
    that date only. A fix is judged on answers given after it, against `before`, by the
-   spec's rule (docs/agent-backlog.md #11, Loop 4): with `min` answers on both sides, a
+   spec's rule (docs/agent-item-analysis-spec.md, Loop): with `min` answers on both sides, a
    fall of 20 points or more is "worse: revert", a rise is "kept" (its lesson can go
    into STYLE.md §2.5), anything else "inconclusive".
    A writing field is logged with `field` instead of `gap`; its `before`/`after` are the

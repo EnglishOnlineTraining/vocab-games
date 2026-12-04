@@ -862,7 +862,7 @@ function eolWrongSummary() {
 
 /*
  * Each gap's first answer, as { first_<scoreKey>: { gap: answer } }, for item analysis
- * (agent #11, docs/agent-backlog.md). The submitted answers are mostly the ones a
+ * (agent #11, docs/agent-item-analysis-spec.md). The submitted answers are mostly the ones a
  * student corrected after Check showed red, so they make every gap look easy; the
  * first answer is what the student actually knew. A gap never checked has no entry.
  */
