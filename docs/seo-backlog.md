@@ -235,8 +235,8 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   every tracker).
 - **Still open, Shaun:** under-16 consent wording (P3). **Done 2026-11-23 (PR #426):** the
   `9g-australia-vocab-practice` description no longer names the textbook (P2 #18; "Australia unit"
-  wording). Still naming it: the description of `9g-australia-vocab-test.html` ("Klett Green Line 5
-  Unit 1"); its own file, unlisted test, left for Shaun. The Make → Excel formula-injection half is tracked in
+  wording). **Done 2026-12-03 (verified on main; fixed in #477):** the description of
+  `9g-australia-vocab-test.html` no longer names the textbook (Klett removed from four public pages). The Make → Excel formula-injection half is tracked in
   `docs/engineering-backlog.md`.
 
 ### Tier 9 — Search Console follow-up (2026-10-06)
