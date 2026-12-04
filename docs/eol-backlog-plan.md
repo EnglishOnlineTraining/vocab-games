@@ -106,12 +106,15 @@ button ("Let's start a conversation") went with the `pub/ixion` theme. Hero butt
 **Lead-magnet delivery split (2026-12-04).** The combined automation "Lead Magnet Delivery — all groups"
 (`201426472817133336`) runs once per subscriber and its branches pick MSA first, so a second freebie sent
 nothing. The MailerLite plan allows 3 active automations (Welcome Sequence, IT English and one more), so
-five per-freebie automations could not all be switched on (the five inactive drafts built that day are to be deleted).
+five per-freebie automations could not all be switched on (the five inactive drafts built that day were deleted).
 Fix within the cap: subscriber field `freebie` (id `2859742`, text), set by each lead form through
 `signup.js` (`msa`, `abitur`, `business`, `teachers`, `general`; IT and corporate forms set none), with the
 combined automation branching on `freebie` instead of group and re-entry set to repeatable, immediately.
-A subscriber who signs up for two freebies before confirming either keeps the last value. Status: field
-and `signup.js` done; automation edit and test signups pending Shaun's approval of the MailerLite change.
+A subscriber who signs up for two freebies before confirming either keeps the last value; one with no
+`freebie` value falls through to the General email. Switched 2026-12-04: the five conditions read `freebie`,
+re-entry is repeatable immediately, automation active. Test signups `learn+msa@`, `+abitur@`, `+business@`,
+`+teachers@`, `+general@` (posted to the form endpoints; Shaun confirms), then `learn+msa@` again through the
+Abitur form to prove a second freebie sends its email.
 
 ### Exam material (Abitur) · mostly done
 `abitur-englisch-2027.html` checked against the Berlin Prüfungsschwerpunkte, Fachbrief 9 and the
