@@ -149,6 +149,7 @@ function examStart(onTimeUp, since) {
   // Cleared by examStop: a snap() after hand-in rewrote the vocab tests' saved copy
   // without its `submitted` mark, and the device offered the test again.
   if (typeof snap === 'function') examLoops.push(setInterval(snap, 3 * 60 * 1000));
+  devGap = null; checkDevTools();   // baseline: the window as the student had it at the start
   examLoops.push(setInterval(checkDevTools, 4000));
   if (navigator.webdriver) anomalyN++;
 }
@@ -203,11 +204,17 @@ document.addEventListener('keydown', function (e) {
 });
 document.addEventListener('contextmenu', function (e) { if (examPhase === 'running') e.preventDefault(); });
 
+/* Docked developer tools shrink the page inside a window that stays the same size.
+   Measured against the gap at the start of the test (and again after a zoom), so a
+   sidebar, bookmarks bar or zoom level the student already had never flags. A flag
+   on its own, not a typing anomaly.
+   ponytail: undocked dev tools (a separate window) are invisible to this check. */
+var devGap = null;
 function checkDevTools() {
   if (examPhase !== 'running' || devToolsFlagged) return;
-  if (window.outerWidth - window.innerWidth > 160 || window.outerHeight - window.innerHeight > 160) {
-    devToolsFlagged = true; anomalyN++; flash('alert-devtools');
-  }
+  var w = window.outerWidth - window.innerWidth, h = window.outerHeight - window.innerHeight;
+  if (!devGap || devGap.dpr !== window.devicePixelRatio) { devGap = { w: w, h: h, dpr: window.devicePixelRatio }; return; }
+  if (w - devGap.w > 160 || h - devGap.h > 160) { devToolsFlagged = true; flash('alert-devtools'); }
 }
 
 /* Typing burst: more text arriving in one field in under half a second than anyone
