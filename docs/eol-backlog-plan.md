@@ -103,6 +103,16 @@ Own `signup.js` forms on all lead magnets (2026-10-15, #145); MSA practise resul
 (#211); corporate opt-in on 1965 (2026-10-29). **Open:** Open #3 and #4. The old homepage hero
 button ("Let's start a conversation") went with the `pub/ixion` theme. Hero button to a MailerLite form: proposal 2026-11-23 (PR #430), `docs/wp-hero-button-proposal.md`; switch on Welcome Sequence — Website Subscribers first.
 
+**Lead-magnet delivery split (2026-12-04).** The combined automation "Lead Magnet Delivery — all groups"
+(`201426472817133336`) runs once per subscriber and its branches pick MSA first, so a second freebie sent
+nothing. The MailerLite plan allows 3 active automations (Welcome Sequence, IT English and one more), so
+five per-freebie automations could not all be switched on (the five inactive drafts built that day are to be deleted).
+Fix within the cap: subscriber field `freebie` (id `2859742`, text), set by each lead form through
+`signup.js` (`msa`, `abitur`, `business`, `teachers`, `general`; IT and corporate forms set none), with the
+combined automation branching on `freebie` instead of group and re-entry set to repeatable, immediately.
+A subscriber who signs up for two freebies before confirming either keeps the last value. Status: field
+and `signup.js` done; automation edit and test signups pending Shaun's approval of the MailerLite change.
+
 ### Exam material (Abitur) · mostly done
 `abitur-englisch-2027.html` checked against the Berlin Prüfungsschwerpunkte, Fachbrief 9 and the
 Brandenburg calendar (#112); invented statistics in 14 packs replaced with sourced ones, refreshed to
