@@ -885,7 +885,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    `/willkommen/vor-und-nachteile-des-online-englischlernens…` (193 impr, pos 5.6) and
    `/welcome/blog-posts/pros-cons…` (147, pos 9.7). Overlaps P2 #20 and Tier 24.2 (the `/wilkommen/`
    404). Rule 9 applies: no delete without a named page.
-5. **Possible duplicate URLs in Search Console · CC checked 2026-12-04 (PR #TBD), nothing to change.**
+5. **Possible duplicate URLs in Search Console · CC checked 2026-12-04 (PR #508), nothing to change.**
    All three `-2` / bare URLs already return **301 to the dated post** (WordPress's own redirect), and each
    dated post has a self canonical, no noindex and status 200. No 301 or canonical edit is needed.
 
@@ -902,7 +902,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    processed, not a fault.
 6. **404s · Shaun (Redirection plugin).** `/book-a-lesson/` (from Bing) and `/welcome/book-a-lesson/`
    (from Facebook): 301 to a live corporate-training or contact page.
-7. **Activities site, Ahrefs Site Audit of 27 Nov · CC checked 2026-12-04 (PR #TBD).**
+7. **Activities site, Ahrefs Site Audit of 27 Nov · CC checked 2026-12-04 (PR #508).**
    - **Slow page:** not confirmed. PageSpeed Insights was rate-limited (no API key) and Ahrefs has 0
      units. Timing from here: `activities.html` is the heaviest page (230 KB, 0.37 s, no images),
      the next is 89 KB; no page is slow server-side. Best guess is `activities.html` (largest DOM).
