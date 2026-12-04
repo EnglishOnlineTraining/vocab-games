@@ -27,6 +27,7 @@
   'use strict';
   var KEY = 'eol_consent';
   var GTM_ID = 'GTM-5HXNNPCS';
+  var GA_ID = 'G-433XX61W7J'; // "activities" web stream of GA4 property 343028725
   var CLARITY_ID = 'z7d6a7n9ul';
   var GRANTED = 'granted-clarity';
   var PRIVACY = 'https://englishonline.training/privacy-policy/';
@@ -54,6 +55,26 @@
     document.head.appendChild(c);
     window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
   }
+
+  // payhip_click and mailerlite_click: nothing sent them before 2026-12-04, so GA4 property
+  // 343028725 never had either. Sent as gtag commands through the dataLayer to the container's
+  // Google tag, so only after consent (a click before "Akzeptieren" is not recorded).
+  // ponytail: matches by link host and the .eol-signup button; a new Payhip/MailerLite domain needs adding here.
+  function gtag() { window.dataLayer.push(arguments); } // GTM reads gtag-style commands from the dataLayer
+  function track(name, label) {
+    if (!loaded) return;
+    gtag('event', name, { send_to: GA_ID, link_url: label, page_path: location.pathname });
+  }
+  document.addEventListener('click', function (ev) {
+    var t = ev.target;
+    if (!t || !t.closest) return;
+    var a = t.closest('a[href]');
+    var host = '';
+    try { host = a ? new URL(a.href, location.href).hostname : ''; } catch (e) { /* bad href */ }
+    if (host === 'payhip.com' || /\.payhip\.com$/.test(host)) track('payhip_click', a.href);
+    else if (/(^|\.)(mailerlite\.com|mailerlite\.io|mlsend\.com)$/.test(host)) track('mailerlite_click', a.href);
+    else if (t.closest('.eol-signup button[type=submit]')) track('mailerlite_click', 'signup-form');
+  }, true);
 
   function style() {
     if (document.getElementById('eol-consent-style')) return;
