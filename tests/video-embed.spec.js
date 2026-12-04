@@ -20,5 +20,5 @@ test('video loads from youtube-nocookie only after play', async ({ page }) => {
   const frame = block.locator('iframe');
   await expect(frame).toHaveAttribute('src', /^https:\/\/www\.youtube-nocookie\.com\/embed\/V4-xFaIOY5c\?/);
   await expect(frame).toHaveAttribute('title', 'IELTS Reading: True, False or Not Given? Practice with me');
-  expect(youtube.every((u) => u.includes('youtube-nocookie.com'))).toBe(true);
+  expect(youtube.every((u) => new URL(u).hostname === 'www.youtube-nocookie.com')).toBe(true);
 });
