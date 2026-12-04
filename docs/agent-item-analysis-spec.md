@@ -1,6 +1,6 @@
 # Agent #11 — item analysis spec (2026-10-16)
 
-_Moved out of `docs/agent-backlog.md` on 2026-12-04 (no content change). Code, workflows and `STYLE.md` still cite `docs/agent-backlog.md` #11; the summary there links here._
+_Moved out of `docs/agent-backlog.md` on 2026-12-04 (no content change). Code, workflows and `STYLE.md` cite this spec directly; the summary in `docs/agent-backlog.md` links here._
 
 **Goal:** close the quality loop on the activities subdomain. Measure each gap, find the
 weak ones, fix them, measure again.

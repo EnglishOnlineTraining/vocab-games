@@ -83,7 +83,7 @@ step navigation, the progress bar, and the submit screen.
 
 ### 2.5 Lessons from item analysis
 
-Rules learned from real submissions (agent #11, `docs/agent-backlog.md`). When a fix in
+Rules learned from real submissions (agent #11, `docs/agent-item-analysis-spec.md`). When a fix in
 `data/item-changes.json` is confirmed "kept", its lesson is added here, so new pages start
 without the problem. Check every new graded page against this list.
 
