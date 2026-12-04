@@ -103,18 +103,27 @@ Own `signup.js` forms on all lead magnets (2026-10-15, #145); MSA practise resul
 (#211); corporate opt-in on 1965 (2026-10-29). **Open:** Open #3 and #4. The old homepage hero
 button ("Let's start a conversation") went with the `pub/ixion` theme. Hero button to a MailerLite form: proposal 2026-11-23 (PR #430), `docs/wp-hero-button-proposal.md`; switch on Welcome Sequence — Website Subscribers first.
 
-**Lead-magnet delivery split (2026-12-04).** The combined automation "Lead Magnet Delivery — all groups"
-(`201426472817133336`) runs once per subscriber and its branches pick MSA first, so a second freebie sent
-nothing. The MailerLite plan allows 3 active automations (Welcome Sequence, IT English and one more), so
-five per-freebie automations could not all be switched on (the five inactive drafts built that day were deleted).
-Fix within the cap: subscriber field `freebie` (id `2859742`, text), set by each lead form through
-`signup.js` (`msa`, `abitur`, `business`, `teachers`, `general`; IT and corporate forms set none), with the
-combined automation branching on `freebie` instead of group and re-entry set to repeatable, immediately.
-A subscriber who signs up for two freebies before confirming either keeps the last value; one with no
-`freebie` value falls through to the General email. Switched 2026-12-04: the five conditions read `freebie`,
-re-entry is repeatable immediately, automation active. Test signups `learn+msa@`, `+abitur@`, `+business@`,
-`+teachers@`, `+general@` (posted to the form endpoints; Shaun confirms), then `learn+msa@` again through the
-Abitur form to prove a second freebie sends its email.
+**Live signup tests, 2026-12-04 (Open #3): all 8 forms submitted with Shaun's OK (option 1).** Test address `learn@englishonline.training`. Checked first, read-only:
+all four automations that deliver on signup are already **active**, not inactive as Open #3 says (Welcome Sequence — Website Subscribers,
+Lead Magnet Delivery — all groups, IT English — Exercise of the Month; the IT form-completed draft is off). Each triggers on joining a
+group, so a confirmed test signup would send a real delivery email. Stopped first, then Shaun approved running with the automations on. All forms use double opt-in,
+so a submit alone only sends MailerLite's confirmation email; the group join (and the delivery email) happens when the link is clicked.
+`learn@` was not yet a subscriber.
+
+**Result:** each form returned `success:true` (endpoint of `signup.js`). One subscriber, source `webform`, status **unconfirmed**, no fields set (as designed: email only), now in all 8 groups (Corporate enquiries, MSA, Abitur, Business English, Teachers, General, IT English, Website Subscribers). `sent` is 0: no delivery email fired before confirmation. **Not verified yet:** the confirmation emails and the delivery emails, which need a click on the confirmation link in the `learn@` inbox (Titan). Nothing deleted.
+
+| Form (ID) | Embedded on | Group | Opt-in | Delivery email on confirm | Tested |
+|---|---|---|---|---|---|
+| Website Signup — Eltern-Ratgeber (192174133676607103) | WordPress parent guide page | Website Subscribers | double | Welcome Sequence (active, 3 emails sent so far) | ✅ signup, group |
+| EOL Task Capture — MSA (194481680761750752) | `msa-c-*`, `lead-msa-checkliste.html` | EOL – MSA | double | Lead Magnet Delivery (active) | ✅ signup, group |
+| EOL Task Capture — Abitur (194481679194129434) | `lead-abitur-textanalyse.html`, pack pages | EOL – Abitur | double | Lead Magnet Delivery (active) | ✅ signup, group |
+| EOL Task Capture — Business English (194481682855757151) | `lead-business-email-phrasebank.html` | EOL – Business English | double | Lead Magnet Delivery (active) | ✅ signup, group |
+| EOL Task Capture — Teachers (194481686730245820) | `lead-teachers-three-tasks.html` | EOL – Teachers | double | Lead Magnet Delivery (active) | ✅ signup, group |
+| General (200478242193278763) | `lead-story-structures.html` | General | double | Lead Magnet Delivery (active) | ✅ signup, group |
+| EOL Task Capture — IT English (201429308373206244) | `it-activities.html`, `it-*.html` | EOL – IT English | double | IT English — Exercise of the Month (active) | ✅ signup, group |
+| EOL Task Capture — Corporate enquiries (202582978405074821) | WP `/business-english/` (1965) | Corporate enquiries | double | none found | ✅ signup, group |
+
+No popup forms exist. Next (Shaun): open the confirmation emails in `learn@`, click each link, then check the delivery email arrives per form.
 
 ### Exam material (Abitur) · mostly done
 `abitur-englisch-2027.html` checked against the Berlin Prüfungsschwerpunkte, Fachbrief 9 and the
