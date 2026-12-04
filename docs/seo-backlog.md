@@ -67,7 +67,8 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 15 | ✅ 2026-12-01 (checked live: homepage title and H1 no longer disagree; both pages have `FAQPage` and no star; no empty `alt` on the content page). Was: main-site page fixes: homepage title says "Teams", H1 doesn't; `/english-for-students/` and `/fuer-eltern/` opener + FAQ (rule 8 list first); empty `alt` on `/common-questions-about-learning-english/` | Shaun | 19b.3, 19b.5, 19b.7 |
 | 16 | LinkedIn article "what to check before booking" (drafted in `docs/linkedin/`): Shaun posts; re-run the item-1 questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | Shaun | 8 |
-| 19 | ✅ 2026-12-01 all four bare slugs land on their posts (curl; `/interactive-exercises-in-class-screens/` now 301s to the post). Image-slug clashes: **fixed in the theme 2026-11-19** (1.3.13 redirect prefers a same-slug post); re-checked 2026-11-23 (PR #419): 4 of 5 bare slugs land on their post. **Left, Shaun in wp-admin:** one Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (still returns the PNG). Detail: `docs/wp-fixes-2026-11-19.md` §2 | Shaun | 24.1 |
+| 19a | ✅ 2026-12-01 all four bare slugs land on their posts (curl). Image-slug clashes: **fixed in the theme 2026-11-19** (1.3.13 redirect prefers a same-slug post); re-checked 2026-11-23 (PR #419): 4 of 5 bare slugs land on their post. Detail: `docs/wp-fixes-2026-11-19.md` §2 | done | 24.1 |
+| 19b | **Open:** one Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). Note: the 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule | Shaun | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Shaun | 24.2 |
 | 21 | Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Shaun, CC | 25 |
 | 22 | Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Shaun, Mac | 26 |
@@ -244,10 +245,10 @@ Baseline and reasoning: `docs/gsc-review-2026-10-06.md`.
 1. Done 10-06: snippet rewrites on 1061, 2032, 2038, 2039, 2066, 965 (now frozen, 12.3).
 2. Done 10-06: 1167 restored and rewritten as good-vs-bad email pairs (it was noindexed without
    Shaun asking: the origin of rules 8 and 9).
-3. **Tutoring impressions · Shaun · open (P2 #13).** `/welcome/about-me/wilkommen/` ranked ~7.5 for
-   "english tutor", "english teacher berlin" (628 impr / 3 months); it lands on stub 2272. Shaun
-   doesn't tutor, but the impressions are welcome (Standing rules). Options: point the URL at an
-   adult self-learner page or at `/business-english/`.
+3. **Tutoring impressions · Done 2026-12-01 — resolved by the `/wilkommen/` 301 (see P2 #13).**
+   Was: `/welcome/about-me/wilkommen/` ranked ~7.5 for
+   "english tutor", "english teacher berlin" (628 impr / 3 months); it landed on stub 2272. Shaun
+   doesn't tutor, but the impressions are welcome (Standing rules).
 4. **PDF landing pages.** Done: property management (#105), ESG and commercial real estate (#313), `useful-phrases-for-business-emails` (2026-11-17, PR #403).
    Done 2026-11-15 (PR #381): the three PDFs rebuilt from the HTML glossaries (five wrong
    property definitions fixed, old `shaun@` address gone, `learn@` only); Shaun uploads them over
@@ -444,7 +445,7 @@ impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and 
 Activities sitemap 17 of 255 indexed (48 on 10-06); 89 crawled-not-indexed, 155 discovered-not-
 indexed. No technical fault; Google pruned pages that earned nothing. No traffic was lost.
 1. **Pause site-wide template changes on activities · Pause ended 2026-11-29 (Shaun).** The held-back fixes ship in PR #459 (no-JS banner, Jekyll exclude list, hub chips and tap targets, search link). Title pattern and homepage roles are still open.
-   **2026-11-23 (PR #429): recommendation in doc** (`docs/gsc-review-2026-11-24-index-recheck.md`): end the pause after 7 Dec, then batch.
+   ~~2026-11-23 (PR #429): recommendation to end the pause after 7 Dec, then batch~~ — superseded by Shaun's 2026-11-29 decision above (doc: `docs/gsc-review-2026-11-24-index-recheck.md`).
 2. **~20 target pages linked from ranking WordPress posts · CC drafts (P1 #1).** E.g.
    `/using-past-progressive/` → `themen/past-progressive.html` and `gr-past-progressive.html`.
    **15 Nov round done 2026-11-15:** 20 links on 11 posts (4 `themen/`, 5 ESL, 5 IELTS, 6 Business), all live and
