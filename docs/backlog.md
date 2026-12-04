@@ -2,7 +2,7 @@
 
 _One page for "what's open" across the project. Each area has one file; this page names them, says
 where a new item goes, and lists the top items across all of them. If a row here and its file
-disagree, the file wins: fix the row. Last reorganised 2026-11-15 (files merged:
+disagree, the file wins: fix the row. Last reviewed 2026-12-04; last reorganised 2026-11-15 (files merged:
 `seo-todo.md`, `seo-titles-plan.md` → `seo-backlog.md`; `wordpress-todo.md` → `eol-backlog-plan.md`;
 repo-health → `engineering-backlog.md`)._
 
@@ -14,29 +14,39 @@ repo-health → `engineering-backlog.md`)._
 | [`eol-backlog-plan.md`](eol-backlog-plan.md) | Content and WordPress: pages and posts, email capture (MailerLite), exam-material facts, IELTS section, contact address | what a page says, a WordPress page or post, sign-ups, the offer |
 | [`engineering-backlog.md`](engineering-backlog.md) | Code, build, tests, CI, DX for humans and agents | scripts, `exercise.js`, the build graph, tooling, repo housekeeping |
 | [`ux-backlog.md`](ux-backlog.md) | How students, teachers and parents use the sites | layout, navigation, tap targets, progress, hubs |
-| [`agent-backlog.md`](agent-backlog.md) | Agents and routines (item analysis spec) | an automated loop or a scheduled agent |
+| [`agent-backlog.md`](agent-backlog.md) | Agents and routines (item analysis summary; spec in [`agent-item-analysis-spec.md`](agent-item-analysis-spec.md)) | an automated loop or a scheduled agent |
 
 Exercise topics are in `topic-pool.json` and `esl-grammar-pool.json`, not in a backlog. Plans and
 reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.md`,
 `business-email-pairs.md`, `homepage-roles-proposal.md`) are evidence for backlog items, not lists.
 
-## Top items across all areas (2026-11-15)
+## Top items across all areas (last reviewed 2026-12-04)
 
 | # | Item | Waits on | Where |
 |---|---|---|---|
-| 1 | Links into the activities site from WordPress posts that already rank (main lever for indexing: 17 of 255 pages indexed) | CC drafts, Shaun OKs | SEO P1 #1 |
-| 2 | More links from other sites to `activities.` (candidate list in Tier 19.3) | Shaun | SEO P1 #2 |
-| 3 | ✅ 2026-11-29 Template pause on the activities site ended (Shaun); no-JS banner fixed (#459) | done | SEO P1 #3 |
-| 4 | Retire `englishonlinetraining@pm.me`: MailerLite reply-to, Apps Script and main-site `/llms.txt` done 2026-11-29 / 2026-12-01; only the WordPress Organization node is left | Shaun | SEO P1 #4 (Tier 8 A2) |
-| 5 | Grow the Abitur cluster (best-clicked, most-cited): next vocabulary guides, MSA pages | Shaun picks, CC drafts | SEO P1 #5 |
-| 6 | Snippet and repoint rewrites after the freeze ends on 5 Dec | CC drafts, Shaun OKs | SEO P1 #6 |
-| 7 | ✅ Own 404 page (#394, restyled #414); "Search all exercises" now links `activities.html#hub-q` (e31acfa6, 2026-11-29) | done | UX P1 |
-| 8 | Switch on the MailerLite delivery automations after a test signup each | Shaun | Content Open #3 |
-| 9 | ✅ 2026-11-15 branch clean-up: auto-delete on merge is on (checked 2026-11-23), 202 refs pruned | done | Engineering #6 |
-| 10 | ✅ 2026-11-15 (#375) al-munir audio placeholder: listening step dropped | done | Content Open #2 |
+| 1 | Links into the activities site from WordPress posts that already rank (main lever for indexing: 17 of 255 pages indexed); batch 2 awaits OKs | Shaun OKs per row | SEO P1 #1 |
+| 2 | Retire `englishonlinetraining@pm.me`: only the WordPress Organization node is left | Shaun | SEO P1 #4 (Tier 8 A2), Content Open #1 |
+| 3 | Snippet and repoint rewrites after the freeze ends on 5 Dec | CC drafts, Shaun OKs | SEO P1 #6 |
+| 4 | Core-update read-out, page by page (due 2 Dec) and the AI-features inclusion setting | CC, Shaun | SEO P2 #23 (Tier 28) |
+| 5 | November report, WordPress items (titles/meta, redirects, bad-email PDF) | Shaun OKs each edit, CC drafts | Content Open #13 |
+| 6 | ESL double opt-in decision: ESL joins are by API with no confirmation step, and the ESL welcome now fires on join | Shaun | Content Open #15 |
+| 7 | WordPress hero buttons to the class picker | Shaun approves (rule 7) | UX Open (P2) |
 
-Dated checks (21 Nov, 23 Nov, 24 Nov, 3–5 Dec, the blog queue to 3 Jan) are in the calendar at the
-top of `seo-backlog.md`.
+**Blocked / waiting on Shaun:** SEO P1 #2, #4, P2 #10, #12, #14, #16, #18, #19b, #20, #23; Content #1, #6b, #11b, #13, #14, #15; UX hero buttons; Agents #9, #13, #14, #15; Engineering #19–#22.
+
+**Recently done (last 7 days):** 2026-11-29 template pause ended, no-JS banner and hub tap targets/jump links shipped (#459); 2026-11-30 "Search all exercises" lands on the search box; 2026-12-01 Klett removed from four public pages (#477), `/wilkommen/` live with its 301, Abitur-pack review date set; 2026-12-02 visible author line on exercise pages (#485), "Easier to read" keeps Start within reach (#471); 2026-12-03 first video on the IELTS true/false/not-given page (#497); 2026-12-04 MailerLite signup tests, `freebie` delivery split and ESL welcome (#500–#503), `file_download` key event and Ahrefs alerts to Germany (Shaun).
+
+Dated checks (24 Nov, 3–5 Dec, the blog queue to 3 Jan) are in the calendar at the top of `seo-backlog.md`.
+
+### Last reviewed, by file
+
+| File | Last reviewed |
+|---|---|
+| `seo-backlog.md` | 2026-12-04 |
+| `eol-backlog-plan.md` | 2026-12-04 |
+| `ux-backlog.md` | 2026-12-04 |
+| `agent-backlog.md` | 2026-12-04 |
+| `engineering-backlog.md` | not reviewed in this pass (two GA4 rows ticked 2026-12-04) |
 
 ## Rules for every backlog
 
