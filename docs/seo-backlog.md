@@ -33,6 +33,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 |---|---|---|---|
 | ~~2026-11-21~~ | Folded into the Tier 26 December pull (2026-12-01): Bing keyword and page export vs the 17 Oct baseline CTR: simple past 0.8%, linking words 0.9%, passive 0%, good vs bad email 0% | 17b | Folded |
 | ~~2026-11-23~~ | Folded into the Tier 26 December pull (2026-12-01): re-export the Bing AI-topics opportunity queries; compare bands | 15b.8 | Folded |
+| 2026-12-19 | Brave Search: submit batch 2 (5–10 URLs); spot-check the 12-05 hubs on search.brave.com | 30 | Pending |
 | 2026-11-24 | Preview test: recheck the 10 pages *or* accept the 11-10 result and remove the `PREVIEW` blocks (Shaun) | 9.9 | Pending (overdue) |
 | 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 | Pending |
 | 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 | Pending |
@@ -72,6 +73,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Open | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages (done 2026-12-02, PR #485) | Open | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
+| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | Open | CC lists the next 5–10 URLs; Shaun or CC (Chrome) submits them | CC lists, Shaun submits | 30 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -925,3 +927,22 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
      from `teacher-tests.html`, also intended (rule: unlisted).
    - **Page that became noindex:** the only addition since 2026-11-20 is `10c-canada-vocab-test-print.html`
      (group `test`, #454, 2026-11-27): intended, a paper-test companion that should stay unlisted.
+
+### Tier 30 — Brave Search URL submissions (2026-12-05) · Shaun + CC
+
+Brave runs its own index (not Google's or Bing's). Claude's web search reportedly uses it (TechCrunch,
+2025-03-21; not confirmed by Anthropic), and many other AI tools use its API. Our referrals come from
+ChatGPT (Bing index) but not Claude, so getting pages into Brave is the lever. Brave has **no webmaster
+console**: no sitemap upload, no click data. The form at `https://search.brave.com/submit-url` (needs
+JavaScript, one URL at a time) only asks the crawler to visit; it does not promise indexing.
+`robots.txt` already allows all crawlers.
+
+1. **Batch 1 · done 2026-12-05 (Shaun):** `englishonline.training/`, `activities.englishonline.training/`,
+   `/themen/`, `/abitur-activities.html`, `/grammar-activities.html`.
+2. **Batch 2 · due ~2026-12-19 (CC lists, Shaun or CC submits):** 5–10 URLs, preferring pages that already
+   win clicks or AI citations: the top Abitur guides on the main site, `/business-english/`, the `themen/`
+   pages Bing cites most (Tier 21), `esl-grammar-activities.html`, `ielts-activities.html`,
+   `business-activities.html`. Indexable pages only (skip anything in `data/noindex.json`).
+3. **Check:** search `site:activities.englishonline.training` and `site:englishonline.training` on
+   search.brave.com before each batch; note the counts here. Stop submitting once the hubs show up, and
+   let the crawler follow internal links.
