@@ -19,6 +19,12 @@ const REPORT = ('Problem\nAnna and Kenji did not understand each other.\nAnalysi
   + 'silence and interrupt habits made it worse.\nRecommendations\nI would suggest a weekly check. Perhaps we could ask: would it be possible to finish by Friday? '
   + 'I\'m not sure we can wait. SMART goal: owner Anna, deadline 1 March. We have agreed on the owner and the deadline.\n').repeat(4).trim() + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week without any extra cost or help from outside.';
 
+// The planning report checks the headings, a SMART goal label and its three language banks.
+const PLANNING = ('Problem\nThe licence is late and it is on the critical path.\nAnalysis\nThere is no buffer before the milestone, so the launch will slip. '
+  + 'Each dependency needs one accountable person. We lack bandwidth and capacity, so a deep dive is needed to get buy-in.\nRecommendations\n'
+  + 'SMART goal: owner Lena, deadline EOD Friday of week 6. We have agreed on the owner and the deadline.\n').repeat(4).trim()
+  + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week.';
+
 const PAGES = [
   { file: '9g-class-test-9ab', cls: '#inp-class', steps: ['goRules()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
   { file: '9ab-grammar-literary-review-test', cls: '#inp-class', steps: ['goLock()', 'checkCode()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
@@ -28,6 +34,7 @@ const PAGES = [
   { file: 'uni-pm-vocabulary', cls: '#inp-group', steps: ['goRules()', 'startExam()'], gate: 2 },
   { file: 'uni-writing-task', cls: '#inp-group', steps: ['goRules()', 'startExam()'], gate: 10, essay: true },
   { file: 'uni-c2-writing-task', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: REPORT },
+  { file: 'uni-c1-planning-report', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: PLANNING },
 ];
 
 function parseBody(body) {
