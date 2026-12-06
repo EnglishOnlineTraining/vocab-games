@@ -213,7 +213,7 @@ URL: `/2023/11/01/breaking-the-mould-exploring-alternatives-to-traditional-prese
 **Status (2026-12-06): Option B applied live** (Shaun approved; the Bing AI export shows 'public speaking
 alternatives' is the top grounding query, 967 of 2,739 citations). SEO title was "Alternatives to Presentations: 27
 Formats for Class and Work" (set earlier on 12-06, PR #511); now "27 Public Speaking Alternatives for Students and
-Teams". Meta stays the option-A text. Checked by curl (`<title>`, og:title, description). Nothing else changed.
+Teams". Meta stays the option-A text (PR #515). Checked by curl (`<title>`, og:title, description). Nothing else changed.
 
 Option B keeps "public speaking" in the title ("27 Public Speaking Alternatives for Students and Teams",
 54), for use if the export shows most clicks come from that exact query. Money page: add one line for
