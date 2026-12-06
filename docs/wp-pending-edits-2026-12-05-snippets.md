@@ -210,6 +210,11 @@ URL: `/2023/11/01/breaking-the-mould-exploring-alternatives-to-traditional-prese
 | SEO title | Public Speaking Alternatives: 27 Ways to Present | Alternatives to Presentations: 27 Formats for Class and Work | 60 |
 | Meta | 27 alternatives to traditional public speaking and slide presentations: debates, interviews, podcasts, storytelling and formats that involve your audience. | 27 ways to present without slides: debates, interviews, podcasts, role-plays and more. Ideas for school, university and work, plus a free exercise. | 147 |
 
+**Status (2026-12-06): Option B applied live** (Shaun approved; the Bing AI export shows 'public speaking
+alternatives' is the top grounding query, 967 of 2,739 citations). SEO title was "Alternatives to Presentations: 27
+Formats for Class and Work" (set earlier on 12-06, PR #511); now "27 Public Speaking Alternatives for Students and
+Teams". Meta stays the option-A text. Checked by curl (`<title>`, og:title, description). Nothing else changed.
+
 Option B keeps "public speaking" in the title ("27 Public Speaking Alternatives for Students and Teams",
 54), for use if the export shows most clicks come from that exact query. Money page: add one line for
 `/business-english/` (wording in the #419 doc). Rule 8: H1, opener, the 27 items and the
