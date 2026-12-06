@@ -25,6 +25,7 @@
  *   lead-teachers-three-tasks.html       194481686730245820   EOL – Teachers
  *   it-activities.html, it-*.html        201429308373206244   EOL – IT English (monthly drip)
  *   lead-story-structures.html           200478242193278763   General
+ *   esl-*.html exercise pages            206105745812358613   EOL – ESL
  *   WP /business-english/ (page 1965)    202582978405074821   Corporate enquiries (opt-in box beside the enquiry form)
  *
  * Each lead form also sets the subscriber field `freebie` (FREEBIE below), which the
@@ -43,7 +44,8 @@
     '194481679194129434': 'abitur',
     '194481682855757151': 'business',
     '194481686730245820': 'teachers',
-    '200478242193278763': 'general'
+    '200478242193278763': 'general',
+    '206105745812358613': 'esl'
   };
   var PRIVACY = 'https://englishonline.training/privacy-policy/';
 
