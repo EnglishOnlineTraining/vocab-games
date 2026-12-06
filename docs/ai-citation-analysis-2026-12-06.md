@@ -126,3 +126,8 @@ from the 8 targets above. It does not show an Overview, who else is cited, or Go
 Options: (A) unpark Tier 11 re-scoped to "Bing grounding queries, improve the page, re-export monthly" and keep the Google capture parked (recommended, cheapest, starts now);
 (B) also add a hand check of 10 target queries in Google AI Mode each month (backlog Tier 10 item 7; no cost, slow); (C) buy a SERP API or Ahrefs plan for true capture (cost; not needed yet).
 Still missing for a real Google read: the Search Console Generative AI report baseline (13.1, no API) and a check of why the activities pages have no Google rows.
+
+**Decision (Shaun, 2026-12-06): A + B.** Tier 11 is unparked and re-scoped to "Bing grounding queries → improve the page → re-export monthly",
+plus Shaun's monthly hand check of the target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API (C) stays parked.
+Shaun picked all 8 targets for edits: the activities pages go in a repo PR; the WordPress pages (1659, summary, Kommentar, 1167) are drafted for his OK.
+Those edits run as separate sessions, not in this PR. (The hand check covers the 8 targets plus 2 more queries to be chosen from the grounding list, to make 10.)

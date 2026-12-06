@@ -79,7 +79,7 @@ _Reviewed 2026-12-04 — items still valid unless struck. Revisit-by dates are p
 
 | Item | Status | Revisit by |
 |---|---|---|
-| **AI Overview targeting** (Tier 11): blocked on a Google capture source (Ahrefs "Insufficient plan"). 2026-12-06 (PR #517): Bing grounding queries can stand in for the query pick; unpark re-scoped, Shaun to decide | Parked | 2027-03-01 |
+| **AI Overview targeting** (Tier 11): blocked on a Google capture source (Ahrefs "Insufficient plan"). 2026-12-06 (PR #517): **unparked, re-scoped** to Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check in Google AI Mode; SERP-API capture stays parked | Unparked (re-scoped) | monthly |
 | **Search Console "AI performance" report** (13.1): open it once and baseline it. Folded into the Tier 26 December pull (with 18.3, 18.7, 15b.8, 17b) | Parked (folded) | 2026-12-31 |
 | **ChatGPT referrals vs sign-ups** (13.4) | Parked | 2027-02-01 |
 | **Unlinked mentions and old-domain links** (12.13) | Parked | 2027-02-01 |
@@ -303,7 +303,7 @@ Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
      5–10M vs 10K–50K (earned by post 1659). No Abitur topic (likely under Education).
 
 ### Tier 11 — AI Overview targeting (2026-10-07) · parked
-2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`): Bing AI grounding data gives 8 target queries (list in the doc) and can replace item 1 for the query pick; it is Copilot data, not Google AIO, so a Google capture is still missing. Recommended: unpark re-scoped to "Bing grounding queries, improve the page, re-export monthly". Shaun's call.
+2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
 Capture an AI Overview for 7+ days, study who is cited, then improve one page to beat them.
 1. **Blocker: capture source · Shaun.** Ahrefs Brand Radar ("Insufficient plan"), manual paste, or
    Make + a paid SERP API into a Sheet.
