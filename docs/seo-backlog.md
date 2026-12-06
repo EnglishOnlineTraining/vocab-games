@@ -39,7 +39,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Pending |
 | 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Pending |
 | 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Pending |
-| Early Dec | Monthly pull: Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) | 10.7, 18.7, 21, 26 | Pending |
+| Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) | 10.7, 18.7, 21, 26 | Pending |
 | 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
 
 ### P1 — highest value, do next
@@ -69,7 +69,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | Verify | Re-check the live URL; add the rule only if it still returns the PNG | Shaun | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Blocked: Shaun [S] | Add the redirect or accept the 404 | Shaun | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
-| 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Open | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
+| 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export still to come, Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages (done 2026-12-02, PR #485) | Open | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
 
@@ -346,7 +346,7 @@ Source is a sales piece; only what fits this site.
 ### Tier 13 — Lessons from the "everywhere engine" post (2026-10-10)
 1. **Open the Search Console "AI performance" report · Shaun · open.** Baseline it in `docs/gsc-review-*.md`.
 2. Done 10-13: `search-opportunities.js --csv` prints gaps and leaks.
-3. **Real-example rule in `eol-blog-writer` · done 2026-11-15 (PR pending Shaun's review; diff-gate rule added with it).** Each post opens with one real,
+3. **Real-example rule in `eol-blog-writer` · done 2026-11-15 (PR #512 Shaun's review; diff-gate rule added with it).** Each post opens with one real,
    anonymised example from Shaun's work, every fact from something that happened, one next step
    (the money page). No student or client names (rule 1).
 4. **ChatGPT referrals vs sign-ups · parked.** Find where Shaun sees them; can enquiries, MailerLite
