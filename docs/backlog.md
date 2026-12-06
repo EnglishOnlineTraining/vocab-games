@@ -26,8 +26,8 @@ reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.
 |---|---|---|---|
 | 1 | Links into the activities site from WordPress posts that already rank (main lever for indexing: 17 of 255 pages indexed); batch 2 awaits OKs | Shaun OKs per row | SEO P1 #1 |
 | 2 | Retire `englishonlinetraining@pm.me`: only the WordPress Organization node is left | Shaun | SEO P1 #4 (Tier 8 A2), Content Open #1 |
-| 3 | Snippet rewrites: 2032 and 965 title/meta live since 5 Dec; 1659 still to apply (2026-12-06, PR #PRNUM) | Shaun OKs 1659 | SEO P1 #6 |
-| 4 | Core-update read-out, page by page (due 2 Dec); the AI-features setting is done by Shaun (2026-12-06, PR #PRNUM) | CC | SEO P2 #23 (Tier 28) |
+| 3 | Snippet rewrites: 2032 and 965 title/meta live since 5 Dec; 1659 still to apply (2026-12-06, PR #510) | Shaun OKs 1659 | SEO P1 #6 |
+| 4 | Core-update read-out, page by page (due 2 Dec); the AI-features setting is done by Shaun (2026-12-06, PR #510) | CC | SEO P2 #23 (Tier 28) |
 | 5 | November report, WordPress items (titles/meta, redirects, bad-email PDF) | Shaun OKs each edit, CC drafts | Content Open #13 |
 | 6 | ESL double opt-in decision: ESL joins are by API with no confirmation step, and the ESL welcome now fires on join | Shaun | Content Open #15 |
 | 7 | WordPress hero buttons to the class picker | Shaun approves (rule 7) | UX Open (P2) |

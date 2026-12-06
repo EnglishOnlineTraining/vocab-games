@@ -54,7 +54,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 2 | **More links from other sites to `activities.`** (4teachers, LinkedIn, Bildungsserver exist; check which pages they hit, then add more; candidate list in 19.3) | Blocked: Shaun [S] | Pick targets from `docs/backlink-candidates-2026-11.md` | Shaun | 19.3 |
 | 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Blocked: Shaun [S] | Find the setting (Jetpack, Customizer or a snippet plugin), enter the `scripts/schema.js` values | Shaun | 8 A2, 19b.4 |
 | 5 | `[QW]` **Keep the Abitur cluster growing**: it is the best-clicked and most-cited group. Next: vocabulary guides for the other three themes; more MSA pages from queries that land | Open | Shaun picks from the ranked list (Tier 17.4); CC drafts | Shaun picks, CC drafts | 17.4, 22 |
-| 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | Partly done (2026-12-06, PR #PRNUM): the scheduled task `wp-edits-after-freeze` applied title/meta on 2026-12-05 (curl 12-06). **Live:** 2032 SEO title "Zusammenfassung auf Englisch (Summary): Aufbau & Beispiel" and meta = drafted S1 text; 965 title "Business English Verbs: 37 Verbs for Work, with Examples" and a meta close to but not the drafted A/B wording. **Not applied:** 1659 (live title and meta still the "Current" text, not the drafted rewrite); 2032 lead/CTA/wording fixes not checked | Decide on 1659 (and whether 965's live wording stands); check 2032 H1, lead and CTA; 2520 not re-checked | CC drafts, Shaun OKs | 12.8, 19, 21 |
+| 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | Partly done (2026-12-06, PR #510): the scheduled task `wp-edits-after-freeze` applied title/meta on 2026-12-05 (curl 12-06). **Live:** 2032 SEO title "Zusammenfassung auf Englisch (Summary): Aufbau & Beispiel" and meta = drafted S1 text; 965 title "Business English Verbs: 37 Verbs for Work, with Examples" and a meta close to but not the drafted A/B wording. **Not applied:** 1659 (live title and meta still the "Current" text, not the drafted rewrite); 2032 lead/CTA/wording fixes not checked | Decide on 1659 (and whether 965's live wording stands); check 2032 H1, lead and CTA; 2520 not re-checked | CC drafts, Shaun OKs | 12.8, 19, 21 |
 
 ### P2 — worth doing, waits on a decision
 
@@ -66,7 +66,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Blocked: Shaun [S] | Decide the suffix pattern | Shaun | 8 B10 |
 | 16 | LinkedIn article "what to check before booking" (drafted in `docs/linkedin/`): Shaun posts; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts the article, then re-run the questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | Blocked: Shaun [S] | Ask Shaun whether to reword | Shaun | 8 |
-| 19b | ✅ Closed (2026-12-06, PR #PRNUM): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | Verify | Re-check the live URL; add the rule only if it still returns the PNG | Shaun | 24.1 |
+| 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | Verify | Re-check the live URL; add the rule only if it still returns the PNG | Shaun | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Blocked: Shaun [S] | Add the redirect or accept the 404 | Shaun | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Open | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
@@ -270,7 +270,7 @@ Baseline and reasoning: `docs/gsc-review-2026-10-06.md`.
 5. **Get the activities site indexed.** Hub intros done; 62 low-value pages noindexed; hubs and
    sitemap resubmitted 10-07; seven `themen/` pages re-requested 10-15. The lever left is links
    (P1 #1, #2). Lesson pages are not held back (Standing rules).
-   ✅ `sitemap-index.xml` submitted in Search Console, done by Shaun (dashboard 2026-12-03; ticked 2026-12-06, PR #PRNUM); still to do: read page indexing per section.
+   ✅ `sitemap-index.xml` submitted in Search Console, done by Shaun (dashboard 2026-12-03; ticked 2026-12-06, PR #510); still to do: read page indexing per section.
 6. Done 10-07: grammar explainers 807 (simple past) and 1097 (past progressive) rewritten with FAQ + `FAQPage`.
 7. **Re-measure monthly** with `node scripts/search-opportunities.js --csv <export>`, diagnosing per
    12.6. 11-06 run: hubs not recovered (Tier 19).
@@ -476,7 +476,7 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
 5. Optional noindex of textbook-unit pages · Shaun names them (rule 9; `10g-cultural-diversity` stays).
 6. **Root cause of "Crawled – not indexed" · 2026-11-23 (PR #431):** `docs/gsc-review-2026-11-24-root-cause.md`. No technical fault; host-level judgment plus no outside links, form-style start screens and near-zero crawl demand. Numbered fixes split into page-content (Shaun picks) and template (wait for the 19.1 pause). Nothing applied.
 - **Also found:** page 842 draft (P2 #7: republish or 301 to `/2023/04/05/learning-english-online/`);
-  low-CTR page-1 posts 2032, 2520, 965 (P1 #6; 2032 and 965 title/meta live 2026-12-05, checked 2026-12-06, PR #PRNUM; 1659 not yet); page 2–3 with demand: `/writing-emails-in-english/`
+  low-CTR page-1 posts 2032, 2520, 965 (P1 #6; 2032 and 965 title/meta live 2026-12-05, checked 2026-12-06, PR #510; 1659 not yet); page 2–3 with demand: `/writing-emails-in-english/`
   (P2 #9), `/using-past-progressive/` (348, 22.1), homepage (219, 38.7).
 - **Re-pull 11-06:** the ten hubs were last crawled on 7 Oct (the request day) and not since; index
   stuck at 17. Main domain 3 months to 4 Nov: 211 clicks, 12.9k impressions, CTR 1.6%, position 22.2.
@@ -638,7 +638,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
 From the weekly blog-keyword-drafts run of 2026-11-11 (report and drafts in Shaun's local
 `blog-loop/reports/`, outside the repo). Snapshot: Search Console, 90 days to 2026-11-08.
 
-1. **Post 2032 "Zusammenfassung" refresh · SEO title and meta live (applied 2026-12-05 by `wp-edits-after-freeze`, curl 2026-12-06, PR #PRNUM); lead, CTA and wording fixes not checked.** "zusammenfassung englisch" rose
+1. **Post 2032 "Zusammenfassung" refresh · SEO title and meta live (applied 2026-12-05 by `wp-edits-after-freeze`, curl 2026-12-06, PR #510); lead, CTA and wording fixes not checked.** "zusammenfassung englisch" rose
    9 → 25 impressions in a week (position 14.6); 2032 is the only ranking page. The 2026-11-05 edit
    retitled the post "Summary auf Englisch schreiben", taking "Zusammenfassung" out of the title and
    SEO title, while "summary englisch" ranks at 53. A fact-checked refresh draft exists (title, SEO
@@ -849,7 +849,7 @@ already cited) and AI fetchers read only visible HTML. Core update: 2026-11-10 �
 update announced. Social posts are not a ranking signal; Google's core-update page does not
 advise deleting pages (and rule 9 forbids it).
 
-1. ✅ **Search Console AI inclusion setting · done by Shaun (marked done on the dashboard 2026-12-03; ticked 2026-12-06, PR #PRNUM).** Settings on `sc-domain:englishonline.training`
+1. ✅ **Search Console AI inclusion setting · done by Shaun (marked done on the dashboard 2026-12-03; ticked 2026-12-06, PR #510).** Settings on `sc-domain:englishonline.training`
    and the activities property: confirm "included in generative AI features". Defaults differ by source.
 2. **Visible author line on exercise pages · done 2026-12-02 (PR #485), Shaun OK'd.** Built in the `exercise.js` footer: "By Shaun Trezise, English teacher in Berlin" linked to /about/; timed tests don't load `exercise.js`, so none there. Original plan: JSON-LD already carries
    `author` (#shaun) and `publisher`, but AI reads visible HTML: add a one-line "Written by Shaun,
@@ -899,7 +899,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    duplicates it). Rule 9 is moot: no page is removed. Recheck in Search Console in ~2 weeks; if the
    `-2` URL still shows as "Duplicate, Google chose different canonical", that is the redirect being
    processed, not a fault.
-6. ✅ **404s · closed (2026-12-06, PR #PRNUM).** `/book-a-lesson/` (from Bing) and `/welcome/book-a-lesson/`
+6. ✅ **404s · closed (2026-12-06, PR #510).** `/book-a-lesson/` (from Bing) and `/welcome/book-a-lesson/`
    (from Facebook): curl 2026-12-06 returns 200 for both (the second lands on `/book-a-lesson/`); no redirect needed.
 7. **Activities site, Ahrefs Site Audit of 27 Nov · CC checked 2026-12-04 (PR #508).**
    - **Slow page:** not confirmed. PageSpeed Insights was rate-limited (no API key) and Ahrefs has 0
