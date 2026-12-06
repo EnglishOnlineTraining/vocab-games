@@ -80,7 +80,7 @@ _Reviewed 2026-12-04 — items still valid unless struck. Revisit-by dates are p
 | Item | Status | Revisit by |
 |---|---|---|
 | **AI Overview targeting** (Tier 11): blocked on a capture source (Ahrefs "Insufficient plan") | Parked | 2027-03-01 |
-| **Search Console "AI performance" report** (13.1): open it once and baseline it. Folded into the Tier 26 December pull (with 18.3, 18.7, 15b.8, 17b) | Parked (folded) | 2026-12-31 |
+| **Search Console "AI performance" report** (13.1): ✅ baselined 2026-12-06 (PR #518), `docs/gsc-genai-baseline-2026-12-06.md` | Done | — |
 | **ChatGPT referrals vs sign-ups** (13.4) | Parked | 2027-02-01 |
 | **Unlinked mentions and old-domain links** (12.13) | Parked | 2027-02-01 |
 | **Video layer** (12.16): 3 Shorts and further topics (first video done, see Recently done) | Parked | 2027-01-31 |
@@ -344,7 +344,7 @@ Source is a sales piece; only what fits this site.
   16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability. ✅ First video live as click-to-load embed + VideoObject on `ielts-reading-true-false-not-given.html` (2026-12-03, PR #497); Shorts and other topics open.
 
 ### Tier 13 — Lessons from the "everywhere engine" post (2026-10-10)
-1. **Open the Search Console "AI performance" report · Shaun · open.** Baseline it in `docs/gsc-review-*.md`.
+1. **Open the Search Console "AI performance" report · done 2026-12-06 (PR #518).** Baseline in `docs/gsc-genai-baseline-2026-12-06.md` (54 clicks, 1,531 impressions over 3 months; CSVs in `docs/gsc-data/2026-12-06-genai/`).
 2. Done 10-13: `search-opportunities.js --csv` prints gaps and leaks.
 3. **Real-example rule in `eol-blog-writer` · done 2026-11-15 (PR #512 Shaun's review; diff-gate rule added with it).** Each post opens with one real,
    anonymised example from Shaun's work, every fact from something that happened, one next step
