@@ -877,6 +877,9 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    "bad email examples for students", "example of a bad email", "bad email examples pdf" and two more.
    Add a downloadable "bad email examples" PDF (keep it a separate file, not a rewrite of the page) and
    use the phrases in H2s and the FAQ. Frozen to 12-05. Ties to Tier 27.4 and the P3 worksheet idea.
+   **2026-12-06: PDF ready for upload (PR #PRNUM).** `docs/wp-downloads/bad-email-examples.pdf` (5 pages, black on
+   white; source `bad-email-examples.html`). Shaun uploads it to WordPress and adds the link, H2s and FAQ to 1167
+   himself; nothing was edited live. Note: 1167 is a *page*, not a post, and already ranks 8.5 for the head terms.
 3. **Low-CTR pages at positions 5–10 · CC drafts.** Rewrite title and meta description for
    `mediation-englisch-abitur-verstehen` (613 impr, 1.0%), `abitur-englisch-2027-aenderungen` (581, 1.4%;
    this is post 2520, P1 #6), `afb-123-explained` (402, 1.2%), `englisch-aufsatz-fehler-vermeiden`
@@ -885,6 +888,10 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    `/willkommen/vor-und-nachteile-des-online-englischlernens…` (193 impr, pos 5.6) and
    `/welcome/blog-posts/pros-cons…` (147, pos 9.7). Overlaps P2 #20 and Tier 24.2 (the `/wilkommen/`
    404). Rule 9 applies: no delete without a named page.
+   **2026-12-06: Shaun chose UPDATE; drafts ready for review (PR #PRNUM).** Both in `docs/wp-drafts/`. Findings:
+   the German page (ID 860) is a **draft, so its URL 404s today**: the update also needs a publish. The English
+   one is page 842 (live, SEO title and meta already changed 2026-12-05) and overlaps post 1214, so the draft gives it
+   a different job (the decision). Nothing applied live; each needs Shaun's OK.
 5. **Possible duplicate URLs in Search Console · CC checked 2026-12-04 (PR #508), nothing to change.**
    All three `-2` / bare URLs already return **301 to the dated post** (WordPress's own redirect), and each
    dated post has a self canonical, no noindex and status 200. No 301 or canonical edit is needed.
