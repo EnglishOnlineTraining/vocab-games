@@ -67,7 +67,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 16 | LinkedIn article "what to check before booking" (drafted in `docs/linkedin/`): Shaun posts; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts the article, then re-run the questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | Blocked: Shaun [S] | Ask Shaun whether to reword | Shaun | 8 |
 | 19b | One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | Verify | Re-check the live URL; add the rule only if it still returns the PNG | Shaun | 24.1 |
-| 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Blocked: Shaun [S] | Add the redirect or accept the 404 | Shaun | 24.2 |
+| 20 | ✅ 2026-12-06 (PR #PRNUM): `/wilkommen/vor-und-nachteile-…-unterricht/` now 301s to `/willkommen/` (Redirection plugin rule 14; Site Redirect is unavailable on this plan) | Done | Add the redirect or accept the 404 | Shaun | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Open | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages (done 2026-12-02, PR #485) | Open | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
@@ -697,7 +697,7 @@ From Shaun's two exports of 2026-11-16 (Performance, last 28 days; Generative AI
    `alle-kostenlosen-…-2`) appear only in the AI-features export.
 
 ### Pending WordPress edits
-Ready-to-apply text for the Calendly meta, the 2032 CTA (23.2), the `/about/` repo link (25.4), the 24.2 redirect and the 2489 operators column: `docs/wp-pending-edits-2026-11-23.md` (PR #424). Apply after 2026-12-05.
+Ready-to-apply text for the Calendly meta, the 2032 CTA (23.2), the `/about/` repo link (25.4), the 24.2 redirect and the 2489 operators column: `docs/wp-pending-edits-2026-11-23.md` (PR #424). ✅ 2026-12-06 (PR #PRNUM): the 24.2 redirect and the 2489 column are applied, and post 1659's title/meta. Still open: the Calendly meta, the 2032 CTA (23.2) and the `/about/` repo link (25.4).
 
 ### Tier 25 — Ideas from an outside SEO plan (2026-11-18) · Shaun + CC
 Compared "SEO Improvement Plan v2" with this file. Most of it repeats done work (two-problem split,
