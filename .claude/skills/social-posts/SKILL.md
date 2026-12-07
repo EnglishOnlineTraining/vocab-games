@@ -35,7 +35,10 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
 
 - Never name Klett or a textbook title. Say "aligned to the German school curriculum" if needed.
 - No student data of any kind: no names, no quotes from submissions, no class results.
-- No German in learner posts for Gymnasium/uni content; parents are not an audience here.
+- No German in learner posts for Gymnasium/uni content (English pages get English posts).
+- **German blog posts** (Abitur, MSA, parents) may go on Facebook, X and XING, written in German
+  (Shaun, 2026-12-07). They count towards each network's weekly number; match the post's form of
+  address ("Sie" or "du").
 - No hype words, no invented numbers, no promises of results, no lesson offers, no exclamation marks
   (X may use one emoji). British spelling.
 - Link to the live page (`https://activities.englishonline.training/<file>.html`, blog posts on
@@ -117,7 +120,8 @@ nothing adds them on the way: `?utm_source=xing&utm_medium=social&utm_campaign=<
 - **XING: one post a week, in German** (Shaun's request, 2026-11-24), for German professionals, HR
   and L&D. Use "Sie", short sentences, common words, no Anglicisms where a common German word exists
   (VOICE.md section 6). Topic: the week's professional LinkedIn post or another business-English
-  page (`be-*`, business emails, meetings); not school pages. The linked page stays English: say so
+  page (`be-*`, business emails, meetings), or a German blog post (Shaun, 2026-12-07); not school
+  exercise pages. An English linked page stays English: say so
   if it matters ("Die Übungen sind auf Englisch."). Closing line may be the German team-training
   offer: "Sie suchen Englischtraining für Ihr Team? Schreiben Sie mir." Same fact-check as every post.
 - **LinkedIn group: at most one suggestion a week, only when it fits.** Groups come from

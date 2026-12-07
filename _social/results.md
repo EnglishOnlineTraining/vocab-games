@@ -9,6 +9,7 @@ Credits and token events go here too.
 One line each, from posts Shaun deleted or rewrote before merging. Follow all of them.
 
 - 2026-11-24: business-English pages (e.g. useful phrases for business emails) suit LinkedIn as well as Facebook: LinkedIn is for professionals too, not only teachers.
+- 2026-12-07: German blog posts can go on Facebook, X and XING, in German (Shaun, on PR #519). Don't skip a week's German posts for being German.
 
 ## 2026-11-24 — setup
 
