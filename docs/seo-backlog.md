@@ -345,7 +345,7 @@ Source is a sales piece; only what fits this site.
   16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability. ✅ First video live as click-to-load embed + VideoObject on `ielts-reading-true-false-not-given.html` (2026-12-03, PR #497); Shorts and other topics open.
 
 ### Tier 13 — Lessons from the "everywhere engine" post (2026-10-10)
-1. **Open the Search Console "AI performance" report · Shaun · open.** Baseline it in `docs/gsc-review-*.md`.
+1. **Open the Search Console "AI performance" report · done 2026-12-06 (PR #518).** Baseline in `docs/gsc-genai-baseline-2026-12-06.md` (54 clicks, 1,531 impressions over 3 months; CSVs in `docs/gsc-data/2026-12-06-genai/`).
 2. Done 10-13: `search-opportunities.js --csv` prints gaps and leaks.
 3. **Real-example rule in `eol-blog-writer` · done 2026-11-15 (PR #512 Shaun's review; diff-gate rule added with it).** Each post opens with one real,
    anonymised example from Shaun's work, every fact from something that happened, one next step
