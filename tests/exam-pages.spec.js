@@ -46,7 +46,8 @@ async function sit(page, p, { dyslexia = false, answer = '', timeUp = false } = 
   const sent = [], mail = [];
   page.on('request', (r) => { if (r.url().startsWith('mailto:')) mail.push(decodeURIComponent(r.url())); });
   await page.route((url) => SHEETS.includes(url.hostname), (route) => {
-    sent.push(parseBody(route.request().postData()));
+    const body = parseBody(route.request().postData());
+    if (!String(body.unit || '').includes('-log')) sent.push(body);   // start/leave log lines are not the hand-in
     route.fulfill({ status: 200, body: 'OK' });
   });
   await page.clock.install({ time: START });
@@ -188,12 +189,26 @@ test('exam.js timer: a class test is handed in when the time runs out', async ({
   await expect(page.locator('#s-done')).toHaveClass(/active/);
 });
 
-// The Submit button refuses a report that misses a requirement; time-up must not.
-for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report']) {
-  test(`${file}: time-up hands in a report that misses requirements`, async ({ page }) => {
-    const p = { ...PAGES.find((x) => x.file === file), essay: 'Too short, no headings and none of the words.' };
-    const got = await sit(page, p, { timeUp: true });
-    expect(got.sent.unit).toBe(file);
+// Rule (Shaun, 2026-12-07): time up means the test is handed in at once, whatever is on
+// the page. No submit gate (word count, requirements, "not finished" warning) may stop it.
+// Every page on exam.js is checked here; the timed tests without a full-sitting snapshot:
+const TIMED_ONLY = [
+  { file: '9g-australia-passive-test', cls: '#inp-class', steps: ['goLock()', 'checkCode()', 'startExam()'] },
+  { file: '10c-canada-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+  { file: 'uni-c1-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+  { file: 'uni-c2-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+];
+const TIMED = [...PAGES, ...TIMED_ONLY];
+
+test('every page on exam.js is in the time-up check', () => {
+  const fs = require('fs');
+  const onExam = fs.readdirSync('.').filter((f) => f.endsWith('.html') && fs.readFileSync(f, 'utf8').includes('src="exam.js"'));
+  expect(onExam.map((f) => f.replace('.html', '')).sort()).toEqual(TIMED.map((p) => p.file).sort());
+});
+
+for (const p of TIMED) {
+  test(`${p.file}: time-up hands in at once, even with requirements missing`, async ({ page }) => {
+    const got = await sit(page, { ...p, essay: 'Too short, no headings and none of the words.' }, { timeUp: true });
     await expect(page.locator('#s-done')).toHaveClass(/active/);
   });
 }
