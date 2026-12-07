@@ -188,6 +188,16 @@ test('exam.js timer: a class test is handed in when the time runs out', async ({
   await expect(page.locator('#s-done')).toHaveClass(/active/);
 });
 
+// The Submit button refuses a report that misses a requirement; time-up must not.
+for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report']) {
+  test(`${file}: time-up hands in a report that misses requirements`, async ({ page }) => {
+    const p = { ...PAGES.find((x) => x.file === file), essay: 'Too short, no headings and none of the words.' };
+    const got = await sit(page, p, { timeUp: true });
+    expect(got.sent.unit).toBe(file);
+    await expect(page.locator('#s-done')).toHaveClass(/active/);
+  });
+}
+
 test('a vocab test resumed after a reload keeps the dyslexia arrangement', async ({ page }) => {
   await page.goto('/9c-australia-vocab-test.html');
   await page.fill('#inp-name', 'Test Student');
