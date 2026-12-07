@@ -81,3 +81,4 @@ used by Shaun's own classes; ask Shaun before making videos of them. Timed tests
 are excluded (anti-cheat; a video would give the answers away).
 
 - [x] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending)
+- [x] msa-c-american-dream — at Shaun's request 2026-12-07 (66 s; explanation ending; German site chrome on English page)
