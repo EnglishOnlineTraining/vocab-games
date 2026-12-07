@@ -455,6 +455,13 @@ schoolchildren. Shaun chose to keep Google and ask first.
   stops it (`consentv2` "denied" would only switch it to cookieless tracking). While the banner is
   open, `<body>` gets bottom padding of the banner's height so the last buttons can scroll clear.
   Check: `tests/consent-clarity.spec.js`.
+- **Monthly reporting:** during the early-month Search Console/Bing pull, copy
+  `docs/website-report-template.md` to `docs/website-report-YYYY-MM.md`. Report GA4 views, users,
+  sessions, acquisition and key events beside—not mixed with—search impressions and AI citations.
+  The first partial baseline is `docs/website-report-2026-12.md`; its GA4 sections stay "Not exported"
+  until the checks in `docs/engineering-backlog.md` item 26 are complete. Clarity supplies qualitative
+  observations, not headline traffic totals. Start with manual exports; do not add a GA4 API dependency
+  or credentials until the report format has proved useful.
 
 ### 5g. Structured data + the "Auf einen Blick" box (added 2026-08-21)
 
