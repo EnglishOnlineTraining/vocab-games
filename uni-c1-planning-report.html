@@ -477,7 +477,7 @@ function vocabCheck(){
 /* ================================================================
    SUBMIT
 ================================================================ */
-function doSubmit(){
+function doSubmit(timeUp){   // timeUp: hand in as it stands, even with requirements missing
   snap();
   const vc=vocabCheck();
 
@@ -492,7 +492,7 @@ function doSubmit(){
   row('Headings (Problem, Analysis, Recommendations)',vc.heads,3);
   row('A recommendation labelled "SMART goal"',vc.smart?1:0,1);
 
-  if(!vc.ok){
+  if(!vc.ok&&!timeUp){
     document.getElementById('vc-msg').textContent='⚠️ Please meet every requirement before submitting.';
     card.style.display='block';
     card.scrollIntoView({behavior:'smooth'});
@@ -530,7 +530,7 @@ function doSubmit(){
   send(payload);
 }
 
-function autoSubmit(){if(document.getElementById('s-exam').classList.contains('active'))doSubmit()}
+function autoSubmit(){if(document.getElementById('s-exam').classList.contains('active'))doSubmit(true)}
 
 /* ================================================================
    SEND TO SHEET
