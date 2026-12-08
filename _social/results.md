@@ -9,6 +9,7 @@ Credits and token events go here too.
 One line each, from posts Shaun deleted or rewrote before merging. Follow all of them.
 
 - 2026-11-24: business-English pages (e.g. useful phrases for business emails) suit LinkedIn as well as Facebook: LinkedIn is for professionals too, not only teachers.
+- 2026-12-07: German blog posts can go on Facebook, X and XING, in German (Shaun, on PR #519). Don't skip a week's German posts for being German.
 
 ## 2026-11-24 — setup
 
@@ -27,3 +28,11 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - From 2026-11-29 ~11:40 UTC every "Social media posts" and "Rebuild indices" run fails at checkout
   ("could not read Username"): `ADMIN_PAT` (set 2026-10-30) has most likely expired. No posts go out
   until it is renewed.
+
+## 2026-12-07 — week 2 (posts of 1–7 Dec)
+
+- All posts of 1–4 Dec went out (posted.json); the two for 7 Dec are timed for later today. Workflow
+  runs green again since `ADMIN_PAT` was renewed on 2026-11-30.
+- Still no GA4 "Social campaigns" email in Gmail, so no campaign data and no mix change.
+- No new lessons: PR #460 was merged without edits.
+- X posts since the 2026-11-24 top-up: 4 sent, 2 more planned this week.
