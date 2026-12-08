@@ -1400,6 +1400,16 @@
       "file": "9c-halloween.html"
     },
     {
+      "id": "9c-christmas-australia",
+      "category": "9c",
+      "unit": "Seasonal",
+      "topic": "Christmas in Summer: Australia",
+      "grammar": "Passive voice (present and past simple)",
+      "angle": "grammar",
+      "status": "built",
+      "file": "9c-christmas-australia.html"
+    },
+    {
       "id": "9c-canada-multicultural",
       "category": "9c",
       "unit": "Canada",
@@ -1844,7 +1854,8 @@
       "topic": "Dangers to the environment in Australia",
       "grammar": "Reading comprehension",
       "angle": "reading",
-      "status": "built", "file": "9c-australia-environment-dangers.html"
+      "status": "built",
+      "file": "9c-australia-environment-dangers.html"
     },
     {
       "id": "9c-australia-signs-mediation",
@@ -1862,7 +1873,8 @@
       "topic": "Animals down under",
       "grammar": "Reading comprehension",
       "angle": "reading",
-      "status": "built", "file": "9c-animals-down-under.html"
+      "status": "built",
+      "file": "9c-animals-down-under.html"
     },
     {
       "id": "9c-caribbean-way-in",

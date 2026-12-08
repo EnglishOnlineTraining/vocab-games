@@ -20543,20 +20543,60 @@
  "be-meetings-action-points": {
   "exA": {
    "gaps": {
-    "g1": {"label": "1. Jonas’s concern", "correct": "New colleagues may feel isolated", "why": "Jonas says new colleagues may feel isolated when working remotely."},
-    "g2": {"label": "2. Lena’s change", "correct": "She extends the pilot to eight weeks", "why": "Lena suggests running the pilot for eight weeks instead of six."},
-    "g3": {"label": "3. Jonas’s Friday task", "correct": "Prepare the feedback questions", "why": "Maya asks Jonas to prepare the feedback questions by Friday."},
-    "g4": {"label": "4. Purpose of Maya’s summary", "correct": "To confirm the decisions and responsibilities", "why": "Her summary confirms the agreed pilot and each person’s responsibility."}
+    "g1": {
+     "label": "1. Jonas’s concern",
+     "correct": "New colleagues may feel isolated",
+     "why": "Jonas says new colleagues may feel isolated when working remotely."
+    },
+    "g2": {
+     "label": "2. Lena’s change",
+     "correct": "She extends the pilot to eight weeks",
+     "why": "Lena suggests running the pilot for eight weeks instead of six."
+    },
+    "g3": {
+     "label": "3. Jonas’s Friday task",
+     "correct": "Prepare the feedback questions",
+     "why": "Maya asks Jonas to prepare the feedback questions by Friday."
+    },
+    "g4": {
+     "label": "4. Purpose of Maya’s summary",
+     "correct": "To confirm the decisions and responsibilities",
+     "why": "Her summary confirms the agreed pilot and each person’s responsibility."
+    }
    }
   },
   "exB": {
    "gaps": {
-    "g1": {"label": "1. Acknowledge before disagreeing", "correct": "I see your point, but have we considered the cost?", "why": "Only this one does both: it acknowledges the other view (“I see your point”) and then raises a different one."},
-    "g2": {"label": "2. Soften a disagreement", "correct": "I’m not sure that would work for our clients.", "why": "“I’m not sure” disagrees without sounding certain; “That won’t work” sounds certain."},
-    "g3": {"label": "3. Offer an alternative", "correct": "What if we tried a two-week pilot instead?", "why": "“What if … instead?” offers a concrete alternative; the other two only question the idea."},
-    "g4": {"label": "4. Assign an owner", "correct": "Could you prepare the draft by Tuesday?", "why": "“Could you” gives the task to one person, with a deadline; “someone” leaves it to nobody."},
-    "g5": {"label": "5. Specific action point", "correct": "Nina will send the revised quote to the client by 3 p.m. on Friday.", "why": "Only this one has an owner (Nina), a clear task and an exact deadline."},
-    "g6": {"label": "6. Spaced recall from Business Meetings", "correct": "Let’s move on to the next item on the agenda.", "why": "Business Meetings used this phrase to move to the next agenda item."}
+    "g1": {
+     "label": "1. Acknowledge before disagreeing",
+     "correct": "I see your point, but have we considered the cost?",
+     "why": "Only this one does both: it acknowledges the other view (“I see your point”) and then raises a different one."
+    },
+    "g2": {
+     "label": "2. Soften a disagreement",
+     "correct": "I’m not sure that would work for our clients.",
+     "why": "“I’m not sure” disagrees without sounding certain; “That won’t work” sounds certain."
+    },
+    "g3": {
+     "label": "3. Offer an alternative",
+     "correct": "What if we tried a two-week pilot instead?",
+     "why": "“What if … instead?” offers a concrete alternative; the other two only question the idea."
+    },
+    "g4": {
+     "label": "4. Assign an owner",
+     "correct": "Could you prepare the draft by Tuesday?",
+     "why": "“Could you” gives the task to one person, with a deadline; “someone” leaves it to nobody."
+    },
+    "g5": {
+     "label": "5. Specific action point",
+     "correct": "Nina will send the revised quote to the client by 3 p.m. on Friday.",
+     "why": "Only this one has an owner (Nina), a clear task and an exact deadline."
+    },
+    "g6": {
+     "label": "6. Spaced recall from Business Meetings",
+     "correct": "Let’s move on to the next item on the agenda.",
+     "why": "Business Meetings used this phrase to move to the next agenda item."
+    }
    }
   }
  },
@@ -23060,6 +23100,133 @@
      "label": "12. I would be grateful ___ you could confirm the date.",
      "correct": "if",
      "why": "I would be grateful if you could… is a polite request."
+    }
+   }
+  }
+ },
+ "9c-christmas-australia": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {
+     "label": "1. They sing ___ together",
+     "correct": "carols",
+     "why": "Carols are traditional Christmas songs — people sing them, they do not sing candles or cards."
+    },
+    "g2": {
+     "label": "2. Many families have a ___ at the beach",
+     "correct": "barbecue",
+     "why": "A barbecue is a meal cooked outside over a fire — prawns and steak are typical barbecue food."
+    },
+    "g3": {
+     "label": "3. Santa arrives on a ___",
+     "correct": "surfboard",
+     "why": "A surfboard rides on waves — it fits the Australian beach Christmas. Snowboards need snow."
+    },
+    "g4": {
+     "label": "4. The 26th of December ___ Boxing Day",
+     "correct": "is called",
+     "why": "Passive: the day 'is called' (its name is) Boxing Day — be + past participle."
+    },
+    "g5": {
+     "label": "5. A famous ___ match in Melbourne",
+     "correct": "cricket",
+     "why": "The Boxing Day Test is a cricket match. Cricket is the bat-and-ball sport popular in England and Australia."
+    },
+    "g6": {
+     "label": "6. The cricket ___ by millions of people",
+     "correct": "is watched",
+     "why": "Passive: the cricket 'is watched by' millions — be + past participle. 'Millions of people watch it' would be active."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {
+     "label": "1. Christmas ___ in December",
+     "correct": "is celebrated",
+     "why": "Present simple passive: is + past participle. Christmas does not celebrate — it is celebrated."
+    },
+    "g2": {
+     "label": "2. Houses ___ with lights",
+     "correct": "are decorated",
+     "why": "'Houses' is plural, so 'are decorated'. Passive = be + past participle."
+    },
+    "g3": {
+     "label": "3. Carols ___ in churches and parks",
+     "correct": "are sung",
+     "why": "Plural subject 'carols' takes 'are', and the past participle of sing is 'sung'."
+    },
+    "g4": {
+     "label": "4. Mince pies ___ for Father Christmas",
+     "correct": "are left",
+     "why": "Plural 'mince pies' takes 'are'; the past participle of leave is 'left'."
+    },
+    "g5": {
+     "label": "5. The turkey ___ for hours",
+     "correct": "is cooked",
+     "why": "Singular 'the turkey' takes 'is'. The turkey does not cook — it is cooked."
+    },
+    "g6": {
+     "label": "6. Presents ___ on Christmas Day morning",
+     "correct": "are opened",
+     "why": "Plural 'presents' takes 'are opened'. Passive = be + past participle."
+    },
+    "g7": {
+     "label": "7. Christmas cards ___ to friends and family",
+     "correct": "are sent",
+     "why": "Plural 'cards' takes 'are'; the past participle of send is 'sent'."
+    },
+    "g8": {
+     "label": "8. A lot of cricket ___ on TV",
+     "correct": "is watched",
+     "why": "'Cricket' is uncountable here, so singular 'is watched'."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "gaps": {
+    "g1": {
+     "label": "1. The first Carols by Candlelight ___ in 1938",
+     "correct": "was held",
+     "why": "Past simple passive for one event: was + past participle. The past participle of hold is 'held'."
+    },
+    "g2": {
+     "label": "2. These Christmas cards ___ by my little sister",
+     "correct": "were written",
+     "why": "Plural 'cards' in the past takes 'were'; the past participle of write is 'written'."
+    },
+    "g3": {
+     "label": "3. The yacht race ___ by thousands last year",
+     "correct": "was watched",
+     "why": "One race, last year: singular past passive 'was watched'."
+    },
+    "g4": {
+     "label": "4. Our tree ___ on Christmas Eve",
+     "correct": "was decorated",
+     "why": "One tree, finished past time: 'was decorated'."
+    },
+    "g5": {
+     "label": "5. The pavlova ___ by my aunt",
+     "correct": "was made",
+     "why": "Singular 'the pavlova' takes 'was'; the past participle of make is 'made'."
+    },
+    "g6": {
+     "label": "6. This photo ___ at the beach last Christmas",
+     "correct": "was taken",
+     "why": "Singular 'this photo' takes 'was'; the past participle of take is 'taken'."
+    },
+    "g7": {
+     "label": "7. Christmas in Australia is in summer, ___?",
+     "correct": "isn't it",
+     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a positive statement with 'is' takes the negative tag 'isn't it'."
+    },
+    "g8": {
+     "label": "8. Australians don't have a white Christmas, ___?",
+     "correct": "do they",
+     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a negative statement with 'don't' takes the positive tag 'do they'."
     }
    }
   }
