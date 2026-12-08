@@ -24730,5 +24730,61 @@
     }
    }
   }
+ },
+ "uni-b2-processes-your-own": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. The new app ___ cut waiting times by half.",
+     "correct": "is said to",
+     "why": "Report what people say with subject plus is said to plus verb."
+    },
+    "g2": {
+     "label": "2. Nobody enjoys ___ for the same document twice.",
+     "correct": "being asked",
+     "why": "Enjoy takes an -ing form, so the passive is being plus past participle."
+    },
+    "g3": {
+     "label": "3. The invoice should ___ last month, but it is still on my desk.",
+     "correct": "have been sent",
+     "why": "A missed past duty takes should have been plus past participle."
+    },
+    "g4": {
+     "label": "4. It ___ that the library will open late during exams.",
+     "correct": "is expected",
+     "why": "It is expected that reports a general expectation without naming anyone."
+    },
+    "g5": {
+     "label": "5. Choose the correct sentence: ___",
+     "correct": "The refund was paid yesterday.",
+     "why": "Happen and arrive have no object, so they cannot be passive."
+    },
+    "g6": {
+     "label": "6. Three applicants ___ because their forms arrived late.",
+     "correct": "got rejected",
+     "why": "Get plus past participle is an informal passive for events."
+    },
+    "g7": {
+     "label": "7. Every badge is printed ___ the same two people at reception.",
+     "correct": "by",
+     "why": "By introduces the people who do the action."
+    },
+    "g8": {
+     "label": "8. She would like ___ as soon as the results are out.",
+     "correct": "to be informed",
+     "why": "Would like takes to, and the passive is to be informed."
+    },
+    "g9": {
+     "label": "9. The machine appears ___ off overnight by mistake.",
+     "correct": "to have been switched",
+     "why": "An earlier action done to something takes to have been plus participle."
+    },
+    "g10": {
+     "label": "10. Paying online is far ___ queuing at the office.",
+     "correct": "quicker than",
+     "why": "Short adjectives form comparatives with -er and than, as in Week 5."
+    }
+   }
+  }
  }
 }
