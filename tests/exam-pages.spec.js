@@ -25,6 +25,9 @@ const PLANNING = ('Problem\nThe licence is late and it is on the critical path.\
   + 'SMART goal: owner Lena, deadline EOD Friday of week 6. We have agreed on the owner and the deadline.\n').repeat(4).trim()
   + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week.';
 
+// The B2 email only checks the word count (200–250).
+const EMAIL = 'I am writing to tell you about a problem with my room. '.repeat(18).trim();
+
 const PAGES = [
   { file: '9g-class-test-9ab', cls: '#inp-class', steps: ['goRules()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
   { file: '9ab-grammar-literary-review-test', cls: '#inp-class', steps: ['goLock()', 'checkCode()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
@@ -35,6 +38,7 @@ const PAGES = [
   { file: 'uni-writing-task', cls: '#inp-group', steps: ['goRules()', 'startExam()'], gate: 10, essay: true },
   { file: 'uni-c2-writing-task', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: REPORT },
   { file: 'uni-c1-planning-report', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: PLANNING },
+  { file: 'uni-b2-writing-assessment', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 10, essay: EMAIL },
 ];
 
 function parseBody(body) {
@@ -255,4 +259,12 @@ test('uni-c2-writing-task: a wrong release code keeps the assessment locked', as
   await expect(page.locator('#lock-err')).toHaveClass(/show/);
   await expect(page.locator('#s-lock')).toHaveClass(/active/);
   await expect(page.locator('#s-rules')).not.toHaveClass(/active/);
+});
+
+test('uni-b2-writing-assessment: a double click and the timer send one row', async ({ page }) => {
+  let posts = 0;
+  page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+  const p = PAGES.find((x) => x.file === 'uni-b2-writing-assessment');
+  await sit(page, { ...p, end: ['doSubmit(); doSubmit(); autoSubmit()'] });
+  expect(posts).toBe(1);
 });
