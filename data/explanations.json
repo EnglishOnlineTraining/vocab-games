@@ -24674,5 +24674,61 @@
     }
    }
   }
+ },
+ "uni-b2-processes-repair-request": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. The ticket ___ yet, so nobody is working on it.",
+     "correct": "hasn’t been assigned",
+     "why": "The ticket receives the action, so use the present perfect passive."
+    },
+    "g2": {
+     "label": "2. Your phone is still on the bench: it ___ at the moment.",
+     "correct": "is being tested",
+     "why": "An action in progress to something uses is being plus past participle."
+    },
+    "g3": {
+     "label": "3. Before any files can ___, the owner has to give written permission.",
+     "correct": "be deleted",
+     "why": "After a modal such as can, the passive is be plus past participle."
+    },
+    "g4": {
+     "label": "4. The new screens ___ last Friday, but they still aren’t here.",
+     "correct": "were ordered",
+     "why": "A finished time, last Friday, needs the past simple passive."
+    },
+    "g5": {
+     "label": "5. Choose the correct sentence: ___",
+     "correct": "The system was explained to the new students.",
+     "why": "Explain needs to before the person, so the person cannot be the subject."
+    },
+    "g6": {
+     "label": "6. All visitors ___ to wear a badge in the lab.",
+     "correct": "are required",
+     "why": "Be required to describes a rule that applies to people."
+    },
+    "g7": {
+     "label": "7. We’re going to ___ our laptops checked by IT before the exams.",
+     "correct": "have",
+     "why": "Have something done means someone else does the job for you."
+    },
+    "g8": {
+     "label": "8. The server room ___ since the flood, so staff still can’t get in.",
+     "correct": "has not been reopened",
+     "why": "Since plus a situation that continues now takes the present perfect passive."
+    },
+    "g9": {
+     "label": "9. Could you tell me when ___?",
+     "correct": "my account will be activated",
+     "why": "Indirect questions use statement word order, as in last week’s lesson."
+    },
+    "g10": {
+     "label": "10. By the time we got to the lab, the data ___.",
+     "correct": "had already been recovered",
+     "why": "An action finished before a past moment takes the past perfect passive."
+    }
+   }
+  }
  }
 }
