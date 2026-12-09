@@ -505,3 +505,22 @@ test('Business English next step shows for a high result, not a low one', async 
   await waitForResults(page);
   await expect(page.locator('#money-link')).toHaveCount(0);
 });
+
+// Items without a gap: parts keep sentence order, and the review names the answer.
+test('choose and spot items render and are reviewed', async ({ page }) => {
+  await page.goto('/level-test.html');
+  const out = await page.evaluate(() => {
+    const spot = POOL.B1.find(q => q.type === 'spot');
+    const choose = POOL.B1.find(q => q.type === 'choose');
+    document.body.insertAdjacentHTML('beforeend', '<div id="probe"></div>');
+    renderQuestion({ question: spot, level: 'B1', levelIdx: 2 });
+    const order = [...document.querySelectorAll('#q-options .quiz-opt')].map(b => b.dataset.value);
+    answered = [spot, choose].map(q => ({ question: q, level: 'B1', levelIdx: 2, correct: false, selected: q.options.find(o => o !== q.correct) }));
+    buildSummary();
+    return { order, parts: spot.options, review: document.getElementById('summary-container').textContent,
+      spot: spot.correct, choose: choose.correct };
+  });
+  expect(out.order).toEqual(out.parts);
+  expect(out.review).toContain('Mistake: ' + out.spot);
+  expect(out.review).toContain('Correct: ' + out.choose);
+});

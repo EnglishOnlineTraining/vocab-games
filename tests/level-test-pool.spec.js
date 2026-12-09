@@ -12,12 +12,12 @@ const { test, expect } = require('@playwright/test');
 
 const PAGE = '/level-test.html';
 
-test('pool has 25 items per CEFR level (125 total)', async ({ page }) => {
+test('pool has 33 items per CEFR level (165 total)', async ({ page }) => {
   await page.goto(PAGE);
   const counts = await page.evaluate(() =>
     ['A1', 'A2', 'B1', 'B2', 'C1'].map(l => POOL[l].length)
   );
-  expect(counts).toEqual([25, 25, 25, 25, 25]);
+  expect(counts).toEqual([33, 33, 33, 33, 33]);
 });
 
 test('every item is structurally valid', async ({ page }) => {
@@ -36,8 +36,14 @@ test('every item is structurally valid', async ({ page }) => {
         if (q.options && !q.options.includes(q.correct)) out.push(tag + 'correct answer is not one of the options: "' + q.correct + '"');
         const gaps = (q.stem.match(/___/g) || []).length;
         const parts = q.correct.split('…').length;
-        if (gaps < 1) out.push(tag + 'stem has no gap');
-        if (gaps !== parts) out.push(tag + 'has ' + gaps + ' gap(s) but the answer has ' + parts + ' part(s)');
+        if (q.type) {
+          if (!['choose', 'spot'].includes(q.type)) out.push(tag + 'unknown type');
+          if (gaps) out.push(tag + 'a ' + q.type + ' item has no gap');
+          if (q.type === 'spot' && !q.stem.includes('"' + q.options.join(' ') + '"')) out.push(tag + 'parts do not rebuild the sentence');
+        } else {
+          if (gaps < 1) out.push(tag + 'stem has no gap');
+          if (gaps !== parts) out.push(tag + 'has ' + gaps + ' gap(s) but the answer has ' + parts + ' part(s)');
+        }
         if (!q.why || q.why.trim().length < 10) out.push(tag + 'missing or too-short why');
         if (!q.topic) out.push(tag + 'missing topic tag');
       });
@@ -52,7 +58,7 @@ test('no duplicate stems within a level', async ({ page }) => {
   const problems = await page.evaluate(() => {
     const out = [];
     ['A1', 'A2', 'B1', 'B2', 'C1'].forEach(lvl => {
-      const stems = POOL[lvl].map(q => q.stem);
+      const stems = POOL[lvl].map(q => q.type === 'choose' ? q.options.join('|') : q.stem);
       const dupes = stems.filter((s, i) => stems.indexOf(s) !== i);
       dupes.forEach(s => out.push(lvl + ': duplicate stem "' + s + '"'));
     });
