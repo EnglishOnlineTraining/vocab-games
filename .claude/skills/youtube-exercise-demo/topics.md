@@ -58,7 +58,7 @@ can stay English (it tests English). No explanations on the results screen.
 ## Tier 4 — Professional English (adults, English only) · why ✓
 
 - [ ] be-job-interviews — Job interviews
-- [ ] be-professional-emails — Professional emails
+- [x] be-professional-emails — Professional emails — 2026-12-09 (88 s; recorded in a Linux cloud session with ffmpeg in place of frames2mp4.swift; German site chrome on screen, flagged to Shaun)
 - [ ] be-business-meetings — Business meetings
 - [ ] be-presentations — Presentations
 - [ ] be-negotiations — Negotiations
