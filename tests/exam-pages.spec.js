@@ -261,10 +261,12 @@ test('uni-c2-writing-task: a wrong release code keeps the assessment locked', as
   await expect(page.locator('#s-rules')).not.toHaveClass(/active/);
 });
 
-test('uni-b2-writing-assessment: a double click and the timer send one row', async ({ page }) => {
-  let posts = 0;
-  page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
-  const p = PAGES.find((x) => x.file === 'uni-b2-writing-assessment');
-  await sit(page, { ...p, end: ['doSubmit(); doSubmit(); autoSubmit()'] });
-  expect(posts).toBe(1);
-});
+for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report', 'uni-b2-writing-assessment']) {
+  test(`${file}: a double click and the timer send one row`, async ({ page }) => {
+    let posts = 0;
+    page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+    const p = PAGES.find((x) => x.file === file);
+    await sit(page, { ...p, end: ['doSubmit(); doSubmit(); autoSubmit()'] });
+    expect(posts).toBe(1);
+  });
+}
