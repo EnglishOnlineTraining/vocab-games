@@ -411,6 +411,7 @@ function vocabCheck(){
    SUBMIT
 ================================================================ */
 function doSubmit(timeUp){   // timeUp: hand in as it stands, even with requirements missing
+  if(payload)return;   // once only: a double click, or the timer after a click, must not send a second row
   snap();
   const vc=vocabCheck();
 
