@@ -70,7 +70,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Blocked: Shaun [S] | Add the redirect or accept the 404 | Shaun | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export done 2026-12-06 (PR #516, `docs/bing-pull-2026-12-06.md`, data in `docs/bing-data/2026-12-06/`); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
-| 23 | Core update read-out 2026-12-02 (page by page, rewrite not delete); confirm the AI-features inclusion setting; visible author line on exercise pages (done 2026-12-02, PR #485) | Open | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
+| 23 | ✅ Core update read-out (done 2026-12-11, PR #PRNUM, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
 
 ### P3 — parked (low value now, or blocked)
@@ -858,7 +858,7 @@ advise deleting pages (and rule 9 forbids it).
 3. **Dates only move on substantial change · done 2026-11-29.** Activities site: `build-lastmod.js`
    already re-dates only on a content-hash change. Blog: rule added to the `blog-keyword-drafts`
    task's refresh step (light refresh = no "Updated" date). Any new WordPress refresh follows it.
-4. **Core update read-out · CC, 2026-12-02.** Pre-read (GSC, 12–25 Nov vs 27 Oct–9 Nov): clicks
+4. ✅ **Core update read-out · done 2026-12-11 (PR #PRNUM): `docs/core-update-readout-2026-12.md`.** CC, 2026-12-02. Pre-read (GSC, 12–25 Nov vs 27 Oct–9 Nov): clicks
    66 → 72, impressions 3,343 → 4,385, position 13.6 → 16.2, CTR 2.0% → 1.6%. Redo page by page
    after the one-week wait: which pages lost position, where new impressions come from. Rewrite
    (intent, answer above the fold) only pages that clearly lost; never delete. Finish before the
