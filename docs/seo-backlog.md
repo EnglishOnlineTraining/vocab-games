@@ -40,7 +40,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Pending |
 | 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Pending |
 | Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) | 10.7, 18.7, 21, 26 | Pending |
-| 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
+| 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Partly done: 6 live posts checked 2026-12-11 (15b.6); 2765 and 2800 Payhip links need a browser check |
 
 ### P1 — highest value, do next
 
@@ -369,6 +369,15 @@ Source: Bing AI-topics opportunity queries (49, Grammar & Language Structure). B
 6–7. Done: three blog posts drafted and scheduled (2799, 2765, 2800) with the ESL pages first; then
    2837, 2838, 2839 (fact-checked against the 2027 Berlin/Brandenburg documents). Draft 2560 stays on skip.
 8. **Measure · Shaun, 2026-11-23.** Re-export the same report and compare the bands for items 1–5.
+6. **Spot-check on going live (read-only; nothing fixed on WordPress).** Checked 2026-12-11 with `curl`:
+   HTTP 200, title, meta description, featured image, no "Klett" or `docemus`/`pm.me` address, internal links 200.
+   - 2703 (live 2026-11-26): pass.
+   - 2765 (live 2026-11-29): pass, except the Payhip link `payhip.com/b/wXjUl` returned 403 to the check. Not verified in a browser; Shaun to open it.
+   - 2799 (live 2026-12-02): pass.
+   - 2800 (live 2026-12-05): pass, except the Payhip link `payhip.com/EnglishOnlineTraining` returned 403 (same as 2765). Shaun to open it.
+   - 2837 (live 2026-12-08): pass.
+   - 2838 (live 2026-12-11): pass.
+   - 2839, 2849 (held), 2854, 2855, 2856: not yet live; to check on their date.
 
 ### Tier 16 — LinkedIn as a B2B citation source (2026-10-27)
 Scope: Business English team training only. Source figures are direction only.
