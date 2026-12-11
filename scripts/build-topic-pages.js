@@ -115,7 +115,7 @@ function practiceHtml(t) {
   let html = '';
   groups.forEach(g => {
     if (!g.items || !g.items.length) return;
-    html += '<section class="card pw-widget"><h2>' + esc(g.title || topicHeading(t, 'Übung', 'Übung')) + '</h2>'
+    html += '<section class="card pw-widget"' + (g.id ? ' id="' + esc(g.id) + '"' : '') + '><h2>' + esc(g.title || topicHeading(t, 'Übung', 'Übung')) + '</h2>'
       + '<p class="pw-intro">' + (g.intro || 'Wähle für jede Lücke die richtige Form und klicke auf <em>Prüfen</em>.') + '</p>'
       + practiceItemsHtml(g.items)
       + '<button type="button" class="btn" onclick="pwCheck(this)">Prüfen</button>'
@@ -168,12 +168,12 @@ function contentHtml(t) {
   let html = '';
   if (t.intro) html += '<section class="card"><h2>' + esc(t.introH2 || (t.de.replace(/ \(.*/, '') + ' – kurz erklärt')) + '</h2><p>' + t.intro + '</p></section>';
   if (t.rules && t.rules.length) {
-    html += '<section class="card rules-box"><h2>' + esc(topicHeading(t, 'Die wichtigsten Regeln', 'die wichtigsten Regeln')) + '</h2><ul class="rules">';
+    html += '<section class="card rules-box"><h2>' + esc(t.rulesH2 || topicHeading(t, 'Die wichtigsten Regeln', 'die wichtigsten Regeln')) + '</h2><ul class="rules">';
     t.rules.forEach(r => html += '<li>' + r + '</li>');
     html += '</ul></section>';
   }
   if (t.examples && t.examples.length) {
-    html += '<section class="card"><h2>' + esc(topicHeading(t, 'Beispiele', 'Beispiele')) + '</h2><ul class="examples">';
+    html += '<section class="card"><h2>' + esc(t.examplesH2 || topicHeading(t, 'Beispiele', 'Beispiele')) + '</h2><ul class="examples">';
     t.examples.forEach(e => html += '<li>' + e + '</li>');
     html += '</ul></section>';
   }

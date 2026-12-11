@@ -21,7 +21,7 @@
     ],
     "reviewed": false,
     "introH2": "Passiv im Englischen — worum geht es?",
-    "intro": "Im <strong>Aktiv</strong> steht die handelnde Person im Mittelpunkt: <em>Shakespeare wrote the play.</em> Im <strong>Passiv</strong> rückt die Handlung selbst nach vorn: <em>The play was written by Shakespeare.</em> Das Objekt des Aktivsatzes (<em>the play</em>) wird zum Subjekt des Passivsatzes.</p><p>Man benutzt das Passiv, wenn die <strong>Handlung wichtiger ist als der Täter</strong> — oder wenn man gar nicht weiß, wer etwas getan hat. In Nachrichten, wissenschaftlichen Texten und Beschreibungen von Abläufen ist es deshalb sehr häufig.</p><p>Die Bildung ist immer gleich: eine Form von <strong>be</strong> + das <strong>past participle</strong> (die 3. Verbform). Nur das <em>be</em> ändert sich je nach Zeitform — das Partizip bleibt. Wer <em>be</em> in allen Zeiten sicher beherrscht und die unregelmäßigen Verben kennt, kann jedes Passiv bilden.</p><p>Für deutsche Lernende gibt es eine besondere Stolperfalle: Das deutsche „werden“ heißt im Passiv <strong>nicht</strong> <em>become</em>. „Ich bekam ein Geschenk“ heißt <em>I was given a present</em> — niemals <em>I became a present</em>. Auch deutsche „man“-Sätze werden im Englischen meist zum Passiv: „Man spricht hier Englisch“ → <em>English is spoken here.</em>",
+    "intro": "Im <strong>Aktiv</strong> steht die handelnde Person im Mittelpunkt: <em>Shakespeare wrote the play.</em> Im <strong>Passiv</strong> rückt die Handlung selbst nach vorn: <em>The play was written by Shakespeare.</em> Das Objekt des Aktivsatzes (<em>the play</em>) wird zum Subjekt des Passivsatzes.</p><p>Man benutzt das Passiv, wenn die <strong>Handlung wichtiger ist als der Täter</strong> — oder wenn man gar nicht weiß, wer etwas getan hat. In Nachrichten, wissenschaftlichen Texten und Beschreibungen von Abläufen ist es deshalb sehr häufig.</p><p>Die Bildung ist immer gleich: eine Form von <strong>be</strong> + das <strong>past participle</strong> (die 3. Verbform). Nur das <em>be</em> ändert sich je nach Zeitform — das Partizip bleibt. Wer <em>be</em> in allen Zeiten sicher beherrscht und die unregelmäßigen Verben kennt, kann jedes Passiv bilden.</p><p>Für deutsche Lernende gibt es eine besondere Stolperfalle: Das deutsche „werden“ heißt im Passiv <strong>nicht</strong> <em>become</em>. „Ich bekam ein Geschenk“ heißt <em>I was given a present</em> — niemals <em>I became a present</em>. Auch deutsche „man“-Sätze werden im Englischen meist zum Passiv: „Man spricht hier Englisch“ → <em>English is spoken here.</em></p><p><strong>Direkt üben:</strong> <a href=\"#uebung-1\">Übung 1 — Simple Present und Simple Past</a> · <a href=\"#uebung-2\">Übung 2 — alle Zeiten</a> · <a href=\"#uebung-3\">Übung 3 — Modalverben</a>.",
     "rules": [
       "Grundformel: eine Form von <strong>be</strong> + <strong>past participle</strong> (3. Verbform).",
       "Das Objekt des Aktivsatzes wird zum <strong>Subjekt</strong> des Passivsatzes.",
@@ -54,19 +54,58 @@
         ]
       },
       {
-        "h2": "Das Passiv in allen Zeiten",
-        "body": "Nur das <em>be</em> ändert sich. Als Beispielverb steht hier immer <em>build</em> (built – built).",
-        "list": [
-          "<strong>Simple Present:</strong> <em>am / is / are</em> + 3. Verbform — „The houses <strong>are built</strong> of wood.“",
-          "<strong>Simple Past:</strong> <em>was / were</em> + 3. Verbform — „The bridge <strong>was built</strong> in 1890.“",
-          "<strong>Present Progressive:</strong> <em>am / is / are being</em> + 3. Verbform — „A new school <strong>is being built</strong>.“",
-          "<strong>Past Progressive:</strong> <em>was / were being</em> + 3. Verbform — „The house <strong>was being painted</strong>.“",
-          "<strong>Present Perfect:</strong> <em>has / have been</em> + 3. Verbform — „The wall <strong>has been built</strong>.“",
-          "<strong>Past Perfect:</strong> <em>had been</em> + 3. Verbform — „The wall <strong>had been built</strong> before we came.“",
-          "<strong>will-Future:</strong> <em>will be</em> + 3. Verbform — „The tunnel <strong>will be built</strong> next year.“",
-          "<strong>Future Perfect:</strong> <em>will have been</em> + 3. Verbform — „By June it <strong>will have been built</strong>.“"
-        ],
-        "highlight": true
+        "h2": "Passiv in allen Zeiten: Tabelle mit Beispielen",
+        "body": "Nur das <em>be</em> ändert sich, das Partizip bleibt. Als Beispielverb steht hier immer <em>build</em> (built – built). Zum Üben: <a href=\"#uebung-2\">Passiv-Übung 2 — alle Zeiten</a>.",
+        "highlight": true,
+        "table": {
+          "head": [
+            "Zeitform",
+            "Passiv-Form",
+            "Beispiel"
+          ],
+          "rows": [
+            [
+              "<strong>Simple Present</strong>",
+              "<em>am / is / are</em> + 3. Verbform",
+              "The houses <strong>are built</strong> of wood."
+            ],
+            [
+              "<strong>Simple Past</strong>",
+              "<em>was / were</em> + 3. Verbform",
+              "The bridge <strong>was built</strong> in 1890."
+            ],
+            [
+              "<strong>Present Progressive</strong>",
+              "<em>am / is / are being</em> + 3. Verbform",
+              "A new school <strong>is being built</strong>."
+            ],
+            [
+              "<strong>Past Progressive</strong>",
+              "<em>was / were being</em> + 3. Verbform",
+              "The house <strong>was being painted</strong>."
+            ],
+            [
+              "<strong>Present Perfect</strong>",
+              "<em>has / have been</em> + 3. Verbform",
+              "The wall <strong>has been built</strong>."
+            ],
+            [
+              "<strong>Past Perfect</strong>",
+              "<em>had been</em> + 3. Verbform",
+              "The wall <strong>had been built</strong> before we came."
+            ],
+            [
+              "<strong>will-Future</strong>",
+              "<em>will be</em> + 3. Verbform",
+              "The tunnel <strong>will be built</strong> next year."
+            ],
+            [
+              "<strong>Future Perfect</strong>",
+              "<em>will have been</em> + 3. Verbform",
+              "By June it <strong>will have been built</strong>."
+            ]
+          ]
+        }
       },
       {
         "h2": "Passiv mit Modalverben",
@@ -259,7 +298,8 @@
             "answer": "is made",
             "why": "Simple Present Passiv: is + 3. Verbform."
           }
-        ]
+        ],
+        "id": "uebung-1"
       },
       {
         "title": "Passiv-Übung 2 — alle Zeiten",
@@ -345,7 +385,8 @@
             "answer": "hasn't been delivered",
             "why": "Present Perfect Passiv verneint: hasn't been + 3. Verbform."
           }
-        ]
+        ],
+        "id": "uebung-2"
       },
       {
         "title": "Passiv-Übung 3 — Modalverben und der by-Agent",
@@ -411,7 +452,8 @@
             "answer": "has to be cleaned",
             "why": "have to + be + 3. Verbform; das Subjekt ist Singular."
           }
-        ]
+        ],
+        "id": "uebung-3"
       },
       {
         "title": "Passiv-Übung 4 — Aktiv ins Passiv umformen",
@@ -477,7 +519,8 @@
             "answer": "is being built",
             "why": "Present Progressive bleibt Progressive: is being + 3. Verbform."
           }
-        ]
+        ],
+        "id": "uebung-4"
       }
     ],
     "faq": [
@@ -1573,7 +1616,7 @@
     ],
     "reviewed": false,
     "introH2": "Present Perfect im Englischen — worum geht es?",
-    "intro": "Das <strong>Present Perfect</strong> verbindet Vergangenheit und Gegenwart: eine Handlung ist <strong>gerade abgeschlossen</strong> oder <strong>dauert bis jetzt an</strong>. Wann genau etwas passiert ist, spielt keine Rolle — sonst benutzt man das Simple Past.",
+    "intro": "Das <strong>Present Perfect</strong> verbindet Vergangenheit und Gegenwart: eine Handlung ist <strong>gerade abgeschlossen</strong> oder <strong>dauert bis jetzt an</strong>.</p><p><strong>Form:</strong> <em>have / has</em> + 3. Verbform („She <strong>has finished</strong>.“)<br><strong>Gebrauch:</strong> Ergebnis oder Dauer bis jetzt — der genaue Zeitpunkt spielt keine Rolle, sonst steht das Simple Past.<br><strong>Signalwörter:</strong> <em>already, just, yet, ever, never, so far</em>; <em>since</em> (Zeitpunkt) und <em>for</em> (Zeitraum).<br><strong>Direkt üben:</strong> <a href=\"#uebung-1\">Übung 1 — Grundform</a> · <a href=\"#uebung-2\">Übung 2 — since oder for?</a>",
     "rules": [
       "Bildung: <strong>have / has</strong> + <strong>past participle</strong> (3. Verbform).",
       "<strong>since</strong> = ab einem Zeitpunkt („since 2019“); <strong>for</strong> = über einen Zeitraum („for three years“).",
@@ -1697,7 +1740,8 @@
             "answer": "has lost",
             "why": "3. Person Singular Present Perfect: has + 3. Verbform."
           }
-        ]
+        ],
+        "id": "uebung-1"
       },
       {
         "title": "Übung 2 — since oder for?",
@@ -1753,7 +1797,8 @@
             "answer": "since",
             "why": "since + Zeitpunkt (Christmas)."
           }
-        ]
+        ],
+        "id": "uebung-2"
       },
       {
         "title": "Übung 3 — Present Perfect oder Simple Past?",
@@ -1808,7 +1853,8 @@
             "answer": "✗ falsch — should be „I saw him yesterday“",
             "why": "„yesterday“ ist ein genauer Zeitpunkt — das verlangt Simple Past, nicht Present Perfect."
           }
-        ]
+        ],
+        "id": "uebung-3"
       },
       {
         "title": "Übung 4 — Signalwörter & Present Perfect Progressive",
@@ -1864,7 +1910,8 @@
             "answer": "already",
             "why": "already zeigt, dass etwas früher als erwartet passiert ist."
           }
-        ]
+        ],
+        "id": "uebung-4"
       }
     ],
     "faq": [
@@ -1908,7 +1955,7 @@
       "Simple Past Englisch",
       "unregelmäßige Verben Englisch"
     ],
-    "metaDescription": "Simple Past einfach erklärt: Bildung mit -ed, unregelmäßige Verben, Verneinung, Fragen und Signalwörter, mit kostenlosen Online-Übungen.",
+    "metaDescription": "Simple Past Übungen mit Erklärung: -ed, unregelmäßige Verben, Verneinung, Fragen, Signalwörter. {count} kostenlose Übungen mit sofortigem Feedback.",
     "related": [
       "present-perfect",
       "past-perfect",
@@ -1916,7 +1963,7 @@
     ],
     "reviewed": false,
     "introH2": "Simple Past im Englischen — worum geht es?",
-    "intro": "Das <strong>Simple Past</strong> beschreibt <strong>abgeschlossene Handlungen in der Vergangenheit</strong> — man sagt oder weiß, wann etwas passiert ist. Regelmäßige Verben bekommen die Endung <em>-ed</em>; unregelmäßige Verben haben eigene Formen (go → went, see → saw).",
+    "intro": "Das <strong>Simple Past</strong> beschreibt <strong>abgeschlossene Handlungen in der Vergangenheit</strong> — man sagt oder weiß, wann etwas passiert ist. Regelmäßige Verben bekommen die Endung <em>-ed</em>; unregelmäßige Verben haben eigene Formen (go → went, see → saw).</p><p><strong>Direkt üben:</strong> <a href=\"#uebung-1\">Übung 1 — regelmäßige Verben</a> · <a href=\"#uebung-2\">Übung 2 — unregelmäßige Verben</a> · <a href=\"#uebung-3\">Übung 3 — Verneinung und Fragen</a>.",
     "rules": [
       "Regelmäßige Verben: Infinitiv + <strong>-ed</strong> — „work → work<strong>ed</strong>“.",
       "Unregelmäßige Verben haben eigene Formen — „go → <strong>went</strong>“, „buy → <strong>bought</strong>“ (2. Spalte der Verbtabelle).",
@@ -2061,7 +2108,8 @@
             "answer": "placed",
             "why": "Regelmäßiges Verb, endet bereits auf -e: nur -d anhängen."
           }
-        ]
+        ],
+        "id": "uebung-1"
       },
       {
         "title": "Übung 2 — Unregelmäßige Verben",
@@ -2117,7 +2165,8 @@
             "answer": "met",
             "why": "Unregelmäßiges Verb: meet → met."
           }
-        ]
+        ],
+        "id": "uebung-2"
       },
       {
         "title": "Übung 3 — Verneinung und Fragen mit did",
@@ -2172,7 +2221,8 @@
             "answer": "Did",
             "why": "Frage im Simple Past mit einem normalen Verb (arrive) braucht did."
           }
-        ]
+        ],
+        "id": "uebung-3"
       },
       {
         "title": "Übung 4 — was/were und Signalwörter",
@@ -2228,7 +2278,8 @@
             "answer": "Were",
             "why": "were nach you, auch in der Frage."
           }
-        ]
+        ],
+        "id": "uebung-4"
       }
     ],
     "faq": [
@@ -2257,7 +2308,7 @@
         "a": "yesterday, last week/month/year, in 2010, … ago, when — sie nennen einen abgeschlossenen, meist konkreten Zeitpunkt in der Vergangenheit."
       }
     ],
-    "seoTitle": "Simple Past Englisch: Erklärung, Regeln & Übungen"
+    "seoTitle": "Simple Past Englisch Übungen: Erklärung & Regeln"
   },
   {
     "slug": "past-progressive",
@@ -2647,7 +2698,7 @@
       "Verknüpfungswörter Englisch",
       "however therefore although"
     ],
-    "metaDescription": "Linking words im Englischen: Liste mit deutscher Bedeutung, Komma-Regeln (however, therefore, although) und kostenlose Übungen mit sofortigem Feedback.",
+    "metaDescription": "Linking words Englisch: Liste nach Gegensatz, Grund, Folge, Ergänzung und Zeit, mit Beispielen, deutscher Bedeutung, Komma-Regeln und {count} kostenlosen Übungen.",
     "related": [
       "relativsaetze",
       "passiv",
@@ -2655,12 +2706,13 @@
     ],
     "reviewed": false,
     "introH2": "Verknüpfungswörter im Englischen — worum geht es?",
-    "intro": "<strong>Verknüpfungswörter</strong> (<em>linking words</em>) verbinden Sätze und Ideen logisch — sie zeigen Gegensatz, Grund, Folge oder eine Ergänzung. Sie machen Texte flüssiger und sind besonders im Aufsatz wichtig.",
+    "intro": "<strong>Verknüpfungswörter</strong> (<em>linking words</em>) verbinden Sätze und Ideen logisch — sie zeigen Gegensatz, Grund, Folge oder eine Ergänzung. Sie machen Texte flüssiger und sind besonders im Aufsatz wichtig.</p><p><strong>Direkt üben:</strong> <a href=\"#uebung-1\">Übung 1 — Gegensatz</a> · <a href=\"#uebung-2\">Übung 2 — Grund und Folge</a> · <a href=\"#uebung-3\">Übung 3 — Ergänzung</a>.",
     "rules": [
       "Gegensatz: <em>however, although, in contrast, nevertheless, on the other hand</em>.",
       "Grund: <em>because, since, as</em>.",
       "Folge: <em>therefore, so, as a result, consequently</em>.",
       "Ergänzung: <em>furthermore, moreover, in addition, also</em>.",
+      "Zeit: <em>first, then, after that, finally, meanwhile, afterwards</em>.",
       "<em>although</em> leitet einen ganzen Nebensatz ein; <em>however</em> steht meist am Satzanfang mit Komma."
     ],
     "examples": [
@@ -2913,7 +2965,8 @@
             "answer": "Despite",
             "why": "despite + -ing-Form (being exhausted)."
           }
-        ]
+        ],
+        "id": "uebung-1"
       },
       {
         "title": "Übung 2 — Grund und Folge",
@@ -2969,7 +3022,8 @@
             "answer": "Consequently",
             "why": "Folge → consequently, gleichbedeutend mit therefore."
           }
-        ]
+        ],
+        "id": "uebung-2"
       },
       {
         "title": "Übung 3 — Ergänzung",
@@ -3025,7 +3079,8 @@
             "answer": "Besides",
             "why": "Ergänzung eines weiteren Nachteils → besides."
           }
-        ]
+        ],
+        "id": "uebung-3"
       },
       {
         "title": "Übung 4 — despite vs although & Fehler erkennen",
@@ -3077,7 +3132,8 @@
             "answer": "Despite",
             "why": "despite + -ing-Form (having), kein eigener Nebensatz."
           }
-        ]
+        ],
+        "id": "uebung-4"
       }
     ],
     "faq": [
@@ -3126,7 +3182,9 @@
         "a": "Im Kommentar und im argumentativen Text punkten Wörter, die die Argumentation ordnen: <em>moreover, furthermore, nevertheless, whereas, consequently, on the other hand, in conclusion</em>. Wichtiger als viele verschiedene Wörter ist, dass jedes richtig sitzt. Üben kannst du das im <a href=\"../abitur-argumentative-writing.html\">Argumentative-Writing-Paket fürs Abitur</a>."
       }
     ],
-    "seoTitle": "Linking Words Englisch: Liste, Erklärung & Übungen"
+    "seoTitle": "Linking Words Englisch: Liste, Erklärung & Übungen",
+    "rulesH2": "Linking words Liste: Gegensatz, Grund, Folge, Ergänzung, Zeit",
+    "examplesH2": "Linking words Beispiele"
   },
   {
     "slug": "present-tenses",
