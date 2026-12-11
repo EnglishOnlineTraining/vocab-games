@@ -60,7 +60,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 
 | # | Item | Status | Next action | Waits on | Tier |
 |---|---|---|---|---|---|
-| 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | Blocked: freeze to 2026-12-05 | CC runs the Tier 21 per-page analysis after 12-05 | CC, after freeze | 19, 21 |
+| 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | Analysis done 2026-12-11 (PR #532): `docs/seo-1061-analysis-2026-12.md`. Google 0 clicks, 224 impr, pos 43.8; no YouTube referrals in Stats; no live edit | Shaun decides whether to apply the rewrite proposal (title, meta, 4 new H2s) | Shaun | 19, 21 |
 | 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | Blocked: Shaun [S] | Shaun picks which pair to publish | Shaun picks | 17.2 |
 | 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | Blocked: Shaun [S] | Replace the PDF file (rebuilt in PR #381; keep filename and URL) | Shaun | 9.4 |
 | 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Blocked: Shaun [S] | Decide the suffix pattern | Shaun | 8 B10 |
