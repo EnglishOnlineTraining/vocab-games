@@ -1462,6 +1462,23 @@
     "blurb": "A Country of Many Cultures · Passive Voice: Simple Present · Passive Voice: Simple Past · Writing: My Country or City"
   },
   {
+    "file": "9c-christmas-australia.html",
+    "title": "Christmas in Summer: Australia",
+    "year": 9,
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [
+      "passiv",
+      "simple-past",
+      "present-tenses"
+    ],
+    "skills": [
+      "grammar",
+      "writing"
+    ],
+    "blurb": "Christmas Down Under · Passive Voice: Present Simple · Passive Voice: Past Simple · Writing: An Email to Sydney"
+  },
+  {
     "file": "9c-future-plans-school.html",
     "title": "After Year 10: Plans and Predictions",
     "year": 9,
