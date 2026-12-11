@@ -1,5 +1,5 @@
 // E2E check for first-try answers in the submission (exercise.js eolFirstTries; agent #11,
-// docs/agent-backlog.md). A student answers wrong, presses Check, fixes the answer and
+// docs/agent-item-analysis-spec.md). A student answers wrong, presses Check, fixes the answer and
 // submits: the payload must carry the corrected answer AND the first one, as
 // first_<scoreKey>, for both backends (Apps Script gets an object, Make a flat string).
 // On localhost, isTestMode() logs the payload instead of sending it.

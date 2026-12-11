@@ -3,6 +3,28 @@
 > Moved out of `CLAUDE.md` on 2026-10-02 so the always-loaded file stays small. Text is unchanged
 > except where marked. Read this when the task touches the topic below.
 
+## German on English-only pages — deliberate exceptions to the Language rule
+
+> Moved from the Language rule in `CLAUDE.md` on 2026-11-30. The rule itself, and why it exists,
+> stay in `CLAUDE.md`.
+
+**Not covered by this rule** (deliberate):
+the site chrome `exercise.js` and `build-head.js` inject site-wide (breadcrumb,
+footer, practise button, rubric, the German half of the no-JS banner,
+`og:image:alt`, the German names in the JSON-LD), the `themen/` topic pages, and
+the ten `gr-*` pages — those target German search traffic and are marked `lang="de"`.
+The **grade scale is also exempt**: `Note 1 (Sehr gut)` … is the official German
+scale, it lives in `exercise.js`, and `scripts/check-grade-table.js` fails the build
+if a page's copy diverges.
+
+Audited 2026-09-03: the only page in the corpus that broke this was
+`9g-summer-revision.html` (a German glossary under a reading text), now English.
+`7c-dictionary-skills.html`, `msa-c-american-dream.html` and
+`msa-c-speaking-discussion.html` still carry German — all Oberschule, and in the
+dictionary-skills page the German *is* the exercise. Ask before changing those.
+
+---
+
 ## Standard features — every exercise must have these
 
 ### 1. Sticky header with back-link
@@ -417,6 +439,13 @@ schoolchildren. Shaun chose to keep Google and ask first.
 - A "Cookie-Einstellungen" button is added to the page footer (`.eol-footer .legal`, else
   `footer`, else the end of `<body>`). It clears the choice and shows the banner again.
 - Inside an iframe (`klasse7-mini` on WordPress) there is no banner and no GTM.
+- **What GTM sends (2026-11-24):** the container held no tags until 2026-11-24, so the activities
+  site sent nothing to GA4. It now has one Google Tag, `G-433XX61W7J`: the "activities" web stream of
+  the englishonline.training GA4 property (Shaun set it up in Tag Manager; nothing changed here).
+  GA4 records only visitors who accept the banner. WordPress uses that property's other stream,
+  `G-F3E7NK2FVQ` (WordPress.com's built-in GA setting). Until 2026-11-24 that tag also fed a second
+  property, "English Online" (`G-RHDDM7SSC2`), through a connected site tag; it was disconnected, so
+  "English Online" gets no new data. Use englishonline.training for everything.
 - **Don't add GTM, GA or any other tracker back as a plain `<script>`.** Load it from
   `loadGtm()`-style code behind the choice, and add it to the privacy policy.
 - **Microsoft Clarity** (project `z7d6a7n9ul`, added 2026-11-02) loads from `loadGtm()` with GTM,
@@ -426,6 +455,13 @@ schoolchildren. Shaun chose to keep Google and ask first.
   stops it (`consentv2` "denied" would only switch it to cookieless tracking). While the banner is
   open, `<body>` gets bottom padding of the banner's height so the last buttons can scroll clear.
   Check: `tests/consent-clarity.spec.js`.
+- **Monthly reporting:** during the early-month Search Console/Bing pull, copy
+  `docs/website-report-template.md` to `docs/website-report-YYYY-MM.md`. Report GA4 views, users,
+  sessions, acquisition and key events beside—not mixed with—search impressions and AI citations.
+  The first partial baseline is `docs/website-report-2026-12.md`; its GA4 sections stay "Not exported"
+  until the checks in `docs/engineering-backlog.md` item 26 are complete. Clarity supplies qualitative
+  observations, not headline traffic totals. Start with manual exports; do not add a GA4 API dependency
+  or credentials until the report format has proved useful.
 
 ### 5g. Structured data + the "Auf einen Blick" box (added 2026-08-21)
 
@@ -476,3 +512,22 @@ found by hand and are worth not reintroducing — `email` takes a bare address, 
 and `availableLanguage` is not an `Organization` property (`knowsLanguage` is).
 
 `head` now declares a real data edge to `exercise-data`; both static graph checks still pass.
+
+---
+
+## Moved from CLAUDE.md "Language rule" (2026-12-01)
+
+The rule (Shaun, 2026-09-03) stays in `CLAUDE.md`. Detail it carried before:
+
+- Applies whatever language the source material is in. Klett word lists are English–German; read the
+  German to be sure which sense is meant, then write the English definition for that sense and drop the German.
+- A German gloss lets a student match two strings and move on without processing the English, which is
+  the one thing these pages exist to make them do, so define an English word with simpler English words
+  instead of translating it.
+- **University (`uni-`) pages contain no German at all** (Shaun, 2026-10-27): not in the task, the site
+  chrome, the score card or the backup email. The level is too high for glosses, and many university
+  learners don't speak German. Like `ielts-`, they are English-only pages (`eolEnglishOnly()` /
+  `englishOnly()` / consent.js `EN`, kept in step by `scripts/check-english-only.js`), and they send no
+  German `Note`.
+- Three Oberschule pages still carry German (`7c-dictionary-skills.html`, `msa-c-american-dream.html`,
+  `msa-c-speaking-discussion.html`): ask before changing them.

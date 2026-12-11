@@ -1,0 +1,38 @@
+# Social results
+
+What each week's posts brought, from the GA4 "Social campaigns" report (sessions by `utm_source` and
+`utm_campaign`). The weekly run appends one short section and uses it to pick the next posts.
+Credits and token events go here too.
+
+## Lessons
+
+One line each, from posts Shaun deleted or rewrote before merging. Follow all of them.
+
+- 2026-11-24: business-English pages (e.g. useful phrases for business emails) suit LinkedIn as well as Facebook: LinkedIn is for professionals too, not only teachers.
+- 2026-12-07: German blog posts can go on Facebook, X and XING, in German (Shaun, on PR #519). Don't skip a week's German posts for being German.
+
+## 2026-11-24 — setup
+
+- Test posts sent: Facebook (London slang), LinkedIn (Abitur packs), X (articles). Sent before UTM
+  tagging, so no campaign data.
+- X credits topped up 2026-11-24 (Shaun). LinkedIn token set 2026-11-24 (expires about 2027-01-23).
+- GA4: the activities site sends data from 2026-11-24 (stream "activities", G-433XX61W7J, in the
+  englishonline.training property). Before that, clicks to exercise pages were not tracked at all.
+  The "Social campaigns" email (Mondays 07:00, last 28 days by Session campaign) covers both sites.
+  Only visitors who accept the cookie banner are counted, so numbers undercount.
+
+## 2026-11-30 — week 1 (posts of 24–27 Nov)
+
+- All 8 posts went out (posted.json). No GA4 "Social campaigns" email found yet, so no campaign data.
+- No new lessons: PR #444's one edit (business emails on LinkedIn too) is already the first lesson.
+- From 2026-11-29 ~11:40 UTC every "Social media posts" and "Rebuild indices" run fails at checkout
+  ("could not read Username"): `ADMIN_PAT` (set 2026-10-30) has most likely expired. No posts go out
+  until it is renewed.
+
+## 2026-12-07 — week 2 (posts of 1–7 Dec)
+
+- All posts of 1–4 Dec went out (posted.json); the two for 7 Dec are timed for later today. Workflow
+  runs green again since `ADMIN_PAT` was renewed on 2026-11-30.
+- Still no GA4 "Social campaigns" email in Gmail, so no campaign data and no mix change.
+- No new lessons: PR #460 was merged without edits.
+- X posts since the 2026-11-24 top-up: 4 sent, 2 more planned this week.

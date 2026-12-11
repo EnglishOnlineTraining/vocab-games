@@ -46,6 +46,7 @@ const KNOWN_TYPES = new Set([
   'ItemList', 'ListItem', 'BreadcrumbList',
   'FAQPage', 'Question', 'Answer',
   'DefinedTerm', 'DefinedTermSet', 'AlignmentObject',
+  'VideoObject',
 ]);
 
 const files = [

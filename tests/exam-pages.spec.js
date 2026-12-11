@@ -19,6 +19,15 @@ const REPORT = ('Problem\nAnna and Kenji did not understand each other.\nAnalysi
   + 'silence and interrupt habits made it worse.\nRecommendations\nI would suggest a weekly check. Perhaps we could ask: would it be possible to finish by Friday? '
   + 'I\'m not sure we can wait. SMART goal: owner Anna, deadline 1 March. We have agreed on the owner and the deadline.\n').repeat(4).trim() + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week without any extra cost or help from outside.';
 
+// The planning report checks the headings, a SMART goal label and its three language banks.
+const PLANNING = ('Problem\nThe licence is late and it is on the critical path.\nAnalysis\nThere is no buffer before the milestone, so the launch will slip. '
+  + 'Each dependency needs one accountable person. We lack bandwidth and capacity, so a deep dive is needed to get buy-in.\nRecommendations\n'
+  + 'SMART goal: owner Lena, deadline EOD Friday of week 6. We have agreed on the owner and the deadline.\n').repeat(4).trim()
+  + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week.';
+
+// The B2 email only checks the word count (200–250).
+const EMAIL = 'I am writing to tell you about a problem with my room. '.repeat(18).trim();
+
 const PAGES = [
   { file: '9g-class-test-9ab', cls: '#inp-class', steps: ['goRules()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
   { file: '9ab-grammar-literary-review-test', cls: '#inp-class', steps: ['goLock()', 'checkCode()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
@@ -28,6 +37,8 @@ const PAGES = [
   { file: 'uni-pm-vocabulary', cls: '#inp-group', steps: ['goRules()', 'startExam()'], gate: 2 },
   { file: 'uni-writing-task', cls: '#inp-group', steps: ['goRules()', 'startExam()'], gate: 10, essay: true },
   { file: 'uni-c2-writing-task', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: REPORT },
+  { file: 'uni-c1-planning-report', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 15, essay: PLANNING },
+  { file: 'uni-b2-writing-assessment', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'], gate: 10, essay: EMAIL },
 ];
 
 function parseBody(body) {
@@ -39,7 +50,8 @@ async function sit(page, p, { dyslexia = false, answer = '', timeUp = false } = 
   const sent = [], mail = [];
   page.on('request', (r) => { if (r.url().startsWith('mailto:')) mail.push(decodeURIComponent(r.url())); });
   await page.route((url) => SHEETS.includes(url.hostname), (route) => {
-    sent.push(parseBody(route.request().postData()));
+    const body = parseBody(route.request().postData());
+    if (!String(body.unit || '').includes('-log')) sent.push(body);   // start/leave log lines are not the hand-in
     route.fulfill({ status: 200, body: 'OK' });
   });
   await page.clock.install({ time: START });
@@ -181,6 +193,30 @@ test('exam.js timer: a class test is handed in when the time runs out', async ({
   await expect(page.locator('#s-done')).toHaveClass(/active/);
 });
 
+// Rule (Shaun, 2026-12-07): time up means the test is handed in at once, whatever is on
+// the page. No submit gate (word count, requirements, "not finished" warning) may stop it.
+// Every page on exam.js is checked here; the timed tests without a full-sitting snapshot:
+const TIMED_ONLY = [
+  { file: '9g-australia-passive-test', cls: '#inp-class', steps: ['goLock()', 'checkCode()', 'startExam()'] },
+  { file: '10c-canada-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+  { file: 'uni-c1-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+  { file: 'uni-c2-vocab-test', cls: '#inp-group', steps: ['goRules()', 'checkCode()', 'startExam()'] },
+];
+const TIMED = [...PAGES, ...TIMED_ONLY];
+
+test('every page on exam.js is in the time-up check', () => {
+  const fs = require('fs');
+  const onExam = fs.readdirSync('.').filter((f) => f.endsWith('.html') && fs.readFileSync(f, 'utf8').includes('src="exam.js"'));
+  expect(onExam.map((f) => f.replace('.html', '')).sort()).toEqual(TIMED.map((p) => p.file).sort());
+});
+
+for (const p of TIMED) {
+  test(`${p.file}: time-up hands in at once, even with requirements missing`, async ({ page }) => {
+    const got = await sit(page, { ...p, essay: 'Too short, no headings and none of the words.' }, { timeUp: true });
+    await expect(page.locator('#s-done')).toHaveClass(/active/);
+  });
+}
+
 test('a vocab test resumed after a reload keeps the dyslexia arrangement', async ({ page }) => {
   await page.goto('/9c-australia-vocab-test.html');
   await page.fill('#inp-name', 'Test Student');
@@ -224,3 +260,13 @@ test('uni-c2-writing-task: a wrong release code keeps the assessment locked', as
   await expect(page.locator('#s-lock')).toHaveClass(/active/);
   await expect(page.locator('#s-rules')).not.toHaveClass(/active/);
 });
+
+for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report', 'uni-b2-writing-assessment']) {
+  test(`${file}: a double click and the timer send one row`, async ({ page }) => {
+    let posts = 0;
+    page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+    const p = PAGES.find((x) => x.file === file);
+    await sit(page, { ...p, end: ['doSubmit(); doSubmit(); autoSubmit()'] });
+    expect(posts).toBe(1);
+  });
+}

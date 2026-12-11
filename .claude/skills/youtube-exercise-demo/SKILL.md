@@ -83,6 +83,24 @@ If it stops with `Step N would not continue`, a required writing box had no text
 `writing.json` and run again. "Not found on the page, skipped" lists answer-key gaps the page
 doesn't have; fine unless it's most of them.
 
+### Abitur pages (`record-abitur.js`)
+
+Abitur pages don't fit `record-demo.js`: no answer-key JSON, no practise mode, exercises are
+`ex1Data`/`ex2Data`/`ex3Data` const globals on the page itself, and there is no explanation
+ending (`timeline.json` always reports `"explanationShown": false` — never mention
+explanations for these). Use `record-abitur.js` instead, same arguments:
+
+```bash
+node .claude/skills/youtube-exercise-demo/record-abitur.js <unit> ~/Movies/eol-demos/<unit> ~/Movies/eol-demos/<unit>/writing.json --keep-frames
+```
+
+`writing.json` carries the hook plus the long analysis paragraph for the writing exercise
+(150–200 words, matching the page's rubric). The recorder fills Ex1 matching selects, Ex2/Ex3
+multiple choice and Ex4 ordering from the page's own data, types the essay, ticks the rubric
+self-check, and ends on the "All Exercises Complete!" score screen. One Ex1 select is still
+answered wrong on purpose (a non-explanation one — the page has none) so the red ✗ moment is
+kept. Steps 4, 5 and 7 apply unchanged.
+
 ## 4. Check the video
 
 Pull stills at 1 s (the hook card), at each timeline step plus 2 s, and at 3 s and 8 s before
@@ -106,8 +124,11 @@ Base every claim on what the video shows: `timeline.json` and the stills, not th
 `explanationShown` is false, don't mention explanations anywhere.
 
 **Short (default):**
-- **Title** — ≤ 60 characters so it doesn't truncate in the feed; main search phrase first,
-  no clickbait beyond what the video shows: `Still mixing up a and an? Fix it in 2 minutes`.
+- **Title** — ≤ 60 characters so it doesn't truncate in the feed; **default to a question
+  that names the pain point** (channel analytics 2026-11: the question-title Short
+  outperformed statement titles ~20× on feed distribution), main search phrase first, 2–3
+  hashtags at the end (e.g. `#englishgrammar #learnenglish`), no clickbait beyond what the
+  video shows: `Still mixing up a and an? #englishgrammar #learnenglish`.
 - **Description** — first ~100 characters: what it practises + the page link
   `https://activities.englishonline.training/<unit>.html` (Shorts show little text; the link
   must come first). 1–2 sentences on how the exercise works, link to

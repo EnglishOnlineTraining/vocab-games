@@ -387,6 +387,16 @@
       "file": "8c-nyc-first-day.html"
     },
     {
+      "id": "8c-new-york-past-simple",
+      "category": "8c",
+      "unit": "Unit 1",
+      "topic": "A week in New York — class test practice",
+      "grammar": "Simple past (regular, irregular, was/were, did/didn't), a little past perfect",
+      "angle": "grammar",
+      "status": "built",
+      "file": "8c-new-york-past-simple.html"
+    },
+    {
       "id": "8c-american-food",
       "category": "8c",
       "unit": "Supplementary",
@@ -1428,6 +1438,16 @@
       "angle": "writing",
       "status": "built",
       "file": "9c-melbourne-job-application.html"
+    },
+    {
+      "id": "9c-australia-jobs-modals-revision",
+      "category": "9c",
+      "unit": "Unit 1",
+      "topic": "Australia: applying for jobs, revision of modals",
+      "grammar": "Modal auxiliaries and their substitutes (can, could, may, must, have to, should, was able to, was allowed to)",
+      "angle": "grammar",
+      "status": "built",
+      "file": "9c-australia-jobs-modals-revision.html"
     },
     {
       "id": "9c-plastic-pollution",

@@ -1076,6 +1076,22 @@
     "blurb": "A Year of Festivals · Festival Vocabulary: What Is the Word? · Festival Collocations: Words That Go Together · Writing: My Favourite Festival"
   },
   {
+    "file": "8c-new-york-past-simple.html",
+    "title": "A Week in New York: Past Simple Test Practice",
+    "year": 8,
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [
+      "past-perfect",
+      "simple-past"
+    ],
+    "skills": [
+      "grammar",
+      "writing"
+    ],
+    "blurb": "Mia's Class Trip · Regular Verbs: Spelling with -ed · Irregular Verbs: Choose the Form · Irregular Verbs: Write the Form · Was and Were · Negatives with didn't · Questions in the Past · Spot the Correct Sentence · Present to Past · Past Perfect: Making the Form · Past Simple or Past Perfect? · Quick Review: Comparing and -ing · Writing: A Postcard to Your Grandma"
+  },
+  {
     "file": "8c-northeast-comparatives.html",
     "title": "New York Sights: Bigger, Better, Best",
     "year": 8,
@@ -1403,6 +1419,19 @@
       "writing"
     ],
     "blurb": "Australia in Danger · True, False or Not in the Text? · What Does It Mean? · Writing: Save Australia's Nature"
+  },
+  {
+    "file": "9c-australia-jobs-modals-revision.html",
+    "title": "Australia: Jobs and Modal Verbs – Revision",
+    "year": 9,
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "reading",
+      "writing"
+    ],
+    "blurb": "Reading: A Job on a Farm · Can, Could, May: Ability and Permission · Must, Have to, Mustn't, Needn't: Rules · Should and Ought to: Advice · Was Able to, Was Allowed to, Had to · Interview: Polite Requests and Offers · Mixed Review: Lena's First Week · Writing: Apply for a Job in Australia"
   },
   {
     "file": "9c-australia-vocab-practice.html",
@@ -3017,6 +3046,20 @@
     "blurb": "Listening: Kreuzberg Street Festival · Reading: Festival Stalls & Notice · Writing: Blog Post"
   },
   {
+    "file": "msa-c-online-safety-workshop.html",
+    "title": "MSA Practice: Online Safety Workshop",
+    "year": "msa",
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "listening",
+      "reading",
+      "writing"
+    ],
+    "blurb": "Listening: Online Safety Workshop · Reading: Tips & Notices · Writing: A Forum Reply"
+  },
+  {
     "file": "msa-c-school-recycling-scheme.html",
     "title": "MSA Practice: School Recycling Scheme",
     "year": "msa",
@@ -3195,6 +3238,20 @@
     "blurb": "Mixed Revision A · Mixed Revision B · Mixed Revision C"
   },
   {
+    "file": "msa-sample-test.html",
+    "title": "MSA English Test Sample: Full Practice Paper",
+    "year": "msa",
+    "schoolType": "oberschule",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "listening",
+      "reading",
+      "writing"
+    ],
+    "blurb": "Listening · Reading · Writing"
+  },
+  {
     "file": "quiz-grammar-easy.html",
     "title": "English Grammar Quiz — Easy",
     "year": "quiz",
@@ -3281,6 +3338,18 @@
     "blurb": "Background & Customer Satisfaction Survey · Meeting Agenda – Group Discussion · Live Meeting & Action Plan · Writing Task: Sales Letter"
   },
   {
+    "file": "uni-b2-arranging-a-meeting.html",
+    "title": "Plans and Arrangements 1: Arranging a Meeting",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "writing"
+    ],
+    "blurb": "Arrange the meeting · Language for arranging · Confirm by email"
+  },
+  {
     "file": "uni-b2-comparatives.html",
     "title": "Comparing and Recommending 1: Comparatives and Superlatives",
     "year": "uni",
@@ -3305,6 +3374,18 @@
     "blurb": "Mixed practice · Recommend it to a friend"
   },
   {
+    "file": "uni-b2-complaints-practice.html",
+    "title": "Complaints and Customer Service 3: Practice Mix",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Language for complaints · Terms and a complaint"
+  },
+  {
     "file": "uni-b2-email-practice.html",
     "title": "Email Writing 3: Practice Mix",
     "year": "uni",
@@ -3327,6 +3408,18 @@
       "grammar"
     ],
     "blurb": "Neutral or too blunt? · Make it polite · Your own request"
+  },
+  {
+    "file": "uni-b2-escalation-case.html",
+    "title": "Complaints and Customer Service 2: Escalation Case",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Escalation case · Language for replies · Terms and reply to the customer"
   },
   {
     "file": "uni-b2-introduce-yourself.html",
@@ -3377,6 +3470,18 @@
     "blurb": "Simple, continuous or perfect? · Plan your story · Write your story"
   },
   {
+    "file": "uni-b2-plans-practice.html",
+    "title": "Plans and Arrangements 3: Practice Mix",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Mixed practice · Arrange a study session"
+  },
+  {
     "file": "uni-b2-problem-calls.html",
     "title": "Problem Calls: Polite Requests, Push-Back and a Deal",
     "year": "uni",
@@ -3387,6 +3492,58 @@
       "grammar"
     ],
     "blurb": "Diplomatic phone language · Three calls · Confirm the deal"
+  },
+  {
+    "file": "uni-b2-processes-repair-request.html",
+    "title": "Processes 1: The Repair Request",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [
+      "passiv"
+    ],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Fix the process · The passive · Terms and process guide"
+  },
+  {
+    "file": "uni-b2-processes-your-own.html",
+    "title": "Processes 2: A Process You Know",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [
+      "passiv"
+    ],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Explain and improve · More passive forms · Terms and proposal"
+  },
+  {
+    "file": "uni-b2-project-plan.html",
+    "title": "Plans and Arrangements 2: Planning a Project",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Plan the project · Talking about progress · Status update"
+  },
+  {
+    "file": "uni-b2-service-desk-role-play.html",
+    "title": "Complaints and Customer Service 1: Service-Desk Role-Play",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "grammar"
+    ],
+    "blurb": "Service-desk role-play · Language for complaints · Terms and status update"
   },
   {
     "file": "uni-b2-too-enough.html",
@@ -3517,6 +3674,18 @@
       "writing"
     ],
     "blurb": "Reading & Hedging Analysis · Hedging Gap-fill · Hedging Transformation · Academic Writing with Hedging"
+  },
+  {
+    "file": "uni-management-styles.html",
+    "title": "Management Styles: the Basics and Key Vocabulary",
+    "year": "uni",
+    "schoolType": "university",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "vocabulary"
+    ],
+    "blurb": "Six ways to manage a team · Key vocabulary · Styles and decisions"
   },
   {
     "file": "uni-paraphrasing-summarizing.html",

@@ -305,7 +305,22 @@
       "group": "test"
     },
     {
+      "file": "uni-c1-planning-report.html",
+      "indexedInstead": null,
+      "group": "test"
+    },
+    {
+      "file": "uni-b2-writing-assessment.html",
+      "indexedInstead": null,
+      "group": "test"
+    },
+    {
       "file": "10c-canada-vocab-test.html",
+      "indexedInstead": null,
+      "group": "test"
+    },
+    {
+      "file": "10c-canada-vocab-test-print.html",
       "indexedInstead": null,
       "group": "test"
     },

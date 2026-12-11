@@ -9,7 +9,7 @@ don't mention explanations in the captions, description or quiz.
 
 ## Tier 1 — ESL grammar (global, English only) · why ✓
 
-- [ ] esl-pronouns — Pronouns: I/me, he/she, my/mine, myself (first test video 2026-10-30 ended on the answer list; re-record for the score-card + explanation ending)
+- [x] esl-pronouns — Pronouns: I/me, he/she, my/mine, myself — 2026-11-23 (re-recorded: score-card + explanation ending, 68 s)
 - [x] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer)
 - [x] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02
 - [x] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10
@@ -23,8 +23,8 @@ gate is no blocker: checked 2026-11-01 on true-false-not-given and task2-opinion
 `?mode=practise` opens straight on Exercise A and the recorder finds every answer-key gap
 (29/29, 19/19). Each needs a `writing.json` answer for `exD-text`. Not yet recorded end to end.
 
-- [ ] ielts-reading-true-false-not-given — True / False / Not Given
-- [ ] ielts-reading-matching-headings — Matching headings
+- [x] ielts-reading-true-false-not-given — True / False / Not Given — 2026-11-24, PR #458 (88 s, English UI except the German self-check rubric on the results screen)
+- [x] ielts-reading-matching-headings — Matching headings — 2026-11-30 (73 s; first recording failed on exD typing timeout, re-recorded with a shorter message)
 - [ ] ielts-reading-sentence-summary-completion — Sentence and summary completion
 - [ ] ielts-writing-task1-describing-trends — Task 1 line graph: describing trends
 - [ ] ielts-writing-task1-tables-bar-charts — Task 1 bar chart and table
@@ -79,3 +79,5 @@ can stay English (it tests English). No explanations on the results screen.
 School-class pages (`8c-` … `10g-`, `msa-c-`, `abitur-`) follow the school curriculum and are
 used by Shaun's own classes; ask Shaun before making videos of them. Timed tests and vocab tests
 are excluded (anti-cheat; a video would give the answers away).
+
+- [x] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending)

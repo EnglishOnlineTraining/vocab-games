@@ -37,7 +37,8 @@ then resets the aggregate outputs every page touches (the `SHARED` list in
 and review hubs, `themen/`, `data/exercises.json`, the hub pages' entries in
 `data/lastmod.json`, and cards derived for new pages in `data/hub-cards.json`)
 to the branch's merge-base. A PR commits only its own pages and data, so two
-page PRs no longer conflict in generated files. `rebuild-indices.yml` runs
+page PRs no longer conflict in generated files. `index.html` is the exception: only its
+`<!-- NAME:START -->` blocks go back to the base, so a hand edit to its title, meta, H1 or intro lands in a PR. `rebuild-indices.yml` runs
 `build.js --full` on `main` after each merge and commits the aggregates.
 
 - On a branch, the local hub and sitemap don't list a new page. That is expected;
@@ -97,3 +98,12 @@ Pages that should not be indexed go in `data/noindex.json`; see
 If `--check` fails, read the files it lists. If a rebuild changes them, commit
 the rebuild. If a second build still changes them, the generator is not
 deterministic: fix the script, not the output.
+
+---
+
+## Moved from CLAUDE.md "Definition of done" (2026-12-01)
+
+State a success criterion per step before doing it, and check it before moving on: "add scoring" becomes
+"pass a `scoreKey`, confirm `#score-display` renders, confirm the payload carries `score`/`grade`"; "fix the
+bug" becomes "reproduce it, then confirm the fix removes it." Weak criteria ("make it work") lead to
+false-done reports.

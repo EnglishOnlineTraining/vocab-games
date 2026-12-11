@@ -245,6 +245,13 @@
             "title": "A Taxi Ride in NYC",
             "meta": "read a New York taxi driver’s tour of the city, practise city words, British and American English, and describing a photo.",
             "tag": "Writing"
+          },
+          {
+            "href": "8c-new-york-past-simple.html",
+            "icon": "🗽",
+            "title": "A Week in New York: Past Simple Test Practice",
+            "meta": "a class trip to New York. Practise the simple past (regular, irregular, was/were, did/didn't) and a little past perfect at A2 level.",
+            "tag": "Grammar & Writing"
           }
         ]
       },
@@ -493,6 +500,27 @@
             "title": "Australia — Vocabulary Practice",
             "meta": "Practise the 26 Australia words: what each one means and how to use it in a sentence, with instant feedback.",
             "tag": "Vocabulary"
+          },
+          {
+            "href": "9c-australia-environment-dangers.html",
+            "icon": "🔥",
+            "title": "Australia Part 1: Dangers to the Environment",
+            "meta": "droughts, bushfires, coral bleaching and invasive species in Australia, with self-marking questions and a writing task.",
+            "tag": "Reading & Writing"
+          },
+          {
+            "href": "9c-animals-down-under.html",
+            "icon": "🦘",
+            "title": "Australia Part 2: Animals Down Under",
+            "meta": "Free Year 9 English reading practice about Australian animals: kangaroos, koalas, the platypus, wombats and emus, with self-marking questions and an email task.",
+            "tag": "Reading & Writing"
+          },
+          {
+            "href": "9c-australia-jobs-modals-revision.html",
+            "icon": "🦘",
+            "title": "Australia: Jobs and Modal Verbs – Revision",
+            "meta": "apply for a job in Australia and practise can, could, may, must, have to, should, was able to and was allowed to in 7 exercises.",
+            "tag": "Reading & Writing"
           }
         ]
       },
@@ -623,20 +651,6 @@
             "title": "Halloween: From Turnips to Jack-o'-Lanterns",
             "meta": "reading, vocabulary, simple past and present perfect, instant feedback, creative writing and a printable PDF.",
             "tag": "Reading & Vocabulary"
-          },
-          {
-            "href": "9c-animals-down-under.html",
-            "icon": "🦘",
-            "title": "Australia Part 2: Animals Down Under",
-            "meta": "Free Year 9 English reading practice about Australian animals: kangaroos, koalas, the platypus, wombats and emus, with self-marking questions and an email task.",
-            "tag": "Reading & Writing"
-          },
-          {
-            "href": "9c-australia-environment-dangers.html",
-            "icon": "🔥",
-            "title": "Australia Part 1: Dangers to the Environment",
-            "meta": "droughts, bushfires, coral bleaching and invasive species in Australia, with self-marking questions and a writing task.",
-            "tag": "Reading & Writing"
           }
         ]
       },
@@ -2261,6 +2275,13 @@
         "heading": null,
         "cards": [
           {
+            "href": "msa-sample-test.html",
+            "icon": "📝",
+            "title": "Full Sample Test",
+            "meta": "A complete MSA-style paper: four recordings, reading &amp; writing",
+            "tag": "Listening, Reading &amp; Writing"
+          },
+          {
             "href": "msa-c-school-trip-announcement.html",
             "icon": "🎒",
             "title": "School Trip",
@@ -2406,6 +2427,13 @@
             "title": "Gemischte Wiederholung",
             "meta": "24 Fragen aus allen Units · verteiltes Üben",
             "tag": "Review"
+          },
+          {
+            "href": "msa-c-online-safety-workshop.html",
+            "icon": "🔒",
+            "title": "MSA Practice: Online Safety Workshop",
+            "meta": "Free Oberschule MSA exam practice built around an Online Safety Workshop, covering Listening, Reading and Writing exam-style tasks.",
+            "tag": "Listening & Reading"
           }
         ]
       }
@@ -2421,18 +2449,53 @@
         },
         "cards": [
           {
-            "href": "uni-b2-email-practice.html",
-            "icon": "✉️",
-            "title": "Email Writing 3: Practice Mix",
-            "meta": "choose polite, neutral wording in ten gaps, then write a short reply to an email.",
+            "href": "uni-b2-arranging-a-meeting.html",
+            "icon": "📅",
+            "title": "Plans and Arrangements 1: Arranging a Meeting",
+            "meta": "arrange a meeting with three private calendars, decide who changes their plans and why, then confirm it in a short email.",
             "tag": "Writing"
           },
           {
-            "href": "uni-b2-write-an-email.html",
-            "icon": "✉️",
-            "title": "Email Writing 2: Write an Email",
-            "meta": "choose the right structure and linking words in ten gaps, then write a 100–130 word email and give a partner feedback.",
-            "tag": "Writing"
+            "href": "uni-b2-project-plan.html",
+            "icon": "🗂️",
+            "title": "Plans and Arrangements 2: Planning a Project",
+            "meta": "plan a two-month student project with MoSCoW, forecast what will be done by each deadline, cut two milestones and write a status update.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-plans-practice.html",
+            "icon": "🗓️",
+            "title": "Plans and Arrangements 3: Practice Mix",
+            "meta": "twelve mixed gaps on plans, arrangements, deadlines and meeting language, then a short message arranging a study session.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-comparatives.html",
+            "icon": "⚖️",
+            "title": "Comparing and Recommending 1: Comparatives and Superlatives",
+            "meta": "choose comparatives and superlatives in twelve gaps, then compare two flats, cities, apps or courses with your group.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-too-enough.html",
+            "icon": "🏙️",
+            "title": "Comparing and Recommending 2: too and enough",
+            "meta": "choose too, enough and related forms in twelve gaps, then write a recommendation for a flat, city, app or course.",
+            "tag": "Reading"
+          },
+          {
+            "href": "uni-b2-comparing-practice.html",
+            "icon": "🎯",
+            "title": "Comparing and Recommending 3: Practice Mix",
+            "meta": "choose comparatives, superlatives, too and enough in twelve mixed gaps, then write three sentences of your own.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-problem-calls.html",
+            "icon": "📞",
+            "title": "Problem Calls: Polite Requests, Push-Back and a Deal",
+            "meta": "diplomatic phone phrases in ten gaps, three problem-call role-plays with hidden goals and a short email to confirm the deal.",
+            "tag": "Grammar"
           },
           {
             "href": "uni-b2-email-register.html",
@@ -2442,10 +2505,24 @@
             "tag": "Grammar"
           },
           {
-            "href": "uni-b2-narrative-tenses.html",
+            "href": "uni-b2-write-an-email.html",
+            "icon": "✉️",
+            "title": "Email Writing 2: Write an Email",
+            "meta": "choose the right structure and linking words in ten gaps, then write a 100–130 word email and give a partner feedback.",
+            "tag": "Writing"
+          },
+          {
+            "href": "uni-b2-email-practice.html",
+            "icon": "✉️",
+            "title": "Email Writing 3: Practice Mix",
+            "meta": "choose polite, neutral wording in ten gaps, then write a short reply to an email.",
+            "tag": "Writing"
+          },
+          {
+            "href": "uni-b2-past-continuous-stories.html",
             "icon": "📖",
-            "title": "Narrative Tenses 3: Practice with All Three Tenses",
-            "meta": "choose between the past simple, past continuous and past perfect in three short stories, then plan a story of your own.",
+            "title": "Narrative Tenses 1: Past Simple and Past Continuous",
+            "meta": "choose the past simple or past continuous in twelve gaps, then write a short story with your group.",
             "tag": "Grammar"
           },
           {
@@ -2456,10 +2533,10 @@
             "tag": "Grammar"
           },
           {
-            "href": "uni-b2-past-continuous-stories.html",
+            "href": "uni-b2-narrative-tenses.html",
             "icon": "📖",
-            "title": "Narrative Tenses 1: Past Simple and Past Continuous",
-            "meta": "choose the past simple or past continuous in twelve gaps, then write a short story with your group.",
+            "title": "Narrative Tenses 3: Practice with All Three Tenses",
+            "meta": "choose between the past simple, past continuous and past perfect in three short stories, then plan a story of your own.",
             "tag": "Grammar"
           },
           {
@@ -2526,6 +2603,13 @@
           "id": "level-c1"
         },
         "cards": [
+          {
+            "href": "uni-management-styles.html",
+            "icon": "🧭",
+            "title": "Management Styles: the Basics and Key Vocabulary",
+            "meta": "six management styles in a short reading, ten key words such as delegate, buy-in and autonomy, and how each style makes decisions.",
+            "tag": "Vocabulary"
+          },
           {
             "href": "uni-c1-vocab-practice.html",
             "icon": "📚",
@@ -2613,32 +2697,39 @@
         },
         "cards": [
           {
-            "href": "uni-b2-problem-calls.html",
-            "icon": "📞",
-            "title": "Problem Calls: Polite Requests, Push-Back and a Deal",
-            "meta": "diplomatic phone phrases in ten gaps, three problem-call role-plays with hidden goals and a short email to confirm the deal.",
+            "href": "uni-b2-complaints-practice.html",
+            "icon": "🧾",
+            "title": "Complaints and Customer Service 3: Practice Mix",
+            "meta": "complaints and customer service. Twelve gaps on indirect questions, complaint phrases and collocations, plus a short complaint.",
             "tag": "Grammar"
           },
           {
-            "href": "uni-b2-comparatives.html",
+            "href": "uni-b2-escalation-case.html",
             "icon": "⚖️",
-            "title": "Comparing and Recommending 1: Comparatives and Superlatives",
-            "meta": "choose comparatives and superlatives in twelve gaps, then compare two flats, cities, apps or courses with your group.",
+            "title": "Complaints and Customer Service 2: Escalation Case",
+            "meta": "a complaints team decides how to handle a cancelled course, weighs four options, and writes a reply to the customer.",
             "tag": "Grammar"
           },
           {
-            "href": "uni-b2-comparing-practice.html",
-            "icon": "🎯",
-            "title": "Comparing and Recommending 3: Practice Mix",
-            "meta": "choose comparatives, superlatives, too and enough in twelve mixed gaps, then write three sentences of your own.",
+            "href": "uni-b2-service-desk-role-play.html",
+            "icon": "📞",
+            "title": "Complaints and Customer Service 1: Service-Desk Role-Play",
+            "meta": "a faulty-delivery role-play. Ask indirect questions to find the facts, then agree a remedy with reasons.",
             "tag": "Grammar"
           },
           {
-            "href": "uni-b2-too-enough.html",
-            "icon": "🏙️",
-            "title": "Comparing and Recommending 2: too and enough",
-            "meta": "choose too, enough and related forms in twelve gaps, then write a recommendation for a flat, city, app or course.",
-            "tag": "Reading"
+            "href": "uni-b2-processes-repair-request.html",
+            "icon": "🔧",
+            "title": "Processes 1: The Repair Request",
+            "meta": "put a laptop repair process in order, find the bottleneck and agree one improvement.",
+            "tag": "Grammar"
+          },
+          {
+            "href": "uni-b2-processes-your-own.html",
+            "icon": "🔧",
+            "title": "Processes 2: A Process You Know",
+            "meta": "explain a process from your city or field with the passive, choose one improvement and recommend it in an email.",
+            "tag": "Grammar"
           }
         ]
       },

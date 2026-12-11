@@ -1,0 +1,41 @@
+# GitHub Pages (Jekyll) serves every file in the repo. Keep internal files off the live host.
+# Never exclude anything a page loads or links: *.html, exercise.js, style.css, the other
+# shared *.js/*.css, images, site.webmanifest, sitemap*.xml, robots.txt, llms.txt, CNAME,
+# the two verification .txt files, blog/ (images), themen/, and these data/ paths:
+# exercises.json, explanations.json, ielts-terms.json, answer-keys/, vocab-practice/.
+# Dot-folders (.claude, .github) and _social/ are already skipped by Jekyll.
+exclude:
+  - CLAUDE.md
+  - AGENTS.md
+  - STYLE.md
+  - VOICE.md
+  - README.md
+  - CONTRIBUTING.md
+  - FCC-SETUP.md
+  - competitor-feature-ideas.md
+  - docs
+  - scripts
+  - tests
+  - fetch_gsc.py
+  - requirements-gsc.txt
+  - package.json
+  - playwright.config.js
+  - test-*.js
+  - make-grader.js
+  - topic-pool.js
+  - topic-pool.json
+  - esl-grammar-pool.js
+  - esl-grammar-pool.json
+  - apps-script.gs
+  - level-test-apps-script.gs
+  - data/audit-skills-state.json
+  - data/hub-cards.json
+  - data/item-changes.json
+  - data/lastmod.json
+  - data/noindex.json
+  - data/quizzes.json
+  - data/review-eval.json
+  - data/topics.json
+  - data/unlisted.json
+  - data/vocab-tests
+  - data/wordpress-1763.json

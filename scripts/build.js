@@ -24,7 +24,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { execFileSync } = require('child_process');
+const { execFileSync, spawnSync } = require('child_process');
 const { NODES, VALIDATORS, CHECKERS, MANUAL, SHARED } = require('./pipeline.js');
 
 const ROOT = path.join(__dirname, '..');
@@ -224,18 +224,25 @@ function mermaid() {
 // ---- running ------------------------------------------------------------
 // --check stays quiet on success: step output is held back and shown only for
 // the step that fails. BUILD_VERBOSE=1 restores the full stream.
-let quiet = false, stepsRun = 0;
+// A plain build counts the known per-item `⚠ WARN [` lines instead of listing them, so a new
+// kind of warning stands out; BUILD_VERBOSE=1 lists them all.
+let quiet = false, stepsRun = 0, warnCount = 0;
+const WARN_LINE = /^⚠ WARN \[/;
+const countWarn = (text) => text.split('\n').filter((l) => !(WARN_LINE.test(l) && ++warnCount)).join('\n');
 function run(script) {
   if (!quiet) process.stdout.write(`\n▸ ${script}\n`);
   stepsRun++;
-  try {
-    execFileSync(process.execPath, [path.join(ROOT, script)], { cwd: ROOT, stdio: quiet ? 'pipe' : 'inherit' });
-  } catch (e) {
-    if (quiet) { process.stdout.write(`\n▸ ${script}\n`); process.stdout.write(e.stdout || ''); process.stderr.write(e.stderr || ''); }
-    // The step already printed its own errors above; name it instead of dumping a stack trace.
-    console.error(`\n✗ ${script} failed (exit ${e.status}). Read the lines above this one, then re-run: node ${script}`);
-    process.exit(1);
+  const r = spawnSync(process.execPath, [path.join(ROOT, script)], { cwd: ROOT, encoding: 'utf8', maxBuffer: 1 << 28 });
+  const show = quiet || process.env.BUILD_VERBOSE ? (t) => t : countWarn;
+  if (r.status === 0) {
+    if (!quiet) { process.stdout.write(show(r.stdout)); process.stderr.write(show(r.stderr)); }
+    return;
   }
+  if (quiet) process.stdout.write(`\n▸ ${script}\n`);
+  process.stdout.write(r.stdout); process.stderr.write(r.stderr);
+  // The step already printed its own errors above; name it instead of dumping a stack trace.
+  console.error(`\n✗ ${script} failed (exit ${r.status}). Read the lines above this one, then re-run: node ${script}`);
+  process.exit(1);
 }
 
 // Only files the graph claims to produce count as "stale". Scoping this to the
@@ -274,6 +281,17 @@ function branchBase() {
     return null;
   }
 }
+// index.html mixes generated blocks (<!-- NAME:START ... NAME:END -->) with hand-written
+// copy (title, meta, H1, top bar, intro). Reset only the blocks to the base; keep the
+// branch's own file elsewhere, so a hand edit can land in a PR. ponytail: blocks are
+// matched by name and must not nest; a block missing at base is left as built.
+const HOME = 'index.html';
+const BLOCK = /<!-- (\w+):START[\s\S]*?<!-- \1:END -->/g;
+function keepHandEdits(abs, baseText) {
+  const atBase = Object.fromEntries((baseText.match(BLOCK) || []).map((b) => [b.match(/^<!-- (\w+):/)[1], b]));
+  const mine = fs.readFileSync(abs, 'utf8');
+  fs.writeFileSync(abs, mine.replace(BLOCK, (b, n) => atBase[n] || b));
+}
 function restoreShared(base) {
   const res = SHARED.map(toRe);
   const atBase = git('ls-tree', '-r', '--name-only', base).split('\n').filter(Boolean);
@@ -281,7 +299,8 @@ function restoreShared(base) {
   const baseFile = (f) => execFileSync('git', ['show', `${base}:${f}`], { cwd: ROOT, maxBuffer: 1 << 28 });
   files.forEach((f) => {
     const abs = path.join(ROOT, f);
-    if (atBase.includes(f)) fs.writeFileSync(abs, baseFile(f));
+    if (f === HOME) keepHandEdits(abs, baseFile(f).toString('utf8'));
+    else if (atBase.includes(f)) fs.writeFileSync(abs, baseFile(f));
     else fs.rmSync(abs, { force: true });
   });
   const json = (f, from) => JSON.parse(from ? baseFile(f) : fs.readFileSync(path.join(ROOT, f), 'utf8'));
@@ -385,6 +404,7 @@ if (!wanted.length) {
 
 const base = branchBase();
 if (base) restoreShared(base);
+if (warnCount) console.log(`\n⚠ ${warnCount} known warnings not listed (BUILD_VERBOSE=1 lists them)`);
 
 if (flags.has('--check')) {
   const expected = mermaid();

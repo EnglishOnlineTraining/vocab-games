@@ -15,6 +15,8 @@ const PAGES = [
     setup: "sName = 'Test Student'; sGroup = 'Test'; vocabCheck = () => ({ ok: true, mvF: [], rvF: [], lkF: [] });" },
   { file: 'uni-c2-writing-task', level: 'standard',
     setup: "sName = 'Test Student'; sGroup = 'Test'; vocabCheck = () => ({ ok: true, cnF: [], sfF: [], dcF: [] });" },
+  { file: 'uni-c1-planning-report', level: 'standard',
+    setup: "sName = 'Test Student'; sGroup = 'Test'; vocabCheck = () => ({ ok: true, csF: [], plF: [], dcF: [] });" },
 ];
 
 function parseBody(body) {

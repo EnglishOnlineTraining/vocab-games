@@ -551,6 +551,27 @@ function faqPage(url, faq) {
  * `<` is escaped to < so a description containing markup can never close the
  * script element early — the standard defence, and cheap.
  */
+/**
+ * A YouTube video shown on the page (data/videos.json). thumbnailUrl points at
+ * YouTube's own still, which only crawlers fetch: the visible block shows no
+ * YouTube image, so a visitor's browser contacts YouTube only after they press play.
+ * No `url`: validate-schema.js keeps node urls on this site.
+ */
+function videoObject(url, v) {
+  const m = Math.floor(v.seconds / 60);
+  return {
+    '@type': 'VideoObject',
+    '@id': url + '#video',
+    name: v.name,
+    description: v.description,
+    thumbnailUrl: `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`,
+    uploadDate: v.uploadDate,
+    duration: `PT${m ? m + 'M' : ''}${v.seconds % 60}S`,
+    embedUrl: `https://www.youtube-nocookie.com/embed/${v.youtubeId}`,
+    isPartOf: { '@id': url + '#resource' },
+  };
+}
+
 function serialise(nodes) {
   const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': nodes })
     .replace(/</g, '\\u003C');
@@ -580,5 +601,6 @@ module.exports = {
   hubPage,
   webPage,
   faqPage,
+  videoObject,
   serialise,
 };

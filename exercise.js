@@ -395,6 +395,32 @@ function eolDraftOfferResume() {
 
 document.addEventListener('DOMContentLoaded', eolDraftInit);
 
+/* Live writing checklist: any <textarea data-min-words="N"> gets a line under it with
+   its word count against N, paragraphs and linking words. Instant, in the browser,
+   nothing sent. ponytail: linking words are a fixed list matched as whole words, so it
+   counts uses, not whether they are used well; the teacher feedback covers that. */
+var EOL_LINKERS = /\b(however|therefore|moreover|furthermore|in addition|for example|for instance|as a result|on the other hand|in contrast|consequently|although|while|whereas|firstly|secondly|finally|in conclusion|overall|because|since|such as)\b/gi;
+function eolWritingCheck(ta) {
+  var min = +ta.getAttribute('data-min-words'), v = ta.value.trim();
+  var words = v ? v.split(/\s+/).length : 0;
+  var paras = v ? v.split(/\n\s*\n/).filter(function(p) { return p.trim(); }).length : 0;
+  var links = (v.match(EOL_LINKERS) || []).length;
+  return (words >= min ? '✓ ' : '') + words + ' / ' + min + ' words · ' + paras
+    + (paras === 1 ? ' paragraph' : ' paragraphs') + ' · ' + links + (links === 1 ? ' linking word' : ' linking words');
+}
+document.addEventListener('DOMContentLoaded', function() {
+  document.querySelectorAll('textarea[data-min-words]').forEach(function(ta) {
+    var out = document.createElement('p');
+    out.className = 'form-hint eol-wcheck';
+    out.setAttribute('aria-live', 'polite');
+    ta.insertAdjacentElement('afterend', out);
+    var upd = function() { out.textContent = eolWritingCheck(ta); };
+    ta.addEventListener('input', upd);
+    ta.addEventListener('focus', upd);
+    setTimeout(upd, 0);   // after a saved draft is restored
+  });
+});
+
 /* ============================================================
    WRITING RUBRIC — PRACTISE MODE ONLY
    Class submissions are marked by the teacher, so the rubric is
@@ -836,7 +862,7 @@ function eolWrongSummary() {
 
 /*
  * Each gap's first answer, as { first_<scoreKey>: { gap: answer } }, for item analysis
- * (agent #11, docs/agent-backlog.md). The submitted answers are mostly the ones a
+ * (agent #11, docs/agent-item-analysis-spec.md). The submitted answers are mostly the ones a
  * student corrected after Check showed red, so they make every gap look easy; the
  * first answer is what the student actually knew. A gap never checked has no entry.
  */
@@ -2018,6 +2044,7 @@ function eolInjectChrome() {
     + '.eol-footer a{color:var(--teal,#2b7a78);text-decoration:none;font-weight:600}'
     + '.eol-footer a:hover{text-decoration:underline}'
     + '.eol-footer .legal{opacity:.85;font-weight:400}'
+    + '.eol-footer .eol-byline{margin:0 0 .7rem}'
     /* --- accessibility + rubric (self-contained: 15 framework pages never load style.css) --- */
     + '.eol-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;'
       + 'clip:rect(0 0 0 0);white-space:nowrap;border:0}'
@@ -2095,8 +2122,10 @@ function eolInjectChrome() {
     var f = document.createElement('footer');
     f.id = 'eol-footer';
     f.className = 'eol-footer';
+    // Visible author line (SEO backlog 28.2): same name and About URL as the Person node in scripts/schema.js.
+    var by = '<p class="eol-byline" id="eol-byline">By <a href="https://englishonline.training/about/">Shaun Trezise</a>, English teacher in Berlin</p>';
     if (eolEnglishOnly()) {
-      f.innerHTML =
+      f.innerHTML = by +
         '<nav aria-label="Pages">'
         + '<a href="' + eolEnglishHub()[0] + '">' + eolEnglishHub()[1] + ' practice</a>'
         + '<a href="activities.html">All exercises</a>'
@@ -2111,7 +2140,7 @@ function eolInjectChrome() {
       return;
     }
     f.setAttribute('lang', 'de');   // German chrome inside a lang="en" page
-    f.innerHTML =
+    f.innerHTML = by.replace('By <a','<span lang="en">By <a').replace('Berlin</p>','Berlin</span></p>') +
       '<nav aria-label="Seiten">'
       + '<a href="activities.html">Alle Übungen</a>'
       + '<a href="grammar-activities.html">Grammatik-Übungen</a>'

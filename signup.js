@@ -25,7 +25,12 @@
  *   lead-teachers-three-tasks.html       194481686730245820   EOL – Teachers
  *   it-activities.html, it-*.html        201429308373206244   EOL – IT English (monthly drip)
  *   lead-story-structures.html           200478242193278763   General
+ *   esl-*.html exercise pages            206105745812358613   EOL – ESL
  *   WP /business-english/ (page 1965)    202582978405074821   Corporate enquiries (opt-in box beside the enquiry form)
+ *
+ * Each lead form also sets the subscriber field `freebie` (FREEBIE below), which the
+ * "Lead Magnet Delivery" automation branches on, so a subscriber who later joins a second
+ * freebie group still gets that freebie's email. Forms not listed (IT, corporate) set none.
  *
  * The endpoint is the one MailerLite's own embed code posts to. It is not part
  * of their documented API, so if signups stop, check it here first.
@@ -33,6 +38,15 @@
 (function () {
   'use strict';
   var ENDPOINT = 'https://assets.mailerlite.com/jsonp/2491182/forms/';
+  // Form ID -> value of the `freebie` subscriber field (MailerLite field id 2859742).
+  var FREEBIE = {
+    '194481680761750752': 'msa',
+    '194481679194129434': 'abitur',
+    '194481682855757151': 'business',
+    '194481686730245820': 'teachers',
+    '200478242193278763': 'general',
+    '206105745812358613': 'esl'
+  };
   var PRIVACY = 'https://englishonline.training/privacy-policy/';
 
   var TEXT = {
@@ -92,6 +106,7 @@
     var hp = el('div', { 'class': 'eol-signup-hp', 'aria-hidden': 'true' });
     hp.appendChild(el('input', { type: 'text', name: 'website', tabindex: '-1', autocomplete: 'off' }));
     var btn = el('button', { type: 'submit' }, t.button);
+    if (FREEBIE[formId]) form.appendChild(el('input', { type: 'hidden', name: 'fields[freebie]', value: FREEBIE[formId] }));
     form.appendChild(label);
     form.appendChild(email);
     form.appendChild(hp);
@@ -131,6 +146,7 @@
 
       var data = new FormData();
       data.append('fields[email]', email.value.trim());
+      if (FREEBIE[formId]) data.append('fields[freebie]', FREEBIE[formId]);
       data.append('ml-submit', '1');
       data.append('anticsrf', 'true');
 

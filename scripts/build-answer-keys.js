@@ -134,7 +134,7 @@ function build() {
   }
 
   // index.json lists every unit id, for readers that cannot list a directory over
-  // HTTP (apps-script.gs's itemstats, agent #11 in docs/agent-backlog.md).
+  // HTTP (apps-script.gs's itemstats, agent #11 in docs/agent-item-analysis-spec.md).
   const indexBody = JSON.stringify({ units: Object.keys(keys).sort() }, null, 1) + '\n';
   const indexDest = path.join(OUTDIR, 'index.json');
   if (!fs.existsSync(indexDest) || fs.readFileSync(indexDest, 'utf8') !== indexBody) fs.writeFileSync(indexDest, indexBody);

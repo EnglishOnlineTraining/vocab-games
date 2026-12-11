@@ -23104,39 +23104,542 @@
    }
   }
  },
- "9c-christmas-australia": {
+ "uni-management-styles": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. The manager does the admin and asks: “How can I help?”",
+     "correct": "servant",
+     "why": "Putting the team’s needs first and removing obstacles is servant leadership."
+    },
+    "g2": {
+     "label": "2. The event director chooses the venue alone: “Book it today.”",
+     "correct": "autocratic",
+     "why": "The director decides alone and gives an instruction: autocratic."
+    },
+    "g3": {
+     "label": "3. The greenest festival in Europe; each person takes on a new challenge.",
+     "correct": "transformational",
+     "why": "A vision that inspires people to grow is transformational."
+    },
+    "g4": {
+     "label": "4. The manager asks everyone’s view and the team decides together.",
+     "correct": "democratic",
+     "why": "The team is involved in the decision: democratic (participative)."
+    },
+    "g5": {
+     "label": "5. A bonus for 200 tickets; no place next year if you miss it.",
+     "correct": "transactional",
+     "why": "Targets, rewards and consequences are the transactional style."
+    },
+    "g6": {
+     "label": "6. “You know this better than I do. Decide, and tell me afterwards.”",
+     "correct": "laissez-faire",
+     "why": "The manager hands the decision to the experts: laissez-faire (delegative)."
+    },
+    "g7": {
+     "label": "7. According to the text, most good managers ___.",
+     "correct": "adapt their style to the situation",
+     "why": "The last paragraph says they adapt to the situation, the task and the people."
+    }
+   }
+  },
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Nobody likes a boss who checks every email. She tends to ___ her team.",
+     "correct": "micromanage",
+     "why": "To micromanage is to control every small detail of other people’s work."
+    },
+    "g2": {
+     "label": "2. She knows when to ___ tasks to others.",
+     "correct": "delegate",
+     "why": "To delegate a task to someone is to give it to them to do."
+    },
+    "g3": {
+     "label": "3. If the team doesn’t agree with the plan, you won’t get their ___.",
+     "correct": "buy-in",
+     "why": "Buy-in is people’s agreement and support for a plan."
+    },
+    "g4": {
+     "label": "4. Our manager gives us a lot of ___: we choose how and when we work.",
+     "correct": "autonomy",
+     "why": "Autonomy is the freedom to decide for yourself."
+    },
+    "g5": {
+     "label": "5. In a ___ organisation, decisions are made by senior management and passed down.",
+     "correct": "top-down",
+     "why": "Top-down: decisions come from the top and go down to staff."
+    },
+    "g6": {
+     "label": "6. She is very ___: she helps set up the stalls herself.",
+     "correct": "hands-on",
+     "why": "A hands-on manager is personally involved in the work."
+    },
+    "g7": {
+     "label": "7. Good training and trust ___ staff to solve problems without permission.",
+     "correct": "empower",
+     "why": "To empower someone is to give them the confidence and authority to act."
+    },
+    "g8": {
+     "label": "8. Before he changes the budget, the director will ___ the finance team.",
+     "correct": "consult",
+     "why": "To consult people is to ask for their views before deciding."
+    },
+    "g9": {
+     "label": "9. If something goes wrong, there is clear ___: everyone knows who is responsible.",
+     "correct": "accountability",
+     "why": "Accountability means being responsible for results and able to explain them."
+    },
+    "g10": {
+     "label": "10. The CEO can ___ a decision made by the team.",
+     "correct": "overrule",
+     "why": "To overrule a decision is to cancel it using higher authority."
+    }
+   }
+  },
+  "exC": {
+   "gaps": {
+    "g1": {
+     "label": "1. An autocratic manager usually makes a ___ decision.",
+     "correct": "top-down",
+     "why": "The autocratic manager decides alone, so the decision comes from the top."
+    },
+    "g2": {
+     "label": "2. Asks for everyone’s views, then decides alone: the manager is being ___.",
+     "correct": "consultative",
+     "why": "Listening first and then deciding alone is a consultative decision."
+    },
+    "g3": {
+     "label": "3. Keeps talking until every person agrees: the team is aiming for ___.",
+     "correct": "consensus",
+     "why": "Consensus means everyone agrees."
+    },
+    "g4": {
+     "label": "4. A laissez-faire manager often ___ the decision to the people who do the work.",
+     "correct": "delegates",
+     "why": "Laissez-faire managers give decisions to the team: they delegate."
+    }
+   }
+  }
+ },
+ "msa-c-online-safety-workshop": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {"label": "1. What time does the workshop start?", "correct": "1:15", "why": "The recording says the workshop starts at one fifteen."},
+    "g2": {"label": "2. Where is the workshop?", "correct": "library", "why": "The recording says the workshop takes place in the library."},
+    "g3": {"label": "3. Who leads the workshop?", "correct": "police expert", "why": "The recording says Ms Carter is an expert from a local police team."},
+    "g4": {"label": "4. What to bring", "correct": "phone or tablet", "why": "The recording says students should bring their own phone or tablet, not laptops."},
+    "g5": {"label": "5. How to sign up", "correct": "office list", "why": "The recording says to put your name on the list in the school office before Monday."},
+    "g6": {"label": "6. What happened to Sam last month", "correct": "strangers messaged", "why": "Sam says someone he did not know sent him messages."},
+    "g7": {"label": "7. What Sam did", "correct": "blocked", "why": "Sam says he blocked the account but did not tell anyone."},
+    "g8": {"label": "8. The girl's mistake", "correct": "same password", "why": "The girl says she uses the same password for everything, and Ms Carter says that is a big mistake."}
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {"label": "1. Jonas — one password everywhere", "correct": "Strong passwords", "why": "The text says you should never use the same password twice."},
+    "g2": {"label": "2. Priya — public profile", "correct": "Privacy settings", "why": "The text says to set your profile to private so only friends can look at it."},
+    "g3": {"label": "3. Tom — picture of a classmate", "correct": "Think before you post", "why": "The text says to always ask before you post a photo of someone else."},
+    "g4": {"label": "4. Ella — rude message", "correct": "Block and report", "why": "The text says to block the account, report it and tell an adult."},
+    "g5": {"label": "5. Club meets after school", "correct": "False", "why": "The text says the club meets at lunchtime."},
+    "g6": {"label": "6. Members pay a fee", "correct": "False", "why": "The text says the club is free."},
+    "g7": {"label": "7. No sign-up needed", "correct": "True", "why": "The text says you do not need to sign up."},
+    "g8": {"label": "8. Monthly poster", "correct": "True", "why": "The text says members make a poster each month."}
+   }
+  }
+ },
+ "uni-b2-arranging-a-meeting": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. I'm afraid Wednesday afternoon doesn't ___ me: I have a dentist appointment at two.",
+     "correct": "suit",
+     "why": "A time suits you when it is convenient; match and agree need other patterns."
+    },
+    "g2": {
+     "label": "2. I can't make Thursday morning. I ___ a presentation in another course at nine; it was fixed weeks ago.",
+     "correct": "'m giving",
+     "why": "A fixed personal arrangement takes the present continuous: I'm giving a presentation."
+    },
+    "g3": {
+     "label": "3. Could we ___ the meeting forward to Tuesday? Friday is too late for the budget.",
+     "correct": "bring",
+     "why": "Bring a meeting forward means move it to an earlier time."
+    },
+    "g4": {
+     "label": "4. The room is double-booked, so we'll have to ___ the meeting off until the following week.",
+     "correct": "put",
+     "why": "Put off means postpone; call off means cancel, which does not go with until."
+    },
+    "g5": {
+     "label": "5. Let me just check my ___ and I'll get back to you about Monday.",
+     "correct": "diary",
+     "why": "Your diary shows your appointments; an agenda lists meeting points, minutes record them."
+    },
+    "g6": {
+     "label": "6. Does Tuesday at four ___ for everyone, or should we look at Friday?",
+     "correct": "work",
+     "why": "A time works for someone when it is possible for them: does it work for everyone?"
+    },
+    "g7": {
+     "label": "7. Nobody has a problem with the afternoon? Shall we ___ four o'clock, then?",
+     "correct": "say",
+     "why": "Shall we say … ? is the fixed phrase for proposing a time."
+    },
+    "g8": {
+     "label": "8. I am writing to ___ our meeting on Tuesday 1 December at 16:00 in Room B2.14.",
+     "correct": "confirm",
+     "why": "You confirm an arrangement that already exists; assure needs a person as its object."
+    },
+    "g9": {
+     "label": "9. Tuesday is ___ the most convenient time: it only means one shift swap.",
+     "correct": "by far",
+     "why": "By far strengthens a superlative: by far the most convenient."
+    },
+    "g10": {
+     "label": "10. I would be grateful ___ you could book a projector for the meeting.",
+     "correct": "if",
+     "why": "The polite request pattern is I would be grateful if you could …"
+    }
+   }
+  }
+ },
+ "uni-b2-project-plan": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. By 17 December we ___ the survey to all 200 students, so the results will be ready after the break.",
+     "correct": "'ll have sent",
+     "why": "By + a deadline takes the future perfect: the sending is finished by then."
+    },
+    "g2": {
+     "label": "2. Please don't call on Monday morning: I ___ the volunteers from nine until twelve.",
+     "correct": "'ll be training",
+     "why": "The future continuous describes an action in progress at a future time."
+    },
+    "g3": {
+     "label": "3. The signs are already up and the rules are agreed, so we are well ___ track.",
+     "correct": "on",
+     "why": "The fixed phrase is on track: making the expected progress."
+    },
+    "g4": {
+     "label": "4. The final report is ___ on 31 January, so we need a first draft before the exams.",
+     "correct": "due",
+     "why": "Due on a date means it must be handed in by then."
+    },
+    "g5": {
+     "label": "5. The booths took two weeks longer than planned. We are now behind ___, so something has to go.",
+     "correct": "schedule",
+     "why": "Behind schedule means later than planned; a calendar or agenda is not a plan's timing."
+    },
+    "g6": {
+     "label": "6. You have too much to do. Why don't you ___ the poster design to one of the volunteers?",
+     "correct": "delegate",
+     "why": "Delegate a task to someone means give them the work and responsibility."
+    },
+    "g7": {
+     "label": "7. By the time the campus reopens on 12 January, we ___ for the noise data for almost a month.",
+     "correct": "'ll have been waiting",
+     "why": "By the time + a duration up to a future point needs the future perfect continuous."
+    },
+    "g8": {
+     "label": "8. The library staff are a key ___: nothing changes in the reading room unless they agree.",
+     "correct": "stakeholder",
+     "why": "A stakeholder is a person or group affected by the project."
+    },
+    "g9": {
+     "label": "9. The report is the main ___ of the pilot: it is the one thing we have promised to hand over.",
+     "correct": "deliverable",
+     "why": "A deliverable is a finished piece of work you promised to hand over."
+    },
+    "g10": {
+     "label": "10. The booths cost ___ more than all the other milestones together.",
+     "correct": "far",
+     "why": "Far is a modifier before more; very cannot modify a comparative."
+    }
+   }
+  }
+ },
+ "uni-b2-plans-practice": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. Sorry, I can’t play football on Sunday. I ___ my grandparents in Leipzig; we booked the train in October.",
+     "correct": "'m visiting",
+     "why": "A fixed personal arrangement, already booked, takes the present continuous."
+    },
+    "g2": {
+     "label": "2. – The printer is broken again. – Don’t worry, I ___ IT services and ask them to come.",
+     "correct": "'ll call",
+     "why": "Will is for a decision made at the moment of speaking, like an offer."
+    },
+    "g3": {
+     "label": "3. Look at those dark clouds. It ___ rain before the barbecue starts.",
+     "correct": "'s going to",
+     "why": "Going to is for a prediction based on what you can see now."
+    },
+    "g4": {
+     "label": "4. Can we ___ the dentist appointment? I have an exam that morning.",
+     "correct": "reschedule",
+     "why": "Reschedule means change the date or time of an appointment."
+    },
+    "g5": {
+     "label": "5. The concert has been ___ until March because the singer is ill.",
+     "correct": "postponed",
+     "why": "Postponed means moved to a later date; until March shows the new time."
+    },
+    "g6": {
+     "label": "6. This time next week I ___ on a beach in Portugal, far away from my desk.",
+     "correct": "'ll be lying",
+     "why": "The future continuous describes an action in progress at a future time."
+    },
+    "g7": {
+     "label": "7. By the end of my degree I ___ in three different countries.",
+     "correct": "'ll have lived",
+     "why": "By the end of + a period takes the future perfect for a finished result."
+    },
+    "g8": {
+     "label": "8. Could you send me your ___ for next week? I’d like to find a time for a call.",
+     "correct": "availability",
+     "why": "After your you need a noun: availability, the times when you are free."
+    },
+    "g9": {
+     "label": "9. After the job interview, send a short ___ email to thank them for their time.",
+     "correct": "follow-up",
+     "why": "A follow-up email continues what happened at a meeting or interview."
+    },
+    "g10": {
+     "label": "10. Before the meeting, please read the ___: there are four points to discuss.",
+     "correct": "agenda",
+     "why": "The agenda lists the points to discuss; minutes record them afterwards."
+    },
+    "g11": {
+     "label": "11. We are ahead ___ schedule: the first two chapters of the thesis are already finished.",
+     "correct": "of",
+     "why": "Ahead of schedule means earlier than planned."
+    },
+    "g12": {
+     "label": "12. When I finally arrived at the study group, the others ___ already left.",
+     "correct": "had",
+     "why": "Already left before I arrived: the earlier past action takes the past perfect."
+    }
+   }
+  }
+ },
+ "uni-b2-service-desk-role-play": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. I’d like to know ___ the replacement is in stock before I send the laptop back.",
+     "correct": "whether",
+     "why": "After would like to know, an indirect question about yes or no uses whether."
+    },
+    "g2": {
+     "label": "2. Choose the correct question: ___",
+     "correct": "Do you know how much the delivery costs?",
+     "why": "An indirect question keeps statement word order, with no extra do or does."
+    },
+    "g3": {
+     "label": "3. We apologise for any inconvenience ___ by the delay.",
+     "correct": "caused",
+     "why": "Any inconvenience caused is a fixed phrase with a past participle."
+    },
+    "g4": {
+     "label": "4. Under the warranty, you are ___ a free repair if the fault appears within two years.",
+     "correct": "entitled to",
+     "why": "Entitled to means having the right to something."
+    },
+    "g5": {
+     "label": "5. The company accepted ___ for the damage and paid for the repair.",
+     "correct": "liability",
+     "why": "Accept liability means accept legal responsibility for harm or damage."
+    },
+    "g6": {
+     "label": "6. Could you tell me ___ send the receipt?",
+     "correct": "where I should",
+     "why": "Indirect questions use statement order: where I should, not where should I."
+    },
+    "g7": {
+     "label": "7. I am writing ___ the late delivery of my order.",
+     "correct": "to complain about",
+     "why": "To complain about is followed directly by the thing you are unhappy with."
+    },
+    "g8": {
+     "label": "8. I would appreciate ___ you could refund the full amount.",
+     "correct": "it if",
+     "why": "I would appreciate it if you could … needs it, unlike I would be grateful if."
+    },
+    "g9": {
+     "label": "9. Which sentence is the most professional? ___",
+     "correct": "I am disappointed with the quality and would like a full refund.",
+     "why": "A formal complaint states the problem and the request calmly, without insults or threats."
+    },
+    "g10": {
+     "label": "10. By the time the courier collects the laptop tomorrow, I ___ all my files to the cloud.",
+     "correct": "’ll have copied",
+     "why": "By the time plus a future point takes the future perfect for a finished action."
+    }
+   }
+  }
+ },
+ "uni-b2-escalation-case": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Choose the correct sentence: ___",
+     "correct": "Could you explain why the fee was charged?",
+     "why": "Explain takes no indirect object here, and the indirect question keeps statement word order."
+    },
+    "g2": {
+     "label": "2. I understand your frustration, but I’m afraid we can’t ___ an exception to the policy.",
+     "correct": "make",
+     "why": "Make an exception is the fixed collocation for allowing something outside the rules."
+    },
+    "g3": {
+     "label": "3. We would prefer to resolve this matter in a friendly way ___ taking it further.",
+     "correct": "without",
+     "why": "Without plus -ing means we avoid that action; instead and unless do not fit."
+    },
+    "g4": {
+     "label": "4. Although the policy is clear, we ___ a partial refund as a goodwill gesture.",
+     "correct": "are prepared to offer",
+     "why": "Be prepared to + verb means be willing to do something."
+    },
+    "g5": {
+     "label": "5. Which reply is a polite refusal? ___",
+     "correct": "I’m afraid we are unable to offer a full refund in this case.",
+     "why": "I’m afraid plus unable to is a soft, polite way to say no."
+    },
+    "g6": {
+     "label": "6. If the school ___ students earlier, none of this would have happened.",
+     "correct": "had told",
+     "why": "A past unreal condition (third conditional) takes the past perfect in the if-clause."
+    },
+    "g7": {
+     "label": "7. After the third call, the customer decided to ___ a formal complaint.",
+     "correct": "make",
+     "why": "Make a complaint is the usual collocation."
+    },
+    "g8": {
+     "label": "8. Your complaint will be dealt ___ within five working days.",
+     "correct": "with",
+     "why": "Deal with is the phrasal verb meaning handle a problem."
+    },
+    "g9": {
+     "label": "9. The customer said that she ___ about the cancellation until the second session.",
+     "correct": "hadn’t known",
+     "why": "Reporting an earlier state in the past takes the past perfect after said that."
+    },
+    "g10": {
+     "label": "10. In January we ___ customer data all month, so replies may be slow.",
+     "correct": "’ll be collecting",
+     "why": "An action in progress over a future period takes the future continuous."
+    }
+   }
+  }
+ },
+ "uni-b2-complaints-practice": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. Excuse me, do you know ___ the gym closes on Sundays?",
+     "correct": "what time",
+     "why": "Indirect questions keep statement order, so no does after what time."
+    },
+    "g2": {
+     "label": "2. I wonder ___ it would be possible to change my room.",
+     "correct": "whether",
+     "why": "Wonder plus whether introduces a yes/no indirect question."
+    },
+    "g3": {
+     "label": "3. Could you check ___ the booking was cancelled by mistake?",
+     "correct": "if",
+     "why": "Check if introduces what you want to find out; what and which do not fit."
+    },
+    "g4": {
+     "label": "4. Choose the correct sentence: ___",
+     "correct": "I’d like to know where the manager’s office is.",
+     "why": "The verb comes after the subject in an indirect question."
+    },
+    "g5": {
+     "label": "5. My flight was delayed by six hours, so I’m claiming ___ for the cost of my hotel room.",
+     "correct": "compensation",
+     "why": "Compensation is uncountable in this meaning, so it takes no article or plural."
+    },
+    "g6": {
+     "label": "6. The shop assistant was very helpful and ___ every effort to solve the problem.",
+     "correct": "made",
+     "why": "Make every effort is a fixed collocation."
+    },
+    "g7": {
+     "label": "7. We ___ to inform you that your application has been unsuccessful.",
+     "correct": "regret",
+     "why": "We regret to inform you is the standard formal phrase for bad news."
+    },
+    "g8": {
+     "label": "8. Which email is in the right register? ___",
+     "correct": "I am writing to complain about the condition of my room, which was not as described on your website.",
+     "why": "A formal complaint is polite, specific and complete in its grammar."
+    },
+    "g9": {
+     "label": "9. The product stopped working a month after I bought it, so it is still ___ warranty.",
+     "correct": "under",
+     "why": "Under warranty is the fixed phrase for covered by a warranty."
+    },
+    "g10": {
+     "label": "10. Had I known about the extra charges, I ___ the ticket.",
+     "correct": "wouldn’t have bought",
+     "why": "Had I known is an inverted third conditional and takes would have plus a participle."
+    },
+    "g11": {
+     "label": "11. The airline refused to refund my ticket, ___ it was not their fault.",
+     "correct": "claiming",
+     "why": "Claiming is a participle clause that adds the airline’s reason."
+    },
+    "g12": {
+     "label": "12. This hotel is ___ more expensive than the one we stayed at last year.",
+     "correct": "far",
+     "why": "Far strengthens a comparative; very cannot."
+    }
+   }
+  }
+ },
+ "8c-new-york-past-simple": {
   "exA": {
    "prefix": "exA-",
    "gaps": {
     "g1": {
-     "label": "1. They sing ___ together",
-     "correct": "carols",
-     "why": "Carols are traditional Christmas songs — people sing them, they do not sing candles or cards."
+     "label": "1. The class came from ___ .",
+     "correct": "Leipzig",
+     "why": "The text says Mia's class from Leipzig flew to New York."
     },
     "g2": {
-     "label": "2. Many families have a ___ at the beach",
-     "correct": "barbecue",
-     "why": "A barbecue is a meal cooked outside over a fire — prawns and steak are typical barbecue food."
+     "label": "2. They stayed in a hostel near ___ .",
+     "correct": "Central Park",
+     "why": "The text says they stayed in a hostel near Central Park."
     },
     "g3": {
-     "label": "3. Santa arrives on a ___",
-     "correct": "surfboard",
-     "why": "A surfboard rides on waves — it fits the Australian beach Christmas. Snowboards need snow."
+     "label": "3. On Monday they visited ___ .",
+     "correct": "the Statue of Liberty",
+     "why": "On Monday they visited the Statue of Liberty."
     },
     "g4": {
-     "label": "4. The 26th of December ___ Boxing Day",
-     "correct": "is called",
-     "why": "Passive: the day 'is called' (its name is) Boxing Day — be + past participle."
+     "label": "4. Mia was nervous on the ferry because ___ .",
+     "correct": "she had never been on a big boat",
+     "why": "She was nervous because she had never been on a big boat."
     },
     "g5": {
-     "label": "5. A famous ___ match in Melbourne",
-     "correct": "cricket",
-     "why": "The Boxing Day Test is a cricket match. Cricket is the bat-and-ball sport popular in England and Australia."
+     "label": "5. On Tuesday the class went to ___ .",
+     "correct": "a museum",
+     "why": "It rained on Tuesday, so they went to a museum, not Coney Island."
     },
     "g6": {
-     "label": "6. The cricket ___ by millions of people",
-     "correct": "is watched",
-     "why": "Passive: the cricket 'is watched by' millions — be + past participle. 'Millions of people watch it' would be active."
+     "label": "6. When the class arrived at the theatre, ___ .",
+     "correct": "the show had already started",
+     "why": "The show had already started, so they waited outside for ten minutes."
     }
    }
   },
@@ -23144,44 +23647,44 @@
    "prefix": "exB-",
    "gaps": {
     "g1": {
-     "label": "1. Christmas ___ in December",
-     "correct": "is celebrated",
-     "why": "Present simple passive: is + past participle. Christmas does not celebrate — it is celebrated."
+     "label": "1. We ___ (stop) at a hot dog stand.",
+     "correct": "stopped",
+     "why": "One vowel + one consonant: double the consonant. stop → stopped."
     },
     "g2": {
-     "label": "2. Houses ___ with lights",
-     "correct": "are decorated",
-     "why": "'Houses' is plural, so 'are decorated'. Passive = be + past participle."
+     "label": "2. Mia ___ (study) the subway map.",
+     "correct": "studied",
+     "why": "Consonant + y changes to -ied: study → studied."
     },
     "g3": {
-     "label": "3. Carols ___ in churches and parks",
-     "correct": "are sung",
-     "why": "Plural subject 'carols' takes 'are', and the past participle of sing is 'sung'."
+     "label": "3. Ben ___ (plan) a surprise for his friends.",
+     "correct": "planned",
+     "why": "Double the final consonant: plan → planned."
     },
     "g4": {
-     "label": "4. Mince pies ___ for Father Christmas",
-     "correct": "are left",
-     "why": "Plural 'mince pies' takes 'are'; the past participle of leave is 'left'."
+     "label": "4. The bus ___ (arrive) late.",
+     "correct": "arrived",
+     "why": "Verbs ending in -e only add -d: arrive → arrived."
     },
     "g5": {
-     "label": "5. The turkey ___ for hours",
-     "correct": "is cooked",
-     "why": "Singular 'the turkey' takes 'is'. The turkey does not cook — it is cooked."
+     "label": "5. We ___ (carry) our bags up the stairs.",
+     "correct": "carried",
+     "why": "Consonant + y changes to -ied: carry → carried."
     },
     "g6": {
-     "label": "6. Presents ___ on Christmas Day morning",
-     "correct": "are opened",
-     "why": "Plural 'presents' takes 'are opened'. Passive = be + past participle."
+     "label": "6. Some boys ___ (dance) on the street.",
+     "correct": "danced",
+     "why": "Verbs ending in -e only add -d: dance → danced."
     },
     "g7": {
-     "label": "7. Christmas cards ___ to friends and family",
-     "correct": "are sent",
-     "why": "Plural 'cards' takes 'are'; the past participle of send is 'sent'."
+     "label": "7. I ___ (try) a New York pretzel.",
+     "correct": "tried",
+     "why": "Consonant + y changes to -ied: try → tried."
     },
     "g8": {
-     "label": "8. A lot of cricket ___ on TV",
-     "correct": "is watched",
-     "why": "'Cricket' is uncountable here, so singular 'is watched'."
+     "label": "8. We ___ (want) to stay longer.",
+     "correct": "wanted",
+     "why": "Most verbs just add -ed: want → wanted."
     }
    }
   },
@@ -23189,44 +23692,1137 @@
    "prefix": "exC-",
    "gaps": {
     "g1": {
-     "label": "1. The first Carols by Candlelight ___ in 1938",
-     "correct": "was held",
-     "why": "Past simple passive for one event: was + past participle. The past participle of hold is 'held'."
+     "label": "1. Mia ___ (wear) a big coat because it was cold.",
+     "correct": "wore",
+     "why": "'Wear' is irregular: wear → wore."
     },
     "g2": {
-     "label": "2. These Christmas cards ___ by my little sister",
-     "correct": "were written",
-     "why": "Plural 'cards' in the past takes 'were'; the past participle of write is 'written'."
+     "label": "2. Ben ___ (forget) his camera at the hostel.",
+     "correct": "forgot",
+     "why": "'Forget' is irregular: forget → forgot."
     },
     "g3": {
-     "label": "3. The yacht race ___ by thousands last year",
-     "correct": "was watched",
-     "why": "One race, last year: singular past passive 'was watched'."
+     "label": "3. We ___ (catch) the subway at eight o'clock.",
+     "correct": "caught",
+     "why": "'Catch' is irregular: catch → caught."
     },
     "g4": {
-     "label": "4. Our tree ___ on Christmas Eve",
-     "correct": "was decorated",
-     "why": "One tree, finished past time: 'was decorated'."
+     "label": "4. I ___ (hear) a street musician in Times Square.",
+     "correct": "heard",
+     "why": "'Hear' is irregular: hear → heard."
     },
     "g5": {
-     "label": "5. The pavlova ___ by my aunt",
-     "correct": "was made",
-     "why": "Singular 'the pavlova' takes 'was'; the past participle of make is 'made'."
+     "label": "5. Mia ___ (send) a postcard to her grandma.",
+     "correct": "sent",
+     "why": "'Send' is irregular: send → sent."
     },
     "g6": {
-     "label": "6. This photo ___ at the beach last Christmas",
-     "correct": "was taken",
-     "why": "Singular 'this photo' takes 'was'; the past participle of take is 'taken'."
+     "label": "6. The guide ___ (tell) us a funny story.",
+     "correct": "told",
+     "why": "'Tell' is irregular: tell → told."
     },
     "g7": {
-     "label": "7. Christmas in Australia is in summer, ___?",
-     "correct": "isn't it",
-     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a positive statement with 'is' takes the negative tag 'isn't it'."
+     "label": "7. Our team ___ (win) the quiz at the hostel.",
+     "correct": "won",
+     "why": "'Win' is irregular: win → won."
     },
     "g8": {
-     "label": "8. Australians don't have a white Christmas, ___?",
-     "correct": "do they",
-     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a negative statement with 'don't' takes the positive tag 'do they'."
+     "label": "8. A boy ___ (fall) off his skateboard.",
+     "correct": "fell",
+     "why": "'Fall' is irregular: fall → fell."
+    }
+   }
+  },
+  "exD": {
+   "prefix": "exD-",
+   "typed": true,
+   "gaps": {
+    "g1": {
+     "label": "1. Ben ___ (bring) his own water bottle.",
+     "correct": "brought",
+     "accept": [
+      "brought"
+     ],
+     "why": "'Bring' is irregular: bring → brought."
+    },
+    "g2": {
+     "label": "2. Mia ___ (know) the name of the bridge.",
+     "correct": "knew",
+     "accept": [
+      "knew"
+     ],
+     "why": "'Know' is irregular: know → knew."
+    },
+    "g3": {
+     "label": "3. \"It's too expensive,\" the boy ___ (say).",
+     "correct": "said",
+     "accept": [
+      "said"
+     ],
+     "why": "'Say' is irregular: say → said."
+    },
+    "g4": {
+     "label": "4. The shop ___ (sell) I ♥ NY caps.",
+     "correct": "sold",
+     "accept": [
+      "sold"
+     ],
+     "why": "'Sell' is irregular: sell → sold."
+    },
+    "g5": {
+     "label": "5. We ___ (stand) in line for an hour.",
+     "correct": "stood",
+     "accept": [
+      "stood"
+     ],
+     "why": "'Stand' is irregular: stand → stood."
+    },
+    "g6": {
+     "label": "6. Our plane ___ (fly) over the Statue of Liberty.",
+     "correct": "flew",
+     "accept": [
+      "flew"
+     ],
+     "why": "'Fly' is irregular: fly → flew."
+    },
+    "g7": {
+     "label": "7. Ben ___ (pay) with dollars, not euros.",
+     "correct": "paid",
+     "accept": [
+      "paid"
+     ],
+     "why": "'Pay' is irregular: pay → paid."
+    },
+    "g8": {
+     "label": "8. Mia ___ (keep) the ticket as a souvenir.",
+     "correct": "kept",
+     "accept": [
+      "kept"
+     ],
+     "why": "'Keep' is irregular: keep → kept."
+    }
+   }
+  },
+  "exE": {
+   "prefix": "exE-",
+   "gaps": {
+    "g1": {
+     "label": "1. The hostel ___ very clean.",
+     "correct": "was",
+     "why": "The simple past of 'be' with a singular subject is 'was'."
+    },
+    "g2": {
+     "label": "2. We ___ tired after the long flight.",
+     "correct": "were",
+     "why": "With 'we', the simple past of 'be' is 'were'."
+    },
+    "g3": {
+     "label": "3. ___ you in Brooklyn on Saturday?",
+     "correct": "Were",
+     "why": "'Be' makes its own questions: Were you …? No 'did' needed."
+    },
+    "g4": {
+     "label": "4. Mia ___ at the museum on Tuesday. She had a cold.",
+     "correct": "wasn't",
+     "why": "Negative of 'was' is 'wasn't'; 'be' does not use 'didn't'."
+    },
+    "g5": {
+     "label": "5. Where ___ the others at lunchtime?",
+     "correct": "were",
+     "why": "'The others' is plural, so: Where were the others?"
+    },
+    "g6": {
+     "label": "6. The pizza ___ delicious!",
+     "correct": "was",
+     "why": "'The pizza' is singular and the story is in the past: was."
+    },
+    "g7": {
+     "label": "7. ___ Ben happy with his photos?",
+     "correct": "Was",
+     "why": "Singular subject (Ben): Was Ben …? No 'did' with 'be'."
+    },
+    "g8": {
+     "label": "8. There ___ no free seats on the bus, so we stood.",
+     "correct": "were",
+     "why": "'No free seats' is plural: there were."
+    }
+   }
+  },
+  "exF": {
+   "prefix": "exF-",
+   "gaps": {
+    "g1": {
+     "label": "1. We ___ the bridge because of the rain.",
+     "correct": "didn't cross",
+     "why": "After didn't, use the base form: didn't cross."
+    },
+    "g2": {
+     "label": "2. Mia ___ breakfast, so she was hungry at ten.",
+     "correct": "didn't have",
+     "why": "After didn't, use the base form: didn't have, not didn't had."
+    },
+    "g3": {
+     "label": "3. Ben ___ his phone because the battery was empty.",
+     "correct": "didn't use",
+     "why": "After didn't, the verb has no -d: didn't use."
+    },
+    "g4": {
+     "label": "4. The guide ___ our questions.",
+     "correct": "didn't understand",
+     "why": "After didn't, use the base form: didn't understand."
+    },
+    "g5": {
+     "label": "5. The girls ___ in the hostel on Friday night.",
+     "correct": "didn't stay",
+     "why": "After didn't, the verb has no -ed: didn't stay."
+    },
+    "g6": {
+     "label": "6. We ___ much money in the gift shop.",
+     "correct": "didn't spend",
+     "why": "After didn't, use the base form: didn't spend."
+    },
+    "g7": {
+     "label": "7. The museum ___ open on Monday.",
+     "correct": "wasn't",
+     "why": "'Be' makes its own negative (wasn't); it does not use didn't."
+    },
+    "g8": {
+     "label": "8. Mia: \"I ___ see the Empire State Building. It was too busy.\"",
+     "correct": "didn't",
+     "why": "Past negative with a full verb (see): didn't + base form."
+    }
+   }
+  },
+  "exG": {
+   "prefix": "exG-",
+   "gaps": {
+    "g1": {
+     "label": "1. ___ you like the musical?",
+     "correct": "Did",
+     "why": "Past yes/no question with a full verb: Did + subject + base form."
+    },
+    "g2": {
+     "label": "2. What ___ you buy in the gift shop?",
+     "correct": "did",
+     "why": "Question word + did + subject + base form: What did you buy?"
+    },
+    "g3": {
+     "label": "3. Where ___ eat lunch on Monday?",
+     "correct": "did the class",
+     "why": "Question word + did + subject + base form: Where did the class eat?"
+    },
+    "g4": {
+     "label": "4. How ___ to Brooklyn?",
+     "correct": "did you get",
+     "why": "After did, use the base form (get), not the past (got)."
+    },
+    "g5": {
+     "label": "5. ___ the weather good on Monday?",
+     "correct": "Was",
+     "why": "'Be' makes its own question: Was the weather …? Singular, so 'was'."
+    },
+    "g6": {
+     "label": "6. Did Ben ___ his ticket in the museum?",
+     "correct": "lose",
+     "why": "After Did + subject, use the base form: Did Ben lose …?"
+    },
+    "g7": {
+     "label": "7. Why ___ you leave the show early?",
+     "correct": "did",
+     "why": "Question word + did + subject + base form: Why did you leave?"
+    },
+    "g8": {
+     "label": "8. When ___ your plane land in Leipzig?",
+     "correct": "did",
+     "why": "Question word + did + subject + base form: When did your plane land?"
+    }
+   }
+  },
+  "exH": {
+   "prefix": "exH-",
+   "gaps": {
+    "g1": {
+     "label": "1. Spot the correct sentence",
+     "correct": "We visited the museum yesterday.",
+     "why": "A finished time ('yesterday') needs the simple past: visited."
+    },
+    "g2": {
+     "label": "2. Spot the correct sentence",
+     "correct": "She didn't go to the show.",
+     "why": "After didn't, use the base form: go, not went."
+    },
+    "g3": {
+     "label": "3. Spot the correct sentence",
+     "correct": "Did you see the Statue of Liberty?",
+     "why": "Did already shows the past, so the verb stays in the base form: see."
+    },
+    "g4": {
+     "label": "4. Spot the correct sentence",
+     "correct": "Ben bought a cap.",
+     "why": "'Buy' is irregular: buy → bought."
+    },
+    "g5": {
+     "label": "5. Spot the correct sentence",
+     "correct": "Where did you go on Friday?",
+     "why": "Question word + did + subject + base form: Where did you go?"
+    },
+    "g6": {
+     "label": "6. Spot the correct sentence",
+     "correct": "The shop was closed at six.",
+     "why": "'Shop' is singular, so 'was'; 'closed' describes the shop."
+    }
+   }
+  },
+  "exI": {
+   "prefix": "exI-",
+   "typed": true,
+   "gaps": {
+    "g1": {
+     "label": "1. We visit the museum on Monday.",
+     "correct": "We visited the museum on Monday.",
+     "accept": [
+      "We visited the museum on Monday."
+     ],
+     "why": "Regular verb: visit → visited."
+    },
+    "g2": {
+     "label": "2. Ben doesn't like the subway.",
+     "correct": "Ben didn't like the subway.",
+     "accept": [
+      "Ben didn't like the subway."
+     ],
+     "why": "doesn't → didn't; the verb stays in the base form."
+    },
+    "g3": {
+     "label": "3. Do you take photos in the park?",
+     "correct": "Did you take photos in the park?",
+     "accept": [
+      "Did you take photos in the park?"
+     ],
+     "why": "Do → Did; take stays in the base form."
+    },
+    "g4": {
+     "label": "4. The shop opens at nine.",
+     "correct": "The shop opened at nine.",
+     "accept": [
+      "The shop opened at nine."
+     ],
+     "why": "Regular verb: open → opened."
+    },
+    "g5": {
+     "label": "5. Mia is nervous on the ferry.",
+     "correct": "Mia was nervous on the ferry.",
+     "accept": [
+      "Mia was nervous on the ferry."
+     ],
+     "why": "is → was: 'be' changes its own form in the past."
+    },
+    "g6": {
+     "label": "6. We don't see the Empire State Building.",
+     "correct": "We didn't see the Empire State Building.",
+     "accept": [
+      "We didn't see the Empire State Building."
+     ],
+     "why": "don't → didn't; the verb stays in the base form."
+    }
+   }
+  },
+  "exJ": {
+   "prefix": "exJ-",
+   "gaps": {
+    "g1": {
+     "label": "1. When we got to the airport, the plane ___ .",
+     "correct": "had already left",
+     "why": "'Leave' is irregular: had left. The plane left before we arrived."
+    },
+    "g2": {
+     "label": "2. Mia was nervous because she ___ on a plane before.",
+     "correct": "had never flown",
+     "why": "Past perfect = had + past participle. fly → flown."
+    },
+    "g3": {
+     "label": "3. Ben ___ his wallet at the hostel, so he could not pay.",
+     "correct": "had forgotten",
+     "why": "Past perfect = had + past participle. forget → forgotten."
+    },
+    "g4": {
+     "label": "4. When the teacher came, the students ___ breakfast.",
+     "correct": "had already eaten",
+     "why": "Past perfect = had + past participle. eat → eaten."
+    },
+    "g5": {
+     "label": "5. We were hungry because we ___ lunch.",
+     "correct": "hadn't had",
+     "why": "Negative past perfect: hadn't + past participle. have → had."
+    },
+    "g6": {
+     "label": "6. Before Mia went to bed, she ___ a postcard to her grandma.",
+     "correct": "had written",
+     "why": "Past perfect = had + past participle. write → written."
+    }
+   }
+  },
+  "exK": {
+   "prefix": "exK-",
+   "gaps": {
+    "g1": {
+     "label": "1. On Friday the class ___ home.",
+     "correct": "flew",
+     "why": "'On Friday' is a finished time and the main event: simple past, flew."
+    },
+    "g2": {
+     "label": "2. When we got to the park, the rain ___ .",
+     "correct": "had already stopped",
+     "why": "The rain stopped before we arrived: past perfect, had stopped."
+    },
+    "g3": {
+     "label": "3. Last Monday, Mia ___ a photo of the bridge.",
+     "correct": "took",
+     "why": "'Last Monday' is a finished time and the main event: simple past, took."
+    },
+    "g4": {
+     "label": "4. Ben was sad because he ___ his phone in the taxi.",
+     "correct": "had left",
+     "why": "Leaving the phone happened before he was sad: past perfect, had left."
+    },
+    "g5": {
+     "label": "5. We ___ pizza in Brooklyn on our last night.",
+     "correct": "ate",
+     "why": "A finished event in the story: simple past, ate."
+    },
+    "g6": {
+     "label": "6. By the time we got back, our friends ___ to bed.",
+     "correct": "had already gone",
+     "why": "'By the time' + an earlier action: had already gone."
+    }
+   }
+  },
+  "exL": {
+   "prefix": "exL-",
+   "gaps": {
+    "g1": {
+     "label": "1. New York is ___ than Leipzig.",
+     "correct": "bigger",
+     "why": "Review from 8c-northeast-comparatives: short adjective + -er: big → bigger."
+    },
+    "g2": {
+     "label": "2. The subway is ___ than a taxi in the rush hour.",
+     "correct": "faster",
+     "why": "Review from 8c-northeast-comparatives: short adjective + -er: fast → faster."
+    },
+    "g3": {
+     "label": "3. Mia loves ___ photos of tall buildings.",
+     "correct": "taking",
+     "why": "Review from 8c-going-west-gerunds: after love, use the -ing form: taking."
+    },
+    "g4": {
+     "label": "4. Ben is good at ___ new people.",
+     "correct": "meeting",
+     "why": "Review from 8c-going-west-gerunds: after a preposition (at), use the -ing form."
+    }
+   }
+  }
+ },
+ "9c-australia-jobs-modals-revision": {
+  "exA": {
+   "gaps": {
+    "g1": {
+     "label": "1. Sunny Creek Farm is in ___.",
+     "correct": "Queensland",
+     "why": "The ad says: \"Sunny Creek Farm, Queensland\"."
+    },
+    "g2": {
+     "label": "2. A helper can stay for ___.",
+     "correct": "three months",
+     "why": "The ad says helpers can start in December and stay for three months."
+    },
+    "g3": {
+     "label": "3. Helpers must be at least ___ years old.",
+     "correct": "18",
+     "why": "The ad says: \"You must be 18 or older.\""
+    },
+    "g4": {
+     "label": "4. Helpers have to have a working holiday ___.",
+     "correct": "visa",
+     "why": "The ad says helpers have to have a working holiday visa."
+    },
+    "g5": {
+     "label": "5. Helpers don't have to speak ___ English.",
+     "correct": "perfect",
+     "why": "The ad says: \"You don't have to speak perfect English.\" They only need to understand simple instructions."
+    },
+    "g6": {
+     "label": "6. Helpers can sleep in the staff house or in their own ___.",
+     "correct": "tent",
+     "why": "The ad says: \"You may bring your own tent, or you can sleep in our staff house.\""
+    },
+    "g7": {
+     "label": "7. In the sun, helpers should wear a ___.",
+     "correct": "hat",
+     "why": "The ad says: \"Helpers should wear a hat in the sun.\""
+    },
+    "g8": {
+     "label": "8. Lena is ___ years old.",
+     "correct": "19",
+     "why": "Lena writes: \"I am 19\"."
+    },
+    "g9": {
+     "label": "9. Last summer, Lena worked on a farm in ___.",
+     "correct": "Germany",
+     "why": "Lena writes: \"Last summer I worked on a farm in Germany\"."
+    },
+    "g10": {
+     "label": "10. Lena can ___ a tractor.",
+     "correct": "drive",
+     "why": "Lena writes: \"I can drive a tractor\"."
+    },
+    "g11": {
+     "label": "11. Lena is able to start on ___.",
+     "correct": "1 December",
+     "why": "Lena writes: \"I am able to start on 1 December.\""
+    },
+    "g12": {
+     "label": "12. Lena asks if she may ___ Mrs Clarke on Friday.",
+     "correct": "call",
+     "why": "Lena writes: \"May I call you on Friday?\""
+    }
+   }
+  },
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Tom is a chef. He ___ cook for fifty people at once.",
+     "correct": "can",
+     "why": "\"Can\" shows ability: Tom is able to cook for fifty people."
+    },
+    "g2": {
+     "label": "2. You ___ leave early today. I am happy for you to go.",
+     "correct": "may",
+     "why": "\"May\" gives permission. The boss says it is fine to go."
+    },
+    "g3": {
+     "label": "3. When Mia was five, she ___ swim. Now she is a lifeguard.",
+     "correct": "couldn't",
+     "why": "\"Couldn't\" is the past of \"can't\". Mia was five years ago."
+    },
+    "g4": {
+     "label": "4. Visitors ___ take photos at the wildlife park, but not with a flash.",
+     "correct": "may",
+     "why": "\"May\" shows that something is allowed."
+    },
+    "g5": {
+     "label": "5. Our manager speaks German, so she ___ help you with your German email.",
+     "correct": "can",
+     "why": "\"Can\" shows ability. She speaks German, so she is able to help."
+    },
+    "g6": {
+     "label": "6. I'm sorry, I ___ come to the interview on Monday. I am ill.",
+     "correct": "can't",
+     "why": "\"Can't\" shows that something is not possible. Being ill is the reason."
+    },
+    "g7": {
+     "label": "7. Ben hurt his arm. He ___ work this week.",
+     "correct": "can't",
+     "why": "\"Can't\" shows that Ben is not able to work with a hurt arm."
+    },
+    "g8": {
+     "label": "8. Sorry, you ___ park here. This space is only for the boss.",
+     "correct": "can't",
+     "why": "\"Can't\" says something is not allowed."
+    },
+    "g9": {
+     "label": "9. I hope I ___ speak English like a native speaker next year.",
+     "correct": "will be able to",
+     "why": "\"Can\" has no future form. Use \"will be able to\" for future ability."
+    },
+    "g10": {
+     "label": "10. Last year Dan ___ not find a job, but this year he has two offers.",
+     "correct": "could",
+     "why": "\"Could\" is the past of \"can\". It shows past ability."
+    },
+    "g11": {
+     "label": "11. \"You ___ use the staff kitchen,\" said the manager. \"Help yourself to coffee.\"",
+     "correct": "may",
+     "why": "\"May\" gives permission. The manager says it is fine to use the kitchen."
+    },
+    "g12": {
+     "label": "12. Is it true that kangaroos ___ jump three metres high?",
+     "correct": "can",
+     "why": "\"Can\" asks about ability: are kangaroos able to jump that high?"
+    }
+   }
+  },
+  "exC": {
+   "gaps": {
+    "g1": {
+     "label": "1. All farm workers ___ wear a hat in the sun. It is a farm rule.",
+     "correct": "must",
+     "why": "\"Must\" shows a rule: wearing a hat is necessary."
+    },
+    "g2": {
+     "label": "2. You ___ smoke near the barn. It is very dangerous.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". Smoking near the barn is not allowed."
+    },
+    "g3": {
+     "label": "3. You ___ bring your own food. The farm gives you lunch.",
+     "correct": "don't have to",
+     "why": "\"Don't have to\" means \"it is not necessary\". You can bring food, but you don't need to."
+    },
+    "g4": {
+     "label": "4. In Australia, you ___ have a visa to work. Without a visa it is illegal.",
+     "correct": "have to",
+     "why": "\"Have to\" shows that something is necessary by law."
+    },
+    "g5": {
+     "label": "5. We ___ be at the farm before 6 a.m. The animals need food early.",
+     "correct": "have to",
+     "why": "\"Have to\" shows that it is necessary. The animals need food early."
+    },
+    "g6": {
+     "label": "6. You ___ tell the boss if you are ill. Please always call him.",
+     "correct": "must",
+     "why": "\"Must\" shows something important that you need to do."
+    },
+    "g7": {
+     "label": "7. Lena ___ wear a suit to the interview. It is a farm job, so jeans are fine.",
+     "correct": "needn't",
+     "why": "\"Needn't\" means \"it is not necessary\". Jeans are fine, so a suit is not needed."
+    },
+    "g8": {
+     "label": "8. Visitors ___ touch the snakes. They can bite.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". Snakes can bite, so touching them is not allowed."
+    },
+    "g9": {
+     "label": "9. Do you ___ wear a uniform at your new job?",
+     "correct": "have to",
+     "why": "With \"do\" in a question, use \"have to\" without \"-s\". \"Must\" does not work with \"do\"."
+    },
+    "g10": {
+     "label": "10. Tom ___ work on Sundays. He has the day off.",
+     "correct": "doesn't have to",
+     "why": "\"Doesn't have to\" means \"it is not necessary\". Tom has the day off."
+    },
+    "g11": {
+     "label": "11. You ___ pay for the bus. The farm sends a free bus.",
+     "correct": "needn't",
+     "why": "\"Needn't\" means \"it is not necessary\". The bus is free."
+    },
+    "g12": {
+     "label": "12. When the red light is on, you ___ enter the room.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". A red light means stop."
+    }
+   }
+  },
+  "exD": {
+   "gaps": {
+    "g1": {
+     "label": "1. You ___ read the job ad carefully before you apply.",
+     "correct": "should",
+     "why": "\"Should\" gives good advice. Reading the ad helps you apply well."
+    },
+    "g2": {
+     "label": "2. You ___ send an email with spelling mistakes.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against something. Spelling mistakes look bad."
+    },
+    "g3": {
+     "label": "3. Applicants ___ arrive ten minutes early for an interview.",
+     "correct": "ought to",
+     "why": "After \"ought\" you need \"to\": \"ought to + verb\". \"Should\" has no \"to\"."
+    },
+    "g4": {
+     "label": "4. You ___ wear jeans to an interview at a bank.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against it. Jeans are too casual for a bank."
+    },
+    "g5": {
+     "label": "5. \"I am nervous about my interview.\" \"You ___ practise answers with a friend.\"",
+     "correct": "should",
+     "why": "\"Should\" gives helpful advice. Practising makes you less nervous."
+    },
+    "g6": {
+     "label": "6. A CV ___ be longer than two pages.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against something. A short CV is easier to read."
+    },
+    "g7": {
+     "label": "7. If you don't understand a question, you ___ ask the interviewer to repeat it.",
+     "correct": "ought to",
+     "why": "\"Ought to\" gives advice. Asking is better than guessing. \"Ought\" needs \"to\"."
+    },
+    "g8": {
+     "label": "8. Tourists ___ drink plenty of water in the Australian summer.",
+     "correct": "should",
+     "why": "\"Should\" gives advice. It is very hot in summer."
+    },
+    "g9": {
+     "label": "9. You ___ be late for work on your first day.",
+     "correct": "shouldn't",
+     "why": "\"Shouldn't\" advises against being late. It makes a bad first impression."
+    },
+    "g10": {
+     "label": "10. Do you think I ___ take the job on the farm or the job in the hotel?",
+     "correct": "should",
+     "why": "\"Should\" is used in questions for advice. \"Ought\" needs \"to\"."
+    },
+    "g11": {
+     "label": "11. Candidates ___ say bad things about their old boss.",
+     "correct": "ought not to",
+     "why": "The negative is \"ought not to\". It is not a good idea to say bad things."
+    },
+    "g12": {
+     "label": "12. \"What ___ I do if I get lost in the bush?\" \"Stay where you are and call for help.\"",
+     "correct": "should",
+     "why": "\"What should I do?\" asks for advice. \"Ought\" would need \"to\"."
+    }
+   }
+  },
+  "exE": {
+   "gaps": {
+    "g1": {
+     "label": "1. At 14, Lena ___ work in a café. The law said she was too young.",
+     "correct": "wasn't allowed to",
+     "why": "\"Wasn't allowed to\" is the past of \"mustn't\". The law forbade it."
+    },
+    "g2": {
+     "label": "2. The bus broke down, so Tom ___ walk to the farm.",
+     "correct": "had to",
+     "why": "\"Must\" has no past form. Use \"had to\" for past necessity."
+    },
+    "g3": {
+     "label": "3. After three interviews, Amy ___ get the job.",
+     "correct": "was able to",
+     "why": "For one success in the past, use \"was able to\". \"Could\" is for general ability."
+    },
+    "g4": {
+     "label": "4. Last year the farm helpers ___ wear shorts. The boss said it was too hot for trousers.",
+     "correct": "were allowed to",
+     "why": "\"Were allowed to\" is the past of \"may\". The boss gave permission."
+    },
+    "g5": {
+     "label": "5. Sam ___ come to work yesterday. He had the day off.",
+     "correct": "didn't have to",
+     "why": "\"Didn't have to\" means \"it was not necessary\". Sam had the day off."
+    },
+    "g6": {
+     "label": "6. Next year I ___ talk to Australian customers without problems.",
+     "correct": "will be able to",
+     "why": "For ability in the future, use \"will be able to\"."
+    },
+    "g7": {
+     "label": "7. Mia worked all night, and in the morning she ___ finish the report.",
+     "correct": "was able to",
+     "why": "\"Was able to\" shows that she managed to do it. She worked hard to finish."
+    },
+    "g8": {
+     "label": "8. In my grandmother's time, many women ___ leave their jobs when they got married.",
+     "correct": "had to",
+     "why": "\"Had to\" shows it was necessary in the past. Many women had no choice then."
+    },
+    "g9": {
+     "label": "9. Last summer we ___ camp on the farm. The boss said yes.",
+     "correct": "were allowed to",
+     "why": "\"Were allowed to\" shows permission in the past. The boss said yes."
+    },
+    "g10": {
+     "label": "10. Lena ___ drive in Australia at first. It was against the law without a licence.",
+     "correct": "wasn't allowed to",
+     "why": "\"Wasn't allowed to\" means it was forbidden. It was against the law."
+    },
+    "g11": {
+     "label": "11. Were you ___ to find a hotel in Sydney in the end?",
+     "correct": "able",
+     "why": "\"Were you able to\" asks if you managed to do it. \"Allowed\" is about permission."
+    },
+    "g12": {
+     "label": "12. Next week the students ___ visit the farm. The teacher said yes.",
+     "correct": "will be allowed to",
+     "why": "For permission in the future, use \"will be allowed to\"."
+    }
+   }
+  },
+  "exF": {
+   "gaps": {
+    "g1": {
+     "label": "1. Mrs Clarke: Good morning, Lena. ___ I get you a glass of water?",
+     "correct": "Shall",
+     "why": "\"Shall I ...?\" is a polite way to offer to do something."
+    },
+    "g2": {
+     "label": "2. Lena: Yes, please. ___ you tell me where the toilet is?",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request."
+    },
+    "g3": {
+     "label": "3. Mrs Clarke: Of course. ___ you like to sit down first?",
+     "correct": "Would",
+     "why": "\"Would you like to ...?\" is the usual polite offer."
+    },
+    "g4": {
+     "label": "4. Lena: Thank you. ___ I ask about the working hours?",
+     "correct": "May",
+     "why": "\"May I ...?\" is a polite way to ask for permission."
+    },
+    "g5": {
+     "label": "5. Mrs Clarke: You work from 6 a.m. to 2 p.m. ___ you mind getting up early?",
+     "correct": "Would",
+     "why": "\"Would you mind ...?\" is polite and is followed by the -ing form."
+    },
+    "g6": {
+     "label": "6. Lena: No problem. ___ you speak a bit more slowly, please?",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request to another person."
+    },
+    "g7": {
+     "label": "7. Mrs Clarke: Sure. ___ we start with a tour of the farm?",
+     "correct": "Shall",
+     "why": "\"Shall we ...?\" is used to suggest an idea."
+    },
+    "g8": {
+     "label": "8. Lena: Great idea. ___ I borrow a hat? It is very sunny.",
+     "correct": "Could",
+     "why": "\"Could I ...?\" is a polite request for permission."
+    },
+    "g9": {
+     "label": "9. Lena: ___ I help you carry the boxes?",
+     "correct": "Can",
+     "why": "\"Can I help you?\" is a friendly offer."
+    },
+    "g10": {
+     "label": "10. Mrs Clarke: Thanks, that's kind. ___ we meet again on Friday?",
+     "correct": "Could",
+     "why": "\"Could we ...?\" is a polite suggestion."
+    },
+    "g11": {
+     "label": "11. Lena: Friday is good. ___ you send me an email to confirm?",
+     "correct": "Would",
+     "why": "\"Would you ...?\" is a polite request."
+    },
+    "g12": {
+     "label": "12. Mrs Clarke: Of course. ___ I have your phone number, too?",
+     "correct": "May",
+     "why": "\"May I have ...?\" is a polite request."
+    }
+   }
+  },
+  "exG": {
+   "gaps": {
+    "g1": {
+     "label": "1. The boss says: \"You ___ wear a hat outside. It is a farm rule.\"",
+     "correct": "must",
+     "why": "\"Must\" shows a rule that you need to follow."
+    },
+    "g2": {
+     "label": "2. \"You ___ work on Sunday,\" said the boss. \"Enjoy your day off.\"",
+     "correct": "don't have to",
+     "why": "\"Don't have to\" means \"it is not necessary\". The boss gives Lena the day off."
+    },
+    "g3": {
+     "label": "3. Lena learned fast and ___ drive the tractor after one lesson.",
+     "correct": "was able to",
+     "why": "\"Was able to\" shows she managed to do it. Learning fast explains why."
+    },
+    "g4": {
+     "label": "4. Mia asked: \"___ you help me with the sheep?\" \"Of course!\"",
+     "correct": "Could",
+     "why": "\"Could you ...?\" is a polite request."
+    },
+    "g5": {
+     "label": "5. Lena was tired. Her friend said: \"You ___ go to bed early tonight.\"",
+     "correct": "should",
+     "why": "\"Should\" gives advice. A tired person needs sleep."
+    },
+    "g6": {
+     "label": "6. Lena wanted to call home. \"___ I use the farm phone?\"",
+     "correct": "May",
+     "why": "\"May I ...?\" asks for permission politely."
+    },
+    "g7": {
+     "label": "7. Snakes live near the river. Workers ___ go there alone.",
+     "correct": "mustn't",
+     "why": "\"Mustn't\" means \"it is forbidden\". It is dangerous to go there alone."
+    },
+    "g8": {
+     "label": "8. When Lena arrived, she ___ speak much English, but now she talks to everyone.",
+     "correct": "couldn't",
+     "why": "\"Couldn't\" shows past inability. \"Now\" shows that things have changed."
+    },
+    "g9": {
+     "label": "9. Next month Lena ___ visit the Great Barrier Reef. Her boss gave her a week off.",
+     "correct": "will be allowed to",
+     "why": "\"Will be allowed to\" shows future permission. The boss gave her time off."
+    },
+    "g10": {
+     "label": "10. If you have a problem at work, you ___ talk to the boss. She is nice.",
+     "correct": "should",
+     "why": "\"Should\" gives advice. Talking to a nice boss is a good idea."
+    },
+    "g11": {
+     "label": "11. Look back: Lena ___ on a farm in Germany last summer.",
+     "correct": "worked",
+     "why": "Earlier unit (work experience): \"last summer\" is a finished time, so use the simple past."
+    },
+    "g12": {
+     "label": "12. Look back: She ___ in Australia for two weeks now.",
+     "correct": "has been",
+     "why": "Earlier unit (work experience): \"for two weeks now\" starts in the past and continues, so use the present perfect."
+    }
+   }
+  }
+ },
+ "msa-sample-test": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {
+     "label": "1. When does the main pool close on Wednesday?",
+     "correct": "At 6 o'clock",
+     "why": "The announcer says the main pool closes at six o'clock instead of nine. Seven o'clock is only the time for the evening sessions."
+    },
+    "g2": {
+     "label": "2. Why does the main pool close early?",
+     "correct": "There is a swimming competition.",
+     "why": "The announcer gives the reason: a swimming competition."
+    },
+    "g3": {
+     "label": "3. What is closed on Friday morning?",
+     "correct": "The sauna",
+     "why": "The sauna is out of order on Friday morning. The cafe is open as usual and the small pool keeps its normal times."
+    },
+    "g4": {
+     "label": "4. Why can Jonas not go in the morning?",
+     "correct": "He has football training.",
+     "why": "Jonas says he has football training until eleven."
+    },
+    "g5": {
+     "label": "5. Where do the friends meet?",
+     "correct": "At the bus stop",
+     "why": "Mia says they meet at one o'clock at the bus stop. The lake is where they are going."
+    },
+    "g6": {
+     "label": "6. Who is making food for the group?",
+     "correct": "The mother of a friend",
+     "why": "Mia says Lena's mother is making a big salad, so nobody else needs to bring food."
+    },
+    "g7": {
+     "label": "7. What did the shop repair?",
+     "correct": "The tyre and the brakes",
+     "why": "The message says they changed the back tyre and fixed the brakes. They did not need a new chain."
+    },
+    "g8": {
+     "label": "8. How much does Mr Weber have to pay?",
+     "correct": "45 euros",
+     "why": "The price is five euros less than the first price of fifty euros, so it is forty-five euros."
+    },
+    "g9": {
+     "label": "9. How long is the shop open on Saturdays?",
+     "correct": "Until 2 o'clock",
+     "why": "The shop is open until two on Saturdays. Six o'clock is the closing time from Monday to Friday."
+    },
+    "g10": {
+     "label": "10. Why did Ben start working at the shelter?",
+     "correct": "His cat had died.",
+     "why": "Ben says he started after his cat died and wanted to do something useful with animals."
+    },
+    "g11": {
+     "label": "11. How often does Ben walk the dogs?",
+     "correct": "Three days a week",
+     "why": "He walks the dogs three days a week. On Saturdays he cleans the cat room."
+    },
+    "g12": {
+     "label": "12. What does Ben find difficult?",
+     "correct": "Saying goodbye to the dogs",
+     "why": "Ben says saying goodbye is difficult because he gets attached to the dogs."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {
+     "label": "1. Hannah wants to learn how to make her own computer game.",
+     "correct": "D – Coding Camp",
+     "why": "Coding Camp: you build your own game on a computer."
+    },
+    "g2": {
+     "label": "2. Yusuf wants to play a team sport outside with other teenagers.",
+     "correct": "B – Street Football",
+     "why": "Street Football offers outdoor matches for all levels."
+    },
+    "g3": {
+     "label": "3. Clara loves being on stage and wants her family to see her.",
+     "correct": "E – Drama Group",
+     "why": "In the Drama Group you act in a play for your parents on Friday evening."
+    },
+    "g4": {
+     "label": "4. Tom has never cooked before and wants to learn to make dinner.",
+     "correct": "C – Cooking for Beginners",
+     "why": "Cooking for Beginners needs no experience."
+    },
+    "g5": {
+     "label": "5. Mei wants to take better holiday photos with her phone.",
+     "correct": "A – Photography Basics",
+     "why": "Photography Basics teaches better pictures with your phone. Skate Park Lessons (F) matches nobody."
+    },
+    "g6": {
+     "label": "6. What does the sign tell you?",
+     "correct": "Feeding the ducks with bread is bad for them.",
+     "why": "The sign asks visitors not to feed the ducks because bread makes them ill."
+    },
+    "g7": {
+     "label": "7. What has changed?",
+     "correct": "The time of the practice",
+     "why": "The practice is moved to 5 pm. The hall is the reason, not a new place."
+    },
+    "g8": {
+     "label": "8. What is new?",
+     "correct": "You can return books when the library is closed.",
+     "why": "The new box outside lets you return books when the library is closed. The late fee still exists."
+    },
+    "g9": {
+     "label": "9. What does the sign say?",
+     "correct": "The third T-shirt costs less.",
+     "why": "The third T-shirt is half price, so it costs less. It is not free, and the offer ends on Sunday."
+    },
+    "g10": {
+     "label": "10. Why did Ms Carter have the idea?",
+     "correct": "Students at lunch looked at screens and did not talk.",
+     "why": "The text says she saw students at lunch, each looking at a screen and saying nothing."
+    },
+    "g11": {
+     "label": "11. What happened to the phones during the day?",
+     "correct": "Students handed them in until half past three.",
+     "why": "Students handed their phones in at eight in the morning and got them back at half past three."
+    },
+    "g12": {
+     "label": "12. How did Aylin feel about the day?",
+     "correct": "She enjoyed lunch with her friends.",
+     "why": "Aylin says she expected to be bored but played cards at lunch and laughed a lot."
+    },
+    "g13": {
+     "label": "13. What was Max's problem?",
+     "correct": "He missed his music on the bus.",
+     "why": "Max, sixteen, missed his music on the bus ride. The parent worry belonged to other students."
+    },
+    "g14": {
+     "label": "14. What do we learn about the opinion survey?",
+     "correct": "Most students wanted to do it again.",
+     "why": "Sixty per cent said they would like to do it again."
+    }
+   }
+  }
+ },
+ "uni-b2-processes-repair-request": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. The ticket ___ yet, so nobody is working on it.",
+     "correct": "hasn’t been assigned",
+     "why": "The ticket receives the action, so use the present perfect passive."
+    },
+    "g2": {
+     "label": "2. Your phone is still on the bench: it ___ at the moment.",
+     "correct": "is being tested",
+     "why": "An action in progress to something uses is being plus past participle."
+    },
+    "g3": {
+     "label": "3. Before any files can ___, the owner has to give written permission.",
+     "correct": "be deleted",
+     "why": "After a modal such as can, the passive is be plus past participle."
+    },
+    "g4": {
+     "label": "4. The new screens ___ last Friday, but they still aren’t here.",
+     "correct": "were ordered",
+     "why": "A finished time, last Friday, needs the past simple passive."
+    },
+    "g5": {
+     "label": "5. Choose the correct sentence: ___",
+     "correct": "The system was explained to the new students.",
+     "why": "Explain needs to before the person, so the person cannot be the subject."
+    },
+    "g6": {
+     "label": "6. All visitors ___ to wear a badge in the lab.",
+     "correct": "are required",
+     "why": "Be required to describes a rule that applies to people."
+    },
+    "g7": {
+     "label": "7. We’re going to ___ our laptops checked by IT before the exams.",
+     "correct": "have",
+     "why": "Have something done means someone else does the job for you."
+    },
+    "g8": {
+     "label": "8. The server room ___ since the flood, so staff still can’t get in.",
+     "correct": "has not been reopened",
+     "why": "Since plus a situation that continues now takes the present perfect passive."
+    },
+    "g9": {
+     "label": "9. Could you tell me when ___?",
+     "correct": "my account will be activated",
+     "why": "Indirect questions use statement word order, as in last week’s lesson."
+    },
+    "g10": {
+     "label": "10. By the time we got to the lab, the data ___.",
+     "correct": "had already been recovered",
+     "why": "An action finished before a past moment takes the past perfect passive."
+    }
+   }
+  }
+ },
+ "uni-b2-processes-your-own": {
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. The new app ___ cut waiting times by half.",
+     "correct": "is said to",
+     "why": "Report what people say with subject plus is said to plus verb."
+    },
+    "g2": {
+     "label": "2. Nobody enjoys ___ for the same document twice.",
+     "correct": "being asked",
+     "why": "Enjoy takes an -ing form, so the passive is being plus past participle."
+    },
+    "g3": {
+     "label": "3. The invoice should ___ last month, but it is still on my desk.",
+     "correct": "have been sent",
+     "why": "A missed past duty takes should have been plus past participle."
+    },
+    "g4": {
+     "label": "4. It ___ that the library will open late during exams.",
+     "correct": "is expected",
+     "why": "It is expected that reports a general expectation without naming anyone."
+    },
+    "g5": {
+     "label": "5. Choose the correct sentence: ___",
+     "correct": "The refund was paid yesterday.",
+     "why": "Happen and arrive have no object, so they cannot be passive."
+    },
+    "g6": {
+     "label": "6. Three applicants ___ because their forms arrived late.",
+     "correct": "got rejected",
+     "why": "Get plus past participle is an informal passive for events."
+    },
+    "g7": {
+     "label": "7. Every badge is printed ___ the same two people at reception.",
+     "correct": "by",
+     "why": "By introduces the people who do the action."
+    },
+    "g8": {
+     "label": "8. She would like ___ as soon as the results are out.",
+     "correct": "to be informed",
+     "why": "Would like takes to, and the passive is to be informed."
+    },
+    "g9": {
+     "label": "9. The machine appears ___ off overnight by mistake.",
+     "correct": "to have been switched",
+     "why": "An earlier action done to something takes to have been plus participle."
+    },
+    "g10": {
+     "label": "10. Paying online is far ___ queuing at the office.",
+     "correct": "quicker than",
+     "why": "Short adjectives form comparatives with -er and than, as in Week 5."
     }
    }
   }
