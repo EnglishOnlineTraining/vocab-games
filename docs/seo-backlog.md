@@ -319,8 +319,9 @@ Source is a sales piece; only what fits this site.
   rate · 2026-11-15 (`CLAUDE.md` rule 12, #384); 3 freeze, 6 diagnose first → "Standing rules". 4 and 5
   became `CLAUDE.md` rules 8 and 9.
 - **B. Fix what exists:**
-  7. **Cut list (WordPress) · parked.** Zero clicks and < 50 impressions in 90 days, published > 3
-     months ago: stub, merge, rewrite or keep (rule 9 applies).
+  7. **Cut list (WordPress) · proposal 2026-12-11, waits on Shaun.** Zero clicks and < 50 impressions in 90 days, published > 3
+     months ago: stub, merge, rewrite or keep (rule 9 applies). Proposal in `docs/wp-cut-list-2026-12.md`
+     (PR PRNUM): 17 posts, 8 rewrite, 4 merge, 5 keep, 0 stub; data is 56 days, re-pull 90 first.
   8. **Repoint pass · CC drafted, waits on 12-05.** `docs/repoint-pass-2026-11.md` (#365): every
      candidate is frozen; confirm positions with a fresh export first.
 - **C. The offer:**
