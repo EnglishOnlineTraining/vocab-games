@@ -10,16 +10,16 @@
      "accept": [
       "carols"
      ],
-     "label": "1. They sing ___ together",
-     "why": "Carols are traditional Christmas songs — people sing them, they do not sing candles or cards."
+     "label": "1. sing ___ together",
+     "why": "Carols are Christmas songs; the text says people sing them by candlelight."
     },
     "g2": {
      "correct": "barbecue",
      "accept": [
       "barbecue"
      ],
-     "label": "2. Many families have a ___ at the beach",
-     "why": "A barbecue is a meal cooked outside over a fire — prawns and steak are typical barbecue food."
+     "label": "2. have a ___ at the beach",
+     "why": "The text says prawns and steak, not roast turkey, so the meal is a barbecue."
     },
     "g3": {
      "correct": "surfboard",
@@ -27,7 +27,7 @@
       "surfboard"
      ],
      "label": "3. Santa arrives on a ___",
-     "why": "A surfboard rides on waves — it fits the Australian beach Christmas. Snowboards need snow."
+     "why": "Surfboard fits the summer beach setting; snow-related words do not."
     },
     "g4": {
      "correct": "is called",
@@ -35,23 +35,23 @@
       "is called"
      ],
      "label": "4. The 26th of December ___ Boxing Day",
-     "why": "Passive: the day 'is called' (its name is) Boxing Day — be + past participle."
+     "why": "The day receives its name, so we use the passive: is + past participle."
     },
     "g5": {
      "correct": "cricket",
      "accept": [
       "cricket"
      ],
-     "label": "5. A famous ___ match in Melbourne",
-     "why": "The Boxing Day Test is a cricket match. Cricket is the bat-and-ball sport popular in England and Australia."
+     "label": "5. a famous ___ match",
+     "why": "The Boxing Day Test is a cricket match, as the next sentence confirms."
     },
     "g6": {
      "correct": "is watched",
      "accept": [
       "is watched"
      ],
-     "label": "6. The cricket ___ by millions of people",
-     "why": "Passive: the cricket 'is watched by' millions — be + past participle. 'Millions of people watch it' would be active."
+     "label": "6. The cricket ___ by millions",
+     "why": "Cricket is watched by people, so the passive is + past participle is needed."
     }
    }
   },
@@ -65,7 +65,7 @@
       "is celebrated"
      ],
      "label": "1. Christmas ___ in December",
-     "why": "Present simple passive: is + past participle. Christmas does not celebrate — it is celebrated."
+     "why": "Christmas is the thing celebrated, so use the passive: singular is + past participle."
     },
     "g2": {
      "correct": "are decorated",
@@ -73,23 +73,23 @@
       "are decorated"
      ],
      "label": "2. Houses ___ with lights",
-     "why": "'Houses' is plural, so 'are decorated'. Passive = be + past participle."
+     "why": "Houses receive the action; plural subject takes are + past participle."
     },
     "g3": {
      "correct": "are sung",
      "accept": [
       "are sung"
      ],
-     "label": "3. Carols ___ in churches and parks",
-     "why": "Plural subject 'carols' takes 'are', and the past participle of sing is 'sung'."
+     "label": "3. Carols ___ in churches",
+     "why": "Carols are sung by people, so use the plural passive are + past participle."
     },
     "g4": {
      "correct": "are left",
      "accept": [
       "are left"
      ],
-     "label": "4. Mince pies ___ for Father Christmas",
-     "why": "Plural 'mince pies' takes 'are'; the past participle of leave is 'left'."
+     "label": "4. mince pies ___ for Father Christmas",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
     },
     "g5": {
      "correct": "is cooked",
@@ -97,23 +97,23 @@
       "is cooked"
      ],
      "label": "5. The turkey ___ for hours",
-     "why": "Singular 'the turkey' takes 'is'. The turkey does not cook — it is cooked."
+     "why": "Singular subject receiving the action takes the passive is + past participle."
     },
     "g6": {
      "correct": "are opened",
      "accept": [
       "are opened"
      ],
-     "label": "6. Presents ___ on Christmas Day morning",
-     "why": "Plural 'presents' takes 'are opened'. Passive = be + past participle."
+     "label": "6. presents ___ on Christmas Day",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
     },
     "g7": {
      "correct": "are sent",
      "accept": [
       "are sent"
      ],
-     "label": "7. Christmas cards ___ to friends and family",
-     "why": "Plural 'cards' takes 'are'; the past participle of send is 'sent'."
+     "label": "7. Christmas cards ___ to friends",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
     },
     "g8": {
      "correct": "is watched",
@@ -121,7 +121,7 @@
       "is watched"
      ],
      "label": "8. A lot of cricket ___ on TV",
-     "why": "'Cricket' is uncountable here, so singular 'is watched'."
+     "why": "Cricket is uncountable here, so the singular passive is + past participle is used."
     }
    }
   },
@@ -134,16 +134,16 @@
      "accept": [
       "was held"
      ],
-     "label": "1. The first Carols by Candlelight ___ in 1938",
-     "why": "Past simple passive for one event: was + past participle. The past participle of hold is 'held'."
+     "label": "1. The first \"Carols by Candlelight\" ___ in 1938",
+     "why": "A past event with a singular subject takes the past passive was + past participle."
     },
     "g2": {
      "correct": "were written",
      "accept": [
       "were written"
      ],
-     "label": "2. These Christmas cards ___ by my little sister",
-     "why": "Plural 'cards' in the past takes 'were'; the past participle of write is 'written'."
+     "label": "2. These Christmas cards ___ by my sister",
+     "why": "A past action with a plural subject takes were + past participle."
     },
     "g3": {
      "correct": "was watched",
@@ -151,7 +151,7 @@
       "was watched"
      ],
      "label": "3. The yacht race ___ by thousands last year",
-     "why": "One race, last year: singular past passive 'was watched'."
+     "why": "Past time and a singular subject: was + past participle."
     },
     "g4": {
      "correct": "was decorated",
@@ -159,7 +159,7 @@
       "was decorated"
      ],
      "label": "4. Our tree ___ on Christmas Eve",
-     "why": "One tree, finished past time: 'was decorated'."
+     "why": "Past time and a singular subject: was + past participle."
     },
     "g5": {
      "correct": "was made",
@@ -167,15 +167,15 @@
       "was made"
      ],
      "label": "5. The pavlova ___ by my aunt",
-     "why": "Singular 'the pavlova' takes 'was'; the past participle of make is 'made'."
+     "why": "Past time and a singular subject: was + past participle (make, made)."
     },
     "g6": {
      "correct": "was taken",
      "accept": [
       "was taken"
      ],
-     "label": "6. This photo ___ at the beach last Christmas",
-     "why": "Singular 'this photo' takes 'was'; the past participle of take is 'taken'."
+     "label": "6. This photo ___ at the beach",
+     "why": "Past time and a singular subject: was + past participle (take, taken)."
     },
     "g7": {
      "correct": "isn't it",
@@ -183,7 +183,7 @@
       "isn't it"
      ],
      "label": "7. Christmas in Australia is in summer, ___?",
-     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a positive statement with 'is' takes the negative tag 'isn't it'."
+     "why": "A positive statement with is gets a negative question tag: isn't it."
     },
     "g8": {
      "correct": "do they",
@@ -191,7 +191,7 @@
       "do they"
      ],
      "label": "8. Australians don't have a white Christmas, ___?",
-     "why": "Question tags, from Small Talk: Question Tags (9c-question-tags-small-talk): a negative statement with 'don't' takes the positive tag 'do they'."
+     "why": "A negative statement gets a positive question tag with the same auxiliary: do they."
     }
    }
   }

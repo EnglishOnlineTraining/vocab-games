@@ -24826,5 +24826,44 @@
     }
    }
   }
- }
+ },
+  "9c-christmas-australia": {
+    "exA": {
+      "prefix": "exA-",
+      "gaps": {
+        "g1": {"label":"1. sing ___ together","correct":"carols","why":"Carols are Christmas songs; the text says people sing them by candlelight."},
+        "g2": {"label":"2. have a ___ at the beach","correct":"barbecue","why":"The text says prawns and steak, not roast turkey, so the meal is a barbecue."},
+        "g3": {"label":"3. Santa arrives on a ___","correct":"surfboard","why":"Surfboard fits the summer beach setting; snow-related words do not."},
+        "g4": {"label":"4. The 26th of December ___ Boxing Day","correct":"is called","why":"The day receives its name, so we use the passive: is + past participle."},
+        "g5": {"label":"5. a famous ___ match","correct":"cricket","why":"The Boxing Day Test is a cricket match, as the next sentence confirms."},
+        "g6": {"label":"6. The cricket ___ by millions","correct":"is watched","why":"Cricket is watched by people, so the passive is + past participle is needed."}
+      }
+    },
+    "exB": {
+      "prefix": "exB-",
+      "gaps": {
+        "g1": {"label":"1. Christmas ___ in December","correct":"is celebrated","why":"Christmas is the thing celebrated, so use the passive: singular is + past participle."},
+        "g2": {"label":"2. Houses ___ with lights","correct":"are decorated","why":"Houses receive the action; plural subject takes are + past participle."},
+        "g3": {"label":"3. Carols ___ in churches","correct":"are sung","why":"Carols are sung by people, so use the plural passive are + past participle."},
+        "g4": {"label":"4. mince pies ___ for Father Christmas","correct":"are left","why":"Plural subject receiving the action takes the passive are + past participle."},
+        "g5": {"label":"5. The turkey ___ for hours","correct":"is cooked","why":"Singular subject receiving the action takes the passive is + past participle."},
+        "g6": {"label":"6. presents ___ on Christmas Day","correct":"are opened","why":"Plural subject receiving the action takes the passive are + past participle."},
+        "g7": {"label":"7. Christmas cards ___ to friends","correct":"are sent","why":"Plural subject receiving the action takes the passive are + past participle."},
+        "g8": {"label":"8. A lot of cricket ___ on TV","correct":"is watched","why":"Cricket is uncountable here, so the singular passive is + past participle is used."}
+      }
+    },
+    "exC": {
+      "prefix": "exC-",
+      "gaps": {
+        "g1": {"label":"1. The first \"Carols by Candlelight\" ___ in 1938","correct":"was held","why":"A past event with a singular subject takes the past passive was + past participle."},
+        "g2": {"label":"2. These Christmas cards ___ by my sister","correct":"were written","why":"A past action with a plural subject takes were + past participle."},
+        "g3": {"label":"3. The yacht race ___ by thousands last year","correct":"was watched","why":"Past time and a singular subject: was + past participle."},
+        "g4": {"label":"4. Our tree ___ on Christmas Eve","correct":"was decorated","why":"Past time and a singular subject: was + past participle."},
+        "g5": {"label":"5. The pavlova ___ by my aunt","correct":"was made","why":"Past time and a singular subject: was + past participle (make, made)."},
+        "g6": {"label":"6. This photo ___ at the beach","correct":"was taken","why":"Past time and a singular subject: was + past participle (take, taken)."},
+        "g7": {"label":"7. Christmas in Australia is in summer, ___?","correct":"isn't it","why":"A positive statement with is gets a negative question tag: isn't it."},
+        "g8": {"label":"8. Australians don't have a white Christmas, ___?","correct":"do they","why":"A negative statement gets a positive question tag with the same auxiliary: do they."}
+      }
+    }
+  }
 }
