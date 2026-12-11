@@ -303,7 +303,7 @@ Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
      5–10M vs 10K–50K (earned by post 1659). No Abitur topic (likely under Education).
 
 ### Tier 11 — AI Overview targeting (2026-10-07) · parked
-2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
+2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. ✅ 2026-12-11 (PR #531): activities targets 3–6 done (linking-words, simple-past, passiv, present-perfect). All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
 Capture an AI Overview for 7+ days, study who is cited, then improve one page to beat them.
 1. **Blocker: capture source · Shaun.** Ahrefs Brand Radar ("Insufficient plan"), manual paste, or
    Make + a paid SERP API into a Sheet.
