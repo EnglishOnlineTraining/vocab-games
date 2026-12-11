@@ -102,11 +102,11 @@ blog posts carry one link to `/business-english/` (rule 11) only where it fits t
    **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-2032-summary-zusammenfassung-2026-12.md`). Nothing live.
 3. **"linking words"** and **"linking words englisch liste"** → `themen/linking-words.html` (**R**). 244 citations at 1.71% share (contested), but the list variant 32 at 36%; Bing 1,333 impr, 20 clicks, pos 6.8.
    Change: lead with a grouped list (contrast, cause, addition, time) and a "Beispiele" section for "linking words beispiele" (19); target the list variant, not the head term.
-4. **"simple past englisch übungen"** → `themen/simple-past.html` (**R**). 86 citations (32% share), page 513; Bing 699 impr, 5 clicks, 0.7% CTR, pos 7.4.
+4. ✅ 2026-12-11 (PR #531) **"simple past englisch übungen"** → `themen/simple-past.html` (**R**). 86 citations (32% share), page 513; Bing 699 impr, 5 clicks, 0.7% CTR, pos 7.4.
    Change: title and meta name "Übungen"; link the page's practice exercise from the first screen.
-5. **"passiv englisch übungen"** (+ "alle zeiten") → `themen/passiv.html` (**R**). 113 + 98 + 42 + 20 citations (12 to 27% share); Bing 419 impr, 9 clicks, pos 7.6.
+5. ✅ 2026-12-11 (PR #531) **"passiv englisch übungen"** (+ "alle zeiten") → `themen/passiv.html` (**R**). 113 + 98 + 42 + 20 citations (12 to 27% share); Bing 419 impr, 9 clicks, pos 7.6.
    Change: add a section "Passiv in allen Zeiten" (table) and link the exercises; low share means room to gain.
-6. **"present perfect erklärung"** → `themen/present-perfect.html` (**R**). 140 citations (29%), page 162; Bing only 8 to 24 impr, 1 click.
+6. ✅ 2026-12-11 (PR #531) **"present perfect erklärung"** → `themen/present-perfect.html` (**R**). 140 citations (29%), page 162; Bing only 8 to 24 impr, 1 click.
    Change: put a four-line explanation (form, use, signal words) in the first screen so the page is the source the AI quotes; add a link to the exercises.
 7. **"bad email examples"** → `/good-vs-bad-when-writing-emails-in-english/` (**W**, WP 1167). Page cited 461 times (no grounding query listed); Google "bad email examples" 1,005 impr, 12 clicks, pos 13.5, while "good vs bad email examples" is at pos 3.4.
    Change: first H2 "Bad email examples" (already proposed in `wp-pending-edits-2026-12-05-per-page.md`); this item adds the AI evidence. Confirm the live title first (Tier 28 note).

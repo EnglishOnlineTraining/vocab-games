@@ -58,7 +58,7 @@ can stay English (it tests English). No explanations on the results screen.
 ## Tier 4 — Professional English (adults, English only) · why ✓
 
 - [ ] be-job-interviews — Job interviews
-- [ ] be-professional-emails — Professional emails
+- [x] be-professional-emails — Professional emails — 2026-12-09 (88 s; recorded in a Linux cloud session with ffmpeg in place of frames2mp4.swift; German site chrome on screen, flagged to Shaun)
 - [ ] be-business-meetings — Business meetings
 - [ ] be-presentations — Presentations
 - [ ] be-negotiations — Negotiations
@@ -81,3 +81,4 @@ used by Shaun's own classes; ask Shaun before making videos of them. Timed tests
 are excluded (anti-cheat; a video would give the answers away).
 
 - [x] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending)
+- [x] msa-c-american-dream — at Shaun's request 2026-12-07 (66 s; explanation ending; German site chrome on English page)

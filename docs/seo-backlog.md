@@ -39,8 +39,8 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Pending |
 | 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Pending |
 | 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Pending |
-| Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) | 10.7, 18.7, 21, 26 | Pending |
-| 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Partly done: 6 live posts checked 2026-12-11 (15b.6); 2765 and 2800 Payhip links need a browser check |
+| Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) and the free-report gaps (26.8: Generative AI report baseline, Bing Keyword Research, Trends, PageSpeed, Rich Results) | 10.7, 18.7, 21, 26 | Pending |
+| 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
 
 ### P1 — highest value, do next
 
@@ -80,7 +80,6 @@ _Reviewed 2026-12-04 — items still valid unless struck. Revisit-by dates are p
 | Item | Status | Revisit by |
 |---|---|---|
 | **AI Overview targeting** (Tier 11): blocked on a Google capture source (Ahrefs "Insufficient plan"). 2026-12-06 (PR #517): **unparked, re-scoped** to Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check in Google AI Mode; SERP-API capture stays parked | Unparked (re-scoped) | monthly |
-| **Search Console "AI performance" report** (13.1): open it once and baseline it. Folded into the Tier 26 December pull (with 18.3, 18.7, 15b.8, 17b) | Parked (folded) | 2026-12-31 |
 | **ChatGPT referrals vs sign-ups** (13.4) | Parked | 2027-02-01 |
 | **Unlinked mentions and old-domain links** (12.13) | Parked | 2027-02-01 |
 | **Video layer** (12.16): 3 Shorts and further topics (first video done, see Recently done) | Parked | 2027-01-31 |
@@ -303,7 +302,7 @@ Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
      5–10M vs 10K–50K (earned by post 1659). No Abitur topic (likely under Education).
 
 ### Tier 11 — AI Overview targeting (2026-10-07) · parked
-2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
+2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. ✅ 2026-12-11 (PR #531): activities targets 3–6 done (linking-words, simple-past, passiv, present-perfect). All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
 Capture an AI Overview for 7+ days, study who is cited, then improve one page to beat them.
 1. **Blocker: capture source · Shaun.** Ahrefs Brand Radar ("Insufficient plan"), manual paste, or
    Make + a paid SERP API into a Sheet.
@@ -809,6 +808,20 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
    headings) and 15b (AI-citation gaps), answering on the page that already ranks, in its first
    lines. High impressions + zero clicks = a question we rank for but don't answer. Query scope
    rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON).
+8. **Free-report gaps (added 2026-12-08, from an outside "8 free SEO reports" list) · at the December pull.**
+   Already covered: Search Console Performance (this tier, regex in 26.7), Bing AI Performance (10.7),
+   Keyword Planner (ad hoc). Add these, all free:
+   - **Search Console Generative AI report** (AI Overviews and AI Mode clicks/impressions): take the
+     first baseline for both hosts; this is 13.1, now done here, not parked. Shaun (UI), CC notes the numbers.
+   - **Bing Keyword Research** (Bing Webmaster Tools): volumes and trends for the Tier 17.4 shortlist
+     and the next Abitur/MSA topics, beside Keyword Planner ranges.
+   - **Google Trends:** check the peak month of "Abitur Englisch", "MSA Englisch" and the top
+     `themen/` grammar queries (Germany, 5 years), so pages and blog posts go live before the peak.
+   - **PageSpeed Insights:** run `activities.html` and the 3 top-clicked pages per host by hand (the
+     API was rate-limited, 29.7); read the real-user section first.
+   - **Rich Results Test:** run the top 10 pages by clicks (both hosts) once; so far only 1966 has
+     been tested. Note which rich results each page gets.
+   Rhythm: Search Console monthly is enough at this site's size (126 Google clicks per 28 days).
 
 ### Tier 27 — Blog keyword loop follow-ups, run of 2026-11-25 · Shaun + CC
 From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
