@@ -96,8 +96,10 @@ blog posts carry one link to `/business-english/` (rule 11) only where it fits t
 1. **"public speaking alternatives"** → post 1659 (**W**). 967 citations (39% share), post total 2,739, Bing pos 4.0, 502 impr, 1 click; no Google row.
    Change: answer-first lead, a plain list of the alternatives in the first screen (the 14 variants are list, types, best, famous, ideas, benefits); one link to `/business-english/` presentations.
    SEO title already changed 2026-12-06 to keep the phrase.
+   **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-1659-public-speaking-alternatives-2026-12.md`). Nothing live.
 2. **"wie schreibt man eine summary in englisch"** → summary post (**W**). 155 + 36 + 15 citations (29 to 33%), page 588; Google 1,800 impr, 7 clicks, pos 11.1.
    Change: lead with the steps in 5 lines (intro sentence, main points, present tense, own words, no opinion) and an H2 "In welcher Zeitform schreibt man eine Summary?" (14 impr, pos 10.3).
+   **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-2032-summary-zusammenfassung-2026-12.md`). Nothing live.
 3. **"linking words"** and **"linking words englisch liste"** → `themen/linking-words.html` (**R**). 244 citations at 1.71% share (contested), but the list variant 32 at 36%; Bing 1,333 impr, 20 clicks, pos 6.8.
    Change: lead with a grouped list (contrast, cause, addition, time) and a "Beispiele" section for "linking words beispiele" (19); target the list variant, not the head term.
 4. **"simple past englisch übungen"** → `themen/simple-past.html` (**R**). 86 citations (32% share), page 513; Bing 699 impr, 5 clicks, 0.7% CTR, pos 7.4.
@@ -108,8 +110,10 @@ blog posts carry one link to `/business-english/` (rule 11) only where it fits t
    Change: put a four-line explanation (form, use, signal words) in the first screen so the page is the source the AI quotes; add a link to the exercises.
 7. **"bad email examples"** → `/good-vs-bad-when-writing-emails-in-english/` (**W**, WP 1167). Page cited 461 times (no grounding query listed); Google "bad email examples" 1,005 impr, 12 clicks, pos 13.5, while "good vs bad email examples" is at pos 3.4.
    Change: first H2 "Bad email examples" (already proposed in `wp-pending-edits-2026-12-05-per-page.md`); this item adds the AI evidence. Confirm the live title first (Tier 28 note).
+   **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/page-1167-bad-email-examples-2026-12.md`). Nothing live.
 8. **"comment englisch aufbau"** → kommentar post (**W**). 28 citations (29%), page 115; Google 118 impr, 6 clicks, pos 6.3; Bing pos 6.1.
    Change: a short "Aufbau eines Kommentars" list (5 parts) directly under the intro.
+   **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-2038-kommentar-aufbau-2026-12.md`). Nothing live.
 
 Not targeted: `/writing-emails-in-english/` (YouTube-skewed, no grounding query); `/using-past-progressive/` (no grounding query, Google pos 29.7);
 `/common-business-english-verbs/` (already clicks well); any head term in the Bing "opportunity queries" tab.
