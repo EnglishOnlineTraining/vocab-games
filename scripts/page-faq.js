@@ -222,7 +222,7 @@ module.exports = {
   'business-activities.html': [
     {
       q: 'Are these Business English exercises free?',
-      a: 'Yes, all 18 exercises are free and need no sign-up. Use "Just practise" on any exercise to '
+      a: 'Yes, all 20 exercises are free and need no sign-up. Use "Just practise" on any exercise to '
         + 'work through it without entering a name — you still get instant feedback and a score.',
     },
     {
@@ -252,7 +252,7 @@ module.exports = {
   'it-activities.html': [
     {
       q: 'Are these IT English exercises free?',
-      a: 'Yes, all 12 exercises are free and need no sign-up. Use "Just practise" on any exercise to work '
+      a: 'Yes, all 10 units, the writing task and the mixed revision are free and need no sign-up. Use "Just practise" on any exercise to work '
         + 'through it without entering a name — you still get instant feedback and a score.',
     },
     {
