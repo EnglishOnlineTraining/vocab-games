@@ -26,12 +26,11 @@ const BANNED = /\b(diplom\w*|diploma|staatlich anerkannt|officially recogni[sz]e
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const de = iso => { const [y, m, d] = iso.split('-'); return `${d}.${m}.${y}`; };
 
-// ponytail: 8 random chars from a 32-letter alphabet (40 bits, no bias); guessing a valid ID is impractical
+// ponytail: 8 random chars from a 32-letter alphabet (40 bits); guessing a valid ID is impractical
 // for a few hundred records. Upgrade path: longer IDs, no format change needed in the plugin.
 const ALPHA = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 function newId(year) {
-  const b = crypto.randomBytes(8);
-  const s = [...b].map(x => ALPHA[x % ALPHA.length]).join('');
+  const s = Array.from({ length: 8 }, () => ALPHA[crypto.randomInt(ALPHA.length)]).join('');
   return `EOT-${String(year).slice(2)}-${s.slice(0, 4)}-${s.slice(4)}`;
 }
 
