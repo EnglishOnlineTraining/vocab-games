@@ -171,6 +171,42 @@ Each has cost real time or broken live pages. Full detail and the longer wording
 - **The Make webhook payload arrives as ONE field called `payload`:** read `submission-routing.md` before
   touching either Make scenario (blank rows and dropped submissions, June to 2026-09-04).
 
+## Certificates and legal limits (Shaun, 2026-12-13)
+
+Applies to all course work. Why, and what is allowed: `docs/legal/certificates.md`. Audit: `docs/legal/fernusg-audit.md`.
+
+### Wording (UWG §5, misleading advertising)
+- Allowed titles: "Certificate of Completion", "Teilnahmebescheinigung", "Zertifikat" (not a protected word).
+- NEVER use: "Diplom", "Diploma", "staatlich anerkannt", "officially recognised", "accredited",
+  "official certificate", or any wording that suggests a state or university qualification.
+- CEFR levels: only as "Level B2 (internal assessment by englishonline.training)". Never suggest
+  equivalence to telc, Cambridge, IELTS, TOEIC or other official exams.
+- Never use logos or names of telc, Cambridge, Goethe, IHK, ZFU or similar.
+- Every certificate states who issued it: Shaun Trezise / englishonline.training, Koloniestr., Berlin.
+
+### Distance-learning law (FernUSG) — current status
+- A course needs ZFU approval BEFORE sale if ALL three apply:
+  1. it is paid (by anyone, consumer or company),
+  2. it is mainly self-paced/asynchronous (pre-made pages, videos, recordings),
+  3. learning progress is checked (marked tasks, graded submissions, auto-grader feedback, tests,
+     teacher feedback).
+- Without approval the contract is void and buyers can reclaim all fees.
+- Purely LIVE online teaching (real-time, learners can speak) is NOT distance learning. Recording live
+  sessions and giving access CAN make it distance learning.
+- Free content is outside the FernUSG (no payment).
+- ZFU fee: 150% of the sale price per course, minimum €1,050.
+- Reform: a draft law would repeal the FernUSG from 1 July 2027. NOT passed. Until it passes, treat the
+  rules above as in force.
+
+### Hard rules for code
+- Do NOT build any payment, checkout or Payhip link for a course or certificate that meets all three
+  FernUSG points above. Flag it instead.
+- Do NOT add recordings of live sessions to any paid live course.
+- Sold/shared artifacts still contain no submission endpoints (existing rule).
+- Certificates only for live courses (corporate/in-company, live online) and free self-study courses.
+  No paid self-paced certificate until Shaun decides (ZFU or wait for reform).
+- Certificate records hold names: never in this repo (rule 1; the repo is public).
+
 ## Current state — check the date before relying on it
 
 - **Current classes: 8C, 9G, 9C, 10G, 10C.** Last confirmed 2026-10-02; reconfirm with Shaun after
@@ -206,3 +242,4 @@ column names it and the left-hand column says which file now holds it.
 | `docs/backlog.md` | "What's open", or adding any backlog item: it names the one file per area (SEO, content/WordPress, engineering, UX, agents) and lists the top items |
 | `docs/seo-backlog.md` | Any SEO, GEO, AI-search or Search Console work — new SEO backlog items go here, not in `eol-backlog-plan.md` |
 | `topic-pool.json`, `docs/ai-workflow.md` | Topic status; the Kimi/Claude workflow |
+| `docs/legal/certificates.md`, `docs/legal/fernusg-audit.md` | Certificates, CEFR claims on certificates, paid self-paced courses, FernUSG/ZFU |

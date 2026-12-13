@@ -39,3 +39,5 @@ exclude:
   - data/unlisted.json
   - data/vocab-tests
   - data/wordpress-1763.json
+  - certificates
+  - wordpress
