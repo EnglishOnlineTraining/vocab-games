@@ -121,6 +121,7 @@ const SKILL_OVERRIDES = {
   'uni-c1-vocab-practice.html':        ['vocabulary'],
   'uni-c2-vocab-practice.html':        ['vocabulary'],
   '10g-south-africa-vocab-practice.html': ['vocabulary'],
+  '10g-crossing-borders-vocab-practice.html': ['vocabulary'],
 };
 const SKILL_ORDER = ['reading', 'writing', 'listening', 'vocabulary', 'grammar'];
 

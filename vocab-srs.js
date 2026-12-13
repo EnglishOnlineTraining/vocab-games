@@ -1,7 +1,8 @@
 /*
  * vocab-srs.js — shared engine for the spaced-repetition vocabulary practice
  * pages (uni-c1-vocab-practice, uni-c2-vocab-practice). Each page defines
- * PAGE_UNIT, SHEET_URL and WORDS ([word, meaning] pairs) in an inline script,
+ * PAGE_UNIT, SHEET_URL and WORDS ([word, meaning] pairs) in an inline script
+ * (optional RESULTS_URL: see sendProgress),
  * then loads this file after exercise.js (uses its esc, normAns, g, set,
  * isTestMode, eolDyslexiaOn, eolSayBtn) and spelling.js (eolSpellingClose).
  * The page markup (#scr-start, #scr-round, #scr-end) is the same on every page. Tested by tests/uni-vocab-practice.spec.js.
@@ -281,17 +282,30 @@ function sendProgress() {
     known: c.known + ' / ' + WORDS.length,
     notStarted: c.fresh
   };
+  /* A page that sets RESULTS_URL splits the send (Shaun, 2026-12-13): SHEET_URL gets
+     only name, class, unit and an overview score; RESULTS_URL gets the full results
+     with no name. Without RESULTS_URL everything goes to SHEET_URL as before. */
+  var sends = [[SHEET_URL, payload]];
+  if (typeof RESULTS_URL !== 'undefined') {
+    var firstTry = 2 * S.words.length - Object.keys(S.missed[1]).length - Object.keys(S.missed[2]).length;
+    var results = Object.assign({}, payload); delete results.name;
+    sends = [
+      [SHEET_URL, { name: name, cls: cls, unit: PAGE_UNIT, session: payload.session, score: firstTry + ' / ' + (2 * S.words.length), known: payload.known }],
+      [RESULTS_URL, results]
+    ];
+  }
   btn.disabled = true; btn.textContent = 'Sending...';
   function done() { btn.textContent = 'Sent ✓'; fb.className = 'feedback ok'; fb.textContent = 'Your teacher has your progress for this session.'; }
-  if (isTestMode()) { console.log('TEST MODE - payload:', payload); return done(); }
-  fetch(SHEET_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: 'payload=' + encodeURIComponent(JSON.stringify(payload))
-  }).then(function(response) {
-    if (!response.ok) throw new Error('Submission failed with HTTP ' + response.status);
-    done();
-  }).catch(function() {
+  if (isTestMode()) { sends.forEach(function(x) { console.log('TEST MODE - payload:', x[0], x[1]); }); return done(); }
+  Promise.all(sends.map(function(x) {
+    return fetch(x[0], {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: 'payload=' + encodeURIComponent(JSON.stringify(x[1]))
+    }).then(function(response) {
+      if (!response.ok) throw new Error('Submission failed with HTTP ' + response.status);
+    });
+  })).then(done).catch(function() {
     btn.disabled = false; btn.textContent = 'Send my progress';
     fb.className = 'feedback err'; fb.textContent = 'That did not send. Check your connection and try again.';
   });

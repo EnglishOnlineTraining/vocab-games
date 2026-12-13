@@ -10,7 +10,7 @@ const { test, expect } = require('@playwright/test');
  * Artifact: test-results/<page>-end.png for each page in PAGES (end screens).
  */
 
-const PAGES = ['uni-c1-vocab-practice', 'uni-c2-vocab-practice', '10g-south-africa-vocab-practice'];
+const PAGES = ['uni-c1-vocab-practice', 'uni-c2-vocab-practice', '10g-south-africa-vocab-practice', '10g-crossing-borders-vocab-practice'];
 
 // The form a student might type: the last "/" alternative, the abbreviation
 // in brackets, then case, hyphen and apostrophe changes. All must count.
