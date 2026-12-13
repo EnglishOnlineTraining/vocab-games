@@ -126,5 +126,18 @@ for (const unit of PAGES) test(unit + ': word list downloads as a Word file with
   const words = await page.evaluate(() => WORDS);
   expect(words.filter(([w, d]) => !xml.includes('<w:t xml:space="preserve">' + xmlEsc(w) + '</w:t>')
     || !xml.includes('<w:t xml:space="preserve">' + xmlEsc(d) + '</w:t>'))).toEqual([]);
+  // Optional example sentences (third item) are in the file too.
+  expect(words.filter(([, , ex]) => ex && !xml.includes('<w:t xml:space="preserve">' + xmlEsc(ex) + '</w:t>'))).toEqual([]);
   require('child_process').execFileSync('unzip', ['-tq', path]);
+});
+
+test('example sentences show in the word list and after each answer', async ({ page }) => {
+  await page.goto('/10g-crossing-borders-vocab-practice.html');
+  const ex = await page.evaluate(() => WORDS.filter(w => w[2]).length);
+  await expect(page.locator('#wordlist .wl-ex')).toHaveCount(ex);
+  await page.click('text=Start a 10-word session');
+  const def = await page.locator('#def').textContent();
+  const w = await page.evaluate(d => WORDS.find(x => x[1] === d), def);
+  await page.locator('.mc-opt[data-w="' + w[0].replace(/"/g, '\\"') + '"]').click();
+  await expect(page.locator('#fb .fb-ex')).toHaveText(w[2]);
 });

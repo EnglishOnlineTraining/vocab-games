@@ -2,7 +2,8 @@
  * vocab-srs.js — shared engine for the spaced-repetition vocabulary practice
  * pages (uni-c1-vocab-practice, uni-c2-vocab-practice). Each page defines
  * PAGE_UNIT, SHEET_URL and WORDS ([word, meaning] pairs) in an inline script
- * (optional RESULTS_URL: see sendProgress),
+ * (optional RESULTS_URL: see sendProgress; optional third item per word: an example
+ * sentence, shown in the word list, after each answer and in the Word file),
  * then loads this file after exercise.js (uses its esc, normAns, g, set,
  * isTestMode, eolDyslexiaOn, eolSayBtn) and spelling.js (eolSpellingClose).
  * The page markup (#scr-start, #scr-round, #scr-end) is the same on every page. Tested by tests/uni-vocab-practice.spec.js.
@@ -25,6 +26,8 @@
     '.wl{width:100%;border-collapse:collapse;font-size:.92rem}',
     '.wl td{padding:.45rem .4rem;border-bottom:1px solid var(--border);vertical-align:top}',
     '.wl td:first-child{font-weight:700;white-space:nowrap}',
+    '.wl-ex,.fb-ex{color:var(--muted);font-size:.88rem}',
+    '.fb-ex{display:block;font-weight:400;margin-top:.3rem}',
     '.wl td:last-child{font-size:.75rem;color:var(--muted);white-space:nowrap;text-align:right}',
     '.res-list{list-style:none;padding:0;margin:.5rem 0 0}',
     '.res-list li{padding:.35rem 0;border-bottom:1px solid var(--border)}',
@@ -40,8 +43,8 @@ var PER_SESSION = 10;
 var DAYS = [0, 1, 3, 7, 14, 30];   // days until the next review, by level 1–5
 var KNOWN = 4;                     // level 4+ counts as "known"
 
-var DEF = {};
-WORDS.forEach(function(w) { DEF[w[0]] = w[1]; });
+var DEF = {}, EX = {};
+WORDS.forEach(function(w) { DEF[w[0]] = w[1]; if (w[2]) EX[w[0]] = w[2]; });
 
 /* ── Saved progress: { sessions, w: { word: { lvl, due } } } ──
    ponytail: localStorage only, so progress lives on one device and browser and is
@@ -109,7 +112,7 @@ function renderStart() {
     : c.due + ' word' + (c.due === 1 ? ' is' : 's are') + ' due for review today. Sessions done: ' + prog.sessions + '.';
   var label = ['new', 'learning', 'getting there', 'getting there', 'known', 'known'];
   document.getElementById('wordlist').innerHTML = WORDS.map(function(w) {
-    return '<tr><td>' + esc(w[0]) + ' ' + eolSayBtn(w[0]) + '</td><td>' + esc(w[1]) + '</td><td>' + label[st(w[0]).lvl] + '</td></tr>';
+    return '<tr><td>' + esc(w[0]) + ' ' + eolSayBtn(w[0]) + '</td><td>' + esc(w[1]) + (w[2] ? '<br><em class="wl-ex">' + esc(w[2]) + '</em>' : '') + '</td><td>' + label[st(w[0]).lvl] + '</td></tr>';
   }).join('');
 }
 
@@ -191,6 +194,7 @@ function answer(ok, btn, given, slip) {
     fb.textContent = '✗ ' + (given ? 'You wrote “' + given + '”. ' : '') + 'The word is: ' + word + '. It will come back in a moment.';
   }
   fb.insertAdjacentHTML('beforeend', ' ' + eolSayBtn(word));   // hear it once answered, never before
+  if (EX[word]) fb.insertAdjacentHTML('beforeend', '<em class="fb-ex">' + esc(EX[word]) + '</em>');
   document.getElementById('next-btn').style.display = '';
   document.getElementById('next-btn').focus();
 }
@@ -330,8 +334,9 @@ function downloadWordList() {
   var border = ['top', 'left', 'bottom', 'right', 'insideH', 'insideV'].map(function(b) {
     return '<w:' + b + ' w:val="single" w:sz="4" w:space="0" w:color="999999"/>';
   }).join('');
-  var rows = '<w:tr>' + docxCell('Word', true) + docxCell('Meaning', true) + '</w:tr>'
-    + WORDS.map(function(w) { return '<w:tr>' + docxCell(w[0], true) + docxCell(w[1], false) + '</w:tr>'; }).join('');
+  var hasEx = Object.keys(EX).length > 0;
+  var rows = '<w:tr>' + docxCell('Word', true) + docxCell('Meaning', true) + (hasEx ? docxCell('Example', true) : '') + '</w:tr>'
+    + WORDS.map(function(w) { return '<w:tr>' + docxCell(w[0], true) + docxCell(w[1], false) + (hasEx ? docxCell(w[2] || '', false) : '') + '</w:tr>'; }).join('');
   var files = {
     '[Content_Types].xml': '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="' + W + 'package/2006/content-types">'
       + '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
@@ -343,7 +348,7 @@ function downloadWordList() {
       + '<w:p><w:r><w:rPr>' + DOCX_FONT + '<w:b/><w:sz w:val="32"/></w:rPr><w:t>' + xmlEsc(title) + '</w:t></w:r></w:p>'
       + '<w:tbl><w:tblPr><w:tblW w:w="5000" w:type="pct"/><w:tblBorders>' + border + '</w:tblBorders>'
       + '<w:tblCellMar><w:top w:w="60" w:type="dxa"/><w:left w:w="100" w:type="dxa"/><w:bottom w:w="60" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tblCellMar></w:tblPr>'
-      + '<w:tblGrid><w:gridCol w:w="3000"/><w:gridCol w:w="6000"/></w:tblGrid>' + rows + '</w:tbl>'
+      + (hasEx ? '<w:tblGrid><w:gridCol w:w="2200"/><w:gridCol w:w="3400"/><w:gridCol w:w="3400"/></w:tblGrid>' : '<w:tblGrid><w:gridCol w:w="3000"/><w:gridCol w:w="6000"/></w:tblGrid>') + rows + '</w:tbl>'
       + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="0" w:footer="0" w:gutter="0"/></w:sectPr>'
       + '</w:body></w:document>'
   };
