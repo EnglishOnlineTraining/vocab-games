@@ -172,7 +172,7 @@ for (const status of [500, 200]) {
     const make = sent.find(x => 'name' in x), sheet = sent.find(x => !('name' in x));
     // Make/Excel: name and overview only. Google Sheet: full results, no name.
     expect(Object.keys(make).sort()).toEqual(['cls', 'known', 'name', 'score', 'session', 'unit']);
-    expect(make.score).toMatch(/^\d+ \/ 20$/);
+    expect(make.score).toMatch(/^\d+ \/ \d+$/);   // first try, all rounds (Choose, Match, Fill the gap, Write)
     expect(sheet.practised).toBeTruthy();
     expect(JSON.stringify(sheet)).not.toContain('Test Student');
     if (status === 500) {

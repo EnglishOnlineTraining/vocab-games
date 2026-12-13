@@ -1,6 +1,6 @@
 /*
  * vocab-srs.js — shared engine for the spaced-repetition vocabulary practice
- * pages (uni-c1-vocab-practice, uni-c2-vocab-practice). Each page defines
+ * pages (uni-c1/c2 and the 10g pages that load it). Each page defines
  * PAGE_UNIT, SHEET_URL and WORDS ([word, meaning] pairs) in an inline script
  * (optional RESULTS_URL: see sendProgress; optional third item per word: an example
  * sentence, shown in the word list, after each answer and in the Word file),
@@ -31,9 +31,19 @@
     '.wl td:last-child{font-size:.75rem;color:var(--muted);white-space:nowrap;text-align:right}',
     '.res-list{list-style:none;padding:0;margin:.5rem 0 0}',
     '.res-list li{padding:.35rem 0;border-bottom:1px solid var(--border)}',
+    '.match{display:grid;grid-template-columns:1fr 2fr;gap:.6rem;margin-top:1rem}',
+    '.match-col{display:grid;gap:.5rem;align-content:start}',
+    '.match-opt{padding:.6rem .8rem;font-size:.95rem}',
+    '.match-opt[aria-pressed="true"]{border-color:var(--teal);background:var(--info)}',
+    '.gap-hint{display:block;font-size:.88rem;color:var(--muted);margin-top:.5rem}',
+    '.sent-box{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--border)}',
+    '.sent-box textarea{width:100%;margin-bottom:.5rem}',
+    '#sent-fb{min-height:1.2rem;font-weight:600;margin-bottom:.4rem}#sent-fb.err{color:var(--red-text)}',
+    '#streak{color:var(--gold-text,var(--text));font-weight:700}',
+    '.wl-mine{color:var(--teal);font-size:.88rem}',
     '#fb{min-height:1.6rem;margin-top:.8rem;font-weight:600}',
     '#fb.ok{color:var(--green-text)}#fb.err{color:var(--red-text)}',
-    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}.wl td:first-child{white-space:normal}}'
+    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}.match{grid-template-columns:1fr}.wl td:first-child{white-space:normal}}'
   ].join('\n');
   document.head.appendChild(st);
 })();
@@ -74,8 +84,8 @@ function shuffle(a) {
 function pickWords() {
   var t = today(), words = WORDS.map(function(w) { return w[0]; });
   var seen = words.filter(function(w) { return st(w).lvl > 0; });
-  var due = seen.filter(function(w) { return st(w).due <= t; })
-    .sort(function(a, b) { return st(a).lvl - st(b).lvl || st(a).due - st(b).due; });
+  var due = seen.filter(function(w) { return st(w).due <= t; })   // tricky words first, then weakest
+    .sort(function(a, b) { return (st(b).extra || 0) - (st(a).extra || 0) || st(a).lvl - st(b).lvl || st(a).due - st(b).due; });
   var fresh = shuffle(words.filter(function(w) { return st(w).lvl === 0; }));
   var later = seen.filter(function(w) { return st(w).due > t; })
     .sort(function(a, b) { return st(a).due - st(b).due; });
@@ -83,7 +93,7 @@ function pickWords() {
 }
 
 function counts() {
-  var c = { fresh: 0, learning: 0, familiar: 0, known: 0, due: 0 }, t = today();
+  var c = { fresh: 0, learning: 0, familiar: 0, known: 0, due: 0, tricky: 0 }, t = today();
   WORDS.forEach(function(w) {
     var s = st(w[0]);
     if (s.lvl === 0) c.fresh++;
@@ -91,6 +101,7 @@ function counts() {
     else if (s.lvl < KNOWN) c.familiar++;
     else c.known++;
     if (s.lvl > 0 && s.due <= t) c.due++;
+    if (s.extra) c.tricky++;
   });
   return c;
 }
@@ -109,10 +120,14 @@ function renderStart() {
   var c = renderLevels('levels');
   document.getElementById('due-line').textContent = prog.sessions === 0
     ? 'You have not started yet. Each session takes 10 words from the list at random.'
-    : c.due + ' word' + (c.due === 1 ? ' is' : 's are') + ' due for review today. Sessions done: ' + prog.sessions + '.';
+    : c.due + ' word' + (c.due === 1 ? ' is' : 's are') + ' due for review today. Sessions done: ' + prog.sessions + '.'
+      + (c.tricky ? ' Tricky words (extra practice): ' + c.tricky + '.' : '')
+      + (prog.best ? ' Your best: ' + prog.best.score + '% and ' + prog.best.streak + ' in a row.' : '');
   var label = ['new', 'learning', 'getting there', 'getting there', 'known', 'known'];
   document.getElementById('wordlist').innerHTML = WORDS.map(function(w) {
-    return '<tr><td>' + esc(w[0]) + ' ' + eolSayBtn(w[0]) + '</td><td>' + esc(w[1]) + (w[2] ? '<br><em class="wl-ex">' + esc(w[2]) + '</em>' : '') + '</td><td>' + label[st(w[0]).lvl] + '</td></tr>';
+    var s = st(w[0]);
+    return '<tr><td>' + esc(w[0]) + ' ' + eolSayBtn(w[0]) + '</td><td>' + esc(w[1]) + (w[2] ? '<br><em class="wl-ex">' + esc(w[2]) + '</em>' : '')
+      + (s.mine ? '<br><span class="wl-mine">Your sentence: ' + esc(s.mine) + '</span>' : '') + '</td><td>' + label[s.lvl] + (s.extra ? '<br>tricky' : '') + '</td></tr>';
   }).join('');
 }
 
@@ -123,33 +138,108 @@ function show(id) {
 }
 
 /* ── A session ──
+   Rounds (Shaun, 2026-12-13): Choose → Match → Fill the gap (only words whose
+   example sentence contains the word) → Write. After SENTENCES words are typed
+   right in Write, the student writes an own sentence with each (or skips).
    Staggered repetition inside a round: a missed word goes back into the queue
    REQUEUE_GAP cards later, so the student meets it again after a short break,
    and the round only ends when every word has been answered correctly. */
 var REQUEUE_GAP = 3;
+var SENTENCES = 5;      // own sentences per session (Shaun: 5, with a Skip button)
+var MATCH_SIZE = 5;     // pairs on one matching board
+var ROUND_NAME = { choose: 'Choose', match: 'Match', gap: 'Fill the gap', write: 'Write' };
+var ROUND_HELP = {
+  choose: 'Choose the word that matches the meaning.',
+  match: 'Tap a word, then tap its meaning.',
+  gap: 'Type the missing word. Change its form if the sentence needs it.',
+  write: 'Type the word that matches the meaning.'
+};
 var S = null;
 
+/* The word as a pattern that also finds simple forms in a sentence: "to enrol"
+   finds "enrolled", "to go abroad" finds "goes abroad".
+   ponytail: regular endings only; irregular forms (take → took) are not found,
+   so that word simply has no gap card. */
+function formPattern(word) {
+  var base = word.split(' / ')[0].replace(/\s*\([^)]*\)$/, '').replace(/^to /i, '').replace(/\s+\b(?:sth|sb)\b\.?/gi, '').trim();
+  var parts = base.split(/[\s-]+/).map(function(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + "(?:s|es|d|ed|ing|ies|[a-z]ed|[a-z]ing|ly)?"; });
+  return new RegExp('\\b' + parts.join('[\\s-]+') + '\\b', 'i');
+}
+
+/* A gap card needs a real sentence (4+ words, ends . ! ?) that contains the word. */
+function gapFor(word) {
+  var ex = EX[word];
+  // Not a dictionary note such as "local (adj.): …".
+  if (!ex || !/[.!?]["”’]?$/.test(ex.trim()) || ex.split(/\s+/).length < 4 || /\((?:adj|adv|n|v)\.\)/.test(ex)) return null;
+  var m = ex.match(formPattern(word));
+  return m ? { text: ex.slice(0, m.index) + '_____' + ex.slice(m.index + m[0].length), form: m[0] } : null;
+}
+
 function startSession() {
-  var words = pickWords();
-  S = { words: words, round: 1, missed: { 1: {}, 2: {} }, spelt: {}, queue: shuffle(words), cleared: 0, answered: false };
+  var words = pickWords(), gaps = {};
+  words.forEach(function(w) { var gp = gapFor(w); if (gp) gaps[w] = gp; });
+  var rounds = ['choose', 'match'].concat(Object.keys(gaps).length ? ['gap'] : [], ['write']);
+  S = { words: words, rounds: rounds, ri: 0, gaps: gaps, missed: {}, spelt: {}, cleared: 0, answered: false,
+        sentenceFor: shuffle(words).slice(0, SENTENCES), sentences: 0, streak: 0, best: 0 };
+  rounds.forEach(function(r) { S.missed[r] = {}; });
   show('scr-round');
+  startRound();
+}
+
+function roundWords() { return S.rounds[S.ri] === 'gap' ? S.words.filter(function(w) { return S.gaps[w]; }) : S.words; }
+
+function startRound() {
+  S.cleared = 0;
+  S.queue = shuffle(roundWords());
+  if (S.rounds[S.ri] === 'match') S.boards = chunk(S.queue, MATCH_SIZE);
   showCard();
 }
 
+function chunk(a, n) { var out = []; for (var i = 0; i < a.length; i += n) out.push(a.slice(i, i + n)); return out; }
+
+/* The engine adds the match board and the sentence box itself, so the page
+   markup stays the same on every page, old and new. */
+function ensureExtras() {
+  if (document.getElementById('match')) return;
+  document.getElementById('mc').insertAdjacentHTML('afterend',
+    '<div id="match" class="match" style="display:none"><div class="match-col" id="match-w"></div><div class="match-col" id="match-d"></div></div>');
+  document.getElementById('fb').insertAdjacentHTML('afterend',
+    '<form id="sentence" class="sent-box" style="display:none" onsubmit="checkSentence();return false">'
+    + '<label class="form-label" for="own-sent" id="own-sent-label"></label>'
+    + '<textarea class="form-input" id="own-sent" rows="2" autocomplete="off"></textarea>'
+    + '<div id="sent-fb" role="status" aria-live="polite"></div>'
+    + '<button class="btn btn-gold" type="submit" id="sent-btn">Save my sentence</button> '
+    + '<button class="btn btn-outline" type="button" id="skip-btn" onclick="skipSentence()">Skip</button></form>');
+  document.getElementById('round-count').insertAdjacentHTML('afterend', '<span id="streak" aria-live="off"></span>');
+}
+
+function showMeta() {
+  var n = roundWords().length;
+  document.getElementById('round-count').textContent = S.cleared + ' / ' + n + ' right';
+  document.getElementById('round-meter').style.width = (100 * S.cleared / n) + '%';
+  document.getElementById('streak').textContent = S.streak > 1 ? '🔥 ' + S.streak + ' in a row' : '';
+}
+
 function showCard() {
-  var word = S.queue[0], typing = S.round === 2;
+  ensureExtras();
+  var r = S.rounds[S.ri], word = S.queue[0], typing = r === 'gap' || r === 'write';
   S.answered = false;
-  document.getElementById('round-badge').textContent = typing ? 'Round 2 — Write' : 'Round 1 — Choose';
-  document.getElementById('round-help').textContent = typing ? 'Type the word that matches the meaning.' : 'Choose the word that matches the meaning.';
-  document.getElementById('round-count').textContent = S.cleared + ' / ' + S.words.length + ' right';
-  document.getElementById('round-meter').style.width = (100 * S.cleared / S.words.length) + '%';
-  document.getElementById('def').textContent = DEF[word];
+  document.getElementById('round-badge').textContent = 'Round ' + (S.ri + 1) + ' — ' + ROUND_NAME[r];
+  document.getElementById('round-help').textContent = ROUND_HELP[r];
+  showMeta();
+  var def = document.getElementById('def');
+  def.style.display = r === 'match' ? 'none' : '';
+  if (r === 'gap') def.innerHTML = esc(S.gaps[word].text) + '<span class="gap-hint">Meaning: ' + esc(DEF[word]) + '</span>';
+  else def.textContent = DEF[word];
   document.getElementById('fb').textContent = '';
   document.getElementById('fb').className = '';
   document.getElementById('next-btn').style.display = 'none';
-  document.getElementById('mc').style.display = typing ? 'none' : '';
+  document.getElementById('sentence').style.display = 'none';
+  document.getElementById('mc').style.display = r === 'choose' ? '' : 'none';
+  document.getElementById('match').style.display = r === 'match' ? '' : 'none';
   document.getElementById('typing').style.display = typing ? '' : 'none';
 
+  if (r === 'match') return showBoard();
   if (typing) {
     var inp = document.getElementById('typed');
     inp.value = ''; inp.disabled = false;
@@ -167,11 +257,59 @@ function showCard() {
   }
 }
 
+/* Streak: right first time in a row, across all rounds. */
+function tally(ok) {
+  S.streak = ok ? S.streak + 1 : 0;
+  S.best = Math.max(S.best, S.streak);
+  showMeta();
+}
+
+/* ── Match round: one board of up to MATCH_SIZE words and their meanings.
+   Tap a word, then a meaning (or the other way round). A wrong pair counts as a
+   miss for the word that was tapped first. ── */
+function showBoard() {
+  var board = S.boards[0];
+  S.pick = null;
+  function btn(w, side, text) { return '<button type="button" class="mc-opt match-opt" data-w="' + esc(w) + '" data-side="' + side + '" aria-pressed="false">' + esc(text) + '</button>'; }
+  document.getElementById('match-w').innerHTML = shuffle(board).map(function(w) { return btn(w, 'w', w); }).join('');
+  document.getElementById('match-d').innerHTML = shuffle(board).map(function(w) { return btn(w, 'd', DEF[w]); }).join('');
+  Array.prototype.forEach.call(document.querySelectorAll('.match-opt'), function(b) { b.onclick = function() { matchTap(b); }; });
+}
+
+function matchTap(b) {
+  var fb = document.getElementById('fb');
+  if (!S.pick || S.pick.getAttribute('data-side') === b.getAttribute('data-side')) {
+    if (S.pick) S.pick.setAttribute('aria-pressed', 'false');
+    S.pick = b; b.setAttribute('aria-pressed', 'true');
+    return;
+  }
+  var first = S.pick, w = first.getAttribute('data-w');
+  first.setAttribute('aria-pressed', 'false');
+  S.pick = null;
+  var firstTry = !S.missed.match[w];
+  if (b.getAttribute('data-w') === w) {
+    [first, b].forEach(function(x) { x.classList.add('right'); x.disabled = true; });
+    S.cleared++;
+    tally(firstTry);
+    fb.className = 'ok'; fb.innerHTML = '✓ ' + esc(w) + ' ' + eolSayBtn(w);
+    if (!document.querySelector('.match-opt:not(:disabled)')) {
+      S.boards.shift();
+      document.getElementById('next-btn').style.display = '';
+      document.getElementById('next-btn').focus();
+    }
+  } else {
+    S.missed.match[w] = true;
+    if (firstTry) tally(false);
+    [first, b].forEach(function(x) { x.classList.add('wrong'); setTimeout(function() { x.classList.remove('wrong'); }, 600); });
+    fb.className = 'err'; fb.textContent = '✗ Not a pair. Try again.';
+  }
+}
+
 function answer(ok, btn, given, slip) {
   if (S.answered) return;
   S.answered = true;
-  var word = S.queue[0], fb = document.getElementById('fb');
-  if (S.round === 1) {
+  var r = S.rounds[S.ri], word = S.queue[0], fb = document.getElementById('fb');
+  if (r === 'choose') {
     Array.prototype.forEach.call(document.querySelectorAll('.mc-opt'), function(b) {
       b.disabled = true;
       if (b.getAttribute('data-w') === word) b.classList.add('right');
@@ -182,19 +320,56 @@ function answer(ok, btn, given, slip) {
     document.getElementById('check-btn').disabled = true;
   }
   S.queue.shift();
+  var right = r === 'gap' ? S.gaps[word].form : word;
+  if (!S.missed[r][word]) tally(ok && !slip);
   if (ok) {
     S.cleared++;
     if (slip) S.spelt[word] = true;
     fb.className = 'ok';
-    fb.textContent = slip ? '✓ Right word. Check the spelling: ' + word : '✓ Right: ' + word;
+    fb.textContent = slip ? '✓ Right word. Check the spelling: ' + right : '✓ Right: ' + right;
   } else {
-    S.missed[S.round][word] = true;
+    S.missed[r][word] = true;
     S.queue.splice(Math.min(REQUEUE_GAP, S.queue.length), 0, word);
     fb.className = 'err';
-    fb.textContent = '✗ ' + (given ? 'You wrote “' + given + '”. ' : '') + 'The word is: ' + word + '. It will come back in a moment.';
+    fb.textContent = '✗ ' + (given ? 'You wrote “' + given + '”. ' : '') + 'The answer is: ' + right + '. It will come back in a moment.';
   }
+  showMeta();
   fb.insertAdjacentHTML('beforeend', ' ' + eolSayBtn(word));   // hear it once answered, never before
   if (EX[word]) fb.insertAdjacentHTML('beforeend', '<em class="fb-ex">' + esc(EX[word]) + '</em>');
+  if (r === 'write' && ok && S.sentenceFor.indexOf(word) !== -1) return askSentence(word);
+  document.getElementById('next-btn').style.display = '';
+  document.getElementById('next-btn').focus();
+}
+
+/* ── Own sentence (deep encoding): after a correct Write answer for one of the
+   SENTENCES words. Kept only in this browser (shown in the word list), never sent.
+   ponytail: the check is mechanical (has the word, 5+ words, not the example);
+   it cannot judge whether the sentence makes sense. ── */
+function askSentence(word) {
+  S.sentWord = word;
+  document.getElementById('own-sent-label').textContent = 'Now use “' + word + '” in a sentence of your own (about your life, your town or your plans).';
+  document.getElementById('own-sent').value = '';
+  document.getElementById('sent-fb').textContent = '';
+  document.getElementById('sentence').style.display = '';
+  document.getElementById('own-sent').focus();
+}
+
+function checkSentence() {
+  var word = S.sentWord, txt = document.getElementById('own-sent').value.trim(), fb = document.getElementById('sent-fb');
+  var msg = !formPattern(word).test(txt) ? 'Use “' + word + '” in your sentence.'
+    : txt.split(/\s+/).length < 5 ? 'Write a full sentence: at least 5 words.'
+    : EX[word] && clean(txt) === clean(EX[word]) ? 'Write your own sentence, not the example.' : '';
+  if (msg) { fb.className = 'err'; fb.textContent = msg; return; }
+  var s = st(word); s.mine = txt; prog.w[word] = s; save();
+  S.sentences++;
+  endSentence('✓ Saved. You can see it in your word list.');
+}
+
+function skipSentence() { endSentence(''); }
+
+function endSentence(msg) {
+  document.getElementById('sentence').style.display = 'none';
+  if (msg) document.getElementById('fb').insertAdjacentHTML('beforeend', '<span class="fb-ex">' + esc(msg) + '</span>');
   document.getElementById('next-btn').style.display = '';
   document.getElementById('next-btn').focus();
 }
@@ -219,51 +394,74 @@ function accepted(word) {
 /* With the easier-to-read option on (exercise.js), a small spelling slip
    (eolSpellingClose, spelling.js) counts as right: the student sees the correct
    spelling, and the word keeps its level: it neither goes back to level 1 nor
-   moves up (finishSession). */
+   moves up (finishSession). In a gap card the form in the sentence counts, and
+   so does the dictionary form. */
 function checkTyped() {
   var given = document.getElementById('typed').value;
   if (!given.trim() || S.answered) return;
-  var c = clean(given), ok = accepted(S.queue[0]);
+  var word = S.queue[0], c = clean(given), ok = accepted(word);
+  if (S.rounds[S.ri] === 'gap') ok = ok.concat(clean(S.gaps[word].form));
   if (ok.indexOf(c) !== -1) return answer(true, null, given.trim());
   var slip = eolDyslexiaOn() && ok.some(function(t) { return eolSpellingClose(c, t); });
   answer(slip, null, given.trim(), slip);
 }
 
 function nextCard() {
-  if (S.queue.length) return showCard();
-  if (S.round === 1) {
-    S.round = 2; S.cleared = 0; S.queue = shuffle(S.words);
-    return showCard();
-  }
+  if (S.rounds[S.ri] === 'match' && S.boards.length) return showCard();
+  if (S.rounds[S.ri] !== 'match' && S.queue.length) return showCard();
+  if (++S.ri < S.rounds.length) return startRound();
   finishSession();
 }
 
-/* Across sessions: right first time in BOTH rounds moves a word up a level and
+/* Right first time in each round (choose/match/gap/write), and in all rounds together. */
+function firstTry(r) { var n = r === 'gap' ? Object.keys(S.gaps).length : S.words.length; return n - Object.keys(S.missed[r] || {}).length; }
+function sessionScore() {
+  var right = 0, total = 0;
+  S.rounds.forEach(function(r) { right += firstTry(r); total += r === 'gap' ? Object.keys(S.gaps).length : S.words.length; });
+  return { right: right, total: total, pct: Math.round(100 * right / total) };
+}
+
+/* Across sessions: right first time in EVERY round moves a word up a level and
    pushes its next review further away; any slip sends it back to level 1, due
    again in the very next session. A spelling slip accepted with the
    easier-to-read option on keeps the word's level (at least 1): known in
-   meaning, not yet in spelling. */
+   meaning, not yet in spelling.
+   Tricky words (Shaun, 2026-12-13): a word missed in HARD_AFTER different sessions
+   gets EXTRA more short reviews (next day, at level 1) before it climbs back into
+   the 1-3-7-14-30 day cycle. */
+var HARD_AFTER = 2, EXTRA = 2;
 function finishSession() {
   var t = today(), slipped = [];
   S.words.forEach(function(w) {
-    var s = st(w), miss = S.missed[1][w] || S.missed[2][w];
-    if (miss) { slipped.push(w); prog.w[w] = { lvl: 1, due: t }; }
-    else if (S.spelt[w]) { var keep = Math.max(s.lvl, 1); prog.w[w] = { lvl: keep, due: t + DAYS[keep] }; }
-    else { var lvl = Math.min(s.lvl + 1, DAYS.length - 1); prog.w[w] = { lvl: lvl, due: t + DAYS[lvl] }; }
+    var s = st(w), miss = S.rounds.some(function(r) { return S.missed[r][w]; });
+    var n = { misses: (s.misses || 0) + (miss ? 1 : 0), extra: s.extra || 0 };
+    if (s.mine) n.mine = s.mine;
+    if (miss) { slipped.push(w); n.lvl = 1; n.due = t; if (n.misses >= HARD_AFTER) n.extra = EXTRA; }
+    else if (S.spelt[w]) { n.lvl = Math.max(s.lvl, 1); n.due = t + DAYS[n.lvl]; }
+    else if (n.extra > 0) { n.extra--; n.lvl = 1; n.due = t + DAYS[1]; }
+    else { n.lvl = Math.min(s.lvl + 1, DAYS.length - 1); n.due = t + DAYS[n.lvl]; }
+    if (!n.misses) delete n.misses;
+    if (!n.extra) delete n.extra;
+    prog.w[w] = n;
   });
   prog.sessions++;
+  var sc = sessionScore(), old = prog.best || { score: 0, streak: 0 };
+  S.record = { score: sc.pct > old.score && prog.sessions > 1, streak: S.best > old.streak && prog.sessions > 1 };
+  prog.best = { score: Math.max(old.score, sc.pct), streak: Math.max(old.streak, S.best) };
   save();
   S.slipped = slipped;
 
-  var r1 = S.words.length - Object.keys(S.missed[1]).length, r2 = S.words.length - Object.keys(S.missed[2]).length;
-  document.getElementById('end-score').innerHTML = 'Right first time: <strong>' + r1 + ' / ' + S.words.length + '</strong> in Round 1 (choose) and <strong>' + r2 + ' / ' + S.words.length + '</strong> in Round 2 (write).';
+  document.getElementById('end-score').innerHTML = 'Right first time: ' + S.rounds.map(function(r) {
+    return '<strong>' + firstTry(r) + ' / ' + (r === 'gap' ? Object.keys(S.gaps).length : S.words.length) + '</strong> in ' + ROUND_NAME[r];
+  }).join(', ') + '.<br>Score: <strong>' + sc.pct + '%</strong>' + (S.record.score ? ' 🏆 new best!' : ' (your best: ' + prog.best.score + '%)')
+    + ' · Longest run: <strong>' + S.best + ' in a row</strong>' + (S.record.streak ? ' 🏆 new best!' : ' (your best: ' + prog.best.streak + ')') + '.';
   document.getElementById('end-words').innerHTML = S.words.map(function(w) {
     var s = prog.w[w], when = s.due === t ? 'next session' : 'in ' + (s.due - t) + ' day' + (s.due - t === 1 ? '' : 's');
-    return '<li>' + (slipped.indexOf(w) === -1 ? '✓ ' : '✗ ') + '<strong>' + esc(w) + '</strong>' + (S.spelt[w] ? ' (check the spelling)' : '') + ' — comes back ' + when + '</li>';
+    return '<li>' + (slipped.indexOf(w) === -1 ? '✓ ' : '✗ ') + '<strong>' + esc(w) + '</strong>' + (S.spelt[w] ? ' (check the spelling)' : '') + ' — comes back ' + when + (s.extra ? ' (tricky word: extra practice)' : '') + '</li>';
   }).join('');
   document.getElementById('focus-words').innerHTML = slipped.length
     ? 'You missed these at least once. They come back in your next session: <strong>' + slipped.map(esc).join(', ') + '</strong>'
-    : 'Nothing to focus on — you got every word right first time in both rounds.';
+    : 'Nothing to focus on — you got every word right first time in every round.';
   renderLevels('levels-end');
   document.getElementById('send-btn').disabled = false;
   document.getElementById('send-btn').textContent = 'Send my progress';
@@ -280,8 +478,12 @@ function sendProgress() {
     name: name, cls: cls, unit: PAGE_UNIT,
     session: prog.sessions,
     practised: S.words.join(', '),
-    round1: (S.words.length - Object.keys(S.missed[1]).length) + ' / ' + S.words.length,
-    round2: (S.words.length - Object.keys(S.missed[2]).length) + ' / ' + S.words.length + (eolDyslexiaOn() ? ' (easier-to-read option on: small spelling slips accepted)' : ''),
+    round1: firstTry('choose') + ' / ' + S.words.length,
+    round2: firstTry('write') + ' / ' + S.words.length + (eolDyslexiaOn() ? ' (easier-to-read option on: small spelling slips accepted)' : ''),
+    match: firstTry('match') + ' / ' + S.words.length,
+    gap: S.rounds.indexOf('gap') === -1 ? 'none' : firstTry('gap') + ' / ' + Object.keys(S.gaps).length,
+    streak: S.best,
+    sentences: S.sentences + ' / ' + S.sentenceFor.length,
     focus: S.slipped.join(', ') || 'none',
     known: c.known + ' / ' + WORDS.length,
     notStarted: c.fresh
@@ -291,10 +493,10 @@ function sendProgress() {
      with no name. Without RESULTS_URL everything goes to SHEET_URL as before. */
   var sends = [[SHEET_URL, payload]];
   if (typeof RESULTS_URL !== 'undefined') {
-    var firstTry = 2 * S.words.length - Object.keys(S.missed[1]).length - Object.keys(S.missed[2]).length;
+    var sc = sessionScore();
     var results = Object.assign({}, payload); delete results.name;
     sends = [
-      [SHEET_URL, { name: name, cls: cls, unit: PAGE_UNIT, session: payload.session, score: firstTry + ' / ' + (2 * S.words.length), known: payload.known }],
+      [SHEET_URL, { name: name, cls: cls, unit: PAGE_UNIT, session: payload.session, score: sc.right + ' / ' + sc.total, known: payload.known }],
       [RESULTS_URL, results]
     ];
   }

@@ -46,14 +46,23 @@ function slip(word) {
   return w.slice(0, i) + w.slice(i + 1);
 }
 
-// Plays one session: Round 1 right, Round 2 typed with a slip wherever the word is
+// Solves the current match board, all right.
+async function solveBoard(page) {
+  for (const w of await page.evaluate(() => S.boards[0].slice())) {
+    await page.click(`#match-w [data-w="${w}"]`);
+    await page.click(`#match-d [data-w="${w}"]`);
+  }
+  await page.click('#next-btn');
+}
+
+// Plays one session: Choose and Match right, the Write round typed with a slip wherever the word is
 // long enough to allow one (4+ letters), otherwise right. Returns the slipped words.
 async function playWithSlips(page) {
   await page.click('text=Start a 10-word session');
   const slipped = [];
   while (await page.locator('#scr-round').evaluate(e => e.classList.contains('active'))) {
-    const def = await page.locator('#def').textContent();
-    const word = await page.evaluate(d => WORDS.find(w => w[1] === d)[0], def);
+    if (await page.locator('#match').isVisible()) { await solveBoard(page); continue; }
+    const word = await page.evaluate(() => S.queue[0]);
     if (await page.locator('#mc').isVisible()) {
       await page.locator('#mc').getByRole('button', { name: word, exact: true }).click();
     } else {
@@ -63,6 +72,7 @@ async function playWithSlips(page) {
       await page.click('#check-btn');
       if (slipped.includes(word)) return { slipped, fb: await page.locator('#fb').textContent() };
     }
+    if (await page.locator('#sentence').isVisible()) await page.click('#skip-btn');
     await page.click('#next-btn');
   }
   return { slipped, fb: '' };
@@ -83,12 +93,13 @@ test('SRS typing round: a slip counts with the option on, not with it off', asyn
   // Option on: the first slip is accepted, and the session ends with nothing to focus on.
   const on = await playWithSlips(page);
   expect(on.fb).toContain('Check the spelling');
+  if (await page.locator('#sentence').isVisible()) await page.click('#skip-btn');
   await page.click('#next-btn');
   while (await page.locator('#scr-round').evaluate(e => e.classList.contains('active'))) {
-    const def = await page.locator('#def').textContent();
-    const word = await page.evaluate(d => WORDS.find(w => w[1] === d)[0], def);
+    const word = await page.evaluate(() => S.queue[0]);
     await page.fill('#typed', word.split(' / ')[0].replace(/^to /, ''));
     await page.click('#check-btn');
+    if (await page.locator('#sentence').isVisible()) await page.click('#skip-btn');
     await page.click('#next-btn');
   }
   await expect(page.locator('#focus-words')).toContainText('Nothing to focus on');
