@@ -157,6 +157,32 @@ for (const status of [500, 200]) {
     }
   });
 
+  test(`vocab-srs split send (RESULTS_URL) handles a ${status} response`, async ({ page }) => {
+    const mock = await mockSubmissions(page, status);
+    await page.goto(ORIGIN + '/10g-crossing-borders-vocab-practice.html');
+    await page.evaluate(() => {
+      startSession(); finishSession();
+      document.getElementById('inp-name').value = 'Test Student';
+      document.getElementById('inp-class').value = '10G';
+      sendProgress();
+    });
+
+    await expect.poll(() => mock.requests.length).toBe(2);
+    const sent = mock.requests.map(b => JSON.parse(new URLSearchParams(b).get('payload')));
+    const make = sent.find(x => 'name' in x), sheet = sent.find(x => !('name' in x));
+    // Make/Excel: name and overview only. Google Sheet: full results, no name.
+    expect(Object.keys(make).sort()).toEqual(['cls', 'known', 'name', 'score', 'session', 'unit']);
+    expect(make.score).toMatch(/^\d+ \/ 20$/);
+    expect(sheet.practised).toBeTruthy();
+    expect(JSON.stringify(sheet)).not.toContain('Test Student');
+    if (status === 500) {
+      await expect(page.locator('#send-fb')).toContainText('That did not send');
+      await expect(page.locator('#send-btn')).toBeEnabled();
+    } else {
+      await expect(page.locator('#send-btn')).toHaveText('Sent ✓');
+    }
+  });
+
   test(`exam.js submission fallback handles a ${status} response`, async ({ page }) => {
     const mock = await mockSubmissions(page, status);
     await page.goto('/9ab-grammar-literary-review-test.html');
