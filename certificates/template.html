@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Certificate of Completion – {{ID}}</title>
+<!-- Filled by scripts/certificates.js. Rules: CLAUDE.md "Certificates and legal limits".
+     Orange accent (Shaun, 2026-12-13); every line must still read on a black-and-white printer. -->
+<style>
+@page { size: A4 landscape; margin: 0 }
+* { box-sizing: border-box }
+body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: #111 }
+.page { width: 297mm; height: 210mm; padding: 10mm }
+.frame { height: 100%; border: 2px solid #c2410c; padding: 9mm 16mm 7mm; display: flex; flex-direction: column; text-align: center }
+.brand { display: flex; justify-content: center; align-items: center; gap: 3mm; font: 700 13pt Arial, sans-serif }
+.brand img { width: 11mm; height: 11mm }
+h1 { font-size: 27pt; font-weight: normal; margin: 5mm 0 0; letter-spacing: .5pt }
+h1 span { display: block; font-size: 15pt; color: #333; margin-top: 1mm }
+.lead { font: 10.5pt Arial, sans-serif; color: #333; margin-top: 5mm }
+.name { font-size: 28pt; font-style: italic; margin: 2mm auto 0; padding: 0 12mm 1mm; border-bottom: 1px solid #111; display: inline-block }
+.course { font-size: 17pt; font-weight: bold; color: #c2410c; margin-top: 3mm }
+.facts { font: 10.5pt/1.5 Arial, sans-serif; margin-top: 3mm }
+.facts b { font-weight: 700 }
+.topics { font: 9.5pt/1.4 Arial, sans-serif; color: #222; margin: 2mm auto 0; max-width: 220mm }
+.foot { margin-top: auto; display: flex; justify-content: space-between; align-items: flex-end; text-align: left; font: 9pt/1.35 Arial, sans-serif }
+.sig .line { width: 62mm; border-top: 1px solid #111; padding-top: 1mm; margin-top: 10mm }
+.qr { text-align: right }
+.qr img { width: 26mm; height: 26mm; display: block; margin: 0 0 1mm auto }
+.id { font: 10pt "Courier New", monospace }
+.legal { font: 7.5pt/1.35 Arial, sans-serif; color: #333; border-top: 1px dotted #111; margin-top: 3mm; padding-top: 1.5mm; text-align: left }
+</style>
+</head>
+<body>
+<div class="page"><div class="frame">
+  <div class="brand"><img src="{{LOGO}}" alt="">englishonline.training</div>
+  <h1>Certificate of Completion<span>Teilnahmebescheinigung</span></h1>
+  <div class="lead">This confirms that · Hiermit bestätigen wir, dass</div>
+  <div><div class="name">{{NAME}}</div></div>
+  <div class="lead">has completed this course · diesen Kurs abgeschlossen hat:</div>
+  <div class="course">{{COURSE}}</div>
+  <div class="facts">
+    <b>Dates / Zeitraum:</b> {{DATES}} &nbsp;·&nbsp; <b>Format:</b> {{FORMAT}}<br>
+    <b>Hours / Umfang:</b> {{HOURS}} UE (45 min each / je 45 Minuten){{RESULT}}
+  </div>
+  <div class="topics"><b>Main topics / Themen:</b> {{TOPICS}}</div>
+  <div class="foot">
+    <div class="sig">
+      <div class="line">Shaun Trezise, Trainer</div>
+      Issued by / Ausgestellt von: Shaun Trezise / englishonline.training,<br>Koloniestr., Berlin · {{ISSUED}}
+    </div>
+    <div class="qr">
+      <img src="{{QR}}" alt="QR code to check this certificate">
+      Check / Prüfen: {{VERIFY_URL}}<br><span class="id">ID: {{ID}}</span>
+    </div>
+  </div>
+  <div class="legal">
+    This certificate confirms participation in a course by englishonline.training. It is not a state-recognised qualification and not an official language exam.<br>
+    Diese Bescheinigung bestätigt die Teilnahme an einem Kurs von englishonline.training. Sie ist kein staatlich anerkannter Abschluss und keine offizielle Sprachprüfung.
+  </div>
+</div></div>
+</body>
+</html>
