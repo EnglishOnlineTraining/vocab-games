@@ -138,6 +138,6 @@ test('example sentences show in the word list and after each answer', async ({ p
   await page.click('text=Start a 10-word session');
   const def = await page.locator('#def').textContent();
   const w = await page.evaluate(d => WORDS.find(x => x[1] === d), def);
-  await page.locator('.mc-opt[data-w="' + w[0].replace(/"/g, '\\"') + '"]').click();
+  await page.evaluate(word => Array.from(document.querySelectorAll('.mc-opt')).find(b => b.getAttribute('data-w') === word).click(), w[0]);
   await expect(page.locator('#fb .fb-ex')).toHaveText(w[2]);
 });
