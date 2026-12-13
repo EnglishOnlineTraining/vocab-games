@@ -368,6 +368,15 @@ Source: Bing AI-topics opportunity queries (49, Grammar & Language Structure). B
 6–7. Done: three blog posts drafted and scheduled (2799, 2765, 2800) with the ESL pages first; then
    2837, 2838, 2839 (fact-checked against the 2027 Berlin/Brandenburg documents). Draft 2560 stays on skip.
 8. **Measure · Shaun, 2026-11-23.** Re-export the same report and compare the bands for items 1–5.
+6. **Spot-check on going live (read-only; nothing fixed on WordPress).** Checked 2026-12-11 with `curl`:
+   HTTP 200, title, meta description, featured image, no "Klett" or `docemus`/`pm.me` address, internal links 200.
+   - 2703 (live 2026-11-26): pass.
+   - 2765 (live 2026-11-29): pass, except the Payhip link `payhip.com/b/wXjUl` returned 403 to the check. Not verified in a browser; Shaun to open it.
+   - 2799 (live 2026-12-02): pass.
+   - 2800 (live 2026-12-05): pass, except the Payhip link `payhip.com/EnglishOnlineTraining` returned 403 (same as 2765). Shaun to open it.
+   - 2837 (live 2026-12-08): pass.
+   - 2838 (live 2026-12-11): pass.
+   - 2839, 2849 (held), 2854, 2855, 2856: not yet live; to check on their date.
 
 ### Tier 16 — LinkedIn as a B2B citation source (2026-10-27)
 Scope: Business English team training only. Source figures are direction only.
