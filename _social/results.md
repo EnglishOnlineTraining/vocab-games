@@ -36,3 +36,14 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - Still no GA4 "Social campaigns" email in Gmail, so no campaign data and no mix change.
 - No new lessons: PR #460 was merged without edits.
 - X posts since the 2026-11-24 top-up: 4 sent, 2 more planned this week.
+
+## 2026-12-14 — week 3 (posts of 8–14 Dec)
+
+- All posts of 8–11 Dec went out (posted.json); today's Abitur Lernplan Facebook post is timed for 17:30.
+  Workflow runs green; the Make scenario has no errors since the 24 Nov setup.
+- First GA4 "Social campaigns" email arrived (16 Nov–13 Dec): **no social campaign rows at all**, only
+  (direct) 379, (organic) 187, (ai-assistant) 121, (referral) 86, plus 1 session each for `tag-test` and
+  `website`. `social-post.js` does add the UTM tags, so either the posts brought no tracked visits or the
+  cookie banner drops them. No mix change.
+- No new lessons: PR #519's edits (German blog posts on X and Facebook) are already the 2026-12-07 lesson.
+- X posts since the 2026-11-24 top-up: 6 sent, 2 more planned this week.
