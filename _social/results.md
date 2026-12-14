@@ -37,14 +37,12 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - No new lessons: PR #460 was merged without edits.
 - X posts since the 2026-11-24 top-up: 4 sent, 2 more planned this week.
 
-## 2026-12-14 — week 3 (posts of 8–14 Dec)
+## 2026-12-14: first "Social campaigns" report (16 Nov to 13 Dec)
 
-- All posts of 8–11 Dec went out (posted.json); today's Abitur Lernplan Facebook post is timed for 17:30.
-  Workflow runs green; the Make scenario has no errors since the 24 Nov setup.
-- First GA4 "Social campaigns" email arrived (16 Nov–13 Dec): **no social campaign rows at all**, only
-  (direct) 379, (organic) 187, (ai-assistant) 121, (referral) 86, plus 1 session each for `tag-test` and
-  `website`. `social-post.js` does add the UTM tags, so either the posts brought no tracked visits or the
-  cookie banner drops them. No mix change.
-- No new lessons: PR #519's edits (German blog posts on X and Facebook) are already the 2026-12-07 lesson.
-- X posts since the 2026-11-24 top-up: 6 sent, 2 more planned this week.
-- Shaun (2026-12-14): wait for more weeks of GA4 data before investigating social tracking or changing the mix.
+- Sessions by campaign: (direct) 379, (organic) 187, (ai-assistant) 121, (referral) 86, (not set) 5,
+  tag-test 1, website 1. Key events 0.
+- No row for any post campaign, although `posted.json` shows posts going out from 24 Nov to 11 Dec.
+  Cause not checked. Until it is, this gives no basis for a mix change.
+- The report is split by Session campaign only, with no `utm_source` column.
+- The email arrived about 12:29 Berlin time on Monday 14 Dec, not 07:00, so a morning run won't see
+  that week's report yet: use the latest one in Gmail (`newer_than:8d`).
