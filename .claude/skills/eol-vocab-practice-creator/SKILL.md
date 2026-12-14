@@ -1,16 +1,18 @@
 ---
 name: eol-vocab-practice-creator
-description: "Build a vocabulary PRACTICE page for englishonline.training from a word list — the revision page students work through before a vocab test. Use this skill whenever Shaun provides a word list (typed, pasted, or photographed from a textbook) and wants somewhere for students to practise it: 'vocab practice page', 'practise page for these words', 'revision page for this unit's vocabulary', 'somewhere to learn these words', 'make a practice version of the test', or names a unit and asks for vocabulary practice. Use it too when he asks for a practice page to go alongside a vocab test, or to rebuild an existing vocabulary practice page. Every page it builds has the same four parts: the word list with meanings, a multiple-choice meaning exercise, a cloze exercise, and an end review naming the words the student still needs to learn — with every word on the list used in both exercises, and English throughout whatever language the source list was in. It also builds the second kind of practice page, a spaced-repetition learning page (vocab-srs.js): 10 words per session, a multiple-choice round then a typing round, missed words repeated, progress saved on the student's device, and the list downloadable as a Word document. Use that kind when Shaun asks for rounds, '10 words per round', staggered or spaced repetition, saved progress, learning a long list over several sittings, or gives a term–definition list with no sentences to build cloze gaps from (the uni C1/C2 lists). This is the PRACTICE half of the pair: for the timed, anti-cheat, randomised TEST students sit afterwards, use eol-vocab-quiz-creator instead."
+description: "Build a vocabulary PRACTICE page for englishonline.training from a word list — the revision page students work through before a vocab test. Use this skill whenever Shaun provides a word list (typed, pasted, or photographed from a textbook) and wants somewhere for students to practise it: 'vocab practice page', 'practise page for these words', 'revision page for this unit's vocabulary', 'somewhere to learn these words', 'make a practice version of the test', or names a unit and asks for vocabulary practice. Use it too when he asks for a practice page to go alongside a vocab test, or to rebuild an existing vocabulary practice page. At every level (school years, MSA, uni, Business, IT) it builds by default a spaced-repetition page on the shared engine vocab-srs.js: 10 words per session in four rounds (choose, match, fill the gap from example sentences, write), five own sentences per session with Skip, missed and tricky words repeated, a streak and best score, progress saved on the student's device, and the list downloadable as a Word document. English throughout, whatever language the source list was in. The older four-part page (word list, multiple choice, cloze, end review) is built only when Shaun asks for it by name. This is the PRACTICE half of the pair: for the timed, anti-cheat, randomised TEST students sit afterwards, use eol-vocab-quiz-creator instead."
 ---
 
 ## What this skill builds — two kinds of page
 
 | Kind | Use it when | Built by |
 |------|-------------|----------|
-| **A · Four-part practice page** | A unit's word list before a vocab test, with sentences you can gap (most school lists) | `build-vocab-practice.js` from a data file — Steps 1–5 below |
-| **B · Spaced-repetition page** | Shaun asks for rounds, 10 words at a time, staggered/spaced repetition or saved progress, or the list is terms and definitions only (uni C1/C2) | Copy of `uni-c1-vocab-practice.html` + the shared `vocab-srs.js` — see "Kind B" below |
+| **B · Spaced-repetition page (default)** | Every new vocabulary practice page, at every level: school years, MSA, uni, Business, IT (Shaun, 2026-12-14) | Copy of `10g-crossing-borders-vocab-practice.html` (school, with examples) or `uni-c1-vocab-practice.html` (uni) + the shared `vocab-srs.js` — see "Kind B" below |
+| **A · Four-part practice page** | Only when Shaun asks for it by name ("four-part page", "the old practice page") | `build-vocab-practice.js` from a data file — Steps 1–5 below |
 
-If the request does not say, Kind A is the default for a school unit list.
+**Kind B is the default.** Do not pick Kind A because the list is a school list or has
+sentences: the sentences go into Kind B as the third `WORDS` item and feed its gap round.
+Steps 1 (class, level, routing) and rule 0 (English only) below apply to both kinds.
 
 ### Kind A — the four-part practice page
 
@@ -240,6 +242,10 @@ payload.
 - **`vocab-srs.js`** (repo root): the whole engine and its CSS, injected as a `<style>`. Every
   Kind B page shares it, so a fix or feature goes here once. It needs `exercise.js` loaded
   first (`esc`, `normAns`, `g`, `set`, `isTestMode`, and the site chrome).
+- **Routing for a school page** (Make prefixes): `SHEET_URL` = the year's Make webhook (Step 1)
+  and `RESULTS_URL` = the university sheet, so Make gets only name, class and score and the
+  full results go to the sheet with no name. Copy both from `10g-crossing-borders-vocab-practice.html`.
+  `uni-`, `be-`, `it-` pages: `SHEET_URL` only, as in Step 1.
 - **The page** holds only its words and settings, in one inline script before `vocab-srs.js`:
   `PAGE_UNIT`, `SHEET_URL` and `WORDS` (`[word, meaning]` or `[word, meaning, example]`; add the
   book's example sentences whenever the source has them, because they feed the gap round). The
