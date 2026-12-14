@@ -1,6 +1,6 @@
 # Draft: post 1659, public speaking alternatives (AI target 1)
 
-Drafted 2026-12-11 from `docs/ai-citation-analysis-2026-12-06.md` section 3, target 1. **Nothing here is live.**
+Drafted 2026-12-11 from `docs/ai-citation-analysis-2026-12-06.md` section 3, target 1. **Applied live 2026-12-14** (Shaun approved; blocks A–D, post modified 17:50:19, rendered post checked; SEO title and meta unchanged).
 Applying it is a live WordPress write (rule 7): Shaun approves it first. Read live 2026-12-11 with
 `context: "edit"`, no write. Live post modified 2026-12-06 14:01 (SEO title option B).
 
