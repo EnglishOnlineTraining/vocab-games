@@ -36,3 +36,13 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - Still no GA4 "Social campaigns" email in Gmail, so no campaign data and no mix change.
 - No new lessons: PR #460 was merged without edits.
 - X posts since the 2026-11-24 top-up: 4 sent, 2 more planned this week.
+
+## 2026-12-14: first "Social campaigns" report (16 Nov to 13 Dec)
+
+- Sessions by campaign: (direct) 379, (organic) 187, (ai-assistant) 121, (referral) 86, (not set) 5,
+  tag-test 1, website 1. Key events 0.
+- No row for any post campaign, although `posted.json` shows posts going out from 24 Nov to 11 Dec.
+  Cause not checked. Until it is, this gives no basis for a mix change.
+- The report is split by Session campaign only, with no `utm_source` column.
+- The email arrived about 12:29 Berlin time on Monday 14 Dec, not 07:00, so a morning run won't see
+  that week's report yet: use the latest one in Gmail (`newer_than:8d`).
