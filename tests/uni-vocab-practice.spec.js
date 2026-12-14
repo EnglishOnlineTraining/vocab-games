@@ -21,9 +21,23 @@ function typedForm(word) {
 }
 
 // Answers the current card. wrong=true picks a wrong option / types nonsense.
+// A match board is solved pair by pair (wrong=true makes one wrong pair first);
+// an own-sentence box is skipped. Returns the word (or the board's words).
 async function answerCard(page, wrong) {
-  const def = await page.locator('#def').textContent();
-  const word = await page.evaluate(d => WORDS.find(w => w[1] === d)[0], def);
+  if (await page.locator('#match').isVisible()) {
+    const board = await page.evaluate(() => S.boards[0].slice());
+    if (wrong) {
+      await page.click(`#match-w [data-w="${board[0]}"]`);
+      await page.click(`#match-d [data-w="${board[1]}"]`);
+    }
+    for (const w of board) {
+      await page.click(`#match-w [data-w="${w}"]`);
+      await page.click(`#match-d [data-w="${w}"]`);
+    }
+    await page.click('#next-btn');
+    return board;
+  }
+  const word = await page.evaluate(() => S.queue[0]);
   if (await page.locator('#mc').isVisible()) {
     const opts = page.locator('.mc-opt');
     const n = await opts.count();
@@ -35,6 +49,7 @@ async function answerCard(page, wrong) {
     await page.fill('#typed', wrong ? 'not the word' : typedForm(word));
     await page.click('#check-btn');
   }
+  if (await page.locator('#sentence').isVisible()) await page.click('#skip-btn');
   await page.click('#next-btn');
   return word;
 }
@@ -75,7 +90,11 @@ for (const unit of PAGES) test(unit + ': two sessions, requeue, focus words, sav
   expect(seen.length).toBe(10);                       // 9 others + the missed one again
   expect(seen.indexOf(missed1)).toBeLessThanOrEqual(3);
 
-  // Round 2: miss the first card, answer the rest.
+  // Then Match (and Fill the gap where there are examples), all right first time.
+  await expect(page.locator('#round-badge')).toHaveText('Round 2 — Match');
+  while ((await page.locator('#round-badge').textContent()) !== 'Round ' + (await page.evaluate(() => S.rounds.length)) + ' — Write') await answerCard(page, false);
+
+  // Write round: miss the first card, answer the rest.
   const missed2 = await answerCard(page, true);
   while (await page.locator('#scr-round').evaluate(e => e.classList.contains('active'))) await answerCard(page, false);
 
@@ -140,4 +159,78 @@ test('example sentences show in the word list and after each answer', async ({ p
   const w = await page.evaluate(d => WORDS.find(x => x[1] === d), def);
   await page.evaluate(word => Array.from(document.querySelectorAll('.mc-opt')).find(b => b.getAttribute('data-w') === word).click(), w[0]);
   await expect(page.locator('#fb .fb-ex')).toHaveText(w[2]);
+});
+
+test('match round: a wrong pair is a miss and resets the streak', async ({ page }) => {
+  await page.goto('/uni-c1-vocab-practice.html');
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.click('text=Start a 10-word session');
+  for (let i = 0; i < 10; i++) await answerCard(page, false);   // Choose, all right
+  await expect(page.locator('#streak')).toHaveText('🔥 10 in a row');
+  await expect(page.locator('#round-badge')).toHaveText('Round 2 — Match');
+  await expect(page.locator('#match-w .match-opt')).toHaveCount(5);
+  const board = await answerCard(page, true);
+  expect(await page.evaluate(() => Object.keys(S.missed.match))).toEqual([board[0]]);
+  expect(await page.evaluate(() => S.best)).toBe(10);
+  await answerCard(page, false);                                 // second board of 5
+  // uni lists have no example sentences, so no gap round: Write is round 3.
+  await expect(page.locator('#round-badge')).toHaveText('Round 3 — Write');
+});
+
+test('gap round uses the example sentence and takes the form in it', async ({ page }) => {
+  await page.goto('/10g-crossing-borders-vocab-practice.html');
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.click('text=Start a 10-word session');
+  await page.evaluate(() => { S.ri = S.rounds.indexOf('gap'); startRound(); });
+  const g = await page.evaluate(() => S.gaps[S.queue[0]]);
+  await expect(page.locator('#def')).toContainText(g.text);
+  expect(g.text).toContain('_____');
+  await page.fill('#typed', g.form.toUpperCase());
+  await page.click('#check-btn');
+  await expect(page.locator('#fb')).toHaveClass('ok');
+  // Example notes that are not sentences ("Lat. curiosus") get no gap card.
+  expect(await page.evaluate(() => [gapFor('curious'), gapFor('local'), gapFor('to enrol').form])).toEqual([null, null, 'enrolled']);
+});
+
+test('own sentence: checked, saved on the device, shown in the word list', async ({ page }) => {
+  await page.goto('/10g-crossing-borders-vocab-practice.html');
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  await page.click('text=Start a 10-word session');
+  await page.evaluate(() => { S.ri = S.rounds.indexOf('write'); startRound(); S.sentenceFor = [S.queue[0]]; });
+  expect(await page.evaluate(() => SENTENCES)).toBe(5);
+  const word = await page.evaluate(() => S.queue[0]);
+  await page.fill('#typed', typedForm(word));
+  await page.click('#check-btn');
+  await expect(page.locator('#sentence')).toBeVisible();
+  await expect(page.locator('#next-btn')).toBeHidden();
+  await page.fill('#own-sent', 'This is too short');
+  await page.click('#sent-btn');
+  await expect(page.locator('#sent-fb')).toContainText('Use');
+  const mine = 'Last year my cousin and I talked about ' + word.replace(/^to /, '') + ' for a long time.';
+  await page.fill('#own-sent', mine);
+  await page.click('#sent-btn');
+  await expect(page.locator('#next-btn')).toBeVisible();
+  expect(await page.evaluate(w => JSON.parse(localStorage.getItem(STORE_KEY)).w[w].mine, word)).toBe(mine);
+  await page.evaluate(() => show('scr-start'));
+  await expect(page.locator('#wordlist .wl-mine')).toHaveText('Your sentence: ' + mine);
+});
+
+test('tricky words: missed in two sessions, two extra next-day reviews, then the normal cycle', async ({ page }) => {
+  await page.goto('/uni-c1-vocab-practice.html');
+  const lv = await page.evaluate(() => {
+    var w = WORDS[0][0], out = [];
+    function run(miss) {
+      S = { words: [w], rounds: ['choose', 'match', 'write'], gaps: {}, missed: { choose: {}, match: {}, write: {} }, spelt: {}, sentenceFor: [], sentences: 0, best: 0 };
+      if (miss) S.missed.write[w] = true;
+      finishSession();
+      var s = prog.w[w]; out.push([s.lvl, s.due - today(), s.extra || 0]);
+    }
+    prog = { sessions: 0, w: {} };
+    run(true); run(false); run(true); run(false); run(false); run(false);
+    return out;
+  });
+  expect(lv).toEqual([[1, 0, 0], [2, 3, 0], [1, 0, 2], [1, 1, 1], [1, 1, 0], [2, 3, 0]]);
 });

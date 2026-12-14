@@ -32,6 +32,6 @@ Check: `tests/exam-pages.spec.js`, "a handed-in test stays handed in".
 | Class tests (`9g-class-test-9ab`, `9ab-`/`10a-grammar-…-test`, `9g-australia-passive-test`) `forceSubmit` | Guards only on `#s-done` being active | Time running out while a manual submit is still sending fires a second POST | These post to Make, whose datastore dedup step drops the duplicate (`submission-routing.md`) |
 
 ## Already explicit (fine as they are)
-- `vocab-srs.js`: the session object `S` with `round` 1/2 and the `answered` latch.
+- `vocab-srs.js`: the session object `S` with `rounds` (choose/match/gap/write), the index `ri` and the `answered` latch.
 - `initListening` (`exercise.js`): `playing` and `playsUsed` in a closure, with one `render()`.
 - One-shot latches: `_eolBaselineSent`, consent.js `loaded`, `eolInt.sessionStart`.

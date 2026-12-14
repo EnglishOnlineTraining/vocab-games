@@ -48,7 +48,7 @@ test('SRS: list buttons, and in the typing round the word is heard only after an
   await expect(page.locator('#wordlist .say-btn')).toHaveCount(total);
 
   await page.click('text=Start a 10-word session');
-  await page.evaluate(() => { S.round = 2; S.queue = S.words.slice(); showCard(); });
+  await page.evaluate(() => { S.ri = S.rounds.indexOf('write'); S.queue = S.words.slice(); showCard(); });
   await expect(page.locator('#scr-round .say-btn')).toHaveCount(0);
   const word = await page.evaluate(() => S.queue[0]);
   await page.fill('#typed', 'not the word');

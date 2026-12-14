@@ -19,7 +19,7 @@ test('vocabulary progress strips legacy identity without changing review schedul
   expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), SRS_KEY)).toEqual(SRS_SCHEDULE);
 
   await page.evaluate(() => {
-    S = { words: [WORDS[0][0]], missed: { 1: {}, 2: {} }, slipped: [] };
+    S = { words: [WORDS[0][0]], rounds: ['choose', 'match', 'write'], gaps: {}, missed: { choose: {}, match: {}, write: {} }, slipped: [], sentenceFor: [], sentences: 0, best: 0 };
     show('scr-end');
   });
   await page.fill('#inp-name', 'Fixture learner');

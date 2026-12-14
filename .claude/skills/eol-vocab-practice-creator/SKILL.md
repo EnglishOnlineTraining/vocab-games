@@ -194,16 +194,29 @@ working through it once.
 - **A start screen** with their progress (new / learning / getting there / known), the full
   word list in a `<details>` table with each word's level, a **Download the word list (Word
   document)** button, and Reset my progress.
-- **Sessions of 10 words, two rounds.** Round 1 *Choose the word*: the meaning, four words to
-  pick from (distractors are random words from the same list). Round 2 *Write the word*: the
-  meaning and a text box.
+- **Sessions of 10 words, up to four rounds** (evidence-based upgrade, Shaun 2026-12-13; on by
+  default on every Kind B page, nothing to switch on):
+  1. *Choose*: the meaning, four words to pick from (random distractors from the same list).
+  2. *Match*: boards of 5 (`MATCH_SIZE`); tap a word, then its meaning. A wrong pair is a miss.
+  3. *Fill the gap*: only when the page gives example sentences (third `WORDS` item). The engine
+     blanks the word in its own example (`gapFor`/`formPattern`, regular forms like "enrolled",
+     "goes abroad"); notes that are not sentences ("Lat. curiosus", "local (adj.): …") get no
+     card. No examples on the page = no gap round, and Write becomes Round 3.
+  4. *Write*: the meaning and a text box. For `SENTENCES` (5) random words per session, a correct
+     answer opens an **own-sentence box** (has the word, 5+ words, not the example) with a
+     **Skip** button. Sentences stay on the device and show in the word list; they are never sent.
+- **Streak and score:** "🔥 N in a row" during the rounds; the end screen shows a % score
+  (first try, all rounds) and the longest run, each against the student's best (`prog.best`).
 - **Repetition inside a round:** a missed word goes back into the queue 3 cards later
   (`REQUEUE_GAP`), and the round ends only when every word has been answered correctly.
-- **Repetition across sessions:** right first time in *both* rounds moves a word up a level, and
+- **Repetition across sessions:** right first time in *every* round moves a word up a level, and
   its next review comes after 1, 3, 7, 14, then 30 days (`DAYS`). Level 4+ counts as known. Any
   slip sends it back to level 1, due in the very next session. A session takes due words first
   (weakest first), then new words in random order, then the words due soonest. Never hand out
   new words in list order: word lists are usually alphabetical, so every session would be one letter.
+  **Tricky words:** a word missed in 2 different sessions (`HARD_AFTER`) gets 2 extra next-day
+  reviews at level 1 (`EXTRA`) before it climbs back into the 1-3-7-14-30 cycle. Tricky words
+  come first in a session and are marked in the word list.
 - **An end screen** with first-try scores per round, each word and when it comes back, and the
   **words to focus on**, followed by an optional **Send my progress** (name, class).
 - **Forgiving typing:** case, spaces, hyphens, apostrophes and punctuation are ignored. A
@@ -213,8 +226,11 @@ working through it once.
 
 Progress lives in `localStorage` (key `eol_srs_<PAGE_UNIT>`), so it is per device and browser.
 Say so to Shaun when you build one; Send my progress is how the teacher sees it. The payload goes to
-the page's `SHEET_URL` as `{name, cls, unit, session, practised, round1, round2, focus, known,
-notStarted}`, and the Apps Script universal handler makes one tab per unit with no redeploy.
+the page's `SHEET_URL` as `{name, cls, unit, session, practised, round1 (choose), round2 (write),
+match, gap, streak, sentences (count only), focus, known, notStarted}`. A page that also sets
+`RESULTS_URL` (school pages on Make, Shaun 2026-12-13) sends only `{name, cls, unit, session,
+score (first try, all rounds), known}` to `SHEET_URL` and the full results with no name to
+`RESULTS_URL` (the university sheet); and the Apps Script universal handler makes one tab per unit with no redeploy.
 Kind B pages post to an Apps Script, so the Make fixed-column trap (below) does not apply to
 them. For a school prefix that posts to Make, check the Make scenario before reusing this
 payload.
@@ -225,8 +241,10 @@ payload.
   Kind B page shares it, so a fix or feature goes here once. It needs `exercise.js` loaded
   first (`esc`, `normAns`, `g`, `set`, `isTestMode`, and the site chrome).
 - **The page** holds only its words and settings, in one inline script before `vocab-srs.js`:
-  `PAGE_UNIT`, `SHEET_URL` and `WORDS` (an array of `[word, meaning]` pairs). The markup
-  (`#scr-start`, `#scr-round`, `#scr-end`) is the same on every page.
+  `PAGE_UNIT`, `SHEET_URL` and `WORDS` (`[word, meaning]` or `[word, meaning, example]`; add the
+  book's example sentences whenever the source has them, because they feed the gap round). The
+  markup (`#scr-start`, `#scr-round`, `#scr-end`) is the same on every page; the engine injects
+  the match board, sentence box and streak itself.
 - **`tests/uni-vocab-practice.spec.js`** runs every check on every page in its `PAGES` list:
   that each word and meaning is unique, that each word accepts itself, two full sessions
   (requeue, focus words, payload, saved levels and due dates, session 2 order), and that the
@@ -247,7 +265,8 @@ payload.
    by its meaning. Rule 0 (English only) still applies. If a meaning contains part of
    its own word ("Bar chart — A chart using bars"), keep it, but tell Shaun it makes that word
    easier to type.
-4. **Keep the two `<h2 class="ex-title">` round headings** in the "How this vocabulary practice
+4. **Keep one `<h2 class="ex-title">` heading per round** (Choose, Match, Fill the gap only if the
+   list has examples, Write) in the "How this vocabulary practice
    works" card. `build-exercise-data.js` reads `ex-title` headings for the "At a glance"
    tasks line and the index blurb. Without them it falls back to every `card-title`, and the
    box then lists six "tasks", including the end-screen cards.
@@ -273,8 +292,9 @@ payload.
 ### Changing the engine
 
 Edit `vocab-srs.js` only, never a page, and run the spec, which covers every page in
-`PAGES`. If you add a button or element, add its markup to **every** Kind B page (grep for
-`src="vocab-srs.js"`).
+`PAGES`. Prefer injecting a new element from the engine (`ensureExtras`) over adding markup;
+if markup is needed, add it to **every** Kind B page (grep for `src="vocab-srs.js"`). If the
+rounds change, update the "How this vocabulary practice works" card on every page too.
 
 ### Things that went wrong once (Kind B)
 
