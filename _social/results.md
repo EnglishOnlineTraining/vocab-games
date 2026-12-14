@@ -47,3 +47,4 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   cookie banner drops them. No mix change.
 - No new lessons: PR #519's edits (German blog posts on X and Facebook) are already the 2026-12-07 lesson.
 - X posts since the 2026-11-24 top-up: 6 sent, 2 more planned this week.
+- Shaun (2026-12-14): wait for more weeks of GA4 data before investigating social tracking or changing the mix.
