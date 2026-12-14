@@ -17,6 +17,18 @@ HTML files live on **GitHub Pages** (`EnglishOnlineTraining/vocab-games` repo, s
 
 ---
 
+## Vocabulary practice pages: always the spaced-repetition structure (Shaun, 2026-12-14)
+
+If the task is a page for students to **learn or practise a word list** (any level: school
+years, MSA, uni, Business, IT), do not build it with this skill's exercise format. Build a
+spaced-repetition practice page with the repo skill `eol-vocab-practice-creator` (Kind B,
+shared engine `vocab-srs.js`). Every such page gets, with nothing to switch on:
+Choose → Match → Fill the gap (from the list's example sentences) → Write, 5 own sentences
+per session (with Skip), extra reviews for tricky words, and a streak and best score.
+Give each word a short English meaning (no German on Gymnasium and uni pages) and the book's
+example sentence where there is one. A vocabulary *section* inside a normal lesson page stays
+part of that lesson.
+
 ## Workflow
 
 ### Step 1 — Read the image
