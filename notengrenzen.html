@@ -7,7 +7,7 @@
   Teacher tool: Notengrenzen-Rechner (Sek I), shared with colleagues by direct link.
   Not an exercise: no submission, nothing is stored. Not linked from any hub.
   Listed in data/noindex.json (group "teacher-tool"): live, but out of search and the sitemap.
-  It inlines GRADE_TABLE: scripts/check-grade-table.js keeps it equal to exercise.js.
+  It inlines GRADE_TABLE: scripts/check-grade-table.js keeps it equal to the exercise pages' table.
 -->
 <title>Notengrenzen-Rechner Sek I</title>
 <meta name="description" content="Notengrenzen für Klassenarbeiten in der Sek I: Maximalpunktzahl von 10 bis 100 eingeben und die Punkte für Note 1 bis 6 ablesen.">
@@ -99,7 +99,7 @@ td{font-size:1.15rem;font-weight:700;font-variant-numeric:tabular-nums}
 <script>
 (function () {
   'use strict';
-  // [Maximalpunktzahl, Mindestpunkte für Note 1-5]. Same table as exercise.js: check-grade-table.js fails the build on drift.
+  // [Maximalpunktzahl, Mindestpunkte für Note 1-5]. Same table as the exercise pages: check-grade-table.js fails the build on drift.
   var GRADE_TABLE = [
     [100,96,80,60,45,16],[99,96,80,60,45,16],[98,95,79,59,45,16],[97,94,78,59,44,16],
     [96,93,77,58,44,16],[95,92,76,57,43,16],[94,91,76,57,43,16],[93,90,75,56,42,15],
@@ -125,7 +125,7 @@ td{font-size:1.15rem;font-weight:700;font-variant-numeric:tabular-nums}
     [16,16,13,10,8,3],[15,15,12,9,7,3],[14,14,12,9,7,3],[13,13,11,8,6,3],
     [12,12,10,8,6,2],[11,11,9,7,5,2],[10,10,8,6,5,2]
   ];
-  // Not GRADE_LABELS from exercise.js: those say "Genügend" / "Nicht genügend" and stop at 5.
+  // Not the shared GRADE_LABELS: those say "Genügend" / "Nicht genügend" and stop at 5.
   var NAMES = ['sehr gut', 'gut', 'befriedigend', 'ausreichend', 'mangelhaft', 'ungenügend'];
   var input = document.getElementById('max'), rows = document.getElementById('rows');
   var buttons = document.querySelectorAll('[data-by]');
