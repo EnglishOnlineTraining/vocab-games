@@ -96,7 +96,7 @@ blog posts carry one link to `/business-english/` (rule 11) only where it fits t
 1. **"public speaking alternatives"** → post 1659 (**W**). 967 citations (39% share), post total 2,739, Bing pos 4.0, 502 impr, 1 click; no Google row.
    Change: answer-first lead, a plain list of the alternatives in the first screen (the 14 variants are list, types, best, famous, ideas, benefits); one link to `/business-english/` presentations.
    SEO title already changed 2026-12-06 to keep the phrase.
-   **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-1659-public-speaking-alternatives-2026-12.md`). Nothing live.
+   **Status: applied live 2026-12-14** (Shaun approved; drafted 2026-12-11, PR #530, `docs/wp-drafts/post-1659-public-speaking-alternatives-2026-12.md`).
 2. **"wie schreibt man eine summary in englisch"** → summary post (**W**). 155 + 36 + 15 citations (29 to 33%), page 588; Google 1,800 impr, 7 clicks, pos 11.1.
    Change: lead with the steps in 5 lines (intro sentence, main points, present tense, own words, no opinion) and an H2 "In welcher Zeitform schreibt man eine Summary?" (14 impr, pos 10.3).
    **Status: drafted, awaiting Shaun's OK** (2026-12-11, PR #530, `docs/wp-drafts/post-2032-summary-zusammenfassung-2026-12.md`). Nothing live.
