@@ -157,7 +157,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
         <li>📝 Choose <strong>one</strong> of the three situations and write one email of <strong>200–250 words</strong>.</li>
         <li>✅ Give it a clear purpose, paragraphs, the right level of politeness and linking words.</li>
         <li>📤 <strong>When the time is up, your email is sent automatically</strong>, exactly as it is.</li>
-        <li>⏳ The Submit button unlocks after <strong>10 minutes</strong>, when your email has 200–250 words.</li>
+        <li>✉️ You can send your email at any time. If something is missing, you see a warning first, and you can still send it.</li>
         <li>🔒 Your session is monitored. Integrity data (tab switches, paste attempts, typing patterns) is submitted alongside your writing.</li>
         <li>🖥 Entering <strong>full screen</strong> is strongly recommended to minimise distractions.</li>
       </ul>
@@ -212,8 +212,14 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
     </div>
 
     <div id="submit-area">
-      <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()" disabled>Send my email</button>
-      <div id="time-gate-msg">⏳ Submit unlocks after 10 minutes</div>
+      <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()">Send my email</button>
+      <div id="warn-missing" class="alert alert-warn" role="alert" style="margin-top:14px">
+        <strong>Your email is not complete.</strong>
+        <ul id="warn-list" style="margin:8px 0 12px 20px"></ul>
+        <p style="margin-bottom:12px">You can only send it once.</p>
+        <button class="btn btn-primary" id="keep-btn" onclick="hideWarning();essay.focus()">Keep writing</button>
+        <button class="btn btn-outline" id="anyway-btn" onclick="doSubmit(false,true)" style="margin-left:10px">Send it anyway</button>
+      </div>
     </div>
 
   </div>
@@ -250,7 +256,6 @@ var INTEGRITY_LEVEL = 'standard';   // integrity.js: counts sent with this test
 const SHEET_URL   = 'https://script.google.com/macros/s/AKfycbwwbV6ufw7QX8meNGyOwiVdkqNpQ8yckdXmsbFqysJwWqAfCWaR_eC9RH41LaqmYyZOeA/exec'; // university sheet
 const EMAIL       = 'learn@englishonline.training';
 const BASE_EXAM_MINS = 45;
-const GATE_MINS   = 10;
 const MIN_W       = 200;
 const MAX_W       = 250;
 
@@ -268,7 +273,6 @@ const SCENARIOS = [
    STATE
 ================================================================ */
 let sName='', sGroup='', scenario=null;
-let gateOpen=false;
 let snapshots=[];
 let payload=null;
 
@@ -315,11 +319,8 @@ function startExam(){
 
   const sb=document.getElementById('scenario-box');
   sb.innerHTML=SCENARIOS.map(c=>`<div class="task"><label><input type="radio" name="task" value="${c.id}"><strong>${c.id}: ${c.title}</strong></label>${c.html}</div>`).join('');
-  sb.addEventListener('change',e=>{scenario=SCENARIOS.find(c=>c.id===e.target.value);checkReady()});
+  sb.addEventListener('change',e=>{scenario=SCENARIOS.find(c=>c.id===e.target.value);hideWarning()});
   document.getElementById('wm').textContent=sName;
-
-  // Time gate
-  setTimeout(()=>{gateOpen=true;checkReady()}, GATE_MINS*60*1000);
 
   show('s-exam');
 }
@@ -331,7 +332,7 @@ window.addEventListener('beforeunload',e=>{if(examPhase==='running'){e.preventDe
 ================================================================ */
 const essay=document.getElementById('essay');
 essay.addEventListener('input',()=>{   // exam.js counts typing bursts
-  updateWC(); checkReady();
+  updateWC(); hideWarning();
 });
 
 /* ================================================================
@@ -354,21 +355,30 @@ function updateWC(){
 function snap(){if(t0)snapshots.push({t:Math.round((Date.now()-t0)/1000),w:wc(essay.value)})}
 
 /* ================================================================
-   SUBMIT READINESS
+   INCOMPLETE WARNING: a warning only, the student may always send.
+   On the page, not confirm(): a dialog would pause the timer and count as a tab switch.
 ================================================================ */
-function checkReady(){
-  const n=wc(essay.value);
-  document.getElementById('sub-btn').disabled=!(gateOpen&&scenario&&n>=MIN_W&&n<=MAX_W);
-  if(gateOpen)document.getElementById('time-gate-msg').textContent=
-    !scenario?'Choose a situation to send your email.':n<MIN_W||n>MAX_W?'Write 200–250 words to send your email.':'✅ You may now send your email.';
+function missing(){
+  const n=wc(essay.value),out=[];
+  if(!scenario)out.push('You have not chosen a situation.');
+  if(n<MIN_W||n>MAX_W)out.push(`Your email has ${n} words. The target is ${MIN_W}–${MAX_W}.`);
+  return out;
 }
+function hideWarning(){document.getElementById('warn-missing').classList.remove('show')}
 
 /* ================================================================
    SUBMIT
 ================================================================ */
-function doSubmit(timeUp){   // timeUp: hand in as it stands, whatever is missing
+function doSubmit(timeUp,anyway){   // timeUp: hand in as it stands; anyway: the student has seen the warning
   if(payload)return;         // once only: a second click or the timer must not send a second row
-  if(!timeUp&&document.getElementById('sub-btn').disabled)return;
+  const gaps=timeUp||anyway?[]:missing();
+  if(gaps.length){
+    document.getElementById('warn-list').innerHTML=gaps.map(g=>`<li>${g}</li>`).join('');
+    document.getElementById('warn-missing').classList.add('show');
+    document.getElementById('keep-btn').focus();
+    return;
+  }
+  hideWarning();
   snap();
   const el=Math.round((Date.now()-t0)/1000);
   const task=scenario||{id:'-',title:'No situation chosen'};

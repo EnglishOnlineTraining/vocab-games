@@ -270,3 +270,28 @@ for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-
     expect(posts).toBe(1);
   });
 }
+
+// Shaun, 2026-12-15: on the B2 email a missing requirement is a warning, never a block.
+test('uni-b2-writing-assessment: an incomplete email warns first, then can be sent anyway', async ({ page }) => {
+  let posts = 0;
+  page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+  const p = PAGES.find((x) => x.file === 'uni-b2-writing-assessment');
+  await page.exposeFunction('__posts', () => posts);
+  // Runs on the writing screen, before sit() presses send: no situation, 3 words, minute 0.
+  const answer = `(async () => {
+    const radio = document.querySelector('#s-exam input[type="radio"]:checked'); radio.checked = false; scenario = null;
+    essay.value = 'Dear Mrs Weber'; essay.dispatchEvent(new Event('input'));
+    const box = document.getElementById('warn-missing'), btn = document.getElementById('sub-btn');
+    btn.click();
+    window.__warn = { text: box.textContent, shown: box.classList.contains('show'), posts: await __posts(), phase: examPhase };
+    document.getElementById('keep-btn').click();
+    window.__warn.hidden = !box.classList.contains('show');
+    btn.click();
+  })()`;
+  const got = await sit(page, { ...p, gate: 1, end: ["document.getElementById('anyway-btn').click()"] }, { answer });
+  const w = await page.evaluate(() => window.__warn);
+  expect(w).toMatchObject({ shown: true, posts: 0, phase: 'running', hidden: true });
+  expect(w.text).toContain('not chosen a situation');
+  expect(w.text).toContain('has 3 words');
+  expect(got.sent).toMatchObject({ scenario: '-', word_count: 3, handed_in: 'button', writing: 'Dear Mrs Weber' });
+});
