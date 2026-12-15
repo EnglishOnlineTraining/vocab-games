@@ -25,8 +25,9 @@ const PLANNING = ('Problem\nThe licence is late and it is on the critical path.\
   + 'SMART goal: owner Lena, deadline EOD Friday of week 6. We have agreed on the owner and the deadline.\n').repeat(4).trim()
   + '\nThis plan is clear, fair and realistic for every person on the team, and it can start next week.';
 
-// The B2 email only checks the word count (200–250).
-const EMAIL = 'I am writing to tell you about a problem with my room. '.repeat(18).trim();
+// The B2 email checks the word count (200–250) and one language bank for each of Weeks 4–8.
+const EMAIL = ("I'm writing to ask about the repair. I was wondering if you could postpone the visit. The second offer is by far the best. "
+  + 'I am entitled to a refund, and nobody was notified of the delay. ').repeat(6).trim();
 
 const PAGES = [
   { file: '9g-class-test-9ab', cls: '#inp-class', steps: ['goRules()', 'startExam()'], end: ['goReview()', 'doSubmit()'] },
@@ -270,3 +271,35 @@ for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-
     expect(posts).toBe(1);
   });
 }
+
+// Shaun, 2026-12-15: on the B2 email a missing requirement is a warning, never a block.
+test('uni-b2-writing-assessment: an incomplete email warns first, then can be submitted anyway', async ({ page }) => {
+  let posts = 0;
+  page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+  const p = PAGES.find((x) => x.file === 'uni-b2-writing-assessment');
+  await page.exposeFunction('__posts', () => posts);
+  // Runs on the writing screen, before sit() submits: five words, minute 0.
+  const answer = `(async () => {
+    essay.value = 'Dear Mrs Weber, the ticket'; essay.dispatchEvent(new Event('input'));
+    const card = document.getElementById('vc-card'), btn = document.getElementById('sub-btn');
+    btn.click();
+    window.__warn = { text: card.textContent, shown: card.style.display, posts: await __posts(), phase: examPhase };
+    document.getElementById('keep-btn').click();
+    window.__warn.after = card.style.display;
+    btn.click();
+  })()`;
+  const got = await sit(page, { ...p, gate: 1, end: ["document.getElementById('anyway-btn').click()"] }, { answer });
+  const w = await page.evaluate(() => window.__warn);
+  expect(w).toMatchObject({ shown: 'block', posts: 0, phase: 'running', after: 'none' });
+  expect(w.text).toContain('Length: 5 words (target 200–250)');
+  expect(w.text).toContain('Polite email language (Week 4): 0 found (need 2)');
+  expect(got.sent).toMatchObject({ word_count: 5, handed_in: 'button', polite_used: '', process_used: 'ticket' });
+});
+
+test('uni-b2-writing-assessment: the language bank counts word forms, not parts of other words', async ({ page }) => {
+  await page.goto('/uni-b2-writing-assessment.html');
+  const found = (text) => page.evaluate((t) => BANKS.flatMap((b) => b.words).filter((w) => uses(norm(t), w)), text);
+  expect(await found("I'd be grateful if you could tell me why I wasn’t notified. The follow-up was postponed and later resolved."))
+    .toEqual(['I would be grateful', 'postpone', 'follow-up', 'resolve', 'notify']);
+  expect(await found('He took the tool to the farm.')).toEqual([]);
+});

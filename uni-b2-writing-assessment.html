@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>B2 Timed Email: English Communication Skills</title>
-<meta name="description" content="Timed email writing task for English Communication Skills B2: choose one of three situations and write 200 to 250 words in 45 minutes.">
+<meta name="description" content="Timed email writing task for English Communication Skills B2: read three short texts and write an email of 200 to 250 words in 60 minutes.">
 <link rel="canonical" href="https://activities.englishonline.training/uni-b2-writing-assessment.html">
 <link rel="stylesheet" href="vocab-test.css">
 <link rel="stylesheet" href="exam.css">
@@ -21,11 +21,24 @@ header{background:#1b4332;color:white;padding:12px 20px;display:flex;align-items
 .btn{display:inline-block;padding:11px 26px;border:none;border-radius:8px;font-size:.95rem;font-weight:600;cursor:pointer;transition:all .2s;text-align:center}
 .btn-outline{background:transparent;border:2px solid #2d6a4f;color:#2d6a4f}
 
-/* Task choice */
-.task{display:block;background:#ebf8ff;border:2px solid #bee3f8;border-radius:10px;padding:14px 16px;margin-bottom:12px;cursor:pointer;-webkit-user-select:none;user-select:none}
-.task:has(input:checked){border-color:#1b4332;background:#f0fff4}
-.task input{width:18px;height:18px;margin-right:8px;vertical-align:-3px}
-.task ul{margin:6px 0 0 20px}
+/* Scenario box */
+.scenario-box{background:#ebf8ff;border:2px solid #bee3f8;border-radius:10px;padding:20px;margin-bottom:18px;-webkit-user-select:none;user-select:none}
+.scenario-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:#2b6cb0;font-weight:700;margin-bottom:7px}
+
+.src{background:#fff;border:1px solid #bee3f8;border-radius:8px;padding:12px 14px;margin:12px 0}
+.src h3{font-size:.9rem;color:#2b6cb0;margin:0 0 6px}
+.src p:last-child{margin-bottom:0}
+.src table{width:100%;border-collapse:collapse;font-size:.92rem}
+.src th,.src td{text-align:left;vertical-align:top;padding:6px 8px 6px 0;border-top:1px solid #e2e8f0;line-height:1.5}
+.src tr:first-child>*{border-top:0}
+.src th{white-space:nowrap}
+
+/* Vocab box */
+.vocab-box{background:#f0fff4;border:2px solid #9ae6b4;border-radius:10px;padding:16px 18px;margin-bottom:18px;-webkit-user-select:none;user-select:none}
+.vocab-section-label{font-size:.8rem;font-weight:700;color:#276749;margin:8px 0 5px}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{background:#c6f6d5;color:#22543d;padding:3px 11px;border-radius:20px;font-size:.82rem;font-weight:500;transition:all .2s}
+.chip.used{background:#2d6a4f;color:white}
 
 /* Writing area */
 .writing-wrapper{position:relative}
@@ -42,6 +55,13 @@ textarea:focus{outline:none;border-color:#2d6a4f}
 .wc-bar-outer{flex:1;height:7px;background:#e2e8f0;border-radius:4px;overflow:hidden}
 .wc-bar-inner{height:100%;background:#2d6a4f;border-radius:4px;transition:width .3s}
 .wc-hint{color:#4a5568}
+/* Vocab check */
+.vc-list{list-style:none;padding:0;margin:8px 0}
+.vc-list li{font-size:.88rem;padding:3px 0;color:#4a5568}
+.vc-list li.ok{color:#276749}
+.vc-list li.ok::before{content:"✓  "}
+.vc-list li.fail{color:#c53030}
+.vc-list li.fail::before{content:"✗  "}
 .alert-info{background:#ebf8ff;border:1px solid #bee3f8;color:#2c5282}
 
 /* Integrity strip */
@@ -66,7 +86,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
 <meta property="og:locale" content="en_GB">
 <meta name="robots" content="noindex,follow">
 <meta property="og:title" content="B2 Timed Email: English Communication Skills">
-<meta property="og:description" content="Timed email writing task for English Communication Skills B2: choose one of three situations and write 200 to 250 words in 45 minutes.">
+<meta property="og:description" content="Timed email writing task for English Communication Skills B2: read three short texts and write an email of 200 to 250 words in 60 minutes.">
 <meta property="og:url" content="https://activities.englishonline.training/uni-b2-writing-assessment.html">
 <meta property="og:image" content="https://activities.englishonline.training/og-card.png">
 <meta property="og:image:width" content="1200">
@@ -77,7 +97,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
 <style id="eol-tap-style">.top-bar a,.header-nav a,.app-header a,nav.breadcrumb a{padding-block:.6rem;margin-block:-.6rem}.eol-crumb a,.eol-crumbs a,.eol-footer a,.site-footer a{padding-block:.35rem;margin-block:-.35rem}main:has(.cards-grid) .prose a{padding-block:.2rem;margin-block:-.2rem}body:has(.cards-grid) .site-footer a{padding-block:.95rem;margin-block:-.95rem}</style>
 <style id="eol-skip-style">.eol-skip{position:absolute;left:.5rem;top:-3rem;z-index:1000;background:var(--gold,#c9a227);color:#1a1a1a;font-weight:700;padding:.5rem 1rem;border-radius:8px;text-decoration:none;transition:top .2s;font-family:'Segoe UI',system-ui,sans-serif}.eol-skip:focus{top:.5rem}@media(prefers-reduced-motion:reduce){.eol-skip{transition:none}}</style>
 <script src="spelling.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["EducationalOrganization","LocalBusiness"],"@id":"https://englishonline.training/#organization","name":"EnglishOnline.training","url":"https://englishonline.training/"},{"@type":"Person","@id":"https://activities.englishonline.training/#shaun","name":"Shaun Trezise","url":"https://englishonline.training/"},{"@type":"WebSite","@id":"https://activities.englishonline.training/#website","url":"https://activities.englishonline.training/","name":"EnglishOnline.training — kostenlose Englisch-Übungen","description":"Free interactive English exercises with instant feedback, no sign-up required.","inLanguage":["en","de"],"publisher":{"@id":"https://englishonline.training/#organization"},"isAccessibleForFree":true},{"@type":"WebPage","@id":"https://activities.englishonline.training/uni-b2-writing-assessment.html#webpage","name":"B2 Timed Email: English Communication Skills","description":"Timed email writing task for English Communication Skills B2: choose one of three situations and write 200 to 250 words in 45 minutes.","url":"https://activities.englishonline.training/uni-b2-writing-assessment.html","inLanguage":"en","isPartOf":{"@id":"https://activities.englishonline.training/#website"},"publisher":{"@id":"https://englishonline.training/#organization"},"author":{"@id":"https://activities.englishonline.training/#shaun"},"isAccessibleForFree":true},{"@type":"BreadcrumbList","@id":"https://activities.englishonline.training/uni-b2-writing-assessment.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://activities.englishonline.training/"},{"@type":"ListItem","position":2,"name":"Exercises","item":"https://activities.englishonline.training/activities.html"},{"@type":"ListItem","position":3,"name":"University English","item":"https://activities.englishonline.training/uni-activities.html"},{"@type":"ListItem","position":4,"name":"B2 Timed Email: English Communication Skills","item":"https://activities.englishonline.training/uni-b2-writing-assessment.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["EducationalOrganization","LocalBusiness"],"@id":"https://englishonline.training/#organization","name":"EnglishOnline.training","url":"https://englishonline.training/"},{"@type":"Person","@id":"https://activities.englishonline.training/#shaun","name":"Shaun Trezise","url":"https://englishonline.training/"},{"@type":"WebSite","@id":"https://activities.englishonline.training/#website","url":"https://activities.englishonline.training/","name":"EnglishOnline.training — kostenlose Englisch-Übungen","description":"Free interactive English exercises with instant feedback, no sign-up required.","inLanguage":["en","de"],"publisher":{"@id":"https://englishonline.training/#organization"},"isAccessibleForFree":true},{"@type":"WebPage","@id":"https://activities.englishonline.training/uni-b2-writing-assessment.html#webpage","name":"B2 Timed Email: English Communication Skills","description":"Timed email writing task for English Communication Skills B2: read three short texts and write an email of 200 to 250 words in 60 minutes.","url":"https://activities.englishonline.training/uni-b2-writing-assessment.html","inLanguage":"en","isPartOf":{"@id":"https://activities.englishonline.training/#website"},"publisher":{"@id":"https://englishonline.training/#organization"},"author":{"@id":"https://activities.englishonline.training/#shaun"},"isAccessibleForFree":true},{"@type":"BreadcrumbList","@id":"https://activities.englishonline.training/uni-b2-writing-assessment.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://activities.englishonline.training/"},{"@type":"ListItem","position":2,"name":"Exercises","item":"https://activities.englishonline.training/activities.html"},{"@type":"ListItem","position":3,"name":"University English","item":"https://activities.englishonline.training/uni-activities.html"},{"@type":"ListItem","position":4,"name":"B2 Timed Email: English Communication Skills","item":"https://activities.englishonline.training/uni-b2-writing-assessment.html"}]}]}</script>
 <!-- HEAD:END -->
 </head>
 <body>
@@ -90,7 +110,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
   <span class="title">✍️ B2 Timed Email</span>
   <div id="timer-wrap">
     <span id="timer-label">Time left</span>
-    <span id="timer-display">45:00</span>
+    <span id="timer-display">60:00</span>
   </div>
 </header>
 
@@ -100,7 +120,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
   <div class="container">
     <div class="card">
       <h2>✍️ English Communication Skills B2: Timed Email</h2>
-      <p>You choose <strong>one of three situations</strong> and write one email of <strong>200–250 words</strong>. You have <strong>45 minutes</strong>.</p>
+      <p>This is a timed, invigilated writing task based on <strong>Weeks 4–8</strong>: emails, comparing, plans, complaints and processes. You will read three short texts about one situation, then write an email of <strong>200–250 words</strong>. You will have <strong>60 minutes</strong>.</p>
       <p>Please enter your details to begin.</p>
 
       <div class="form-group" style="margin-top:20px">
@@ -146,18 +166,19 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
 <div id="s-rules" class="screen">
   <div class="container">
     <div class="card">
-      <h2>📋 Rules</h2>
+      <h2>📋 Assessment Rules</h2>
       <p>Read these rules carefully before starting. The timer begins the moment you press <em>Start</em>.</p>
 
       <ul class="rule-list">
-        <li>⏱ You have <strong id="rules-time">45 minutes</strong>. Once it starts, the timer cannot be paused.</li>
+        <li>⏱ You have <strong id="rules-time">60 minutes</strong>. Once it starts, the timer cannot be paused.</li>
         <li class="red">🚫 <strong>Copy and paste is disabled.</strong> All text must be typed by hand.</li>
         <li class="red">🚫 <strong>Do not switch tabs, open other windows, or use other applications.</strong> Every tab switch is logged and sent to your teacher.</li>
         <li class="red">🚫 <strong>Do not use AI tools</strong> (ChatGPT, translation engines, grammar checkers, etc.) during the assessment.</li>
-        <li>📝 Choose <strong>one</strong> of the three situations and write one email of <strong>200–250 words</strong>.</li>
-        <li>✅ Give it a clear purpose, paragraphs, the right level of politeness and linking words.</li>
+        <li>📖 Your case has <strong>three short texts</strong>. Read them carefully first (about 10 minutes): your email must use facts from them.</li>
+        <li>📝 Write one email of <strong>200–250 words</strong> about your assigned case.</li>
+        <li>✅ Use the <strong>language bank</strong> shown on screen. Write in paragraphs and keep a polite, neutral tone.</li>
         <li>📤 <strong>When the time is up, your email is sent automatically</strong>, exactly as it is.</li>
-        <li>⏳ The Submit button unlocks after <strong>10 minutes</strong>, when your email has 200–250 words.</li>
+        <li>✉️ You can send your email at any time. If something is missing, you see a warning first, and you can still send it.</li>
         <li>🔒 Your session is monitored. Integrity data (tab switches, paste attempts, typing patterns) is submitted alongside your writing.</li>
         <li>🖥 Entering <strong>full screen</strong> is strongly recommended to minimise distractions.</li>
       </ul>
@@ -167,7 +188,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
       </div>
 
       <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px;align-items:center">
-        <button class="btn btn-primary" onclick="startExam()">▶ Start — begin <span id="start-btn-mins">45</span>-minute timer</button>
+        <button class="btn btn-primary" onclick="startExam()">▶ Start — begin <span id="start-btn-mins">60</span>-minute timer</button>
         <button class="btn btn-outline" id="fs-btn" onclick="goFullscreen()">🖥 Enter full screen</button>
       </div>
     </div>
@@ -183,8 +204,14 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
     <div id="alert-devtools" class="alert alert-danger">⚠️ <strong>Browser developer tools may be open.</strong> This has been logged.</div>
 
     <div class="card">
-      <h2>Choose one situation</h2>
-      <div id="scenario-box"><!-- injected --></div>
+      <h2>Your Email</h2>
+      <div class="scenario-box" id="scenario-box"><!-- injected --></div>
+
+      <div class="vocab-box">
+        <h3>📚 Language bank — use these in your email</h3>
+        <p style="font-size:.82rem;color:#276749;margin-bottom:2px">Words turn <strong style="color:#1b4332">green</strong> as you use them.</p>
+        <div id="banks"><!-- injected --></div>
+      </div>
 
       <div class="writing-wrapper">
         <div class="watermark" id="wm"></div>
@@ -211,9 +238,17 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
       </div>
     </div>
 
+    <!-- Email check: a warning only, the student may always send -->
+    <div class="card" id="vc-card" role="alert" style="display:none">
+      <h3>📋 Email check — requirements not yet met</h3>
+      <ul class="vc-list" id="vc-list"></ul>
+      <p style="margin:12px 0">You can still submit, but you can only submit once.</p>
+      <button class="btn btn-primary" id="keep-btn" onclick="hideWarning();essay.focus()">Keep writing</button>
+      <button class="btn btn-outline" id="anyway-btn" onclick="doSubmit(false,true)" style="margin-left:10px">Submit anyway</button>
+    </div>
+
     <div id="submit-area">
-      <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()" disabled>Send my email</button>
-      <div id="time-gate-msg">⏳ Submit unlocks after 10 minutes</div>
+      <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()">Submit assessment</button>
     </div>
 
   </div>
@@ -249,26 +284,57 @@ const UNIT        = 'uni-b2-writing-assessment';
 var INTEGRITY_LEVEL = 'standard';   // integrity.js: counts sent with this test
 const SHEET_URL   = 'https://script.google.com/macros/s/AKfycbwwbV6ufw7QX8meNGyOwiVdkqNpQ8yckdXmsbFqysJwWqAfCWaR_eC9RH41LaqmYyZOeA/exec'; // university sheet
 const EMAIL       = 'learn@englishonline.training';
-const BASE_EXAM_MINS = 45;
-const GATE_MINS   = 10;
+const BASE_EXAM_MINS = 60;
 const MIN_W       = 200;
 const MAX_W       = 250;
 
-/* Three situations; the student chooses one. All names are invented. */
+/* ================================================================
+   LANGUAGE BANK: the key language of Weeks 4–8, one bank a week.
+   Matched from the start of a word, without a final e or y, so "notified" counts for notify
+   and "postponed" for postpone.
+   ponytail: it only checks that the words are there, not that they are used well; the teacher
+   reads the email.
+================================================================ */
+const BANKS = [
+  { id:'polite',     need:2, label:'Polite email language (Week 4)',   words:['I am writing to','I was wondering if','would it be possible','could you please','I would be grateful','I would appreciate','I look forward to'] },
+  { id:'comparing',  need:1, label:'Comparing (Week 5)',               words:['far more','considerably','not nearly as','twice as','by far','the least','too','enough'] },
+  { id:'plans',      need:1, label:'Plans and arrangements (Week 6)',  words:['availability','agenda','reschedule','postpone','follow-up','on schedule','will have'] },
+  { id:'complaints', need:1, label:'Complaints and service (Week 7)',  words:['refund','replacement','compensation','goodwill gesture','resolve','inconvenience','entitled to'] },
+  { id:'process',    need:1, label:'Processes (Week 8)',               words:['ticket','assign','diagnose','spare part','notify','turnaround time','bottleneck','streamline'] }
+];
+
+/* ================================================================
+   CASES: four, assigned by name hash so reproducible. All names are invented.
+   Each has three short texts (about 200 words) and needs all five weeks' language.
+   Teacher notes, facts a careful reader finds:
+   A heating was marked "not urgent" although the notice calls heating urgent; the delay was
+     never passed on; more than 7 days, so 10% off December's rent. Park Street is only ready
+     after the exam and far from campus. The visit fits on 21 or 22 December only.
+   B the list was never assigned, so nobody phoned. The Library Room is too small (35 < 40) and
+     6 March is no use for the Lagos guests, so Lake Hall; the EUR 100 gesture covers most of
+     the extra EUR 150. Full refund of the EUR 200 deposit if he cancels.
+   C the bottleneck is assigning (4 of 6 days). For 8 people: TaskBoard 48, DeskFlow 72,
+     ProjectHub 88 a month, which is over the EUR 80 budget. DeskFlow has ticket numbers.
+     The refund of 20 November must be paid now.
+   D printed without approval, test copy went to the wrong address: QuickPrint's mistake. New
+     posters come after 21 December, so express (the EUR 30 is hard to justify when a free
+     replacement is due) or stickers.
+================================================================ */
 const SCENARIOS = [
-  { id:'A', title:'A complaint about your student flat',
-    html:`<p>The radiator in your room has not worked since Tuesday 1 December. You reported it online that day. A repair was promised for Friday 4 December, but nobody came. On Monday 7 December you phoned and were told “some time this week”. It is still broken. You have bought a small electric heater for €35.</p><p><strong>Write to Mrs Weber, manager of the housing office.</strong></p><ul><li>Say what has happened.</li><li>Explain how it affects you.</li><li>Say what you want her to do, and by when.</li></ul>` },
-  { id:'B', title:'A reply to a customer whose booking was cancelled',
-    html:`<p>You work for Lakeside Events. Mr Okafor booked your Garden Room for 40 guests on Saturday 23 January, for his parents’ wedding anniversary, and paid a €200 deposit. Yesterday the booking was cancelled: a burst pipe has damaged the room, and repairs will take until the end of February. He has written an angry email because the invitations have already gone out.</p><p>You can offer: the Library Room on 23 January (up to 35 guests, 10% cheaper), the Garden Room on Saturday 6 March, or a full refund of the deposit.</p><p><strong>Write your reply to Mr Okafor.</strong></p><ul><li>Apologise and explain.</li><li>Present what you can offer.</li><li>Say what happens next.</li></ul>` },
-  { id:'C', title:'A recommendation to your manager about a team app',
-    html:`<p>Your team of eight loses tasks in long email chains. Three people often work away from the office. Your manager, Ms Rahman, has up to €100 a month and asks you to compare two apps.</p><ul><li><strong>TaskBoard:</strong> €6 per person a month. Very easy to use, good phone app, no file storage.</li><li><strong>ProjectHub:</strong> €11 per person a month. File storage and a shared calendar, basic phone app, needs two half-days of training.</li></ul><p><strong>Write to Ms Rahman.</strong></p><ul><li>Compare the two apps.</li><li>Recommend one and give your reasons.</li><li>Suggest a next step.</li></ul>` }
+  { id:'A', title:'Case A — No heating in your student flat',
+    html:`<p>You live in a student residence. Today is Tuesday 15 December. You have an exam on Friday 18 December at 09:00, and you will be away from 23 December to 3 January.</p><div class="src"><h3>Text 1 — How repairs work (notice from the housing office)</h3><p>Repairs are reported through the online form. Every report is given a ticket number and checked by the housing office. Urgent repairs (heating, water, electricity) must be assigned to a technician within 24 hours. Tenants have to be notified of any delay. If an urgent repair has not been finished after seven days, the tenant is entitled to a rent reduction of 10% for that month.</p></div><div class="src"><h3>Text 2 — Repair record, ticket 3316</h3><table><tr><th scope="row">Tue 1 Dec</th><td>Tenant reports that the radiator is cold.</td></tr><tr><th scope="row">Wed 2 Dec</th><td>Ticket marked “not urgent”.</td></tr><tr><th scope="row">Fri 4 Dec</th><td>Visit promised. Nobody sent.</td></tr><tr><th scope="row">Mon 7 Dec</th><td>Broken valve found. A spare part is needed.</td></tr><tr><th scope="row">Thu 10 Dec</th><td>Spare part ordered, expected on Mon 21 Dec. Tenant not told.</td></tr></table></div><div class="src"><h3>Text 3 — Email from Mrs Weber, manager of the housing office</h3><p>I am sorry that you are still waiting. Until the radiator is repaired, I can offer you one of these. Please tell me which you prefer.</p><table><tr><th scope="row">Room 12</th><td>Same building, ready on Thursday 17 December. Smaller than your flat, no kitchen. Free.</td></tr><tr><th scope="row">Park Street</th><td>A larger flat, ready on Saturday 19 December. 35 minutes from the campus. Free.</td></tr><tr><th scope="row">Heaters</th><td>Stay in your flat with two electric heaters, ready today. You pay for the electricity, about €4 a day.</td></tr></table></div><p><strong>Your task:</strong> Write an email to Mrs Weber. Explain what went wrong with the repair. Compare at least two of her offers, choose one and give your reasons. Ask for what you are entitled to, and suggest a day for the technician’s visit. Write in paragraphs, <strong>200–250 words</strong>.</p>` },
+  { id:'B', title:'Case B — A cancelled family party',
+    html:`<p>You work for Lakeside Events, a company that rents out rooms for parties. Today is Tuesday 15 December. You are free for a call on Thursday after 14:00 or on Friday morning.</p><div class="src"><h3>Text 1 — Email from Mr Okafor, a customer</h3><p>I booked your Garden Room for 40 guests on Saturday 23 January, for my parents’ wedding anniversary, and I paid a deposit of €200. Yesterday I heard from a friend, not from you, that the room is damaged. The invitations have already been posted, and six guests are flying in from Lagos with tickets that cannot be changed. What happened, why did nobody tell me, and what are you going to do?</p></div><div class="src"><h3>Text 2 — Note from your manager</h3><p>A pipe burst on Monday 7 December and the Garden Room was flooded. It will not be ready until the end of February. Customers should have been phoned within two days, but the list was never assigned to anyone. When we cancel, the customer is entitled to a full refund of the deposit. You can also offer Mr Okafor a goodwill gesture of up to €100.</p></div><div class="src"><h3>Text 3 — What you can offer</h3><table><tr><th scope="row">Library Room</th><td>Saturday 23 January. Up to 35 guests. 10% cheaper than the Garden Room.</td></tr><tr><th scope="row">Lake Hall</th><td>Saturday 23 January. Up to 80 guests, with its own kitchen. €150 more expensive.</td></tr><tr><th scope="row">Garden Room</th><td>Saturday 6 March. Up to 50 guests. Same price.</td></tr></table></div><p><strong>Your task:</strong> Write a reply to Mr Okafor. Apologise and explain what went wrong. Compare at least two of the offers, recommend one and give your reasons. Say what he is entitled to, and suggest a time for a call. Write in paragraphs, <strong>200–250 words</strong>.</p>` },
+  { id:'C', title:'Case C — Lost customer requests',
+    html:`<p>You work in the customer service team of an online bicycle shop. There are eight people in the team, and three of them often work away from the office. Today is Tuesday 15 December. You are free on Thursday after 13:00.</p><div class="src"><h3>Text 1 — Email from Ms Rahman, your manager</h3><p>Three customers complained this month because nobody had answered them. One of them should have received a refund on 20 November and is still waiting. I would like to know where requests get lost and which app you would choose. We can spend up to €80 a month for the whole team. Everyone must have finished the training before the spring sale starts on 1 March. Could we meet this week to talk about it?</p></div><div class="src"><h3>Text 2 — How requests are handled now</h3><p>All requests are sent to one shared inbox. They are read by anyone who has time and then forwarded to a colleague. No ticket number is given, and nobody is notified when a request has been closed. A request takes six days on average, and for four of those days it is waiting to be assigned to someone.</p></div><div class="src"><h3>Text 3 — Three apps</h3><table><tr><th scope="row">TaskBoard</th><td>€6 per person a month. Very easy to use, good phone app. No ticket numbers. One hour of training.</td></tr><tr><th scope="row">DeskFlow</th><td>€9 per person a month. Gives every request a ticket number, good phone app. Half a day of training.</td></tr><tr><th scope="row">ProjectHub</th><td>€11 per person a month. Ticket numbers and a shared calendar, basic phone app. Two days of training.</td></tr></table></div><p><strong>Your task:</strong> Write an email to Ms Rahman. Explain where and why requests get lost. Compare at least two of the apps, recommend one and give your reasons. Say what should be done for the customer who is still waiting, and suggest a time to meet and a plan for the training. Write in paragraphs, <strong>200–250 words</strong>.</p>` },
+  { id:'D', title:'Case D — Posters with the wrong date',
+    html:`<p>You are organising an open day at your university on Saturday 16 January. Your team wants to put up the posters on Monday 21 December, the last day before the campus closes for the holidays. Today is Tuesday 15 December.</p><div class="src"><h3>Text 1 — How orders work (QuickPrint website)</h3><p>After you order, a test copy is sent to you by email. Nothing is printed until the test copy has been approved. Finished orders are checked and then delivered within five working days. If a mistake is ours, you are entitled to a free replacement or a full refund.</p></div><div class="src"><h3>Text 2 — Order 7084</h3><table><tr><th scope="row">Mon 30 Nov</th><td>40 posters and 300 programmes ordered. €260 paid.</td></tr><tr><th scope="row">Wed 2 Dec</th><td>Test copy sent to the wrong email address.</td></tr><tr><th scope="row">Thu 3 Dec</th><td>Order printed without approval.</td></tr><tr><th scope="row">Wed 9 Dec</th><td>Order delivered. The programmes are correct. The posters say “23 January”.</td></tr></table></div><div class="src"><h3>Text 3 — Email from Mr Lindqvist, customer service manager at QuickPrint</h3><p>Thank you for your call. I am sorry about the posters. I can offer you one of these. Which would suit you best?</p><table><tr><th scope="row">New posters</th><td>Best quality, free. Ready on Wednesday 13 January.</td></tr><tr><th scope="row">Express posters</th><td>Thinner paper, €30 extra. Ready on Friday 18 December.</td></tr><tr><th scope="row">Stickers</th><td>Stickers with the right date, free, plus a €50 voucher. Ready on Thursday 17 December. Your team has to put them on.</td></tr></table></div><p><strong>Your task:</strong> Write a reply to Mr Lindqvist. Explain what went wrong with the order. Compare at least two of his offers, choose one and give your reasons. Say what you are entitled to, and arrange the delivery so that your own plan still works. Write in paragraphs, <strong>200–250 words</strong>.</p>` }
 ];
 
 /* ================================================================
    STATE
 ================================================================ */
 let sName='', sGroup='', scenario=null;
-let gateOpen=false;
 let snapshots=[];
 let payload=null;
 
@@ -314,15 +380,17 @@ function startExam(){
   examStart(autoSubmit);
 
   const sb=document.getElementById('scenario-box');
-  sb.innerHTML=SCENARIOS.map(c=>`<div class="task"><label><input type="radio" name="task" value="${c.id}"><strong>${c.id}: ${c.title}</strong></label>${c.html}</div>`).join('');
-  sb.addEventListener('change',e=>{scenario=SCENARIOS.find(c=>c.id===e.target.value);checkReady()});
+  // Assign the case by name hash (same name always → same case)
+  scenario=SCENARIOS[Math.abs(hashStr(sName+sGroup))%SCENARIOS.length];
+  sb.innerHTML=`<div class="scenario-label">📄 ${scenario.title}</div>${scenario.html}`;
+  document.getElementById('banks').innerHTML=BANKS.map(b=>`<div class="vocab-section-label">${b.label} — use at least ${b.need}:</div><div class="chips">${b.words.map(w=>`<span class="chip">${w}</span>`).join('')}</div>`).join('');
   document.getElementById('wm').textContent=sName;
 
-  // Time gate
-  setTimeout(()=>{gateOpen=true;checkReady()}, GATE_MINS*60*1000);
-
   show('s-exam');
+  essay.focus({preventScroll:true});   // the reading comes first
 }
+function hashStr(s){let h=0;for(let i=0;i<s.length;i++)h=Math.imul(31,h)+s.charCodeAt(i)|0;return h}
+
 // A reload or closed tab loses the text, so the browser asks first.
 window.addEventListener('beforeunload',e=>{if(examPhase==='running'){e.preventDefault();e.returnValue=''}});
 
@@ -331,7 +399,7 @@ window.addEventListener('beforeunload',e=>{if(examPhase==='running'){e.preventDe
 ================================================================ */
 const essay=document.getElementById('essay');
 essay.addEventListener('input',()=>{   // exam.js counts typing bursts
-  updateWC(); checkReady();
+  updateWC(); updateChips(); hideWarning();
 });
 
 /* ================================================================
@@ -354,30 +422,46 @@ function updateWC(){
 function snap(){if(t0)snapshots.push({t:Math.round((Date.now()-t0)/1000),w:wc(essay.value)})}
 
 /* ================================================================
-   SUBMIT READINESS
+   LANGUAGE CHECK
 ================================================================ */
-function checkReady(){
-  const n=wc(essay.value);
-  document.getElementById('sub-btn').disabled=!(gateOpen&&scenario&&n>=MIN_W&&n<=MAX_W);
-  if(gateOpen)document.getElementById('time-gate-msg').textContent=
-    !scenario?'Choose a situation to send your email.':n<MIN_W||n>MAX_W?'Write 200–250 words to send your email.':'✅ You may now send your email.';
+function norm(t){return t.toLowerCase().replace(/[’‘]/g,"'").replace(/-/g,' ').replace(/\bi'd\b/g,'i would').replace(/\bi'm\b/g,'i am').replace(/\s+/g,' ')}
+function uses(txt,w){return new RegExp('\\b'+norm(w).replace(/[ey]$/,'')+(w.length<4?'\\b':'')).test(txt)}
+function updateChips(){
+  const txt=norm(essay.value);
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('used',uses(txt,c.textContent)));
 }
+function emailCheck(){   // one row per requirement
+  const txt=norm(essay.value),n=wc(essay.value);
+  return [{label:`Length: ${n} words (target ${MIN_W}–${MAX_W})`,ok:n>=MIN_W&&n<=MAX_W}].concat(BANKS.map(b=>{
+    const found=b.words.filter(w=>uses(txt,w));
+    return{id:b.id,found,label:`${b.label}: ${found.length} found (need ${b.need})`,ok:found.length>=b.need};
+  }));
+}
+/* A warning only, the student may always submit. On the page, not confirm(): a dialog would
+   pause the timer and count as a tab switch. */
+function hideWarning(){document.getElementById('vc-card').style.display='none'}
 
 /* ================================================================
    SUBMIT
 ================================================================ */
-function doSubmit(timeUp){   // timeUp: hand in as it stands, whatever is missing
+function doSubmit(timeUp,anyway){   // timeUp: hand in as it stands; anyway: the student has seen the warning
   if(payload)return;         // once only: a second click or the timer must not send a second row
-  if(!timeUp&&document.getElementById('sub-btn').disabled)return;
+  const check=emailCheck();
+  if(!timeUp&&!anyway&&check.some(c=>!c.ok)){
+    document.getElementById('vc-list').innerHTML=check.map(c=>`<li class="${c.ok?'ok':'fail'}">${c.label}</li>`).join('');
+    document.getElementById('vc-card').style.display='block';
+    document.getElementById('keep-btn').focus();
+    return;
+  }
+  hideWarning();
   snap();
   const el=Math.round((Date.now()-t0)/1000);
-  const task=scenario||{id:'-',title:'No situation chosen'};
   payload={
     timestamp:new Date().toISOString(),
     name:sName, group:sGroup,
     session_id:sid,
-    scenario:task.id,
-    scenario_title:task.title,
+    scenario:scenario.id,
+    scenario_title:scenario.title,
     writing:essay.value,
     word_count:wc(essay.value),
     time_spent_s:el,
@@ -389,6 +473,7 @@ function doSubmit(timeUp){   // timeUp: hand in as it stands, whatever is missin
     devtools_flagged:devToolsFlagged,
     snapshots:JSON.stringify(snapshots)
   };
+  check.forEach(c=>{if(c.id)payload[c.id+'_used']=c.found.join(', ')});   // language bank, one column a week
   const intF=eolIntFields();for(const ik in intF)payload[ik]=intF[ik];   // integrity.js counts
 
   examStop();
@@ -398,7 +483,7 @@ function doSubmit(timeUp){   // timeUp: hand in as it stands, whatever is missin
 
   const m=Math.floor(el/60),s=el%60;
   document.getElementById('done-meta').textContent=
-    `Situation ${task.id} · ${payload.word_count} words · ${m}m ${s}s · Session: ${sid}`;
+    `Case ${scenario.id} · ${payload.word_count} words · ${m}m ${s}s · Session: ${sid}`;
 
   send(payload);
 }
@@ -430,7 +515,7 @@ function doEmailBackup(){
   if(!payload)return;
   const sub=encodeURIComponent(`B2 Timed Email — ${payload.name} — ${payload.session_id}`);
   const body=encodeURIComponent(
-    `Name: ${payload.name}\nGroup: ${payload.group}\nSituation: ${payload.scenario_title}\n`+
+    `Name: ${payload.name}\nGroup: ${payload.group}\n${payload.scenario_title}\n`+
     `Words: ${payload.word_count} | Time: ${Math.floor(payload.time_spent_s/60)}m\n`+
     `Tab switches: ${payload.tab_switches} | Paste attempts: ${payload.paste_attempts}\n`+
     `Anomalies: ${payload.typing_anomalies} | DevTools: ${payload.devtools_flagged}\n`+
@@ -441,7 +526,7 @@ function doEmailBackup(){
 
 function doCopyBackup(){
   if(!payload)return;
-  const txt=`Name: ${payload.name}\nGroup: ${payload.group}\nSituation: ${payload.scenario_title}\n`+
+  const txt=`Name: ${payload.name}\nGroup: ${payload.group}\n${payload.scenario_title}\n`+
     `Words: ${payload.word_count} | Time: ${Math.floor(payload.time_spent_s/60)}m\n`+
     `Tab switches: ${payload.tab_switches} | Paste attempts: ${payload.paste_attempts}\n`+
     `Anomalies: ${payload.typing_anomalies} | DevTools: ${payload.devtools_flagged}\n`+
