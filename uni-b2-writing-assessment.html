@@ -215,7 +215,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
       <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()">Send my email</button>
       <div id="warn-missing" class="alert alert-warn" role="alert" style="margin-top:14px">
         <strong>Your email is not complete.</strong>
-        <ul id="warn-list" style="margin:8px 0 12px 20px"></ul>
+        <ul id="warn-list" style="margin:8px 0 12px;padding:0;list-style:none"></ul>
         <p style="margin-bottom:12px">You can only send it once.</p>
         <button class="btn btn-primary" id="keep-btn" onclick="hideWarning();essay.focus()">Keep writing</button>
         <button class="btn btn-outline" id="anyway-btn" onclick="doSubmit(false,true)" style="margin-left:10px">Send it anyway</button>
