@@ -52,8 +52,18 @@ const pages = ['exam.js'].concat(fs.readdirSync(ROOT)
     return /GRADE_TABLE\s*=/.test(s) && !/src="exercise\.js"/.test(s);
   }));
 
+// Shows the thresholds and grades nothing, so it has no lookupGrade or GRADE_LABELS.
+const TABLE_ONLY = ['notengrenzen.html'];
+
 let bad = 0;
 for (const f of pages) {
+  if (TABLE_ONLY.includes(f)) {
+    const m = fs.readFileSync(path.join(ROOT, f), 'utf8').match(/GRADE_TABLE\s*=\s*(\[[\s\S]*?\]);/);
+    const same = m && JSON.stringify(vm.runInNewContext(m[1])) === JSON.stringify(shared.table);
+    if (same) console.log(`✓ ${f} — table matches exercise.js`);
+    else { bad++; console.error(`✗ ${f}\n    GRADE_TABLE differs from exercise.js`); }
+    continue;
+  }
   const mine = extract(fs.readFileSync(path.join(ROOT, f), 'utf8'), f, f);
   const problems = [];
 

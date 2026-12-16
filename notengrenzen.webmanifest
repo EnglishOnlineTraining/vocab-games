@@ -1,0 +1,15 @@
+{
+  "name": "Notengrenzen-Rechner",
+  "short_name": "Notengrenzen",
+  "id": "notengrenzen.html",
+  "start_url": "notengrenzen.html",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "de",
+  "background_color": "#f7f9fc",
+  "theme_color": "#1a3a5c",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
