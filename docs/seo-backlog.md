@@ -420,7 +420,7 @@ with no measured demand. No Abitur or MSA query in the exports has more than 13 
    names "nations" as the one open theme (science, media and aims are drafted or scheduled). Page type: WP guide, draft via
    the Tier 22 process. Money page: Payhip Interaktives Kommentar-Training (`payhip.com/b/wXjUl`), as in draft 3125.
    Beats 3 because it is already scoped and needs no new query research; the risk is that demand is unmeasured.
-3. **Englisch Aufsatz (WordPress guide or snippet).** Query: "englisch aufsatz" (7 impr, pos 16.6; the post
+3. **Englisch Aufsatz (WordPress guide or snippet) · 2026-12-18: Shaun chose the snippet; second-pass draft in `docs/wp-drafts/post-2536-englisch-aufsatz-snippet-2026-12.md` (the 12-05 edit is already live), waits on Shaun.** Query: "englisch aufsatz" (7 impr, pos 16.6; the post
    `/2026/11/02/englisch-aufsatz-fehler-vermeiden/` gets 155 page impr, 1.3%). A new guide would overlap the
    Zusammenfassung and Kommentar guides, so the first step is the snippet fix already in the per-page review (row 8),
    not a new page. Page type: WP guide only if the snippet fix does not lift it. Money page: Payhip Kommentar-Training.

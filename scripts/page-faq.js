@@ -385,6 +385,23 @@ module.exports = {
     },
   ],
 
+  'project-management-vocabulary.html': [
+    {
+      q: 'What does the project management glossary cover?',
+      a: '36 English terms in plain English, in four groups: planning and scope, schedule and '
+        + 'resources, budget and risk, and delivery and review.',
+    },
+    {
+      q: 'What is scope creep?',
+      a: 'Extra work added to a project little by little, without a decision about time or money.',
+    },
+    {
+      q: 'What is the difference between a milestone and a deadline?',
+      a: 'A milestone is an important point in a project, such as finishing a main stage. A deadline '
+        + 'is the latest time or date by which something must be finished.',
+    },
+  ],
+
   'esg-vocabulary.html': [
     {
       q: 'What does ESG stand for?',
