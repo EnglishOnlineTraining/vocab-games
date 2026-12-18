@@ -955,3 +955,28 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
      from `teacher-tests.html`, also intended (rule: unlisted).
    - **Page that became noindex:** the only addition since 2026-11-20 is `10c-canada-vocab-test-print.html`
      (group `test`, #454, 2026-11-27): intended, a paper-test companion that should stay unlisted.
+
+### Tier 30 — Blog keyword loop follow-ups, run of 2026-12-16 · Shaun + CC
+From the weekly blog-keyword-drafts run of 2026-12-16 (report in Shaun's local
+`blog-loop/reports/2026-12-16-drafts.md`, outside the repo). Snapshot: Search Console, 90 days to
+2026-12-16: 1,000 queries, 44 clicks, 7,227 impressions. Each item is also a row on the coordinator dashboard.
+
+1. **German online-vs-Präsenz page (860) returns 404 while it ranks · Shaun, urgent.** "was ist besser zum
+   englischlernen: online oder präsenzkurse?" has 141 impressions at position 5.0 and 0 clicks, almost all on
+   `/willkommen/vor-und-nachteile-des-online-englischlernens-im-vergleich-zum-traditionellen-unterricht/`
+   (404 by curl, 2026-12-16). Page 860 is a WordPress draft. The update is ready
+   (`docs/wp-drafts/vor-und-nachteile-online-englischlernen-de-2026-12.md`, Tier 29.4); publishing it at the same
+   URL needs Shaun's OK. Dashboard `lp-860-404`.
+2. **Post 2562 refresh for "azubis englisch" (16 impr, pos 10.8) · Shaun OKs, CC applies.** Draft and fact-check in the
+   loop's `reports/2026-12-16-refresh-2562-draft.html`: nothing lost. Adds stand-up phrases, a KMK-Fremdsprachenzertifikat
+   section and a curriculum note, with sources from the Hessen, Rheinland-Pfalz, NRW and Bavaria documents. Also a link to
+   `/it-english/`, and a new title, SEO title and meta. Substantial refresh: an Updated date is allowed, the publish date stays.
+   Dashboard `lp-blog-2562-refresh`.
+3. **Seasonal teacher lessons work · Shaun decides.** The Advent lesson (2982) is the site's top page: 131 clicks
+   from 822 impressions, 16 Nov to 14 Dec. Proposed: a Valentine's Day lesson (go live by ~24 Jan), then Easter.
+   There is no demand data yet. If yes, add both to the loop's `seasonal.md`. Dashboard `lp-valentine-lesson`.
+4. **Post 2921 goes live on 9 Jan with "(2026)" in its title · Shaun.** Change it before then (P3 12.14).
+5. **Post 2048 says "11 interaktive Übungen"; the IT hub has 12 · Shaun OKs.** A one-word live edit.
+   Dashboard `lp-2048-count`.
+6. **Seasonal calendar:** the performance-review and December out-of-office posts missed 2026. Both moved to 2027 in
+   `seasonal.md`.
