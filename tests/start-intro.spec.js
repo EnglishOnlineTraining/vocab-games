@@ -30,8 +30,12 @@ test('every intro in the repo is at most 150 words and has no raw entity', () =>
     const m = fs.readFileSync(path.join(root, f), 'utf8').match(/<!-- INTRO:START[^>]*-->\n([\s\S]*?)<!-- INTRO:END -->/);
     if (!m) continue;
     found++;
-    const text = m[1].replace(/<style[\s\S]*?<\/style>/, '').replace(/<[^>]+>/g, ' ')
-      .replace(/&(?:ldquo|rdquo);/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<');
+    // Text only: drop everything up to the end of the block's own <style>, strip tags until none are left,
+    // then decode &lt; before &amp; so nothing is unescaped twice.
+    const body = m[1].slice(m[1].indexOf('</style>') + '</style>'.length);
+    let text = body;
+    for (let prev = ''; prev !== text;) { prev = text; text = text.replace(/<[^>]*>/g, ' '); }
+    text = text.replace(/&(?:ldquo|rdquo);/g, '"').replace(/&lt;/g, '<').replace(/&amp;/g, '&');
     expect(words(text), f).toBeLessThanOrEqual(150);
     expect(text, f).not.toMatch(/&[a-z#0-9]+;/i);
     expect(text, f).not.toMatch(/\b(?:und|nicht|ist|wähle)\b/i);   // English only
