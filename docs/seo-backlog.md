@@ -33,7 +33,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 |---|---|---|---|
 | ~~2026-11-21~~ | Folded into the Tier 26 December pull (2026-12-01): Bing keyword and page export vs the 17 Oct baseline CTR: simple past 0.8%, linking words 0.9%, passive 0%, good vs bad email 0% | 17b | Folded |
 | ~~2026-11-23~~ | Folded into the Tier 26 December pull (2026-12-01): re-export the Bing AI-topics opportunity queries; compare bands | 15b.8 | Folded |
-| 2026-11-24 | Preview test: recheck the 10 pages *or* accept the 11-10 result and remove the `PREVIEW` blocks (Shaun) | 9.9 | Pending (overdue) |
+| 2026-11-24 | Preview test: recheck the 10 pages *or* accept the 11-10 result and remove the `PREVIEW` blocks (Shaun) | 9.9 | Done: blocks removed 2026-12-18 |
 | 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 | Pending |
 | 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 | Pending |
 | 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Pending |
@@ -279,8 +279,8 @@ Baseline and reasoning: `docs/gsc-review-2026-10-06.md`.
    0 of 5 test and 0 of 5 control indexed, all recrawled once on 13 Oct. By the decision rule the
    preview is not the cause (or, if the 13 Oct crawls don't count, inconclusive: recheck from 11-24).
    **Recheck 2026-11-23 (PR #429): recommendation in doc** (`docs/gsc-review-2026-11-24-index-recheck.md`): still 0/5 and 0/5, no recrawl since 13 Oct; remove the blocks on or after 7 Dec. Hubs: 0 of 17 indexed.
-   Next: remove the `PREVIEW:START/END` blocks from `10c-canada-schools`, `10c-canada-environment`,
-   `10g-growing-up-black`, `10g-cultural-diversity`, `8c-going-west` once Shaun accepts the result.
+   **Done 2026-12-18 (Shaun approved): `PREVIEW:START/END` blocks removed from `10c-canada-schools`, `10c-canada-environment`,
+   `10g-growing-up-black`, `10g-cultural-diversity`, `8c-going-west`.** The five other pages with a preview (`10g-green-scotland`, `10g-social-media`, `10g-slavery-civil-war`, `be-management-approaches`, `be-property-management`) use `READING-PREVIEW` blocks, the separate 11-23 fix: left in place.
 
 ### Tier 10 — AI search: chunk-ready headings and sub-queries (2026-10-07)
 Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
@@ -715,7 +715,7 @@ adopted: Tier B merges (rule 9; GitHub Pages has no 301s) and site-wide template
 1. **Read the 9.9 preview test later.** 0 of 5 test and 0 of 5 control pages indexed, each crawled once.
    Recrawl on a site with low crawl demand takes weeks to months, so treat 11-24 as an early read and
    decide at 8–12 weeks from 10-12 (about 2026-12-07 to 2027-01-04). Shaun decides when to remove the
-   `PREVIEW` blocks. Don't judge the test sooner.
+   `PREVIEW` blocks. **Removed 2026-12-18 (Shaun approved).**
 2. **Done 2026-11-23 (PR #418): audit of discovery of the 155 discovered-not-indexed pages · CC.** Result in
    `docs/seo-discovery-audit-2026-11-23.md`: none JS-only; one orphan fixed; template proposals listed. Original brief: For each, list the pages that link
    to it in the raw HTML (not after JavaScript). Flag any reached only through JavaScript-built card
