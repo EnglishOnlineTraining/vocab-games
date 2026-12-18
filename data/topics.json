@@ -55,7 +55,7 @@
       },
       {
         "h2": "Passiv in allen Zeiten: Tabelle mit Beispielen",
-        "body": "Nur das <em>be</em> ändert sich, das Partizip bleibt. Als Beispielverb steht hier immer <em>build</em> (built – built). Zum Üben: <a href=\"#uebung-2\">Passiv-Übung 2 — alle Zeiten</a>.",
+        "body": "In jeder Zeitform wird das Passiv mit einer Form von <em>be</em> + 3. Verbform gebildet; nur das <em>be</em> ändert sich. Als Beispielverb steht hier immer <em>build</em> (built – built). Zum Üben: <a href=\"#uebung-2\">Passiv-Übung 2 — alle Zeiten</a>.",
         "highlight": true,
         "table": {
           "head": [
@@ -182,7 +182,7 @@
       },
       {
         "h2": "Typische Fehler beim Passiv",
-        "body": "Diese fünf Fehler kosten in Klassenarbeiten die meisten Punkte.",
+        "body": "Die häufigsten Passiv-Fehler sind <em>become</em> statt <em>be</em>, ein fehlendes <em>be</em>, die falsche Verbform, <em>from</em> statt <em>by</em> und „man“-Sätze.",
         "list": [
           "✗ „I <em>became</em> a present.“ → ✓ „I <strong>was given</strong> a present.“ (<em>become</em> heißt „werden zu“, nicht Passiv-„werden“.)",
           "✗ „The house <em>built</em> in 1900.“ → ✓ „The house <strong>was built</strong> in 1900.“ (<em>be</em> fehlt.)",
@@ -4424,7 +4424,7 @@
       },
       {
         "h2": "Gerundium oder Infinitiv — beide möglich, aber andere Bedeutung",
-        "body": "Diese Gruppe entscheidet oft über die Note. Die Form ändert hier nicht den Stil, sondern die Aussage.",
+        "body": "Bei <em>remember, forget, stop</em> und <em>try</em> ändert die Wahl zwischen <em>-ing</em> und <em>to</em> die Bedeutung des Satzes. Die Form ändert hier nicht den Stil, sondern die Aussage.",
         "list": [
           "<em>remember + -ing</em> = sich an etwas Vergangenes erinnern — „I remember <strong>locking</strong> the door.“ (Ich habe abgeschlossen und erinnere mich daran.)",
           "<em>remember + to</em> = daran denken, etwas noch zu tun — „Remember <strong>to lock</strong> the door.“ (Vergiss es nicht!)",
@@ -4470,7 +4470,7 @@
       },
       {
         "h2": "Typische Fehler bei Gerundium und Infinitiv",
-        "body": "Diese vier Fehler tauchen in Klassenarbeiten immer wieder auf.",
+        "body": "Die häufigsten Fehler sind der Infinitiv nach <em>look forward to</em>, ein <em>that</em>-Satz nach <em>want</em>, <em>to</em> nach <em>enjoy</em> und ein steifer <em>to</em>-Infinitiv als Satzanfang.",
         "list": [
           "✗ „I look forward to <em>see</em> you.“ → ✓ „I look forward to <strong>seeing</strong> you.“",
           "✗ „I want that you come.“ → ✓ „I want <strong>you to come</strong>.“",
