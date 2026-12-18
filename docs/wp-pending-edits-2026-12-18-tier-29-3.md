@@ -1,6 +1,6 @@
 # Tier 29.3 low-CTR snippets: status and the one edit left (2026-12-18)
 
-**Nothing here is live. Proposal only:** Shaun approves before anyone edits WordPress (rule 7).
+**Applied 2026-12-18:** Shaun approved the 2489 edit below; it is live (title and meta only).
 Live fields were read on 2026-12-18 through the WordPress.com API (`context: "edit"`, site 65893384).
 Limits: SEO title ≤ 60, meta ≤ 155 characters.
 
@@ -11,7 +11,7 @@ Limits: SEO title ≤ 60, meta ≤ 155 characters.
 | `mediation-englisch-abitur-verstehen` | 2559 | Matches the 2026-11-23 draft | **Done, live since 2026-12-05** |
 | `abitur-englisch-2027-aenderungen` | 2520 | Matches the 2026-11-23 draft | **Done, live since 2026-12-05** |
 | `englisch-aufsatz-fehler-vermeiden` | 2536 | Matches the 2026-11-23 draft | **Done, live since 2026-12-05** |
-| `afb-123-explained-english-exams` | 2489 | Still the old text | **Open: one edit below** |
+| `afb-123-explained-english-exams` | 2489 | The edit below | **Done, applied 2026-12-18 with Shaun's OK (re-read, both fields match)** |
 
 The three done pages need no new draft. Re-measure them in Search Console after 2027-01-03
 (28 days from 2026-12-06), against the Tier 29 baseline: 2559 613 impr / 1.0%, 2520 581 / 1.4%,

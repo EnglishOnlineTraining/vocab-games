@@ -907,7 +907,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    `mediation-englisch-abitur-verstehen` (613 impr, 1.0%), `abitur-englisch-2027-aenderungen` (581, 1.4%;
    this is post 2520, P1 #6), `afb-123-explained` (402, 1.2%), `englisch-aufsatz-fehler-vermeiden`
    (202, 1.0%). Check the live page and the 12-05 freeze for each.
-   **2026-12-18: 2559, 2520 and 2536 are live since 2026-12-05 (API check); only 2489 is open.** Its title and
+   **2026-12-18: all four done.** 2559, 2520 and 2536 live since 2026-12-05; 2489 applied 2026-12-18 with Shaun's OK. Its title and
    meta draft, with the rule 8 line, are in `docs/wp-pending-edits-2026-12-18-tier-29-3.md`. Re-measure the
    three done pages after 2027-01-03.
 4. **Old 2023 posts, impressions but no clicks · Shaun picks update or redirect.**
