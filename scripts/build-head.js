@@ -1065,6 +1065,112 @@ function videoBlock(file) {
 `;
 }
 
+// --- "What you will do" intro on the start screen ----------------------------
+//
+// Root-cause fix 5 (docs/gsc-review-2026-11-24-root-cause.md): the welcome screen
+// was a name form over a thousand hidden words. This block sits right under the
+// hero and says, in 100-150 words, what the page asks the student to do. Every
+// word comes from the page itself: the welcome line, each exercise's title and
+// first instruction sentence, the opening of the first reading text, and the
+// number of answers that have an explanation in data/explanations.json. Nothing
+// is invented, so a page with little text gets a shorter block (it is listed in
+// the build output). Static HTML, English only (it is the same on every school
+// and adult track, so no German can reach a Gymnasium or uni page).
+// ponytail: regex parsing of our own markup, like the rest of this file. Ceiling:
+// a page whose exercise headings don't use h2.ex-title gets no task list; the
+// upgrade path is a real HTML parser.
+const INTRO_MAX = 146;   // body words; the 4-word heading brings the block to <= 150
+const INTRO_TARGET = 122;
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”',
+  ndash: '–', mdash: '—', hellip: '…', middot: '·', rarr: '→', euro: '€', auml: 'ä', ouml: 'ö', uuml: 'ü', szlig: 'ß' };
+function plainText(h) {
+  return h.replace(/<(script|style|select)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, ' ')
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&([a-z]+);/gi, (m, n) => (ENT[n] !== undefined ? ENT[n] : m))
+    .replace(/\s+/g, ' ').trim();
+}
+const GERMAN = /\b(?:der|die|das|und|ist|nicht|Sie|du|ein|eine|mit|für|wähle|lies|Lies|schreib|Aufgabe|Übung)\b|[äöüß]/;
+const wordCount = (t) => (t.trim() ? t.trim().split(/\s+/).length : 0);
+function sentences(t) { return t ? t.split(/(?<=[.!?])\s+(?=[A-Z“"‘'])/) : []; }
+function cutWords(t, n) { const w = t.split(/\s+/); return w.length <= n ? t : w.slice(0, n).join(' ').replace(/[,;:.\s]+$/, '') + '…'; }
+
+function introBlock(file, html) {
+  if (!EX_BY_FILE[file.toLowerCase()] || !/<section id="step-0"/i.test(html)) return null;
+  // Not exercise pages: generated review hubs, the placement test, the German gr-* explainers.
+  if (/^(?:gr-|quiz-|level-test)|-review\.html$/.test(file)) return null;
+  const aim = plainText(firstMatch(html, /<p\b[^>]*class="welcome-sub"[^>]*>([\s\S]*?)<\/p>/i));
+  const tasks = [];
+  let lastStep = 0;
+  const secRe = /<section id="step-(\d+)"[^>]*>([\s\S]*?)(?=<section id="step-\d+"|<\/main>|$)/gi;
+  let sm;
+  while ((sm = secRe.exec(html)) !== null) {
+    // The it-* pages head each exercise with a .card-title carrying a .section-badge, and give the task in .section-instructions.
+    const title = plainText(firstMatch(sm[2], /<h2\b[^>]*class="[^"]*\bex-title\b[^"]*"[^>]*>([\s\S]*?)<\/h2>/i)
+      || firstMatch(sm[2], /<div\b[^>]*class="card-title"[^>]*>\s*<span\b[^>]*class="section-badge"[^>]*>[^<]*<\/span>([\s\S]*?)<\/div>/i));
+    if (!title || sm[1] === '0') continue;
+    lastStep = Math.max(lastStep, Number(sm[1]));
+    const sub = plainText(firstMatch(sm[2], /<p\b[^>]*class="[^"]*\bex-subtitle\b[^"]*"[^>]*>([\s\S]*?)<\/p>/i)
+      || firstMatch(sm[2], /<div\b[^>]*class="section-instructions"[^>]*>([\s\S]*?)<\/div>/i));
+    tasks.push({ step: Number(sm[1]), title, subs: sentences(sub) });
+  }
+  tasks.splice(tasks.findIndex((t) => t.step === lastStep), 1);        // the last step is the submit screen
+  tasks.forEach((t, i) => { t.label = 'Exercise ' + String.fromCharCode(65 + i); });
+  if (!tasks.length) return null;
+  if (GERMAN.test([aim, ...tasks.map((t) => t.title + ' ' + t.subs.join(' '))].join(' '))) return null;   // a page with German task text keeps no English intro
+
+  // A page that already shows a reading preview (hand-written READING-PREVIEW) keeps that as its excerpt.
+  let excerpt = '';
+  if (!/READING-PREVIEW|<!-- PREVIEW/.test(html)) {
+    // First reading paragraph with no gap in it (a gap would leave a stray number or blank in the quote).
+    const rt = html.match(/<div\b[^>]*class="[^"]*\breading-text\b[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
+    const para = rt && (rt[1].match(/<p\b[^>]*>[\s\S]*?<\/p>/gi) || []).find((x) => !/<select|<input|<textarea|_{2,}/i.test(x) && wordCount(plainText(x)) >= 15);
+    if (para) excerpt = plainText(para);
+  }
+  const unit = path.basename(file, '.html');
+  const nExpl = Object.values(explanations[unit] || {}).reduce((n, sec) => n + Object.keys(sec.gaps || {}).length, 0);
+
+  // Base: aim, task titles, explanation count. Then add, while they fit: each exercise's
+  // first instruction sentence, the opening of the first text, then second and third
+  // instruction sentences until the block reaches the target length.
+  const taskText = (t, k) => `${t.label}: ${t.title}${/[.!?]$/.test(t.title) ? '' : '.'}` + (k ? ' ' + t.subs.slice(0, k).join(' ') : '');
+  const lvl = tasks.map(() => 0);
+  let useExcerpt = 0;
+  const explTxt = nExpl ? `After you submit, ${nExpl === 1 ? 'the answer comes' : 'each of the ' + nExpl + ' marked answers comes'} with a short explanation in your results.` : '';
+  const parts = () => [aim, ...tasks.map((t, i) => taskText(t, lvl[i])), useExcerpt ? 'The first text begins: “' + cutWords(excerpt, useExcerpt) + '”' : '', explTxt].filter(Boolean);
+  const count = () => wordCount(parts().join(' '));
+  let shownTasks = tasks.length;
+  while (count() > INTRO_MAX && shownTasks > 1) { tasks.length = --shownTasks; }       // too many exercises: list the first ones
+  if (count() > INTRO_MAX) return null;                                              // aim alone too long: skip, not trim mid-sentence
+  const raise = (k) => {                                                              // one more sentence for each exercise that has it, while it fits and we are short
+    for (let i = 0; i < tasks.length && count() < INTRO_TARGET; i++) {
+      if (tasks[i].subs.length < k || lvl[i] >= k) continue;
+      lvl[i] = k;
+      if (count() > INTRO_MAX) lvl[i] = k - 1;
+    }
+  };
+  raise(1);
+  if (excerpt && count() < INTRO_TARGET) {
+    for (const n of [45, 36, 30, 24, 18, 15]) { useExcerpt = n; if (count() <= INTRO_MAX) break; useExcerpt = 0; }
+  }
+  raise(2);
+  raise(3);
+  const words = count() + 4;                                                          // + the heading, "What you will do"
+  const lang = pageMeta(html).lang;
+  const li = tasks.map((t, i) => `    <li>${escText(taskText(t, lvl[i]))}</li>`).join('\n');
+  const excerptHtml = useExcerpt ? `  <p>The first text begins: &ldquo;${escText(cutWords(excerpt, useExcerpt))}&rdquo;</p>\n` : '';
+  return { words, markup: `<!-- INTRO:START — generated by scripts/build-head.js, do not edit by hand -->
+<div class="card eol-intro" role="region" aria-labelledby="eol-intro-h" data-words="${words}"${/^en/i.test(lang || 'en') ? '' : ' lang="en"'}>
+  <style>.eol-intro h2{font-size:1.05rem;margin:0 0 .6rem}.eol-intro p{margin:.5rem 0}.eol-intro ol{margin:.5rem 0;padding-left:1.4rem}.eol-intro li{margin:.35rem 0}</style>
+  <h2 id="eol-intro-h">What you will do</h2>
+${aim ? `  <p>${escText(aim)}</p>\n` : ''}  <ol>
+${li}
+  </ol>
+${excerptHtml}${explTxt ? `  <p>${escText(explTxt)}</p>\n` : ''}</div>
+<!-- INTRO:END -->
+` };
+}
+
 function needsA11yLite(html) {
   if (/<script[^>]+src=["']\.{0,2}\/?exercise\.js/.test(html)) return false;
   return /classList\.add\(\s*['"](?:correct|wrong|right|pw-right|pw-wrong)['"]/.test(html);
@@ -1116,10 +1222,14 @@ function processFile(file) {
   const related = relatedBlock(file);
   let hasOverview = false;
   let hasRelated = false;
-  const heroBlock = videoBlock(file) + (overview || '') + (related || '');
+  const intro = introBlock(file, html);
+  // The intro goes at the end of the welcome step, after the Start card, ahead of "At a glance": above the
+  // form it pushed Start to 2089px on a phone with "Easier to read" on, and tests/dyslexia-start-position.spec.js
+  // holds it under 900px. ponytail: moving it above the form is a one-line change here plus that spec's limit.
+  const heroBlock = videoBlock(file) + (intro ? intro.markup : '') + (overview || '') + (related || '');
   if (heroBlock) {
     const withBox = insertAtEndOfWelcome(html, heroBlock) || insertAfterWelcomeHero(html, heroBlock);
-    if (withBox) { html = withBox; hasOverview = !!overview; hasRelated = !!related; }
+    if (withBox) { html = withBox; hasOverview = !!overview; hasRelated = !!related; if (intro) introStats.push({ file, words: intro.words }); }
   }
 
   // The Abitur pages already print their own crumb nav; a second trail
@@ -1182,6 +1292,7 @@ const files = [
     : []),
 ].sort();
 
+const introStats = [];
 const results = files.map(processFile);
 const changed = results.filter((r) => r.changed);
 const skipped = results.filter((r) => r.skipped);
@@ -1194,6 +1305,9 @@ console.log(`build-head: ${files.length} pages scanned, ${changed.length} ${CHEC
   `${withNoscript.length} carry the no-JS banner, ${withSkip.length} got a skip link, ` +
   `${withExplain.length} carry inline explanations.`);
 results.filter((r) => r.staleDesc).forEach((r) => console.log(`  ⚠️  ${r.file}: ${r.staleDesc}`));
+const shortIntro = introStats.filter((r) => r.words < 100);
+console.log(`build-head: ${introStats.length} start screens carry the "What you will do" intro; ${shortIntro.length} are under 100 words (page has little own text).`);
+if (process.env.INTRO_LIST) shortIntro.forEach((r) => console.log(`  short intro (${r.words}): ${r.file}`));
 noLandmark.forEach((r) => console.log(`  no obvious main landmark, skip link not added: ${r.file}`));
 skipped.forEach((r) => console.log(`  skipped ${r.file}: ${r.skipped}`));
 
