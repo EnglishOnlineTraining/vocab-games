@@ -72,6 +72,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export done 2026-12-06 (PR #516, `docs/bing-pull-2026-12-06.md`, data in `docs/bing-data/2026-12-06/`); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
+| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | Open | CC lists the next 5–10 URLs; Shaun or CC (Chrome) submits them | CC lists, Shaun submits | 31 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -983,3 +984,22 @@ From the weekly blog-keyword-drafts run of 2026-12-16 (report in Shaun's local
    Dashboard `lp-2048-count`.
 6. **Seasonal calendar:** the performance-review and December out-of-office posts missed 2026. Both moved to 2027 in
    `seasonal.md`.
+
+### Tier 31 — Brave Search URL submissions (2026-12-05) · Shaun + CC
+
+Brave runs its own index (not Google's or Bing's). Claude's web search reportedly uses it (TechCrunch,
+2025-03-21; not confirmed by Anthropic), and many other AI tools use its API. Our referrals come from
+ChatGPT (Bing index) but not Claude, so getting pages into Brave is the lever. Brave has **no webmaster
+console**: no sitemap upload, no click data. The form at `https://search.brave.com/submit-url` (needs
+JavaScript, one URL at a time) only asks the crawler to visit; it does not promise indexing.
+`robots.txt` already allows all crawlers.
+
+1. **Batch 1 · done 2026-12-05 (Shaun):** `englishonline.training/`, `activities.englishonline.training/`,
+   `/themen/`, `/abitur-activities.html`, `/grammar-activities.html`.
+2. **Batch 2 · due ~2026-12-19 (CC lists, Shaun or CC submits):** 5–10 URLs, preferring pages that already
+   win clicks or AI citations: the top Abitur guides on the main site, `/business-english/`, the `themen/`
+   pages Bing cites most (Tier 21), `esl-grammar-activities.html`, `ielts-activities.html`,
+   `business-activities.html`. Indexable pages only (skip anything in `data/noindex.json`).
+3. **Check:** search `site:activities.englishonline.training` and `site:englishonline.training` on
+   search.brave.com before each batch; note the counts here. Stop submitting once the hubs show up, and
+   let the crawler follow internal links.
