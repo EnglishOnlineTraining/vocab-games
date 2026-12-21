@@ -488,6 +488,7 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
    ranks nine candidates by value and effort, with URL, process, copy and tags each. Shaun submits; none sent.
 4. School-page titles get search terms: done (#132, see 8 A5).
 5. Optional noindex of textbook-unit pages · Shaun names them (rule 9; `10g-cultural-diversity` stays).
+   **2026-12-21:** Search Console showed 0 of 301 activities sitemap pages indexed (201 discovered, 99 crawled, not indexed). Shaun picked 8 low-value pages to noindex (`data/noindex.json`, group `low-value`) and WordPress batch 2 rows 4–10 to go live.
 6. **Root cause of "Crawled – not indexed" · 2026-11-23 (PR #431):** `docs/gsc-review-2026-11-24-root-cause.md`. No technical fault; host-level judgment plus no outside links, form-style start screens and near-zero crawl demand. Numbered fixes split into page-content (Shaun picks) and template (wait for the 19.1 pause). Nothing applied.
 - **Also found:** page 842 draft (P2 #7: republish or 301 to `/2023/04/05/learning-english-online/`);
   low-CTR page-1 posts 2032, 2520, 965 (P1 #6; 2032 and 965 title/meta live 2026-12-05, checked 2026-12-06, PR #510; 1659 title set to option B 2026-12-06: "Alternatives to Presentations: 27 Formats for Class and Work" → "27 Public Speaking Alternatives for Students and Teams", meta unchanged, PR #515); page 2–3 with demand: `/writing-emails-in-english/`

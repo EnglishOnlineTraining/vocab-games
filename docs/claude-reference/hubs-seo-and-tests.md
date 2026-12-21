@@ -376,6 +376,8 @@ Removed 2026-11-02: `abitur-writing-summaries-{aims-ambitions,media-impact,natio
 and `abitur-text-analysis-nations-tradition-change`. Bing Webmaster Tools listed them as important
 pages blocked by noindex, so they are indexed again. The other 12 Abitur packs stay excluded.
 
+Added 2026-12-21 (group `low-value`, Shaun's pick, Tier 19.5): the 4 grammar quizzes, `uni-c1/c2-vocab-practice` and the two `10g-*-vocab-practice` pages. Each was under 600 words with no Google click in 90 days (rule 9). Google indexed 0 of 301 sitemap pages that day; this concentrates the sitemap, it is not expected to fix that alone.
+
 ## Internal links — breadcrumb and Keep-practising (added 2026-09-30)
 
 - **Visible breadcrumb.** `build-head.js` prints `nav.eol-crumb` (CRUMB block) under the
