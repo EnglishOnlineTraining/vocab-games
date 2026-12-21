@@ -173,6 +173,15 @@ test('loop: a logged fix is judged on answers since its date', () => {
   assert.deepStrictEqual(v, ['kept', 'worse: revert', 'waiting', 'inconclusive', 'no dates in this input']);
 });
 
+test('loop: 10 to min answers give a provisional verdict, under 10 still waits', () => {
+  const at = n => ({ gaps: [{ unit: 'u', gap: 'exA.g1', n, correct: 0.2 }] });
+  const v = (n, before) => IA.compareChanges([{ unit: 'u', gap: 'exA.g1', date: 'd', before }], () => at(n), 15)[0].verdict;
+  assert.strictEqual(v(12, 0.5), 'worse: revert (provisional)');
+  assert.strictEqual(v(10, 0.1), 'kept (provisional)');
+  assert.strictEqual(v(9, 0.1), 'waiting');
+  assert.strictEqual(v(15, 0.1), 'kept');
+});
+
 test('first tries: read by scoreKey, merged into a shared field, absent on old rows', () => {
   const key = { unit: 'zz', sections: {
     ex2: { prefix: 'ex2-', scoreKey: 'exB', gaps: { g1: { correct: 'a', accept: ['a'] } } },   // sent as ex2, scored as exB

@@ -201,6 +201,8 @@ const NODES = [
 //                            functions; no generated file). Pins the sections.
 //   test-title-keyword.js    reads scripts/title-keyword.js only (pure functions).
 //                            Pins the once-only "– Englisch Klasse N" title ending.
+//   test-lesson-checks.js    reads scripts/verify-exercise.js only. Pins the STYLE.md
+//                            §2.5 lessons that are enforced as checks.
 const VALIDATORS = [
   { id: 'validate-explanations', run: 'scripts/validate-explanations.js' },
   { id: 'validate-data', run: 'scripts/validate-data.js' },
@@ -214,6 +216,7 @@ const VALIDATORS = [
   { id: 'esl-grammar-pool', run: 'esl-grammar-pool.js' },
   { id: 'test-sitemap-index', run: 'test-sitemap-index.js' },
   { id: 'test-title-keyword', run: 'test-title-keyword.js' },
+  { id: 'test-lesson-checks', run: 'test-lesson-checks.js' },
 ];
 
 // Checks that run AFTER the build, because they read what the generators wrote

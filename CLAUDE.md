@@ -67,7 +67,8 @@ Other files cite these by number: **never renumber them**; add new rules at the 
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).
    Never push to `main`. Open a PR only when Shaun asks (`/kimi fix` opens its own labelled PR).
-   Merging is Shaun's alone.
+   Merging is Shaun's alone, with one exception: the monthly item-fixes task may set auto-merge on a PR
+   labelled `low-risk` that only widens answer keys; `scripts/check-low-risk.js` blocks anything else (2026-12-21).
 7. **Don't change production email routing, Make scenarios or live WordPress pages without asking**
    (see Known traps).
 8. **List what a rewrite loses before Shaun approves it.** For any WordPress edit or rebuilt page,
@@ -164,6 +165,8 @@ Each has cost real time or broken live pages. Full detail and the longer wording
   through the API (`pages.update`), never send back `content` fetched without `context: "edit"`, verify every write.
 - **`isTestMode()` makes submissions silently no-op on localhost:** test submissions from a non-localhost host.
 - **`nextStep()` overwrites any message `validateStep()` sets** in `#step<n>-error`: use your own element id.
+- **A new graded page repeats a mistake real students already hit** unless you read `STYLE.md` §2.5 first and
+  pass `node scripts/verify-exercise.js <file>`, which enforces the lessons a script can check.
 - **`_template.html`'s default `SHEET_URL` is right only for `be-`, `it-`, `esl-`, `ielts-`:** other prefixes
   need their own webhook (`submission-routing.md`); `uni-` uses the university sheet.
 - **On a branch, `build.js` leaves shared aggregates at the merge-base:** a new page missing from the local hub

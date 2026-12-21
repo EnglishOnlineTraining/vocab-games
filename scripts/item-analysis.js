@@ -36,7 +36,7 @@ const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const OTHER = '(other)';
 
 // distractorMinWrong: below 5 wrong answers in all, one answer taking > 40 % is noise.
-const RULES = { easy: 0.9, hard: 0.3, distractor: 0.4, distractorMinWrong: 5, skipped: 0.25, early: 30, revertDrop: 0.2 };
+const RULES = { easy: 0.9, hard: 0.3, distractor: 0.4, distractorMinWrong: 5, skipped: 0.25, early: 30, revertDrop: 0.2, provisional: 10 };
 
 // ── counting (mirrored by itemStatsForUnit in apps-script.gs) ───────────────
 
@@ -396,7 +396,11 @@ const CHANGES = path.join(__dirname, '..', 'data', 'item-changes.json');
    A writing field is logged with `field` instead of `gap`; its `before`/`after` are the
    share left blank, so the same rule runs the other way (a rise of 20 points reverts).
    ponytail: a fixed 20-point margin, no significance test; small classes can still
-   swing past it by chance, so the PR reviewer decides. */
+   swing past it by chance, so the PR reviewer decides.
+   Provisional (2026-12-21): most fixed gaps get a handful of answers a month, so with
+   RULES.provisional (10) to `min` answers since the fix the same rule runs and the
+   verdict ends in " (provisional)". It is shown so a loop that would otherwise wait for
+   months sees a direction; it never triggers a revert or a lesson on its own. */
 function compareChanges(changes, afterFor, min) {
   const byDate = {};
   return changes.map(c => {
@@ -414,9 +418,10 @@ function compareChanges(changes, afterFor, min) {
     const before = c.field ? -c.before : c.before;
     const out = Object.assign({ unit: c.unit }, c.field ? { field: c.field } : { gap: c.gap }, { date: c.date, before: c.before });
     if (!r) return Object.assign(out, { verdict: 'no dates in this input' });
-    if (!g || g.n < min || (c.n != null && c.n < min)) return Object.assign(out, { n: g ? g.n : 0, verdict: 'waiting' });
-    const verdict = round(before - g.score) >= RULES.revertDrop ? 'worse: revert'
-      : g.score > before ? 'kept' : 'inconclusive';
+    const prov = g && g.n < min && g.n >= RULES.provisional;
+    if (!g || (g.n < min && !prov) || (c.n != null && c.n < min)) return Object.assign(out, { n: g ? g.n : 0, verdict: 'waiting' });
+    const verdict = (round(before - g.score) >= RULES.revertDrop ? 'worse: revert'
+      : g.score > before ? 'kept' : 'inconclusive') + (prov ? ' (provisional)' : '');
     return Object.assign(out, { n: g.n, after: g.after, verdict });
   });
 }

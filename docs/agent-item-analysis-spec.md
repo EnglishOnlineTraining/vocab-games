@@ -197,7 +197,12 @@ opens or updates its issue when `flagged > 0`, so a normal run never shows red.
    listing the flagged gaps and writing fields. Nothing else is automatic.
    **Sources A and C:** Shaun exports and runs `--csv` when a class finishes a unit.
 2. Claude drafts fixes for flagged gaps (stem, options, or the `why` line in
-   `data/explanations.json`) in one PR. Shaun reviews and merges. Nothing auto-publishes.
+   `data/explanations.json`) in one PR. Shaun reviews and merges.
+   **Exception, low risk (2026-12-21):** fixes that only widen a key (accept more correct
+   answers, reword the `why` line) go in their own PR labelled `low-risk`, with auto-merge
+   on. `scripts/check-low-risk.js` runs inside the required "Check generated files" check
+   and fails the PR, so it waits for Shaun, if it changes anything else. A provisional or
+   full "worse: revert" on such a fix is still reverted in a reviewed PR.
    A fix that changes options or the answer changes the key: rerun `scripts/build.js`
    so `data/answer-keys/` is rebuilt in the same PR.
 3. Log each changed gap in `data/item-changes.json` (unit, gap, date, % correct
@@ -224,8 +229,13 @@ opens or updates its issue when `flagged > 0`, so a normal run never shows red.
    in `item-changes.json` may carry `"basis": "first"`; without it, `before` is read as
    final answers and compared with final answers.
 5. A fix marked "kept" whose cause could recur on new pages becomes a rule in STYLE.md
-   §2.5 "Lessons from item analysis". The drafting skills point there, so new pages start
-   without the problem.
+   §2.5 "Lessons from item analysis". CLAUDE.md's "Adding a new exercise" checklist sends
+   every builder there, and where a script can check the rule it goes into
+   `scripts/verify-exercise.js` in the same PR (pinned by `test-lesson-checks.js`), so new
+   pages start without the problem whether or not anyone reads the list (2026-12-21).
+   **Provisional verdicts (2026-12-21).** With 10–14 answers since a fix the verdict is
+   printed with " (provisional)". It shows a direction months earlier; only a full verdict
+   reverts a fix or adds a lesson.
 
 ### Done when
 - `test-item-analysis.js` passes in CI (via `build.js --check`).
