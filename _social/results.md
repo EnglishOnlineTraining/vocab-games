@@ -46,3 +46,21 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - The report is split by Session campaign only, with no `utm_source` column.
 - The email arrived about 12:29 Berlin time on Monday 14 Dec, not 07:00, so a morning run won't see
   that week's report yet: use the latest one in Gmail (`newer_than:8d`).
+
+## 2026-12-14 — week 3 (posts of 8–14 Dec)
+
+- All posts of 8–11 Dec went out (posted.json); the Abitur Lernplan Facebook post of 14 Dec went out at 17:30.
+  Workflow runs green; the Make scenario had no errors.
+- No new lessons: PR #519's edits (German blog posts on X and Facebook) are already the 2026-12-07 lesson.
+- Shaun (2026-12-14): wait for more weeks of GA4 data before investigating social tracking or changing the mix.
+- (Restored 2026-12-21: this section was in PR #544 but dropped when that PR merged `main`.)
+
+## 2026-12-21 — week 4 (posts of 15–21 Dec)
+
+- All posts of 15–18 Dec went out (posted.json); today's Abitur summary Facebook post is timed for 17:30.
+  Workflow runs green; Make scenario 8779277 has no errors since 14 Dec.
+- No new "Social campaigns" email yet this week (last one 14 Dec, arrives about 12:30 on Mondays), so no
+  new campaign data and, as Shaun asked, no mix change.
+- No new lessons: PR #544 was merged without edits to the posts.
+- X posts since the 2026-11-24 top-up: 8 sent, 2 more planned this week (10).
+- Christmas week: no posts on 24 and 25 Dec; the week's 7 posts are on 22, 23 and 28 Dec.
