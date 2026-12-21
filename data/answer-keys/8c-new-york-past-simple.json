@@ -537,7 +537,9 @@
     "g1": {
      "correct": "We visited the museum on Monday.",
      "accept": [
-      "We visited the museum on Monday."
+      "We visited the museum on Monday.",
+      "On Monday, we visited the museum.",
+      "On Monday we visited the museum."
      ],
      "label": "1. We visit the museum on Monday.",
      "why": "Regular verb: visit → visited."

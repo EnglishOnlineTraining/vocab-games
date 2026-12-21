@@ -149,7 +149,11 @@
      "correct": "Aboriginal people were given the right to vote in 1962",
      "accept": [
       "Aboriginal people were given the right to vote in 1962",
-      "Aboriginal people were given the vote in 1962"
+      "Aboriginal people were given the vote in 1962",
+      "In 1962, Aboriginal people were given the right to vote",
+      "In 1962 Aboriginal people were given the right to vote",
+      "In 1962, Aboriginal people were given the vote",
+      "In 1962 Aboriginal people were given the vote"
      ],
      "label": "1 — gave Aboriginal people the right",
      "why": "Person as subject: was/were + past participle; the thing (the right) stays after it."
@@ -158,7 +162,11 @@
      "correct": "The Anangu people were handed the title deeds to Uluru in 1985",
      "accept": [
       "The Anangu people were handed the title deeds to Uluru in 1985",
-      "The title deeds to Uluru were handed to the Anangu people in 1985"
+      "The title deeds to Uluru were handed to the Anangu people in 1985",
+      "In 1985, the Anangu people were handed the title deeds to Uluru",
+      "In 1985 the Anangu people were handed the title deeds to Uluru",
+      "In 1985, the title deeds to Uluru were handed to the Anangu people",
+      "In 1985 the title deeds to Uluru were handed to the Anangu people"
      ],
      "label": "2 — handed the Anangu people the title deeds",
      "why": "Two-object passive: the person becomes the subject; the title deeds (the thing) stay after the verb."
@@ -173,7 +181,11 @@
       "In 2008, the Stolen Generations were offered a formal apology by the prime minister",
       "A formal apology was offered to the Stolen Generations by the prime minister in 2008",
       "In 2008 the Stolen Generations were offered a formal apology",
-      "In 2008 the Stolen Generations were offered a formal apology by the prime minister"
+      "In 2008 the Stolen Generations were offered a formal apology by the prime minister",
+      "In 2008, a formal apology was offered to the Stolen Generations",
+      "In 2008 a formal apology was offered to the Stolen Generations",
+      "In 2008, a formal apology was offered to the Stolen Generations by the prime minister",
+      "In 2008 a formal apology was offered to the Stolen Generations by the prime minister"
      ],
      "label": "3 — offered the Stolen Generations an apology",
      "why": "The receiver becomes the subject; the verb keeps both objects in the passive."
@@ -214,7 +226,10 @@
       "Next year young artists will be given a grant for their paintings",
       "Next year young artists will be given a grant for their paintings by the council",
       "Next year a grant will be given to young artists for their paintings",
-      "Next year a grant will be given to young artists by the council for their paintings"
+      "Next year a grant will be given to young artists by the council for their paintings",
+      "Next year, young artists will be given a grant",
+      "Next year young artists will be given a grant",
+      "A grant will be given to young artists by the council for their paintings next year"
      ],
      "label": "6 — will give young artists a grant",
      "why": "Future passive: will be + past participle."
