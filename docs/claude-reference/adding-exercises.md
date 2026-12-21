@@ -3,7 +3,9 @@
 > Moved out of `CLAUDE.md` on 2026-11-30 ("Adding a new exercise — checklist") so the always-loaded
 > file stays small. Steps unchanged except step 8, which now points at `CLAUDE.md` rule 6.
 
-1. **Copy `_template.html`**, name it `<prefix>-<topic>.html`, fill in every `TODO`.
+1. **Read `STYLE.md` §2.5 "Lessons from item analysis" first**: rules learned from real submissions.
+   `node scripts/verify-exercise.js <file>` enforces the ones a script can check.
+   **Copy `_template.html`**, name it `<prefix>-<topic>.html`, fill in every `TODO`.
 2. **Set `UNIT`** to a unique kebab-case string matching the filename, and **`SHEET_URL`** to the correct
    webhook for its prefix (`submission-routing.md`).
 3. **Pass a `scoreKey`** to each `checkDropdowns()` call you want graded (`'exA'`, `'exB'`…). Skip for

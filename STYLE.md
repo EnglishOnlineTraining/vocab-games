@@ -86,6 +86,10 @@ step navigation, the progress bar, and the submit screen.
 Rules learned from real submissions (agent #11, `docs/agent-item-analysis-spec.md`). When a fix in
 `data/item-changes.json` is confirmed "kept", its lesson is added here, so new pages start
 without the problem. Check every new graded page against this list.
+A lesson that a script can check gets its check in the same PR: a rule in
+`scripts/verify-exercise.js` and a case in `test-lesson-checks.js`. Its bullet ends
+"Checked by: …", or "Not checkable: <why>" so the next reader knows it relies on review.
+A " (provisional)" verdict (10–14 answers since the fix) never adds a lesson on its own.
 
 - **Send each section under the name it is scored by** (2026-10-17). The payload key for
   a section must equal its `scoreKey`: `exB: eolFlat(state.exB)` with `checkDropdowns(…, 'exB')`.
@@ -93,6 +97,7 @@ without the problem. Check every new graded page against this list.
   or analysed. `build-answer-keys.js` now copes with a mismatch, and `node test-make-grader.js`
   fails if a key reads a field the page never sends, but keep the names equal so the key,
   `data/explanations.json` and the Excel row all use one name.
+  Checked by: `verify-exercise.js` (every `checkDropdowns()` call passes its scoreKey).
 - **Typed transformation keys accept every correct word order** (2026-10-17). When the
   source sentence has a time phrase ("Next year, …", "Yesterday, …", "in 2008"), accept it at
   the start (with and without the comma) and at the end. When the source names an agent,
@@ -101,6 +106,8 @@ without the problem. Check every new graded page against this list.
   Students wrote these, and the key marked 0 % of them right. Put the same list in the
   page key and in `data/explanations.json` (section `typed: true`), or the review page
   disagrees with the Check button.
+  Checked by: `verify-exercise.js` (a time phrase at either end, fronted with and without
+  the comma). The "by …" agent and the second passive are not checkable: review them.
 
 ## 3. Definition of done
 

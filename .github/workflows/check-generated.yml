@@ -10,6 +10,8 @@ name: Check generated files
 on:
   pull_request:
     branches: [main]
+    # labeled/unlabeled: adding `low-risk` after the checks ran must rerun the gate below
+    types: [opened, synchronize, reopened, labeled, unlabeled]
   workflow_dispatch: {}
 
 permissions:
@@ -38,6 +40,12 @@ jobs:
       # rebuild-indices.yml writes those on main after the merge.
       - name: Check generated files are up to date
         run: node scripts/build.js --check
+
+      # A PR labelled low-risk may auto-merge without review (docs/agent-item-analysis-spec.md,
+      # Loop). This is the gate: it fails unless the PR only widens answer keys.
+      - name: Low-risk gate
+        if: contains(github.event.pull_request.labels.*.name, 'low-risk')
+        run: node scripts/check-low-risk.js origin/${{ github.base_ref }}
 
       # A bad date, unknown network or over-long X post fails here, before merge approves it.
       - name: Validate social posts

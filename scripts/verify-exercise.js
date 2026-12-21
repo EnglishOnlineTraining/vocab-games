@@ -149,6 +149,37 @@ function checkTeacherEmail(src) {
   return { ok: email === TEACHER, detail: email === TEACHER ? null : 'expected ' + TEACHER + ', found ' + email };
 }
 
+/* STYLE.md §2.5 lesson as a check (2026-12-21): "Typed transformation keys accept every
+   correct word order". For each typed gap in data/explanations.json, an accepted answer
+   that starts or ends with a time phrase must also be accepted with that phrase at the
+   other end, and the fronted form with and without its comma (normAns in exercise.js
+   keeps inner commas, so the two are different answers).
+   ponytail: a fixed list of time-phrase shapes, and "by …" agents are not checked; a
+   phrase outside the list passes unchecked. Add a shape when a report shows one. */
+const UNITS = '(?:week|month|year|night|weekend|summer|winter|spring|autumn|term|time|monday|tuesday|wednesday|thursday|friday|saturday|sunday)';
+const TIME = '(?:yesterday|today|tomorrow|tonight|last ' + UNITS + '|next ' + UNITS + '|this ' + UNITS + '|every ' + UNITS + '|on \\w+days?|in \\d{4}|in the (?:morning|afternoon|evening)|at the weekend|\\w+ (?:days?|weeks?|months?|years?) ago)';
+function checkTimeOrder(sections) {
+  const norm = a => String(a).toLowerCase().replace(/[.!?]+$/, '').replace(/\s+/g, ' ').trim();
+  const front = new RegExp('^(' + TIME + '),? (.+)$'), end = new RegExp('^(.+) (' + TIME + ')$');
+  const missing = [];
+  Object.keys(sections || {}).forEach(function (sk) {
+    const sec = sections[sk];
+    if (!sec.typed) return;
+    Object.keys(sec.gaps || {}).forEach(function (gk) {
+      const acc = (sec.gaps[gk].accept || [sec.gaps[gk].correct]).map(norm);
+      const has = a => acc.indexOf(a) !== -1;
+      acc.forEach(function (a) {
+        let m = a.match(front), t, core;
+        if (m) { t = m[1]; core = m[2]; } else if ((m = a.match(end))) { core = m[1]; t = m[2]; } else return;
+        [core + ' ' + t, t + ', ' + core, t + ' ' + core].forEach(function (want) {
+          if (!has(want)) missing.push(sk + '.' + gk + ': "' + want + '"');
+        });
+      });
+    });
+  });
+  return Array.from(new Set(missing));
+}
+
 function main() {
   const args = process.argv.slice(2);
   if (args.length !== 1) {
@@ -224,6 +255,11 @@ function main() {
   const hook = checkSheetUrl(src, file);
   results.push({ name: 'SHEET_URL routes to the right webhook', ok: hook.ok, detail: hook.detail });
 
+  const expl = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'explanations.json'), 'utf8'))[path.basename(file, '.html')];
+  const order = checkTimeOrder(expl);
+  results.push({ name: 'typed keys accept the time phrase at either end (STYLE.md §2.5)', ok: !order.length,
+    detail: order.length ? 'add to accept and the page key: ' + order.slice(0, 5).join('; ') + (order.length > 5 ? ' … +' + (order.length - 5) : '') : null });
+
   report(rel, results, '');
 }
 
@@ -236,4 +272,5 @@ function report(rel, results, note) {
   process.exit(passed === results.length ? 0 : 1);
 }
 
-main();
+if (require.main === module) main();
+module.exports = { checkTimeOrder };
