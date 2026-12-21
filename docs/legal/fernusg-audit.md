@@ -17,7 +17,7 @@ Rules used: "Certificates and legal limits" in `CLAUDE.md`.
 | School classes using those pages | ASK (school fees go to the school, not to englishonline.training) | No: taught live in class | Yes: teacher marks submissions | No | ASK | Shaun is employed teacher; the learner has no contract with englishonline.training. Confirm. |
 | MSA units (`msa-`; 25 pages) | No | Yes | Yes: auto-score on MSA Bewertungstabelle, submissions | No | none | Free. |
 | Abitur practice pages (`abitur-`; 25 pages) | No | Yes | Yes: step feedback, self-check rubric, submissions | No | none | Free; FAQ says "die Seite vergibt keine Note". |
-| **Payhip: Interaktives Kommentar-Training** (`payhip.com/b/wXjUl`) | Yes (learner/parent) | Yes | Likely yes, if it gives instant feedback like the free pages | No | **HIGH (likely)** | Pack file is not in the repo. If it has auto-feedback, all three points apply. Confirm contents. |
+| **Payhip: Interaktives Kommentar-Training** (`payhip.com/b/wXjUl`) | Yes (learner/parent) | Yes | No: material plus answer key, no auto-feedback or marking (Shaun, 2026-12-21) | No | **LOW** | Shaun confirmed contents 2026-12-21. An answer key may still count as a check (see `sYStF` row); linked from the Abitur argumentative-writing pages since 2026-12-21. |
 | **Payhip: creative writing pack, €9** (`payhip.com/b/sYStF`) | Yes (learner/parent) | Yes | ASK: unknown contents | No | **ASK** | "Paid pack": feedback or answer key only? Answer key only may still count as a check. |
 | Payhip shop, other packs (`payhip.com/EnglishOnlineTraining`) | Yes | Yes | ASK | No | **ASK** | Shop list is not in the repo. List each pack with its feedback type. |
 | eduki paid packs (e.g. `worksheet-10c-msa-describing-pictures`) | Yes (teacher buys a licence) | Printed worksheets | Answer key / Lösungen only | No | ASK | Buyer is a teacher, not a learner. Brief marks "answer keys only" as ASK. |
@@ -57,7 +57,7 @@ No page uses "Diplom", "Diploma", "accredited", "staatlich anerkannt", "zertifiz
 
 | Risk | Items |
 |---|---|
-| HIGH | 1 (likely): Payhip Interaktives Kommentar-Training |
+| HIGH | 0 (Kommentar-Training moved to LOW, 2026-12-21: material plus answer key) |
 | ASK | 7: Payhip creative pack, other Payhip packs, eduki paid packs, school classes, corporate client pages, university classes, TEFL author line (confirm) |
 | low | 3: corporate live training, live 1:1/group lessons, level test wording |
 | none | 12 groups (all free online pages) |
