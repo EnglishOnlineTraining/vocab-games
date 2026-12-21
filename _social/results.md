@@ -73,3 +73,19 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   `scripts/social-post.js` adds `utm_campaign` to every link to our own sites. Four weeks of zero means
   either the posts bring almost no visits, or the tagged visits are not counted (cookie banner, or the
   campaign is lost before GA4 loads). No mix change.
+
+### Why no post campaigns show (checked 2026-12-21)
+
+- Tagging works on our side: `social-post.js` adds the UTM tags for all three networks, and the GTM
+  container (GA4 G-433XX61W7J) records the full URL once a visitor accepts the banner (the `tag-test` and
+  `website` rows prove tagged visits are counted). The blog's GA4 (G-F3E7NK2FVQ) is also blocked until
+  "statistics" consent.
+- Jetpack Stats on the blog counts without cookies. 24 Nov to 20 Dec: Facebook sent 6 views, LinkedIn
+  and X (t.co) 0. Jetpack does record UTM tags (35 views tagged `utm_source=chatgpt.com` in 90 days), but
+  none tagged facebook, linkedin or x. So the few Facebook visits arrived without our tags.
+- Likely reason (not yet confirmed): Facebook and LinkedIn link cards may open the page's `og:url`
+  (the clean canonical URL) and not the tagged link. Test: click the link card on one of our Facebook
+  posts and one LinkedIn post, and look at the address bar for `utm_campaign`.
+- The activities site has no cookieless counter, so visits to exercise pages are only seen after consent.
+- Conclusion so far: the posts bring very few visits (single figures a month to the blog), and GA4
+  can't attribute them. Don't use GA4 campaign rows to pick posts until the test above is done.
