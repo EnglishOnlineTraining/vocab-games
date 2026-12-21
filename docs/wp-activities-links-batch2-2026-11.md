@@ -17,6 +17,8 @@ A separate round on 2026-11-15 added 20 links on 11 other posts (1599, 32, 807, 
 | 1 | 2042 | **Live 2026-11-18.** Paragraph before "Weitere Artikel", 4 links. Revision before: modified 2026-11-16T19:29:03. Checked live: 3 Payhip links and 8 headings unchanged. |
 | 2 | 2035 | **Live 2026-11-19.** Paragraph before "Weitere Artikel", 3 links. Revision before: modified 2026-10-17T10:30:30. Checked live: 4 Payhip links and 7 headings unchanged. |
 | 3 | 523 | **Skipped.** The post is a stub ("This content has moved") that points at the main guide. Linking from a stub does nothing. Rows 3 and 4 still stand for `useful-phrases-for-business-emails` via 1238. |
+| 4, 5, 6, 8, 9, 10 | 1238, 2522, 2563, 2065, 1036, 2520 | **Found live on 2026-12-21** (all posts modified 2026-12-18); links checked in the saved content. |
+| 7 | 2217 | **Live 2026-12-21.** Body already linked text-analysis and argumentative-writing, so only the mediation link went in: one paragraph after the button, before "Üben:". Revision before: modified 2026-12-18T15:09:21. All other blocks unchanged (block hashes match). |
 
 Both written posts are classic-editor posts, so section tools can't edit them. They were saved with
 `posts-update` and the full raw content from `context: "edit"`. Both pages carry paid Payhip pack
