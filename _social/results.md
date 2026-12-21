@@ -64,3 +64,12 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - No new lessons: PR #544 was merged without edits to the posts.
 - X posts since the 2026-11-24 top-up: 8 sent, 2 more planned this week (10).
 - Christmas week: no posts on 24 and 25 Dec; the week's 7 posts are on 22, 23 and 28 Dec.
+
+## 2026-12-21: "Social campaigns" report (23 Nov to 20 Dec)
+
+- Sessions by campaign: (direct) 434, (organic) 183, (ai-assistant) 148, (referral) 101, (not set) 6,
+  tag-test 1, website 1. Key events 2, all (direct).
+- Still no row for any post campaign, although 4 weeks of posts went out (posted.json) and
+  `scripts/social-post.js` adds `utm_campaign` to every link to our own sites. Four weeks of zero means
+  either the posts bring almost no visits, or the tagged visits are not counted (cookie banner, or the
+  campaign is lost before GA4 loads). No mix change.
