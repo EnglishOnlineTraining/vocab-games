@@ -1000,7 +1000,7 @@ JavaScript, one URL at a time) only asks the crawler to visit; it does not promi
 
 1. **Batch 1 · done 2026-12-05 (Shaun):** `englishonline.training/`, `activities.englishonline.training/`,
    `/themen/`, `/abitur-activities.html`, `/grammar-activities.html`.
-2. **Batch 2 · ready for Shaun to submit (listed 2026-12-21, PR #TBD; due was ~2026-12-19).** Shaun submits
+2. **Batch 2 · ready for Shaun to submit (listed 2026-12-21, PR #567; due was ~2026-12-19).** Shaun submits
    these himself at `https://search.brave.com/submit-url`; CC does not submit. Nine URLs, all 200, no
    `noindex` on the page (checked with curl 2026-12-21):
    - `https://activities.englishonline.training/themen/linking-words.html` (617 Bing AI citations, Tier 21 data)
