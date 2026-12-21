@@ -89,3 +89,5 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - The activities site has no cookieless counter, so visits to exercise pages are only seen after consent.
 - Conclusion so far: the posts bring very few visits (single figures a month to the blog), and GA4
   can't attribute them. Don't use GA4 campaign rows to pick posts until the test above is done.
+- X credits (Shaun, 2026-12-21): $8.40 left after 8 posts at $0.20 each, about 42 posts or 21 weeks at
+  two a week. Shaun keeps X on the API to see what it brings; no change to the plan.
