@@ -301,6 +301,9 @@ Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
      Topics: Grammar & Language Structure 100–500M volume vs 10K–50K sites (best ratio); Education
      and Dictionaries & Thesaurus 100–500M vs 100K–500K (crowded); Public Speaking & Presentations
      5–10M vs 10K–50K (earned by post 1659). No Abitur topic (likely under Education).
+   - Run 3, 2026-12-21 (`docs/ai-answer-log-2026-12-21.md`): ChatGPT, 6 questions. Named first in
+     3 of 6 chains, each only after a follow-up: Abitur comment writing, Klasse 9 Gymnasium Berlin
+     with Green Line, and "independent Business English trainer with online activities" (Shaun).
 
 ### Tier 11 — AI Overview targeting (2026-10-07) · parked
 2026-12-06 (PR #517, `docs/ai-citation-analysis-2026-12-06.md`) · **unparked, re-scoped (Shaun: A + B)**: Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check of the 10 target queries in Google AI Mode (Tier 10 item 7). Google AIO capture via a SERP API stays parked. ✅ 2026-12-11 (PR #531): activities targets 3–6 done (linking-words, simple-past, passiv, present-perfect). All 8 targets picked for edits: activities pages as a repo PR, WordPress pages 1659, summary, Kommentar, 1167 as drafts for his OK, in separate sessions.
