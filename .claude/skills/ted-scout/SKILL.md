@@ -22,7 +22,8 @@ file. Shaun decides what, if anything, gets built from it.
 2. **Open each talk page on ted.com.** Search results are not evidence. Note the title, speaker,
    year, length and URL as the page shows them.
 3. **Check the licence for each talk.**
-   - A talk on ted.com is CC BY-NC-ND 4.0 (TED Talks Usage Policy). Re-read the policy page once per
+   - A talk on ted.com is CC BY-NC-ND 4.0 (TED Talks Usage Policy). Talk pages do not show a licence
+     line themselves; the policy is the source. Re-read the policy page once per
      run, because the terms can change:
      https://www.ted.com/about/programs-initiatives/ted-talks/ted-talks-usage-policy
    - **TED-Ed** videos (youtube.com/TEDEducation) are under YouTube's terms, not Creative Commons:
@@ -30,7 +31,8 @@ file. Shaun decides what, if anything, gets built from it.
    - **TEDx** talks: the policy page sets no separate terms. Mark them "Check by hand".
    - If the talk page or the policy cannot be opened, mark the talk "Not checked". Never guess.
 4. **Fit for students.** Rate each talk "B2" or "C1" (CEFR level, by the talk's speed and vocabulary)
-   and give one sentence on how it fits the theme and its focus. Leave out talks over 18 minutes.
+   and give one sentence on how it fits the theme and its focus. Leave out talks over 18 minutes. Flag a speaker who is now a leading politician, so Shaun can judge
+   suitability.
 5. **Write the report** to `docs/ted-scout/YYYY-MM.md` (the month of the run), using the format below.
 6. **Commit it on your own branch** (CLAUDE.md rule 6). Do not open a PR unless Shaun asks.
 
