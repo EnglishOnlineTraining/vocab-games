@@ -105,8 +105,7 @@ Finds TED talks for the four Abitur themes in `docs/abitur-themes.md`, checks ea
 TED Talks Usage Policy (CC BY-NC-ND 4.0: TED player only, no clips, nothing paid) and writes
 `docs/ted-scout/YYYY-MM.md` on a branch. It never edits pages. Run it on request ("run the TED scout").
 
-**Not scheduled** (2026-12-22): Shaun reviews the skill first. If he wants it on a timer, create a
-Routine with the vocab-games repo as a source and this prompt: "Follow `.claude/skills/ted-scout/SKILL.md`."
+**On request only** (Shaun, 2026-12-22): no Routine, no scheduled report.
 
 ---
 

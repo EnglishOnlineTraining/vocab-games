@@ -1,12 +1,13 @@
 ---
 name: ted-scout
-description: Find TED talks that fit the four Abitur 2027 English themes (Q1–Q4), check each talk's licence and write a short report for Shaun. Use when Shaun asks for TED talks, talk ideas for an Abitur theme, "the TED scout", or when the TED scout Routine runs. Report only: it never edits pages.
+description: Find TED talks that fit the four Abitur 2027 English themes (Q1–Q4), check each talk's licence and write a short report for Shaun. Use when Shaun asks for TED talks, talk ideas for an Abitur theme or "the TED scout". Report only: it never edits pages.
 ---
 
 # TED scout
 
 Finds TED talks for the Abitur themes and checks that the site may use them. Output is one report
-file. Shaun decides what, if anything, gets built from it.
+file. Shaun decides what, if anything, gets built from it. Runs on request only; never schedule it
+(Shaun, 2026-12-22).
 
 ## Inputs
 
