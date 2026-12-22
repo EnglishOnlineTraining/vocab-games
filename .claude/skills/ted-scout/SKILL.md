@@ -34,7 +34,7 @@ file. Shaun decides what, if anything, gets built from it. Runs on request only;
 4. **Fit for students.** Rate each talk "B2" or "C1" (CEFR level, by the talk's speed and vocabulary)
    and give one sentence on how it fits the theme and its focus. Leave out talks over 18 minutes. Flag a speaker who is now a leading politician, so Shaun can judge
    suitability.
-5. **Write the report** to `docs/ted-scout/YYYY-MM.md` (the month of the run), using the format below.
+5. **Write the report** to `docs/ted-scout/`, one file per month named for the run (e.g. `2027-03.md`), using the format below.
 6. **Commit it on your own branch** (CLAUDE.md rule 6). Do not open a PR unless Shaun asks.
 
 ## What the licence allows (state this in every report)
