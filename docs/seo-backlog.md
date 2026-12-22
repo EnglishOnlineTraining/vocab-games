@@ -72,7 +72,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export done 2026-12-06 (PR #516, `docs/bing-pull-2026-12-06.md`, data in `docs/bing-data/2026-12-06/`); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
-| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | Open | CC lists the next 5–10 URLs; Shaun or CC (Chrome) submits them | CC lists, Shaun submits | 31 |
+| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | Batch 2 listed 2026-12-21 (Tier 31.2, 9 URLs); Brave `site:` counts (31.3) not fetched (CAPTCHA) | Shaun submits the 9 URLs and notes the counts in 31.3 | Shaun | 31 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -1000,10 +1000,26 @@ JavaScript, one URL at a time) only asks the crawler to visit; it does not promi
 
 1. **Batch 1 · done 2026-12-05 (Shaun):** `englishonline.training/`, `activities.englishonline.training/`,
    `/themen/`, `/abitur-activities.html`, `/grammar-activities.html`.
-2. **Batch 2 · due ~2026-12-19 (CC lists, Shaun or CC submits):** 5–10 URLs, preferring pages that already
-   win clicks or AI citations: the top Abitur guides on the main site, `/business-english/`, the `themen/`
-   pages Bing cites most (Tier 21), `esl-grammar-activities.html`, `ielts-activities.html`,
-   `business-activities.html`. Indexable pages only (skip anything in `data/noindex.json`).
+2. **Batch 2 · ready for Shaun to submit (listed 2026-12-21, PR #567; due was ~2026-12-19).** Shaun submits
+   these himself at `https://search.brave.com/submit-url`; CC does not submit. Nine URLs, all 200, no
+   `noindex` on the page (checked with curl 2026-12-21):
+   - `https://activities.englishonline.training/themen/linking-words.html` (617 Bing AI citations, Tier 21 data)
+   - `https://activities.englishonline.training/themen/simple-past.html` (513)
+   - `https://activities.englishonline.training/themen/passiv.html` (504)
+   - `https://activities.englishonline.training/themen/present-perfect.html` (162)
+   - `https://activities.englishonline.training/themen/future-tenses.html` (108)
+   - `https://englishonline.training/business-english/`
+   - `https://activities.englishonline.training/esl-grammar-activities.html`
+   - `https://activities.englishonline.training/ielts-activities.html`
+   - `https://activities.englishonline.training/business-activities.html`
+
+   Not listed: the `gr-*` grammar pages and the `abitur-pack` guides in `data/noindex.json` (noindexed on
+   purpose, the low-value set is from PR #566); the top Abitur guides on the main site were not picked because
+   the repo does not list them and their WordPress URLs were not checked. The `themen/` pages are in the
+   10.7 title test: submitting them does not change the test's control, but note it if the batch-2 AI
+   export moves. Indexable pages only (skip anything in `data/noindex.json`).
 3. **Check:** search `site:activities.englishonline.training` and `site:englishonline.training` on
    search.brave.com before each batch; note the counts here. Stop submitting once the hubs show up, and
    let the crawler follow internal links.
+   - **2026-12-21 (CC, plain fetch):** Brave returned a CAPTCHA/"Verify" page to a non-browser request, so no
+     counts were taken. Shaun records the `site:` counts for both hosts by hand (leave 31.3 to him).
