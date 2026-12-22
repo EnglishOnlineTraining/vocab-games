@@ -24,6 +24,12 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
   teacher in any country knows. Exam-specific posts (Abitur, MSA) are the exception, not the default.
   Link a page only when it fits the issue. Never invent a classroom story or result: ask Shaun for one
   in the report, or write the post as advice.
+- **Inclusion is a regular LinkedIn theme** (Shaun, 2026-12-22): how Shaun plans lessons and builds
+  material for every learner, e.g. dyslexia (LRS), audio, readable layout. One practical choice per post
+  and the reason for it. Only claim what exists: check `exam.js`/`exam.css` (dyslexia and extra-time
+  boxes), CLAUDE.md rule 13 (LRS papers) and learning-design rule 9. Audio description is not on the
+  site (checked 2026-12-22): ask Shaun how he uses it before writing about it. Never describe a student,
+  even without a name. For readers abroad, write "dyslexia (LRS in Germany)".
 - Not covered: Reddit and YouTube (see `docs/social-media-setup.md`).
 - XING and LinkedIn groups have no posting API: they get **manual drafts** that Shaun pastes himself
   (see "Manual posts" below), never files in `_social/posts/`.
