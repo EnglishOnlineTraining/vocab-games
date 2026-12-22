@@ -356,7 +356,7 @@ function askSentence(word) {
 
 function checkSentence() {
   var word = S.sentWord, txt = document.getElementById('own-sent').value.trim(), fb = document.getElementById('sent-fb');
-  var msg = !formPattern(word).test(txt) ? 'Use “' + word + '” in your sentence.'
+  var msg = !word.split(' / ').some(function(t) { return formPattern(t).test(txt); }) ? 'Use “' + word + '” in your sentence.'
     : txt.split(/\s+/).length < 5 ? 'Write a full sentence: at least 5 words.'
     : EX[word] && clean(txt) === clean(EX[word]) ? 'Write your own sentence, not the example.' : '';
   if (msg) { fb.className = 'err'; fb.textContent = msg; return; }

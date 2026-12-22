@@ -194,6 +194,24 @@ test('gap round uses the example sentence and takes the form in it', async ({ pa
   expect(await page.evaluate(() => [gapFor('curious'), gapFor('local'), gapFor('to enrol').form])).toEqual([null, null, 'enrolled']);
 });
 
+// Shaun, 2026-12-22: "increases" was marked wrong in a sentence where it was correct English.
+test('Crossing Borders gaps: a time signal fixes the form, and both spellings of enquire count', async ({ page }) => {
+  await page.goto('/10g-crossing-borders-vocab-practice.html');
+  expect(await page.evaluate(() => gapFor('to increase').text)).toMatch(/^Last year .*_____/);
+  await page.click('text=Start a 10-word session');
+  const word = 'to enquire / to inquire';
+  for (const typed of ['enquire', 'inquire']) {
+    await page.evaluate((w) => { S.gaps[w] = gapFor(w); S.words = [w]; S.ri = S.rounds.indexOf('gap'); startRound(); }, word);
+    await page.fill('#typed', typed);
+    await page.click('#check-btn');
+    await expect(page.locator('#fb')).toHaveClass('ok');
+  }
+  await page.evaluate((w) => askSentence(w), word);
+  await page.fill('#own-sent', 'I inquired about the price of the room.');
+  await page.click('#sent-btn');
+  await expect(page.locator('#sentence')).toBeHidden();
+});
+
 test('own sentence: checked, saved on the device, shown in the word list', async ({ page }) => {
   await page.goto('/10g-crossing-borders-vocab-practice.html');
   await page.evaluate(() => localStorage.clear());
