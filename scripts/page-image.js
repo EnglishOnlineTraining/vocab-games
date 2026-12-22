@@ -1,7 +1,7 @@
 /*
  * page-image.js — the content images of a page, for og:image, JSON-LD and the sitemap.
  *
- * A page with a real <img> gets its own 1200x630 share card, og-<page>.png
+ * A page with a real <img> gets its own 1200x630 share card, og-<page>.jpg
  * (rendered from that image by scripts/build-page-og.js and committed). A page
  * with no <img>, or no rendered card yet, keeps the site-wide og-card.png.
  */
@@ -21,7 +21,7 @@ function pageImages(html) {
 // First content image decides the card; returns null when the page keeps the site card.
 function pageCard(file, html) {
   const first = pageImages(html)[0];
-  const card = 'og-' + path.basename(file, '.html') + '.png';
+  const card = 'og-' + path.basename(file, '.html') + '.jpg';
   if (!first || !fs.existsSync(path.join(ROOT, card))) return null;
   return { file: card, alt: first.alt };
 }

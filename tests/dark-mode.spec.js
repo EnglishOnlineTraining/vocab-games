@@ -61,6 +61,21 @@ function lowContrast(minimum = 4.5) {
 
 test.use({ colorScheme: 'dark' });
 
+// This spec already opens every page, so it also fails on a script error or a script loaded
+// twice. msa-c-online-safety-workshop.html loaded integrity.js twice until 2026-12-22, so every
+// keystroke and paste attempt was counted double in the teacher's integrity signals.
+// ponytail: catches errors on load and on the exam start only, not ones a later click triggers.
+let errors;
+test.beforeEach(({ page }) => {
+  errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+});
+test.afterEach(async ({ page }) => {
+  const srcs = await page.locator('script[src]').evaluateAll((all) => all.map((s) => s.src));
+  expect(srcs.filter((s, i) => srcs.indexOf(s) !== i), 'scripts loaded twice').toEqual([]);
+  expect(errors, 'script errors').toEqual([]);
+});
+
 test('finds the timed tests', () => {
   expect(EXAMS).toContain('9g-australia-passive-test.html');
 });
@@ -94,10 +109,11 @@ for (const file of EXAMS) {
   });
 }
 
-for (const file of OTHERS.filter((f) => !KNOWN_HUBS.includes(f))) {
+for (const file of OTHERS) {
   test(`${file} has no unreadable text in dark mode`, async ({ page }) => {
     await page.route((url) => url.hostname !== 'localhost', (route) => route.abort());
     await page.goto('/' + file);
+    if (KNOWN_HUBS.includes(file)) return;   // contrast only: the afterEach checks still run
     await page.addStyleTag({ content: '.screen,.step{display:block!important}' });
     expect(await page.evaluate(lowContrast, 3)).toEqual([]);
   });
