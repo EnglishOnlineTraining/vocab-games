@@ -236,7 +236,7 @@ than the vocab bank, and the leftovers are invisible until a student reads them 
 "236 project management terms". Rewrite all of these:
 
 - the `<title>` and the `<h1>`/`<h2>` heading
-- **the `<span class="title">` in the `<header>`** — easy to miss, it is not the `<h1>`
+- **the `<h1 class="title">` in the `<header>`** — easy to miss
 - **the opening blurb paragraph**, including the term count, which must equal
   `VOCAB_BANK.length`, and the duration
 - `<meta name="description">` and the canonical URL
