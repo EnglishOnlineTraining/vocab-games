@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * build-page-og.js — render og-<page>.png (1200x630) from each page's first content image.
+ * build-page-og.js — render og-<page>.jpg (1200x630) from each page's first content image.
  *
  * Manual like build-og-card.js: output is committed, Playwright is not a build dependency.
  * The image is cropped to fill the card (object-fit: cover, 5% overscan to trim white scan margins); build-head.js picks the card
@@ -26,8 +26,8 @@ const ROOT = path.join(__dirname, '..');
     await page.goto('file://' + tmp);
     await page.waitForFunction(() => document.images[0].complete);
     fs.unlinkSync(tmp);
-    const out = 'og-' + path.basename(f, '.html') + '.png';
-    await page.screenshot({ path: path.join(ROOT, out) });
+    const out = 'og-' + path.basename(f, '.html') + '.jpg';   // JPEG: these cards are photos, a PNG is ~10x the size
+    await page.screenshot({ path: path.join(ROOT, out), type: 'jpeg', quality: 80 });
     console.log(out + ' <- ' + first.src);
   }
   await browser.close();
