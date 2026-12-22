@@ -19,7 +19,9 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
 | `linkedin` | teachers **and** professionals/HR, English | 2 | teachers: a general teaching issue (see below), CTA = free exercises for their class or a question to colleagues; professionals: business English pages (`be-*`, business emails, meetings), CTA = "Need English training for your team? Get in touch." Aim for one of each a week |
 | `x` | learners and teachers, English | 2 | more casual allowed, max one emoji, ≤ 280 chars (a link counts 23) |
 
-- **LinkedIn is English only, and teacher posts are about general teaching issues** (Shaun, 2026-12-22):
+- WordPress also shares every new blog post to LinkedIn, German ones included. Shaun keeps that on
+  (2026-12-22): don't suggest disconnecting it. The LinkedIn rules here cover only the posts this skill writes.
+- **Our LinkedIn posts are English only, and teacher posts are about general teaching issues** (Shaun, 2026-12-22):
   e.g. feedback that students use, quiet classes, mixed levels, marking load, homework. Something a
   teacher in any country knows. Exam-specific posts (Abitur, MSA) are the exception, not the default.
   Link a page only when it fits the issue. Never invent a classroom story or result: ask Shaun for one
