@@ -91,3 +91,13 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   can't attribute them. Don't use GA4 campaign rows to pick posts until the test above is done.
 - X credits (Shaun, 2026-12-21): $8.40 left after 8 posts at $0.20 each, about 42 posts or 21 weeks at
   two a week. Shaun keeps X on the API to see what it brings; no change to the plan.
+
+## 2026-12-22: LinkedIn export (22 Sep to 20 Dec, from Shaun)
+
+- 2,057 impressions, 984 members reached, 8 engagements, 8 new followers (none since 6 Nov), 545 in total.
+  Impressions: October 915, November 665, 1 to 20 December 423. The export has no link clicks.
+- Best: Before-After-Bridge 123, AFB 1-2-3 91, feedback from kids 88, Abitur operators cut 77, team emails
+  too long 75. The nine scheduled posts since 24 Nov averaged about 28.
+- Blog posts also appear on LinkedIn on their publish day (probably WordPress auto-sharing). So don't
+  schedule a LinkedIn post for a blog post that was just published: the 28 Dec New Year lesson post was
+  swapped for AFB 1-2-3 (last on LinkedIn 6 Oct).
