@@ -227,6 +227,7 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   professionals."; email `learn@englishonline.training`; phone `+49 176 3130 4449`; street
   "Koloniestrasse"; display name (Users → Profile) "Shaun Trezise". Site Title change is Shaun's
   call (it changes every `<title>`). If no setting exposes the node, it needs a code change.
+  **Partly done, checked live 2026-12-21 (PR #568):** email is `learn@englishonline.training`, `sameAs` has LinkedIn without `isSelfProfile`, no `pm.me`. `@type` is still `Organization`, and the description, phone and street are not re-checked: still open.
 - **A3. German posts marked English:** done (1.3.8, verified 10-21).
 - **A4. Two homepages compete for one query · Shaun · approved 2026-12-02, proposal v2 (PR #473).** Activities
   homepage rebuilt 10-09 (#116). `docs/homepage-roles-proposal.md` v2: WP = who is behind the site and
@@ -328,7 +329,7 @@ Source is a sales piece; only what fits this site.
   8. **Repoint pass · CC drafted, waits on 12-05.** `docs/repoint-pass-2026-11.md` (#365): every
      candidate is frozen; confirm positions with a fresh export first.
 - **C. The offer:**
-  9. **Self-qualify step on `/business-english/`** (link or embed a short `business-needs-analysis`) · **draft built 2026-11-15**: WP draft page 2925, noindex, not live. The 1965 link block waits on Shaun.
+  9. **Self-qualify step on `/business-english/`** (link or embed a short `business-needs-analysis`) · **draft built 2026-11-15**: WP draft page 2925, noindex, not live. The 1965 link block waits on Shaun. **Done, checked live 2026-12-21 (PR #568): `/business-english-fit-check/` returns 200 and is linked from `/business-english/`; the edtech consulting link sits below the enquiry form.**
   10. **Industry-vocabulary pattern** ("[industry] English vocabulary", feeding `/business-english/`):
       only industries with real material; one page every two weeks at most; check volumes first.
   11. **Two old Google Business Profiles · Shaun.** Check both accounts, including which website each
@@ -503,7 +504,7 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
 3. **Homepage title says "Teams", H1 doesn't · Shaun (P2 #15).** Add "and teams" to the H1 subline or drop it from the title.
 4. **LinkedIn `sameAs` carries `?isSelfProfile=true` · Shaun (P1 #4).** Set
    `https://www.linkedin.com/in/shaunptrezise` in the same setting as 8 A2.
-5. **`/english-for-students/` and `/fuer-eltern/` · Shaun (P2 #15).** One answer-sentence opener,
+5. ✅ **`/english-for-students/` and `/fuer-eltern/` · Shaun (P2 #15).** **Done, checked live 2026-12-21 (PR #568): both carry `FAQPage`; no star glyph or `aggregateRating`.** One answer-sentence opener,
    remove the star glyph, a 4–5 question FAQ with `FAQPage` on both. Rule 8 list first.
 7. **Empty `alt` on `/common-questions-about-learning-english/` · Shaun (P2 #15).**
 - **Triage 11-16:** the audit's eight gaps are exactly 19b.1–8 (same numbers); none is new. Live
@@ -851,9 +852,10 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    since 2026-11-05, with a target publish date of 2026-12-11 (peak 1 Jan). It gets the next free
    slot, which needs Shaun to publish or decline some of the four waiting drafts. After about
    2026-12-21 it would land too late; move it to next season then.
-3. **Re-measure the loop's refreshes · CC, monthly blog-keyword-review.** "business verbs" (965) from
+3. ✅ **Re-measure the loop's refreshes · CC, monthly blog-keyword-review.** "business verbs" (965) from
    2026-12-04, "english for real estate" (1506) from 2026-12-09, "false friends german english"
    (1036) from 2026-12-18. Baselines are in `blog-loop/posts.json`.
+   **Done in the 18 Dec blog keyword review (recorded 2026-12-21, PR #568): 965 won and held page 1; 1506 and 1036 had no effect.**
 4. **Email cluster: which page ranks for "bad email examples" (56 impr, pos 17.7, rising)?** Also
    "example of a poorly written business email" (30, 26.4). The good-vs-bad pages rank 5–8 for the
    "good vs bad" queries. Look up the ranking page before any change; 1167 is frozen until
@@ -969,23 +971,24 @@ From the weekly blog-keyword-drafts run of 2026-12-16 (report in Shaun's local
 `blog-loop/reports/2026-12-16-drafts.md`, outside the repo). Snapshot: Search Console, 90 days to
 2026-12-16: 1,000 queries, 44 clicks, 7,227 impressions. Each item is also a row on the coordinator dashboard.
 
-1. **German online-vs-Präsenz page (860) returns 404 while it ranks · Shaun, urgent.** "was ist besser zum
+1. ✅ **German online-vs-Präsenz page (860) returns 404 while it ranks · Shaun, urgent.** **Done, checked live 2026-12-21 (PR #568): the `/willkommen/` slug returns 200.** "was ist besser zum
    englischlernen: online oder präsenzkurse?" has 141 impressions at position 5.0 and 0 clicks, almost all on
    `/willkommen/vor-und-nachteile-des-online-englischlernens-im-vergleich-zum-traditionellen-unterricht/`
    (404 by curl, 2026-12-16). Page 860 is a WordPress draft. The update is ready
    (`docs/wp-drafts/vor-und-nachteile-online-englischlernen-de-2026-12.md`, Tier 29.4); publishing it at the same
    URL needs Shaun's OK. Dashboard `lp-860-404`.
-2. **Post 2562 refresh for "azubis englisch" (16 impr, pos 10.8) · Shaun OKs, CC applies.** Draft and fact-check in the
+2. ✅ **Post 2562 refresh for "azubis englisch" (16 impr, pos 10.8) · Shaun OKs, CC applies.** Draft and fact-check in the
    loop's `reports/2026-12-16-refresh-2562-draft.html`: nothing lost. Adds stand-up phrases, a KMK-Fremdsprachenzertifikat
    section and a curriculum note, with sources from the Hessen, Rheinland-Pfalz, NRW and Bavaria documents. Also a link to
    `/it-english/`, and a new title, SEO title and meta. Substantial refresh: an Updated date is allowed, the publish date stays.
+   **Done, checked live 2026-12-21 (PR #568): post 2562 has the KMK-Fremdsprachenzertifikat and Hessen sections.**
    Dashboard `lp-blog-2562-refresh`.
 3. **Seasonal teacher lessons work · Shaun decides.** The Advent lesson (2982) is the site's top page: 131 clicks
    from 822 impressions, 16 Nov to 14 Dec. Proposed: a Valentine's Day lesson (go live by ~24 Jan), then Easter.
    There is no demand data yet. If yes, add both to the loop's `seasonal.md`. Dashboard `lp-valentine-lesson`.
 4. **Post 2921 goes live on 9 Jan with "(2026)" in its title · Shaun.** Change it before then (P3 12.14).
-5. **Post 2048 says "11 interaktive Übungen"; the IT hub has 12 · Shaun OKs.** A one-word live edit.
-   Dashboard `lp-2048-count`.
+5. ✅ **Post 2048 says "11 interaktive Übungen"; the IT hub has 12 · Shaun OKs.** A one-word live edit.
+   Dashboard `lp-2048-count`. **Done, checked live 2026-12-21 (PR #568): post 2048 says "12 interaktive Übungen".**
 6. **Seasonal calendar:** the performance-review and December out-of-office posts missed 2026. Both moved to 2027 in
    `seasonal.md`.
 
