@@ -754,7 +754,18 @@ ${picks.map((c) => `      <li><a href="${rel}${esc(c.file)}">${escText(c.title)}
 `;
 }
 
+// Every vocabulary practice page points to the blog post on how to learn words (Shaun, 2026-12-22).
+// ponytail: matched by filename (*-vocab-practice.html, *-vocab.html). The glossaries, vocab-games.html
+// and the literary-device pages have no RELATED block, so their link is written in the page by hand.
+const VOCAB_POST = 'https://englishonline.training/blog-posts/how-to-learn-english-vocabulary/';
 function relatedBlock(file) {
+  const block = relatedLinks(file);
+  if (!/-vocab(-practice)?\.html$/.test(file)) return block;
+  const label = S.englishOnly(file) ? 'Study tips' : 'Lerntipps <span class="related-ex-en">/ Study tips</span>';
+  return block.replace('</div>\n<!-- RELATED:END', () => `  <p class="related-ex-topic">${label}: <a href="${VOCAB_POST}">How to learn English vocabulary</a></p>\n</div>\n<!-- RELATED:END`);
+}
+
+function relatedLinks(file) {
   const ex = EX_BY_FILE[file.toLowerCase()];
   if (!ex) return '';
   if (!ex.topics || !ex.topics.length) return siblingBlock(file, ex);
