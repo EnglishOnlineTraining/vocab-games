@@ -13,7 +13,7 @@ TOTAL_STEPS, UNIT slug, state wiring) and pedagogically (the nine learning-desig
 checks, CEFR fit, English-only). The old `/claude review` comment workflow
 (`ai-claude-review.yml`) was retired on 2026-10-16: it needed an Anthropic API key
 secret the repo does not have, and failed with HTTP 401. Nothing auto-merges; Shaun
-merges.
+merges, or asks Claude to.
 
 The saved reviewer is the project agent `style-reviewer` (`.claude/agents/style-reviewer.md`): read-only, it reports findings against `STYLE.md`, `AGENTS.md` and the CLAUDE.md rules and never edits.
 
@@ -41,7 +41,7 @@ genuinely cannot follow it must be explained under "Deviations" in the PR.
 ```
 issue ("AI Task" template, acceptance criteria filled)
    └─ /kimi fix …        → PR (branch ai/kimi-issue-<N>, label ai-authored)
-        └─ Claude subagent review + all CI green → Shaun merges
+        └─ Claude subagent review + all CI green → Shaun merges, or asks Claude to
 ```
 
 ## Guardrails baked in
