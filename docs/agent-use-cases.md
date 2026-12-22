@@ -99,6 +99,16 @@ fields before the first Payhip listing.
 
 ---
 
+### Agent #9: TED scout (`ted-scout` skill)
+
+Finds TED talks for the four Abitur themes in `docs/abitur-themes.md`, checks each licence against the
+TED Talks Usage Policy (CC BY-NC-ND 4.0: TED player only, no clips, nothing paid) and writes
+`docs/ted-scout/YYYY-MM.md` on a branch. It never edits pages. Run it on request ("run the TED scout").
+
+**On request only** (Shaun, 2026-12-22): no Routine, no scheduled report.
+
+---
+
 ### Agent #7: Newsletter writer (Routine + `scripts/newsletter-digest.js`)
 
 Monthly Claude Code Routine (1st of the month, 08:51 Berlin time). Lists the exercise pages first
