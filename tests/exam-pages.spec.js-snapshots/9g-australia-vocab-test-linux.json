@@ -4,7 +4,7 @@
     "cls": "T1",
     "unit": "9g-australia-vocab-test",
     "score": "1 / 20 (5%) [Sections A+B; Section C teacher-marked]",
-    "grade": "Note 5 (Nicht genügend)",
+    "grade": "Note 6 (Ungenügend)",
     "ex1": "A a small group of things close together -> to net off [wrong: cluster]",
     "ex2": "A to give food or drink to someone -> to net off [wrong: to serve]",
     "ex3": "A to interrupt someone or something -> to net off [wrong: to disturb]",
@@ -46,9 +46,9 @@
     "int_partial": 0
   },
   "mail": [
-    "mailto:learn@englishonline.training?subject=G'day Australia Vocabulary Test — Test Student — SID-MVZ14BMO-1K72H&body=Name: Test Student\nGroup: T1\nScore: 1/20 (5%)\nNote:  5 (Nicht genügend)\nTime: 2m\nTab switches: 0 | Paste attempts: 0\nAnomalies: 1 | DevTools: false\nSession: SID-MVZ14BMO-1K72H"
+    "mailto:learn@englishonline.training?subject=G'day Australia Vocabulary Test — Test Student — SID-MVZ14BMO-1K72H&body=Name: Test Student\nGroup: T1\nScore: 1/20 (5%)\nNote:  6 (Ungenügend)\nTime: 2m\nTab switches: 0 | Paste attempts: 0\nAnomalies: 1 | DevTools: false\nSession: SID-MVZ14BMO-1K72H"
   ],
   "copy": [
-    "Name: Test Student\nGroup: T1\nScore: 1/20 (5%)\nNote:  5 (Nicht genügend)\nTime: 2m\nTab switches: 0 | Paste attempts: 0\nAnomalies: 1 | DevTools: false\nSession: SID-MVZ14BMO-1K72H"
+    "Name: Test Student\nGroup: T1\nScore: 1/20 (5%)\nNote:  6 (Ungenügend)\nTime: 2m\nTab switches: 0 | Paste attempts: 0\nAnomalies: 1 | DevTools: false\nSession: SID-MVZ14BMO-1K72H"
   ]
 }

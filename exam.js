@@ -273,7 +273,7 @@ var GRADE_TABLE = [
   [16,16,13,10,8,3],[15,15,12,9,7,3],[14,14,12,9,7,3],[13,13,11,8,6,3],
   [12,12,10,8,6,2],[11,11,9,7,5,2],[10,10,8,6,5,2]
 ];
-var GRADE_LABELS = ['Sehr gut', 'Gut', 'Befriedigend', 'Genügend', 'Nicht genügend'];
+var GRADE_LABELS = ['Sehr gut', 'Gut', 'Befriedigend', 'Ausreichend', 'Mangelhaft', 'Ungenügend'];
 function lookupGrade(earned, possible) {
   if (!possible) return null;
   var score, maxPts;
@@ -293,5 +293,5 @@ function lookupGrade(earned, possible) {
   for (var i = 1; i <= 5; i++) {
     if (score >= row[i]) return { note: i, label: GRADE_LABELS[i - 1] };
   }
-  return { note: 5, label: GRADE_LABELS[4] };
+  return { note: 6, label: GRADE_LABELS[5] };   // below the Note 5 column (VV: under ~16 %)
 }

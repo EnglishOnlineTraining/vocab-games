@@ -106,10 +106,9 @@ function parseFlatSection(str) {
  * the same way scripts/check-grade-table.js does it.
  *
  * This script used to band the percentage by hand (>=91 Note 1, >=75 Note 2 …)
- * under a comment claiming it matched exercise.js. It did not: it could return a
- * Note 6, which the official Punktetabelle on the pages does not have, and it
- * labelled Note 4 "Ausreichend" where the pages say "Genügend". The same
- * submission therefore graded differently depending on which side you asked.
+ * under a comment claiming it matched exercise.js. It did not, so the same
+ * submission graded differently depending on which side you asked. Since
+ * 2026-12-22 the pages use the VV 6-grade scale (Note 6 below the Note 5 column).
  */
 const GRADER = (() => {
   const src = fs.readFileSync(path.join(__dirname, '..', 'exercise.js'), 'utf8');
