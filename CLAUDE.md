@@ -67,8 +67,9 @@ Other files cite these by number: **never renumber them**; add new rules at the 
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).
    Never push to `main`. Open a PR only when Shaun asks (`/kimi fix` opens its own labelled PR).
-   Merging is Shaun's alone, with one exception: the monthly item-fixes task may set auto-merge on a PR
-   labelled `low-risk` that only widens answer keys; `scripts/check-low-risk.js` blocks anything else (2026-12-21).
+   Claude may merge a PR when Shaun asks for that PR to be merged and its CI checks are green (Shaun, 2026-12-22).
+   Without being asked, only the monthly item-fixes task may set auto-merge, on a PR labelled `low-risk` that
+   only widens answer keys; `scripts/check-low-risk.js` blocks anything else (2026-12-21).
 7. **Don't change production email routing, Make scenarios or live WordPress pages without asking**
    (see Known traps).
 8. **List what a rewrite loses before Shaun approves it.** For any WordPress edit or rebuilt page,
@@ -135,7 +136,7 @@ changing them): `docs/claude-reference/exercise-framework.md`.
 ## AI authoring workflow — Kimi authors, Claude reviews (added 2026-09-22)
 
 `/kimi fix <task>` on an issue → Kimi drafts a patch and opens a PR labelled `ai-authored`. A Claude Code
-subagent reviews it against `STYLE.md` when Shaun asks. Humans merge. Setup and guardrails:
+subagent reviews it against `STYLE.md` when Shaun asks. Merging: rule 6. Setup and guardrails:
 `docs/ai-workflow.md`.
 
 ## Definition of done
