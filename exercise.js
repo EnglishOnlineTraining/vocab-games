@@ -1826,7 +1826,8 @@ document.addEventListener('copy', function(e) {
 
      1. 2,200+ gap dropdowns had no accessible name — a screen reader
         announced "combo box, — choose —" with no clue which gap it was.
-        eolLabelGaps() names each one from the sentence around it.  (4.1.2)
+        eolLabelGaps() names each one from the sentence around it, and
+        eolFieldLabel() does the same for unlabelled text boxes.  (4.1.2)
      2. Right/wrong was signalled by colour alone (gap-correct /
         gap-wrong). eolMarkGap() adds a ✓/✗ glyph and aria-invalid, so
         the result survives colourblindness and greyscale.  (1.4.1)
@@ -1867,7 +1868,48 @@ function eolGapLabel(sel, idx, total) {
   return (where + ctx).trim();
 }
 
-/* Name every gap on the page. Safe to run repeatedly. */
+/* Build an accessible name for one text box: the question printed before it (since the
+   previous answer field), plus the rest of the sentence when the box sits inside one.
+   A placeholder ("Write a full sentence…") does not say which question it is.
+   ponytail: reads the nearest text before the box. A page whose question comes after the
+   box, or far above it, needs its own <label> or aria-label, which always wins. */
+function eolFieldLabel(el) {
+  var FIELD = 'input,textarea,select';
+  function words(n) {
+    if (n.nodeType === 3) return n.textContent;
+    if (n.nodeType !== 1 || n.matches('script,style,option,button,.feedback,.gap-num,.eol-gap-mark')) return '';
+    if (n.matches(FIELD)) return '\u0000';             // where another field sits
+    return ' ' + Array.prototype.map.call(n.childNodes, words).join('') + ' ';
+  }
+  function side(from, step) {
+    var t = '';
+    for (var n = from[step]; n; n = n[step]) t = step === 'previousSibling' ? words(n) + t : t + words(n);
+    return t;
+  }
+  function tidy(t) { return t.replace(/\s+/g, ' ').trim(); }
+  var before = '', after = '', box = el;
+  if (el.tagName !== 'TEXTAREA') after = side(el, 'nextSibling').split('\u0000')[0];
+  while (box.parentElement && box.parentElement !== document.body && !/[a-z]/i.test(before)) {
+    var all = side(box, 'previousSibling');
+    before = all.split('\u0000').pop();
+    // Two boxes for one question: the second has no text of its own, so it shares the
+    // question and its placeholder ("Example 2") tells them apart.
+    if (!/[a-z]/i.test(before) && /[a-z]/i.test(all)) before = all.replace(/\u0000/g, ' ') + ' ' + (el.placeholder || '');
+    // The sentence starts with the gap ("___ is very hot."): nothing before it to look for.
+    if (box === el && !/[a-z]/i.test(before) && /^\s*[a-z]/.test(after)) break;
+    if (box.classList.contains('step')) break;
+    box = box.parentElement;
+  }
+  before = tidy(before); after = tidy(after);
+  var cell = el.closest('td'), table = el.closest('table');
+  var head = cell && table.tHead && table.tHead.rows[0].cells[cell.cellIndex];
+  if (head) before = tidy(head.textContent) + ' ' + before;
+  if (before.length > 200) before = '…' + before.slice(-200);
+  if (after.length > 80) after = after.slice(0, 80) + '…';
+  return tidy(before + (after ? ' blank ' + after : ''));
+}
+
+/* Name every gap and text box on the page. Safe to run repeatedly. */
 function eolLabelGaps(root) {
   var scope = root || document;
   var sels = scope.querySelectorAll ? scope.querySelectorAll('select') : [];
@@ -1886,6 +1928,16 @@ function eolLabelGaps(root) {
       }
       sel.setAttribute('data-eol-labelled', '1');
     });
+  });
+  if (!scope.querySelectorAll) return;
+  scope.querySelectorAll('textarea,input:not([type]),input[type=text]').forEach(function(el) {
+    if (el.getAttribute('data-eol-labelled') === '1') return;
+    if (!el.getAttribute('aria-label') && !el.getAttribute('aria-labelledby') && !el.title &&
+        !(el.labels && el.labels.length) && !el.closest('[aria-hidden=true]')) {
+      var name = el.id === 'copy-block' ? 'Your answers, to copy' : eolFieldLabel(el);
+      if (name) el.setAttribute('aria-label', name);
+    }
+    el.setAttribute('data-eol-labelled', '1');
   });
 }
 

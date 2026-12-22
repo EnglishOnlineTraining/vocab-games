@@ -59,7 +59,7 @@ a{color:var(--blue)}
 .match-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem}
 .match-col{display:flex;flex-direction:column;gap:.6rem}
 .match-col-label{font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--light);margin-bottom:.25rem}
-.match-card{padding:.75rem 1rem;border-radius:var(--radius);border:2px solid var(--border);background:var(--white);cursor:pointer;font-size:.9rem;font-weight:500;text-align:center;transition:.2s;user-select:none;min-height:50px;display:flex;align-items:center;justify-content:center}
+.match-card{width:100%;font-family:inherit;color:inherit;padding:.75rem 1rem;border-radius:var(--radius);border:2px solid var(--border);background:var(--white);cursor:pointer;font-size:.9rem;font-weight:500;text-align:center;transition:.2s;user-select:none;min-height:50px;display:flex;align-items:center;justify-content:center}
 .match-card:hover{border-color:var(--blue);background:var(--blue-lt)}
 .match-card.selected{border-color:var(--blue);background:var(--blue);color:#fff}
 .match-card.matched{border-color:var(--green);background:#dcfce7;color:var(--green-text,#1d7a42);cursor:default;pointer-events:none}
@@ -243,6 +243,7 @@ a{color:var(--blue)}
           <div id="match-defs"></div>
         </div>
       </div>
+      <div id="match-status" class="fib-feedback" role="status"></div>
       <div id="match-result" class="result-banner" style="display:none"></div>
     </div>
   </div>
@@ -274,7 +275,7 @@ a{color:var(--blue)}
       <div class="mc-question" id="mc-question"></div>
       <div class="mc-options" id="mc-options"></div>
       <div class="mc-nav">
-        <div class="mc-feedback" id="mc-feedback"></div>
+        <div class="mc-feedback" id="mc-feedback" role="status"></div>
         <button class="btn btn-primary btn-sm" id="mc-next" onclick="mcNext()" style="display:none">Next →</button>
       </div>
       <div id="mc-result" class="result-banner" style="display:none"></div>
@@ -294,10 +295,10 @@ a{color:var(--blue)}
       <div class="ws-word" id="ws-scrambled"></div>
       <div class="ws-hint" id="ws-hint-text"></div>
       <div class="ws-input-wrap">
-        <input class="ws-input" id="ws-input" type="text" placeholder="Type your answer…" autocomplete="off" onkeydown="if(event.key==='Enter')wsCheck()"/>
+        <input class="ws-input" id="ws-input" type="text" aria-label="Unscrambled word" placeholder="Type your answer…" autocomplete="off" onkeydown="if(event.key==='Enter')wsCheck()"/>
         <button class="btn btn-primary" onclick="wsCheck()">Check ✓</button>
       </div>
-      <div class="ws-result" id="ws-result"></div>
+      <div class="ws-result" id="ws-result" role="status"></div>
       <div class="ws-actions">
         <button class="btn btn-ghost btn-sm" onclick="wsHint()">💡 Show Hint</button>
         <button class="btn btn-ghost btn-sm" onclick="wsSkip()">Skip →</button>
@@ -482,6 +483,7 @@ function initMatching() {
   document.getElementById('match-score').textContent = 0;
   document.getElementById('match-total').textContent = matchPairs.length;
   document.getElementById('match-result').style.display = 'none';
+  document.getElementById('match-status').textContent = '';
 
   const wordsEl = document.getElementById('match-words');
   const defsEl  = document.getElementById('match-defs');
@@ -489,11 +491,20 @@ function initMatching() {
   const defs  = shuffle(matchPairs.map(p => p.def));
 
   wordsEl.innerHTML = words.map(w =>
-    `<div class="match-card" data-type="word" data-val="${w}" onclick="matchClick(this)">${w}</div>`
+    `<button type="button" class="match-card" aria-pressed="false" data-type="word" data-val="${w}" onclick="matchClick(this)">${w}</button>`
   ).join('');
   defsEl.innerHTML = defs.map(d =>
-    `<div class="match-card" data-type="def" data-val="${d}" onclick="matchClick(this)">${d}</div>`
+    `<button type="button" class="match-card" aria-pressed="false" data-type="def" data-val="${d}" onclick="matchClick(this)">${d}</button>`
   ).join('');
+}
+
+// The card colours, also for screen readers: which card is picked, which are done.
+function matchSay(text) {
+  document.querySelectorAll('.match-card').forEach(c => {
+    c.setAttribute('aria-pressed', c.classList.contains('selected') && !c.classList.contains('wrong'));
+    c.setAttribute('aria-disabled', c.classList.contains('matched'));
+  });
+  document.getElementById('match-status').textContent = text;
 }
 
 function matchClick(el) {
@@ -506,6 +517,7 @@ function matchClick(el) {
     document.querySelectorAll('.match-card.selected').forEach(c => c.classList.remove('selected'));
     el.classList.add('selected');
     matchSelected = el;
+    matchSay('');
     return;
   }
   // Second click — must be opposite type
@@ -513,6 +525,7 @@ function matchClick(el) {
     document.querySelectorAll('.match-card.selected').forEach(c => c.classList.remove('selected'));
     el.classList.add('selected');
     matchSelected = el;
+    matchSay('');
     return;
   }
   // Check match
@@ -523,6 +536,7 @@ function matchClick(el) {
     wordEl.classList.remove('selected'); wordEl.classList.add('matched');
     defEl.classList.remove('selected');  defEl.classList.add('matched');
     matchScoreVal++;
+    matchSay('✅ Correct: ' + pair.word + ' = ' + pair.def);
     document.getElementById('match-score').textContent = matchScoreVal;
     if (matchScoreVal === matchPairs.length) {
       const r = document.getElementById('match-result');
@@ -531,6 +545,7 @@ function matchClick(el) {
     }
   } else {
     wordEl.classList.add('wrong'); defEl.classList.add('wrong');
+    matchSay('❌ Not a match. Try again.');
     setTimeout(() => {
       wordEl.classList.remove('selected','wrong');
       defEl.classList.remove('selected','wrong');
@@ -551,10 +566,10 @@ function initFib() {
   const container = document.getElementById('fib-items');
   container.innerHTML = fibItems.map((item, i) => `
     <div class="fib-item" id="fib-item-${i}">
-      <div class="fib-sentence">${item.sentence.replace('___', `<input class="fib-input" id="fib-inp-${i}" data-index="${i}" placeholder="…" autocomplete="off" onkeydown="if(event.key==='Enter')fibCheck(${i})"/>`)}</div>
+      <div class="fib-sentence">${item.sentence.replace('___', `<input class="fib-input" id="fib-inp-${i}" aria-label="${item.sentence.replace('___', 'blank').replace(/"/g, '&quot;')}" data-index="${i}" placeholder="…" autocomplete="off" onkeydown="if(event.key==='Enter')fibCheck(${i})"/>`)}</div>
       <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
         <button class="btn btn-primary btn-sm" onclick="fibCheck(${i})">Check ✓</button>
-        <span class="fib-feedback" id="fib-fb-${i}"></span>
+        <span class="fib-feedback" id="fib-fb-${i}" role="status"></span>
       </div>
       <div class="fib-hint" id="fib-hint-${i}" style="display:none">💡 Hint: ${item.hint}</div>
       <div style="margin-top:.4rem"><button class="btn btn-ghost btn-sm" onclick="document.getElementById('fib-hint-${i}').style.display='block';this.style.display='none'">Show hint</button></div>

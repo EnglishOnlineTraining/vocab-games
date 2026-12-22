@@ -197,7 +197,7 @@ a{color:var(--blue)}
       <div class="game-title">📖 Glossary</div>
       <div class="game-desc">Search by word or definition, or filter by part of speech.</div>
       <div class="gloss-controls">
-        <input class="gloss-search" id="gloss-search" type="text" placeholder="Search terms or definitions…" autocomplete="off" onkeydown="if(event.key==='Escape'){this.value='';renderGlossary();}"/>
+        <input class="gloss-search" id="gloss-search" aria-label="Search the glossary" type="text" placeholder="Search terms or definitions…" autocomplete="off" onkeydown="if(event.key==='Escape'){this.value='';renderGlossary();}"/>
       </div>
       <div class="pos-chips" id="pos-chips"></div>
       <div class="gloss-count" id="gloss-count"></div>
