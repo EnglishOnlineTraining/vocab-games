@@ -10,6 +10,7 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 
 - 2026-11-24: business-English pages (e.g. useful phrases for business emails) suit LinkedIn as well as Facebook: LinkedIn is for professionals too, not only teachers.
 - 2026-12-07: German blog posts can go on Facebook, X and XING, in German (Shaun, on PR #519). Don't skip a week's German posts for being German.
+- 2026-12-22: no German on LinkedIn, and more posts there about general teaching issues, fewer about German exams, plus how he plans lessons for inclusion: dyslexia/LRS, audio (Shaun, after the 90-day LinkedIn export: German posts median 23 impressions, English 37).
 
 ## 2026-11-24 — setup
 
@@ -98,6 +99,6 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   Impressions: October 915, November 665, 1 to 20 December 423. The export has no link clicks.
 - Best: Before-After-Bridge 123, AFB 1-2-3 91, feedback from kids 88, Abitur operators cut 77, team emails
   too long 75. The nine scheduled posts since 24 Nov averaged about 28.
-- Blog posts also appear on LinkedIn on their publish day (probably WordPress auto-sharing). So don't
+- Blog posts also appear on LinkedIn on their publish day (WordPress auto-sharing: Jetpack Social is connected to LinkedIn and Facebook). So don't
   schedule a LinkedIn post for a blog post that was just published: the 28 Dec New Year lesson post was
   swapped for AFB 1-2-3 (last on LinkedIn 6 Oct).

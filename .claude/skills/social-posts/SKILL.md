@@ -16,9 +16,22 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
 | Network | Audience | Posts a week | Voice |
 |---|---|---|---|
 | `facebook` | learners (school and adult), English | 3 | "you"; one skill or task; CTA = the free exercise |
-| `linkedin` | teachers **and** professionals/HR, English | 2 | teachers: classroom use, level, assessment, CTA = free exercises for their class; professionals: business English pages (`be-*`, business emails, meetings), CTA = "Need English training for your team? Get in touch." Aim for one of each a week |
+| `linkedin` | teachers **and** professionals/HR, English | 2 | teachers: a general teaching issue (see below), CTA = free exercises for their class or a question to colleagues; professionals: business English pages (`be-*`, business emails, meetings), CTA = "Need English training for your team? Get in touch." Aim for one of each a week |
 | `x` | learners and teachers, English | 2 | more casual allowed, max one emoji, ≤ 280 chars (a link counts 23) |
 
+- WordPress also shares every new blog post to LinkedIn, German ones included. Shaun keeps that on
+  (2026-12-22): don't suggest disconnecting it. The LinkedIn rules here cover only the posts this skill writes.
+- **Our LinkedIn posts are English only, and teacher posts are about general teaching issues** (Shaun, 2026-12-22):
+  e.g. feedback that students use, quiet classes, mixed levels, marking load, homework. Something a
+  teacher in any country knows. Exam-specific posts (Abitur, MSA) are the exception, not the default.
+  Link a page only when it fits the issue. Never invent a classroom story or result: ask Shaun for one
+  in the report, or write the post as advice.
+- **Inclusion is a regular LinkedIn theme** (Shaun, 2026-12-22): how Shaun plans lessons and builds
+  material for every learner, e.g. dyslexia (LRS), audio, readable layout. One practical choice per post
+  and the reason for it. Only claim what exists: check `exam.js`/`exam.css` (dyslexia and extra-time
+  boxes), CLAUDE.md rule 13 (LRS papers) and learning-design rule 9. Audio description is not on the
+  site (checked 2026-12-22): ask Shaun how he uses it before writing about it. Never describe a student,
+  even without a name. For readers abroad, write "dyslexia (LRS in Germany)".
 - Not covered: Reddit and YouTube (see `docs/social-media-setup.md`).
 - XING and LinkedIn groups have no posting API: they get **manual drafts** that Shaun pastes himself
   (see "Manual posts" below), never files in `_social/posts/`.
@@ -36,7 +49,7 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
 - Never name Klett or a textbook title. Say "aligned to the German school curriculum" if needed.
 - No student data of any kind: no names, no quotes from submissions, no class results.
 - No German in learner posts for Gymnasium/uni content (English pages get English posts).
-- **German blog posts** (Abitur, MSA, parents) may go on Facebook, X and XING, written in German
+- **German blog posts** (Abitur, MSA, parents) may go on Facebook, X and XING, never LinkedIn, written in German
   (Shaun, 2026-12-07). They count towards each network's weekly number; match the post's form of
   address ("Sie" or "du").
 - No hype words, no invented numbers, no promises of results, no lesson offers, no exclamation marks
