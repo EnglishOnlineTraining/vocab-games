@@ -13,7 +13,7 @@ don't mention explanations in the captions, description or quiz.
 - [x] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer)
 - [x] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02
 - [x] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10
-- [ ] esl-question-formation — Wh-questions: question words, word order, embedded questions
+- [x] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 (76 s)
 - [ ] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle
 
 ## Tier 2 — IELTS Academic (global, English only) · why ✓
