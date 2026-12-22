@@ -58,11 +58,14 @@ test('lookupGrade: every threshold of every row (10–100 points)', () => {
         assert.strictEqual(E.lookupGrade(t - 1, max).note, note + 1, `${t - 1}/${max} should be Note ${note + 1}`);
       }
     }
-    // Everything below the Note 4 threshold is Note 5. The table's sixth
-    // column is not a Note 6: the classroom scale stops at 5 (Nicht genügend).
+    // The sixth column is the Note 5 threshold; below it is Note 6 (VV scale,
+    // Shaun 2026-12-22). Old pages stopped at Note 5 ("Nicht genügend").
     assert.strictEqual(E.lookupGrade(row[4] - 1, max).note, 5);
-    assert.strictEqual(E.lookupGrade(0, max).note, 5);
-    assert.strictEqual(E.lookupGrade(0, max).label, 'Nicht genügend');
+    assert.strictEqual(E.lookupGrade(row[5], max).note, 5);
+    assert.strictEqual(E.lookupGrade(row[5], max).label, 'Mangelhaft');
+    assert.strictEqual(E.lookupGrade(row[5] - 1, max).note, 6);
+    assert.strictEqual(E.lookupGrade(0, max).note, 6);
+    assert.strictEqual(E.lookupGrade(0, max).label, 'Ungenügend');
     assert.strictEqual(E.lookupGrade(max, max).label, 'Sehr gut');
   }
 });
@@ -94,7 +97,7 @@ test('lookupGrade: over 100 points is scaled onto the 100-point row', () => {
 
 test('lookupGrade: out-of-range points are clamped', () => {
   assert.strictEqual(E.lookupGrade(60, 50).note, 1);
-  assert.strictEqual(E.lookupGrade(-3, 50).note, 5);
+  assert.strictEqual(E.lookupGrade(-3, 50).note, 6);
 });
 
 test('lookupMsaGrade: Brandenburg VV-Leistungsbewertung percentages', () => {
