@@ -5,7 +5,7 @@ as a new tier at the end, plus a line in "Priorities". Owners: **CC** = Claude C
 WordPress.com MCP); **Shaun** = decision, WP-admin or console UI. "Rule N" = `CLAUDE.md` rule N.
 Tier numbers are cited from code comments and other docs, so they never change. Other areas
 (content and WordPress, engineering, UX, agents) have their own files; `docs/backlog.md` is the
-index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-04.**_
+index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-23.**_
 
 _Condensed 2026-11-15: done items keep one line each; the full history (dated re-checks, evidence
 tables, run notes) is in git at commit `1c68c944` (`git show 1c68c944:docs/seo-backlog.md`).
@@ -52,7 +52,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 |---|---|---|---|---|---|
 | 1 | `[QW]` **Links into the activities site from WordPress posts that already rank** (~20 targets: `themen/`, ESL, IELTS, business). The main domain holds the authority; this is the lever CC can draft. 15 Nov round (20 links, 11 posts) done; batch 2 drafted | In progress | Shaun OKs batch 2 per row (10 posts, 28 links: `docs/wp-activities-links-batch2-2026-11.md`); CC then drafts run 3 | Shaun OKs per row | 19.2, 20 |
 | 2 | **More links from other sites to `activities.`** (4teachers, LinkedIn, Bildungsserver exist; check which pages they hit, then add more; candidate list in 19.3) | Blocked: Shaun [S] | Pick targets from `docs/backlink-candidates-2026-11.md` | Shaun | 19.3 |
-| 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Blocked: Shaun [S] | Find the setting (Jetpack, Customizer or a snippet plugin), enter the `scripts/schema.js` values | Shaun | 8 A2, 19b.4 |
+| 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Partly done: no `pm.me` on the homepage Organization node (curl 2026-12-23; PR #568 checked 2026-12-21). Open: the rest of the node (Tier 8 A2), Blocked: Shaun [S] | Find the setting (Jetpack, Customizer or a snippet plugin), enter the `scripts/schema.js` values | Shaun | 8 A2, 19b.4 |
 | 5 | `[QW]` **Keep the Abitur cluster growing**: it is the best-clicked and most-cited group. Next: vocabulary guides for the other three themes; more MSA pages from queries that land | Open | Shaun picks from the ranked list (Tier 17.4); CC drafts | Shaun picks, CC drafts | 17.4, 22 |
 | 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | Partly done (2026-12-06, PR #510): the scheduled task `wp-edits-after-freeze` applied title/meta on 2026-12-05 (curl 12-06). **Live:** 2032 SEO title "Zusammenfassung auf Englisch (Summary): Aufbau & Beispiel" and meta = drafted S1 text; 965 title "Business English Verbs: 37 Verbs for Work, with Examples" and a meta close to but not the drafted A/B wording. **Not applied:** 1659 (live title and meta still the "Current" text, not the drafted rewrite); 2032 lead/CTA/wording fixes not checked | Decide on 1659 (and whether 965's live wording stands); check 2032 H1, lead and CTA; 2520 not re-checked | CC drafts, Shaun OKs | 12.8, 19, 21 |
 
@@ -62,12 +62,12 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 |---|---|---|---|---|---|
 | 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | Analysis done 2026-12-11 (PR #532): `docs/seo-1061-analysis-2026-12.md`. Google 0 clicks, 224 impr, pos 43.8; no YouTube referrals in Stats; no live edit | Shaun decides whether to apply the rewrite proposal (title, meta, 4 new H2s) | Shaun | 19, 21 |
 | 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | Blocked: Shaun [S] | Shaun picks which pair to publish | Shaun picks | 17.2 |
-| 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | Blocked: Shaun [S] | Replace the PDF file (rebuilt in PR #381; keep filename and URL) | Shaun | 9.4 |
+| 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | ✅ 2026-12-23: the PDF linked from `property-management-vocabulary.html` has the same md5 as `docs/wp-downloads/property-vocabulary.pdf` (PR #559, merged 2026-12-20) | None | None | 9.4 |
 | 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Blocked: Shaun [S] | Decide the suffix pattern | Shaun | 8 B10 |
 | 16 | LinkedIn articles (`docs/linkedin/`): texts ready (PR #583, 2026-12-23), Shaun posts on 21 Jan and 4 Feb; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts on 21 Jan and 4 Feb 2027, then re-run the questions 8 weeks later | Shaun | 16 |
-| 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | Blocked: Shaun [S] | Ask Shaun whether to reword | Shaun | 8 |
-| 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | Verify | Re-check the live URL; add the rule only if it still returns the PNG | Shaun | 24.1 |
-| 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | Blocked: Shaun [S] | Add the redirect or accept the 404 | Shaun | 24.2 |
+| 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | ✅ 2026-12-23 (curl): the live meta description names no textbook | None | None | 8 |
+| 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | ✅ 2026-12-23 (curl): `/interactive-exercises-in-class-screens/` 301s to its post, which returns 200; the rule is not needed | None | None | 24.1 |
+| 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | ✅ 2026-12-23 (curl; redirect applied per PR #511): the `/wilkommen/…` URL 301s to `/willkommen/`, which returns 200 | None | None | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
 | 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export done 2026-12-06 (PR #516, `docs/bing-pull-2026-12-06.md`, data in `docs/bing-data/2026-12-06/`); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
 | 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
@@ -404,7 +404,7 @@ Scope: Business English team training only. Source figures are direction only.
    qualify. HR has a Quizlet set.
 4. **Scale Abitur and MSA · Shaun decides volume (P1 #5).** Tier 22 did the writing guides.
    **MSA page 1 drafted 2026-11-23 (PR #427):** `msa-c-online-safety-workshop` (listening, tips matching, forum-reply writing). Rule 12 cap: merge after the week's other new pages are counted.
-5. **Done 2026-11-15 (PR #387).** Business-page internal links: proposal in `docs/business-english-link-edits.md`. Live check: 965, 1061 and 1019 already link to `/business-english/`; only 1167 needs one link (new sentence, apply after 5 Dec, Shaun OK). No live edit made.
+5. **Done 2026-11-15 (PR #387).** Business-page internal links: proposal in `docs/business-english-link-edits.md`. Live check: 965, 1061 and 1019 already link to `/business-english/`; only 1167 needs one link (new sentence, apply after 5 Dec, Shaun OK). No live edit made. **Checked live 2026-12-23:** post 1167 body links to `/business-english/` ("corporate Business English training"). Done.
 6. **"ielts" query** re-check once the IELTS hub article ships (not live; 0.7% CTR on 141 impr).
 
 ### Tier 17.4 — Next Abitur or MSA page, ranked (2026-12-02) · Shaun picks, CC drafts
@@ -637,7 +637,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
   scheduled 10:54:** 2854 Textanalyse (20 Dec → `abitur-text-analysis`), 2855 Discuss/assess/evaluate
   (29 Dec → `abitur-argumentative-writing`), 2856 Textsorten (3 Jan 2027 → same). No posts 21–28 Dec;
   17 Dec is held for draft 2849. Criteria are attributed to Brandenburg (Berlin's not checked);
-  the Fachbrief's 30/30/40 weighting is an example and is not used.
+  the Fachbrief's 30/30/40 weighting is an example and is not used. **Live check 2026-12-23:** 2854 is live (200 at `/2026/12/23/textanalyse-englisch-abitur/`); 2855 and 2856 not checked.
 - 2856's Mediation link (`/mediation-englisch-abitur-verstehen/`) resolves by 301 to the live post (checked 11-15).
 - [x] **Vocabulary by theme: media impact · 2026-11-15** — draft 2920 (not scheduled; Shaun picks the
   slot, after 2837 goes live on 8 Dec because it links 2837). PR #379. Theme, 4. Kurshalbjahr and
@@ -866,8 +866,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    snapshot, not in docs/, so the windows differ. Right page: yes, its bad-vs-good rewrites match the intent.
    Next step: **refresh 1167 after 12-05, no new post**: first H2 "Bad email examples", as proposed in
    `wp-pending-edits-2026-12-05-per-page.md`. Live title already matches that proposal ("Good vs Bad Email
-   Examples: Poorly Written Emails Fixed", checked 2026-12-01): confirm whether it was applied. Shaun's OK
-   needed.
+   Examples: Poorly Written Emails Fixed", checked 2026-12-01): **Checked live 2026-12-23:** the first H2 is applied ("Bad email examples: 5 signs of a poorly written email"); the title was not re-compared. Done.
 
 ### Tier 28 — Google's AI attribution page and the November core update (2026-11-29) · Shaun + CC
 Two outside social posts, fact-checked against primary sources. Google's page "Attribution and
