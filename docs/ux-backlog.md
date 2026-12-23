@@ -1,14 +1,13 @@
 # UX backlog
 
 _How students, teachers and parents use both sites. `docs/backlog.md` is the index. Started
-2026-10-24 from two outside UX reviews; every claim checked at 375–390px and 1280px. One PR per step. **Last reviewed 2026-12-04.** Rules for every backlog: `docs/backlog.md`.
+2026-10-24 from two outside UX reviews; every claim checked at 375–390px and 1280px. One PR per step. **Last reviewed 2026-12-23.** Rules for every backlog: `docs/backlog.md`.
 Condensed 2026-11-15: sections A–C are done (full tables: `git show dda0f4a1:docs/ux-backlog.md`)._
 
 ## Open (review of 2026-11-12, both sites, live at 375px)
 
 | P | Item | Evidence | Change | Acceptance criteria | Owner | Target date | Status | Waits on |
 |---|---|---|---|---|---|---|---|---|
-| P2 | WordPress hero buttons go to a link page first | "Start practising →" and friends open WP `/activities/`, not the class picker | Point "Start practising" at `https://activities.englishonline.training/`; keep `/activities/` in the menu. Theme edit | One tap from WP home lands on the class picker (`activities.englishonline.training/`); `/activities/` stays in the menu. Verified at 375px and 1280px | Shaun [S] | none set (Shaun) | Blocked: Shaun | Shaun approves (rule 7). Proposal 2026-11-23 (PR #430): `docs/wp-hero-button-proposal.md` |
 | watch | WP `/activities/` showed "Confirm you are human" (403) once, in an automated browser | Not reproduced by a person | Raise with WordPress.com only if the trigger fires | Revisit if a student/parent reports the 403, or if it recurs in two automated runs | CC | n/a (reactive) | Parked | none |
 
 ## Decided
@@ -27,6 +26,7 @@ Condensed 2026-11-15: sections A–C are done (full tables: `git show dda0f4a1:d
 
 ## Done
 
+- **P2. WordPress hero buttons to the activities site (checked live 2026-12-23):** the homepage hero buttons "Free exercises →" and "Browse exercises →" link to `https://activities.englishonline.training/`; the menu keeps `/activities/`. The date and approval of the change are not recorded in this file (proposal: PR #430, `docs/wp-hero-button-proposal.md`).
 - **P1. "Search all exercises" lands on the search box (e31acfa6, 2026-11-30):** `index.html` links `activities.html#hub-q`; it was 971px down under three promo cards (page 36,549px).
 - **P2. Jump links on class hubs (#459, 2026-11-30):** chip row under the count, one per heading, built in `build-category-hubs.js`; none on ungrouped hubs.
 - **P2. Small tap targets on hubs (#459, 2026-11-30):** intro grammar links, "Cookie-Einstellungen" and "Datenschutz" now use the #225 padding rule; no link under 24px on a hub at 375px.
