@@ -813,7 +813,7 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
    are the chat-style questions people type word for word; feed them to Tier 10 (chunk-ready
    headings) and 15b (AI-citation gaps), answering on the page that already ranks, in its first
    lines. High impressions + zero clicks = a question we rank for but don't answer. Query scope
-   rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON).
+   rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON). **Checked 2026-12-23 (PR #TBD): no activities page changed, none to re-measure.** Query+page data (1 Aug 2025 – 4 Dec 2026): all zero-click questions with 10+ impressions (72 on `^(how|what|why|wie|was|warum)\b`; the pull doc says 119) rank on WordPress pages, none on `activities.`. Biggest: `what-is-the-simple-past/`, `/using-past-progressive/`, `/writing-emails-in-english/`; next step is question headings there (WordPress, Shaun's OK).
 8. **Free-report gaps (added 2026-12-08, from an outside "8 free SEO reports" list) · at the December pull.**
    Already covered: Search Console Performance (this tier, regex in 26.7), Bing AI Performance (10.7),
    Keyword Planner (ad hoc). Add these, all free:
