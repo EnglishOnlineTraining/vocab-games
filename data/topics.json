@@ -587,7 +587,7 @@
     ],
     "sections": [
       {
-        "h2": "Die vier Typen im Überblick",
+        "h2": "If-Sätze: Die vier Typen im Überblick",
         "body": "Welcher Typ passt, hängt allein davon ab, wie <strong>wahrscheinlich</strong> die Bedingung ist — nicht davon, ob es um Gegenwart oder Vergangenheit geht.",
         "list": [
           "<strong>Typ 0</strong> — allgemeingültig: <em>if + Simple Present</em>, Hauptsatz <em>Simple Present</em>.",
@@ -597,7 +597,7 @@
         ]
       },
       {
-        "h2": "Typ I oder Typ II? Der Unterschied, der am meisten verwirrt",
+        "h2": "If-Sätze: Typ I oder Typ II? Der Unterschied, der am meisten verwirrt",
         "body": "Beide können sich auf die Zukunft beziehen — der Unterschied ist nicht die Zeit, sondern die <strong>Einschätzung</strong> des Sprechers.",
         "list": [
           "<em>If I <strong>win</strong> the lottery, I <strong>will buy</strong> a house.</em> — der Sprecher hält es für möglich.",
@@ -606,7 +606,7 @@
         ]
       },
       {
-        "h2": "Warum „were“ bei Typ II?",
+        "h2": "If-Sätze: Warum „were“ bei Typ II?",
         "body": "Bei <em>be</em> steht im Typ II traditionell <strong>were</strong> für alle Personen — auch nach I/he/she/it. Das ist der Konjunktiv, kein Grammatikfehler.",
         "list": [
           "✓ <em>If I <strong>were</strong> you, I would apologise.</em>",
@@ -624,7 +624,7 @@
         ]
       },
       {
-        "h2": "Kommaregel",
+        "h2": "If-Sätze: Kommaregel",
         "body": "Steht der <em>if</em>-Satz zuerst, folgt ein Komma. Steht er am Ende, entfällt es.",
         "list": [
           "✓ <em>If it rains, we will stay at home.</em>",
@@ -632,7 +632,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "If-Sätze: Typische Fehler deutscher Lernender",
         "body": "Fast alle drehen sich um <em>would</em> im falschen Satzteil.",
         "list": [
           "✗ <em>If I would have time, I would help you.</em> → ✓ <em>If I <strong>had</strong> time, I would help you.</em> — nie „would“ im if-Satz selbst.",
@@ -644,7 +644,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Typ I (real möglich)",
+        "title": "If-Sätze: Übung 1 — Typ I (real möglich)",
         "intro": "if + Simple Present, Hauptsatz will + Infinitiv.",
         "items": [
           {
@@ -700,7 +700,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Typ II (unwahrscheinlich)",
+        "title": "If-Sätze: Übung 2 — Typ II (unwahrscheinlich)",
         "intro": "if + Simple Past, Hauptsatz would + Infinitiv. Nach if steht nie would.",
         "items": [
           {
@@ -756,7 +756,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Typ III (unmöglich, Vergangenheit)",
+        "title": "If-Sätze: Übung 3 — Typ III (unmöglich, Vergangenheit)",
         "intro": "if + Past Perfect, Hauptsatz would have + 3. Verbform.",
         "items": [
           {
@@ -933,7 +933,7 @@
     ],
     "sections": [
       {
-        "h2": "Notwendig oder nicht? Der wichtigste Unterschied",
+        "h2": "Relativsätze: Notwendig oder nicht? Der wichtigste Unterschied",
         "body": "Englische Relativsätze gibt es in zwei Sorten, und fast alles Weitere hängt daran. Der <strong>notwendige</strong> Relativsatz (<em>defining</em>) sagt, <em>welche</em> Person oder Sache gemeint ist — ohne ihn versteht man den Satz nicht mehr.</p><p>Der <strong>nicht notwendige</strong> (<em>non-defining</em>) liefert nur eine Zusatzinformation; man könnte ihn streichen, und der Satz bliebe vollständig.",
         "list": [
           "Notwendig: <em>The students <strong>who studied hard</strong> passed the exam.</em> — nur diese Schüler haben bestanden, die anderen nicht.",
@@ -942,7 +942,7 @@
         ]
       },
       {
-        "h2": "Kommas — anders als im Deutschen",
+        "h2": "Relativsätze: Kommas — anders als im Deutschen",
         "body": "Das ist der Fehler Nummer eins. Im Deutschen steht vor <em>jedem</em> Relativsatz ein Komma. Im Englischen entscheidet die Bedeutung: Der notwendige Relativsatz bekommt <strong>kein</strong> Komma, der nicht notwendige wird in Kommas eingeschlossen.",
         "list": [
           "✗ <em>The book, which I bought yesterday, was expensive.</em> — nur richtig, wenn klar ist, welches Buch gemeint ist.",
@@ -952,7 +952,7 @@
         ]
       },
       {
-        "h2": "that oder which?",
+        "h2": "Relativsätze: that oder which?",
         "body": "Im notwendigen Relativsatz sind <em>that</em> und <em>which</em> (bzw. <em>who</em>) meist austauschbar; <em>that</em> klingt etwas gesprochener. Im nicht notwendigen Relativsatz — also nach einem Komma — ist <em>that</em> dagegen <strong>immer falsch</strong>.",
         "list": [
           "✓ <em>The car <strong>that</strong> I drive is very old.</em> (notwendig)",
@@ -963,7 +963,7 @@
         ]
       },
       {
-        "h2": "Wann das Relativpronomen wegfallen darf",
+        "h2": "Relativsätze: Wann das Relativpronomen wegfallen darf",
         "body": "Ist das Relativpronomen das <strong>Objekt</strong> des Relativsatzes, kann man es im notwendigen Relativsatz einfach weglassen. Ist es das <strong>Subjekt</strong>, muss es stehen bleiben. Test: Folgt direkt danach ein neues Subjekt, ist das Pronomen das Objekt und kann weg.",
         "list": [
           "✓ <em>The film (that) I saw last night was brilliant.</em> — danach kommt <em>I</em>, also Objekt: darf wegfallen.",
@@ -973,7 +973,7 @@
         ]
       },
       {
-        "h2": "whose, where, when — und die Präposition",
+        "h2": "Relativsätze: whose, where, when — und die Präposition",
         "body": "Für Besitz steht <em>whose</em>, und zwar für Personen wie für Sachen. Für Ort, Zeit und Grund gibt es <em>where</em>, <em>when</em> und <em>why</em>. Eine Präposition steht im gesprochenen Englisch hinten, im formellen Englisch vor dem Pronomen.",
         "list": [
           "<em>That’s the boy <strong>whose</strong> father teaches French.</em> (Person)",
@@ -984,7 +984,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Relativsätze: Typische Fehler deutscher Lernender",
         "body": "Fast alle Fehler kommen daher, dass man vom Deutschen aus denkt. Diese fünf lohnt es sich einzeln zu merken.",
         "list": [
           "<strong>Komma aus dem Deutschen übernommen.</strong> ✗ <em>The girl, who sits next to me, is called Mia.</em> → ✓ ohne Kommas, wenn der Satz sagt, <em>welches</em> Mädchen gemeint ist.",
@@ -997,7 +997,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — who, which oder whose?",
+        "title": "Relativsätze: Übung 1 — who, which oder whose?",
         "intro": "Wähle das passende Relativpronomen. Frage dich zuerst: Person, Sache oder Besitz?",
         "items": [
           {
@@ -1063,7 +1063,7 @@
         ]
       },
       {
-        "title": "Übung 2 — notwendig oder nicht? (Kommas)",
+        "title": "Relativsätze: Übung 2 — notwendig oder nicht? (Kommas)",
         "intro": "Entscheide, ob der Relativsatz eingrenzt (kein Komma) oder nur Zusatzinformation gibt (Kommas).",
         "items": [
           {
@@ -1119,7 +1119,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Darf das Pronomen wegfallen?",
+        "title": "Relativsätze: Übung 3 — Darf das Pronomen wegfallen?",
         "intro": "Ist das Relativpronomen Objekt, kann es weg. Ist es Subjekt, muss es bleiben.",
         "items": [
           {
@@ -1175,7 +1175,7 @@
         ]
       },
       {
-        "title": "Übung 4 — where, when und Präpositionen",
+        "title": "Relativsätze: Übung 4 — where, when und Präpositionen",
         "intro": "Für Ort, Zeit und Grund gibt es eigene Wörter. Nach einer Präposition steht nie <em>that</em>.",
         "items": [
           {
@@ -1313,7 +1313,7 @@
         ]
       },
       {
-        "h2": "Signalwörter",
+        "h2": "Past Perfect: Signalwörter",
         "body": "Diese Wörter tauchen oft in Past-Perfect-Sätzen auf, sind aber kein Automatismus — entscheidend bleibt, welches Ereignis zuerst war.",
         "list": [
           "<em>before, after, already, just, by the time, when, until, never … before</em>.",
@@ -1338,7 +1338,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler",
+        "h2": "Past Perfect: Typische Fehler",
         "body": "Der häufigste Fehler ist nicht ein falsches „had“, sondern das Past Perfect an Stellen zu benutzen, wo es gar nicht gebraucht wird.",
         "list": [
           "✗ Überstrapazieren: nicht jede Vergangenheit braucht Past Perfect — nur die <em>frühere</em> von zwei Handlungen.",
@@ -1349,7 +1349,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Grundform",
+        "title": "Past Perfect: Übung 1 — Grundform",
         "intro": "had + past participle, für alle Personen gleich.",
         "items": [
           {
@@ -1517,7 +1517,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Reported Speech, Conditionals & Fehler",
+        "title": "Past Perfect: Übung 4 — Reported Speech, Conditionals & Fehler",
         "intro": "Diese Sätze nutzen das Past Perfect automatisch — erkenne, wo.",
         "items": [
           {
@@ -1630,7 +1630,7 @@
     ],
     "sections": [
       {
-        "h2": "Bildung: have/has + past participle",
+        "h2": "Present Perfect: Bildung — have/has + past participle",
         "body": "Die 3. Person Singular (he/she/it) nimmt <strong>has</strong>, alle anderen <strong>have</strong>.",
         "list": [
           "<em>I/you/we/they <strong>have</strong> + 3. Verbform</em> — <em>he/she/it <strong>has</strong> + 3. Verbform</em>.",
@@ -1649,7 +1649,7 @@
         ]
       },
       {
-        "h2": "since und for",
+        "h2": "Present Perfect: since und for",
         "body": "Beide beschreiben, wie lange etwas schon andauert, aber auf unterschiedliche Weise.",
         "list": [
           "<strong>since</strong> + Zeitpunkt, ab dem etwas begann — „<em>since 2019</em>“, „<em>since Monday</em>“.",
@@ -1667,7 +1667,7 @@
         ]
       },
       {
-        "h2": "Signalwörter",
+        "h2": "Present Perfect: Signalwörter",
         "body": "Diese Wörter deuten oft auf Present Perfect hin, weil sie keinen konkreten Zeitpunkt nennen.",
         "list": [
           "<em>already, just, yet, ever, never, so far, recently, up to now</em>.",
@@ -1676,7 +1676,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Present Perfect: Typische Fehler deutscher Lernender",
         "body": "Fast alle entstehen, weil das Deutsche „seit“/„schon“ nicht so konsequent zwischen Zeitpunkt und Zeitraum trennt.",
         "list": [
           "✗ <em>I have seen him yesterday.</em> → ✓ <em>I <strong>saw</strong> him yesterday.</em> — genauer Zeitpunkt verlangt Simple Past.",
@@ -1687,7 +1687,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Grundform",
+        "title": "Present Perfect: Übung 1 — Grundform",
         "intro": "have/has + past participle.",
         "items": [
           {
@@ -1744,7 +1744,7 @@
         "id": "uebung-1"
       },
       {
-        "title": "Übung 2 — since oder for?",
+        "title": "Present Perfect: Übung 2 — since oder for?",
         "intro": "since + Zeitpunkt, for + Zeitraum.",
         "items": [
           {
@@ -1978,7 +1978,7 @@
     ],
     "sections": [
       {
-        "h2": "Regelmäßige vs unregelmäßige Verben",
+        "h2": "Simple Past: Regelmäßige vs unregelmäßige Verben",
         "body": "Regelmäßige Verben bekommen einfach die Endung <strong>-ed</strong>. Unregelmäßige Verben haben eigene Formen, die man auswendig lernen muss.",
         "list": [
           "Regelmäßig: <em>work → work<strong>ed</strong>, play → play<strong>ed</strong>, stop → stop<strong>ped</strong></em> (Konsonant verdoppelt sich nach kurzem betontem Vokal).",
@@ -1987,7 +1987,7 @@
         ]
       },
       {
-        "h2": "Rechtschreibung: Verdopplung und y → ied",
+        "h2": "Simple Past: Rechtschreibung — Verdopplung und y → ied",
         "highlight": true,
         "body": "Bei manchen regelmäßigen Verben ändert sich die Schreibung, wenn <strong>-ed</strong> dazukommt.",
         "list": [
@@ -1998,7 +1998,7 @@
         ]
       },
       {
-        "h2": "Aussprache der -ed-Endung",
+        "h2": "Simple Past: Aussprache der -ed-Endung",
         "body": "Die Endung -ed wird je nach vorangehendem Laut unterschiedlich ausgesprochen — das hört man im Englischen deutlich, auch wenn es im Deutschen keine Entsprechung gibt.",
         "list": [
           "/t/ nach stimmlosen Lauten: <em>work<strong>ed</strong></em>, <em>watch<strong>ed</strong></em>.",
@@ -2007,7 +2007,7 @@
         ]
       },
       {
-        "h2": "Verneinung und Fragen mit did",
+        "h2": "Simple Past: Verneinung und Fragen mit did",
         "body": "Anders als im Deutschen bekommt das Verb selbst in Verneinung und Frage keine Vergangenheitsform mehr — die Zeit steckt allein in <em>did</em>.",
         "list": [
           "Verneinung: <strong>didn't</strong> + Infinitiv (ohne -ed!) — „She <strong>didn't come</strong>.“",
@@ -2016,7 +2016,7 @@
         ]
       },
       {
-        "h2": "Signalwörter",
+        "h2": "Simple Past: Signalwörter",
         "body": "Diese Ausdrücke nennen einen abgeschlossenen Zeitpunkt in der Vergangenheit.",
         "list": [
           "<em>yesterday, last week/month/year, in 2010, … ago, when</em>.",
@@ -2044,7 +2044,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler",
+        "h2": "Simple Past: Typische Fehler",
         "body": "Die meisten Fehler entstehen, weil die Vergangenheit doppelt markiert wird.",
         "list": [
           "✗ <em>Did you went to the party?</em> → ✓ <em>Did you <strong>go</strong> to the party?</em> — nach did steht der Infinitiv, nicht die Past-Form.",
@@ -2055,7 +2055,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Regelmäßige Verben",
+        "title": "Simple Past: Übung 1 — Regelmäßige Verben",
         "intro": "Infinitiv + -ed.",
         "items": [
           {
@@ -2112,7 +2112,7 @@
         "id": "uebung-1"
       },
       {
-        "title": "Übung 2 — Unregelmäßige Verben",
+        "title": "Simple Past: Übung 2 — Unregelmäßige Verben",
         "intro": "Eigene Formen — Simple Past aus der 2. Spalte der Verbtabelle.",
         "items": [
           {
@@ -2169,7 +2169,7 @@
         "id": "uebung-2"
       },
       {
-        "title": "Übung 3 — Verneinung und Fragen mit did",
+        "title": "Simple Past: Übung 3 — Verneinung und Fragen mit did",
         "intro": "Nach did steht immer der Infinitiv, nie die Past-Form.",
         "items": [
           {
@@ -2225,7 +2225,7 @@
         "id": "uebung-3"
       },
       {
-        "title": "Übung 4 — was/were und Signalwörter",
+        "title": "Simple Past: Übung 4 — was/were und Signalwörter",
         "intro": "was für I/he/she/it, were für you/we/they.",
         "items": [
           {
@@ -2345,7 +2345,7 @@
     ],
     "sections": [
       {
-        "h2": "Bildung: was/were + -ing",
+        "h2": "Past Progressive: Bildung — was/were + -ing",
         "body": "Das Past Progressive besteht immer aus zwei Teilen: der Vergangenheitsform von <em>to be</em> und dem Verb mit der Endung <strong>-ing</strong>.",
         "list": [
           "I / he / she / it → <strong>was</strong> + -ing: <em>I <strong>was working</strong>.</em>",
@@ -2355,7 +2355,7 @@
         ]
       },
       {
-        "h2": "Die Schreibweise der -ing-Form",
+        "h2": "Past Progressive: Die Schreibweise der -ing-Form",
         "body": "Beim Anhängen von <em>-ing</em> ändert sich manchmal die Schreibweise des Verbs.",
         "list": [
           "Stummes <em>-e</em> fällt weg: <em>make → mak<strong>ing</strong>, write → writ<strong>ing</strong></em>.",
@@ -2383,7 +2383,7 @@
         ]
       },
       {
-        "h2": "Signalwörter: while, as, when",
+        "h2": "Past Progressive: Signalwörter — while, as, when",
         "body": "Bestimmte Wörter zeigen fast immer an, welche Zeitform gebraucht wird.",
         "list": [
           "<strong>while</strong> und <strong>as</strong> leiten fast immer eine Handlung im Past Progressive ein: <em><strong>While</strong> I <strong>was walking</strong> home, it started to rain.</em>",
@@ -2393,7 +2393,7 @@
         ]
       },
       {
-        "h2": "State verbs — Verben ohne Verlaufsform",
+        "h2": "Past Progressive: State verbs — Verben ohne Verlaufsform",
         "body": "Verben, die einen <strong>Zustand</strong> statt einer Handlung beschreiben, stehen normalerweise nicht im Progressive — auch dann nicht, wenn der Zustand andauerte.",
         "list": [
           "Wissen und Meinen: <em>know, believe, understand, remember, forget</em>.",
@@ -2404,7 +2404,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Past Progressive: Typische Fehler deutscher Lernender",
         "body": "Weil es im Deutschen keine Verlaufsform gibt, entstehen immer wieder dieselben Fehler.",
         "list": [
           "<strong>Verlaufsform zu selten benutzt.</strong> War die Handlung noch im Gang, als etwas anderes passierte, braucht man das Past Progressive.",
@@ -2417,7 +2417,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — was oder were + -ing",
+        "title": "Past Progressive: Übung 1 — was oder were + -ing",
         "intro": "Wähle die richtige Form von to be und die -ing-Form.",
         "items": [
           {
@@ -2549,7 +2549,7 @@
         ]
       },
       {
-        "title": "Übung 3 — while, as und when",
+        "title": "Past Progressive: Übung 3 — while, as und when",
         "intro": "while und as leiten den Verlauf ein, when meistens das kurze Ereignis.",
         "items": [
           {
@@ -2605,7 +2605,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Verneinung, Fragen und state verbs",
+        "title": "Past Progressive: Übung 4 — Verneinung, Fragen und state verbs",
         "intro": "Achte auf wasn't/weren't, die Wortstellung in der Frage und auf Verben ohne Verlaufsform.",
         "items": [
           {
@@ -2856,7 +2856,7 @@
         }
       },
       {
-        "h2": "Gegensatz ausdrücken",
+        "h2": "Verknüpfungswörter: Gegensatz ausdrücken",
         "body": "Die häufigste Gruppe — aber Vorsicht, sie folgen nicht alle derselben Satzstruktur.",
         "list": [
           "<strong>however, nevertheless, on the other hand</strong> — leiten einen neuen, eigenständigen Satz ein: „It was raining. <strong>However</strong>, we went out.“",
@@ -2865,7 +2865,7 @@
         ]
       },
       {
-        "h2": "Grund und Folge",
+        "h2": "Verknüpfungswörter: Grund und Folge",
         "body": "Grund und Folge sind zwei verschiedene Richtungen — nicht verwechseln.",
         "list": [
           "Grund: <em>because, since, as</em> — „<strong>Because</strong> it was raining, we stayed inside.“",
@@ -2874,7 +2874,7 @@
         ]
       },
       {
-        "h2": "Ergänzung",
+        "h2": "Verknüpfungswörter: Ergänzung",
         "body": "Diese Wörter fügen einen weiteren Punkt hinzu, ohne Gegensatz oder Folge auszudrücken.",
         "list": [
           "<em>furthermore, moreover, in addition, also, besides</em>.",
@@ -2882,7 +2882,7 @@
         ]
       },
       {
-        "h2": "despite vs although — die Konstruktion, die am meisten verwechselt wird",
+        "h2": "Verknüpfungswörter: despite vs although — die Konstruktion, die am meisten verwechselt wird",
         "body": "Beide bedeuten „trotz/obwohl“, verlangen aber unterschiedliche Satzstrukturen.",
         "list": [
           "✓ <em><strong>Although</strong> it was raining</em>, we went out.</em> — although + vollständiger Nebensatz (Subjekt + Verb).",
@@ -2901,7 +2901,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler",
+        "h2": "Verknüpfungswörter: Typische Fehler",
         "body": "Fast immer geht es um die Verwechslung von despite/in spite of mit although.",
         "list": [
           "✗ <em>despite of</em> — es heißt entweder „<strong>despite</strong>“ oder „<strong>in spite of</strong>“, nie beides zusammen.",
@@ -2912,7 +2912,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Gegensatz",
+        "title": "Verknüpfungswörter: Übung 1 — Gegensatz",
         "intro": "however/nevertheless für einen neuen Satz, although für einen Nebensatz.",
         "items": [
           {
@@ -2969,7 +2969,7 @@
         "id": "uebung-1"
       },
       {
-        "title": "Übung 2 — Grund und Folge",
+        "title": "Verknüpfungswörter: Übung 2 — Grund und Folge",
         "intro": "because/since/as für den Grund, therefore/so/as a result für die Folge.",
         "items": [
           {
@@ -3026,7 +3026,7 @@
         "id": "uebung-2"
       },
       {
-        "title": "Übung 3 — Ergänzung",
+        "title": "Verknüpfungswörter: Übung 3 — Ergänzung",
         "intro": "furthermore/moreover/in addition fügen einen weiteren Punkt hinzu.",
         "items": [
           {
@@ -3083,7 +3083,7 @@
         "id": "uebung-3"
       },
       {
-        "title": "Übung 4 — despite vs although & Fehler erkennen",
+        "title": "Verknüpfungswörter: Übung 4 — despite vs although & Fehler erkennen",
         "intro": "despite/in spite of + Nomen oder -ing; although + vollständiger Satz.",
         "items": [
           {
@@ -3253,7 +3253,7 @@
         ]
       },
       {
-        "h2": "State verbs — Verben, die normalerweise nicht im Progressive stehen",
+        "h2": "Present Tenses: State verbs — Verben, die normalerweise nicht im Progressive stehen",
         "body": "Manche Verben beschreiben einen Zustand statt eine Handlung und stehen deshalb fast nie mit -ing, egal wie „gerade jetzt“ es klingt.",
         "list": [
           "Meinung/Gedanken: <em>know, believe, understand, think (=meinen), remember</em>.",
@@ -3264,7 +3264,7 @@
         ]
       },
       {
-        "h2": "Signalwörter im Vergleich",
+        "h2": "Present Tenses: Signalwörter im Vergleich",
         "body": "Diese Wörter helfen bei der Entscheidung, welche Zeit gemeint ist.",
         "list": [
           "Simple Present: <em>always, usually, often, sometimes, every day, never, on Mondays</em>.",
@@ -3281,7 +3281,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler",
+        "h2": "Present Tenses: Typische Fehler",
         "body": "Der klassische Fehler ist, state verbs ins Progressive zu setzen, weil es sich „gerade jetzt“ anfühlt.",
         "list": [
           "✗ <em>I am liking this.</em> → ✓ <em>I <strong>like</strong> this.</em> — like ist ein state verb.",
@@ -3404,7 +3404,7 @@
         ]
       },
       {
-        "title": "Übung 3 — State verbs",
+        "title": "Present Tenses: Übung 3 — State verbs",
         "intro": "Diese Verben stehen fast nie im Progressive, auch wenn es \"gerade jetzt\" klingt.",
         "items": [
           {
@@ -3460,7 +3460,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Gemischte Übung & Fehler erkennen",
+        "title": "Present Tenses: Übung 4 — Gemischte Übung & Fehler erkennen",
         "intro": "Entscheide zwischen Simple Present und Present Progressive.",
         "items": [
           {
@@ -3630,7 +3630,7 @@
       "modalverben"
     ],
     "reviewed": false,
-    "introH2": "Die Zukunft im Englischen — worum geht es?",
+    "introH2": "Future Tenses: Die Zukunft im Englischen — worum geht es?",
     "intro": "Das Englische hat keine einzelne Zukunftsform. Stattdessen wählt man je nach Situation zwischen vier Möglichkeiten: <strong>will</strong> für Spontanes, Vorhersagen und Versprechen, <strong>going to</strong> für Absichten und sichtbare Anzeichen, das <strong>Present Progressive</strong> für feste Verabredungen und das <strong>Simple Present</strong> für Fahrpläne.</p><p>Die Wahl hängt nicht vom Zeitpunkt ab, sondern davon, <em>wie sicher</em> und <em>wie geplant</em> etwas ist.",
     "rules": [
       "<strong>will</strong> + Infinitiv ohne to — „I <strong>will help</strong> you.“ Für spontane Entschlüsse, Vorhersagen und Versprechen.",
@@ -3683,7 +3683,7 @@
         ]
       },
       {
-        "h2": "Present Progressive für feste Verabredungen",
+        "h2": "Future Tenses: Present Progressive für feste Verabredungen",
         "body": "Steht ein Termin fest — mit Zeit, Ort oder anderen Personen abgesprochen — benutzt man im Englischen das Present Progressive, nicht will.",
         "list": [
           "<em>I <strong>am meeting</strong> Tom at seven.</em> (verabredet)",
@@ -3693,7 +3693,7 @@
         ]
       },
       {
-        "h2": "Simple Present für Fahrpläne und Programme",
+        "h2": "Future Tenses: Simple Present für Fahrpläne und Programme",
         "body": "Für Dinge, die nach einem festen Plan ablaufen und nicht von Personen abhängen, steht das Simple Present.",
         "list": [
           "<em>The train <strong>leaves</strong> at 9.15.</em>",
@@ -3782,7 +3782,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Bildung: Verneinung und Fragen",
+        "title": "Future Tenses: Übung 2 — Bildung, Verneinung und Fragen",
         "intro": "Achte auf won't, die richtige Form von to be und den Infinitiv ohne to.",
         "items": [
           {
@@ -3838,7 +3838,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Verabredungen und Fahrpläne",
+        "title": "Future Tenses: Übung 3 — Verabredungen und Fahrpläne",
         "intro": "Feste Verabredung → Present Progressive. Fahrplan oder Programm → Simple Present.",
         "items": [
           {
@@ -4024,7 +4024,7 @@
         ]
       },
       {
-        "h2": "must vs have to — der Unterschied",
+        "h2": "Modalverben: must vs have to — der Unterschied",
         "body": "Beide bedeuten „müssen“, aber sie zeigen, <strong>woher</strong> die Pflicht kommt.",
         "list": [
           "<strong>must</strong> — die Pflicht kommt vom Sprecher selbst, eine persönliche Einschätzung: „I <strong>must</strong> call my mother.“",
@@ -4033,7 +4033,7 @@
         ]
       },
       {
-        "h2": "mustn't vs don't have to — Verbot vs. keine Pflicht",
+        "h2": "Modalverben: mustn't vs don't have to — Verbot vs. keine Pflicht",
         "body": "Diese beiden sehen ähnlich aus, bedeuten aber fast das Gegenteil — der klassischste Fehler bei Modalverben.",
         "list": [
           "<strong>mustn't</strong> = <strong>verboten</strong>: „You <strong>mustn't</strong> smoke here.“ — es ist untersagt.",
@@ -4042,7 +4042,7 @@
         ]
       },
       {
-        "h2": "Ersatzformen für fehlende Zeiten",
+        "h2": "Modalverben: Ersatzformen für fehlende Zeiten",
         "body": "Modalverben haben keine eigene Zukunfts- oder Infinitivform — dafür gibt es Ersatzformen.",
         "list": [
           "<strong>be able to</strong> ersetzt can, wenn eine andere Zeitform gebraucht wird: „I will <strong>be able to</strong> help tomorrow.“",
@@ -4051,7 +4051,7 @@
         ]
       },
       {
-        "h2": "Vermutungen ausdrücken: may, might, could, must, can't",
+        "h2": "Modalverben: Vermutungen ausdrücken — may, might, could, must, can't",
         "body": "Modalverben drücken auch aus, wie sicher man sich über etwas ist — von ziemlich sicher bis unmöglich.",
         "list": [
           "<strong>must</strong> — fast sicher: „That <strong>must</strong> be his house.“ (logische Schlussfolgerung)",
@@ -4060,7 +4060,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler",
+        "h2": "Modalverben: Typische Fehler",
         "body": "Fast alle Fehler entstehen, weil Modalverben wie normale Verben behandelt werden.",
         "list": [
           "✗ <em>She can to swim.</em> → ✓ <em>She <strong>can swim</strong>.</em> — nie „to“ nach einem Modalverb.",
@@ -4072,7 +4072,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Grundbedeutungen",
+        "title": "Modalverben: Übung 1 — Grundbedeutungen",
         "intro": "can/must/should/may — die richtige Bedeutung wählen.",
         "items": [
           {
@@ -4128,7 +4128,7 @@
         ]
       },
       {
-        "title": "Übung 2 — mustn't vs don't have to",
+        "title": "Modalverben: Übung 2 — mustn't vs don't have to",
         "intro": "mustn't = verboten. don't have to = nicht nötig, aber erlaubt.",
         "items": [
           {
@@ -4184,7 +4184,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Ersatzformen",
+        "title": "Modalverben: Übung 3 — Ersatzformen",
         "intro": "be able to, have to, be allowed to — für Zeiten ohne eigene Modalform.",
         "items": [
           {
@@ -4240,7 +4240,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Vermutungen & Fehler erkennen",
+        "title": "Modalverben: Übung 4 — Vermutungen & Fehler erkennen",
         "intro": "must/might/can't für Vermutungen — und typische Fehler bei Modalverben.",
         "items": [
           {
@@ -4874,7 +4874,7 @@
     ],
     "sections": [
       {
-        "h2": "Die Grundregel: umgekehrtes Vorzeichen",
+        "h2": "Question Tags: Die Grundregel — umgekehrtes Vorzeichen",
         "body": "Ein Question Tag hat immer das <strong>entgegengesetzte</strong> Vorzeichen zum Hauptsatz. Positiv verlangt negativ, negativ verlangt positiv.",
         "list": [
           "Positiv → negativ: <em>He is your brother, <strong>isn't he</strong>?</em>",
@@ -4884,7 +4884,7 @@
         ]
       },
       {
-        "h2": "Welches Verb kommt in den Tag?",
+        "h2": "Question Tags: Welches Verb kommt in den Tag?",
         "body": "Der Tag greift das <strong>Hilfsverb</strong> aus dem Hauptsatz auf. Steht dort keines, springt <em>do, does</em> oder <em>did</em> ein.",
         "list": [
           "Formen von <em>be</em>: <em>You are ready, <strong>aren't you</strong>?</em>",
@@ -4895,7 +4895,7 @@
         ]
       },
       {
-        "h2": "Das Subjekt wird zum Pronomen",
+        "h2": "Question Tags: Das Subjekt wird zum Pronomen",
         "body": "Im Tag steht nie ein Name oder ein ganzes Substantiv, sondern immer das passende <strong>Personalpronomen</strong>.",
         "list": [
           "<em>Anna is a teacher, <strong>isn't she</strong>?</em> (nicht <em>isn't Anna</em>)",
@@ -4906,7 +4906,7 @@
         ]
       },
       {
-        "h2": "Die Sonderfälle",
+        "h2": "Question Tags: Die Sonderfälle",
         "body": "Ein paar Formen folgen nicht der Grundregel und müssen einfach gelernt werden.",
         "list": [
           "<em>I am</em> → <strong>aren't I?</strong> — <em>I'm right, <strong>aren't I</strong>?</em> (nicht <em>amn't I</em>)",
@@ -4917,7 +4917,7 @@
         ]
       },
       {
-        "h2": "Die Intonation entscheidet über die Bedeutung",
+        "h2": "Question Tags: Die Intonation entscheidet über die Bedeutung",
         "body": "Derselbe Tag kann zwei ganz verschiedene Dinge bedeuten — je nachdem, ob die Stimme am Ende steigt oder fällt.",
         "list": [
           "<strong>Fallende</strong> Stimme: Man ist sich sicher und erwartet Zustimmung. <em>Lovely weather, isn't it?</em> ist keine echte Frage.",
@@ -4927,7 +4927,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Question Tags: Typische Fehler deutscher Lernender",
         "body": "Weil das Deutsche mit einem einzigen Wort auskommt, entstehen dieselben Fehler immer wieder.",
         "list": [
           "<strong>Ein Einheitswort benutzt.</strong> <em>You are coming, or?</em> ✗ oder <em>…, no?</em> ✗ → <em>…, <strong>aren't you</strong>?</em> ✓",
@@ -4940,7 +4940,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Die Grundregel",
+        "title": "Question Tags: Übung 1 — Die Grundregel",
         "intro": "Positiver Satz verlangt einen negativen Tag und umgekehrt.",
         "items": [
           {
@@ -5006,7 +5006,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Welches Hilfsverb?",
+        "title": "Question Tags: Übung 2 — Welches Hilfsverb?",
         "intro": "Ohne Hilfsverb im Satz springt do, does oder did ein.",
         "items": [
           {
@@ -5072,7 +5072,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Die Sonderfälle",
+        "title": "Question Tags: Übung 3 — Die Sonderfälle",
         "intro": "I am, Let's, der Imperativ und there is folgen eigenen Regeln.",
         "items": [
           {
@@ -5128,7 +5128,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Versteckte Verneinungen und Pronomen",
+        "title": "Question Tags: Übung 4 — Versteckte Verneinungen und Pronomen",
         "intro": "never, nobody und nothing machen den Satz negativ; das Subjekt wird immer zum Pronomen.",
         "items": [
           {
@@ -5248,7 +5248,7 @@
     ],
     "sections": [
       {
-        "h2": "Der Backshift: eine Stufe zurück",
+        "h2": "Indirekte Rede: Der Backshift — eine Stufe zurück",
         "body": "Steht das einleitende Verb in der Vergangenheit, rutscht die Zeitform der wörtlichen Rede um eine Stufe nach hinten.",
         "list": [
           "Simple Present → <strong>Simple Past</strong>: <em>„I work here.“ → He said he <strong>worked</strong> there.</em>",
@@ -5270,7 +5270,7 @@
         ]
       },
       {
-        "h2": "Wann der Backshift entfällt",
+        "h2": "Indirekte Rede: Wann der Backshift entfällt",
         "body": "Der Backshift ist keine Pflicht, wenn das einleitende Verb im Präsens steht oder die Aussage <strong>weiterhin gilt</strong>.",
         "list": [
           "Einleitendes Verb im Präsens: <em>He <strong>says</strong> he <strong>is</strong> tired.</em> — keine Verschiebung.",
@@ -5280,7 +5280,7 @@
         ]
       },
       {
-        "h2": "Zeit- und Ortsangaben verschieben",
+        "h2": "Indirekte Rede: Zeit- und Ortsangaben verschieben",
         "body": "Weil der Zeitpunkt des Berichtens ein anderer ist als der des Sprechens, ändern sich viele Angaben mit.",
         "list": [
           "<em>now</em> → <strong>then</strong> · <em>today</em> → <strong>that day</strong> · <em>tonight</em> → <strong>that night</strong>",
@@ -5302,7 +5302,7 @@
         ]
       },
       {
-        "h2": "Aufforderungen und typische Fehler",
+        "h2": "Indirekte Rede: Aufforderungen und typische Fehler",
         "body": "Bitten und Befehle werden mit dem <strong>Infinitiv mit to</strong> wiedergegeben, nicht mit einem that-Satz.",
         "list": [
           "Aufforderung: <em>„Close the door.“ → She told me <strong>to close</strong> the door.</em>",
@@ -5315,7 +5315,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Der Backshift",
+        "title": "Indirekte Rede: Übung 1 — Der Backshift",
         "intro": "Das einleitende Verb steht in der Vergangenheit — schiebe die Zeitform eine Stufe zurück.",
         "items": [
           {
@@ -5381,7 +5381,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Modalverben",
+        "title": "Indirekte Rede: Übung 2 — Modalverben",
         "intro": "will, can, may und must haben eigene Ersatzformen.",
         "items": [
           {
@@ -5437,7 +5437,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Zeit- und Ortsangaben",
+        "title": "Indirekte Rede: Übung 3 — Zeit- und Ortsangaben",
         "intro": "Der Berichtszeitpunkt ist ein anderer — die Angaben verschieben sich mit.",
         "items": [
           {
@@ -5493,7 +5493,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Fragen und Aufforderungen",
+        "title": "Indirekte Rede: Übung 4 — Fragen und Aufforderungen",
         "intro": "Indirekte Fragen haben Aussagesatzstellung; Aufforderungen stehen im Infinitiv mit to.",
         "items": [
           {
@@ -5623,7 +5623,7 @@
     ],
     "sections": [
       {
-        "h2": "Die -ly-Bildung und ihre Schreibweisen",
+        "h2": "Adjektive & Adverbien: Die -ly-Bildung und ihre Schreibweisen",
         "body": "Die meisten Adverbien entstehen, indem man <strong>-ly</strong> an das Adjektiv hängt. Ein paar Endungen ändern dabei die Schreibweise.",
         "list": [
           "Normalfall: <em>quick → quick<strong>ly</strong>, careful → careful<strong>ly</strong></em>.",
@@ -5634,7 +5634,7 @@
         ]
       },
       {
-        "h2": "Adjektiv oder Adverb? Die Entscheidungsfrage",
+        "h2": "Adjektive & Adverbien: Adjektiv oder Adverb? Die Entscheidungsfrage",
         "body": "Frage dich, <strong>was</strong> das Wort näher bestimmt: ein Nomen oder eine Handlung.",
         "list": [
           "Beschreibt es ein Nomen → <strong>Adjektiv</strong>: <em>a <strong>loud</strong> noise</em>.",
@@ -5645,7 +5645,7 @@
         ]
       },
       {
-        "h2": "Nach be, seem, look und taste steht ein Adjektiv",
+        "h2": "Adjektive & Adverbien: Nach be, seem, look und taste steht ein Adjektiv",
         "body": "Manche Verben beschreiben keinen Vorgang, sondern einen <strong>Zustand</strong> oder eine <strong>Wahrnehmung</strong>. Nach ihnen steht das Adjektiv, weil es sich auf das Subjekt bezieht.",
         "list": [
           "Betroffen sind: <em>be, become, get, seem, appear, look, feel, sound, taste, smell, stay, remain</em>.",
@@ -5656,7 +5656,7 @@
         ]
       },
       {
-        "h2": "Die unregelmäßigen Formen",
+        "h2": "Adjektive & Adverbien: Die unregelmäßigen Formen",
         "body": "Eine kleine Gruppe bildet das Adverb nicht mit -ly — und einige Wörter ändern mit -ly ihre Bedeutung völlig.",
         "list": [
           "<em>good</em> → Adverb <strong>well</strong>: <em>a <strong>good</strong> singer</em> / <em>she sings <strong>well</strong></em>.",
@@ -5679,7 +5679,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Adjektive & Adverbien: Typische Fehler deutscher Lernender",
         "body": "Fast alle Fehler entstehen daraus, dass das Deutsche Adjektiv und Adverb gleich schreibt.",
         "list": [
           "<strong>Adjektiv statt Adverb.</strong> <em>She sings good.</em> ✗ → <em>She sings <strong>well</strong>.</em> ✓",
@@ -5692,7 +5692,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Adjektiv oder Adverb?",
+        "title": "Adjektive & Adverbien: Übung 1 — Adjektiv oder Adverb?",
         "intro": "Frage dich, ob ein Nomen oder eine Handlung näher bestimmt wird.",
         "items": [
           {
@@ -5758,7 +5758,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Nach be, seem, look und taste",
+        "title": "Adjektive & Adverbien: Übung 2 — Nach be, seem, look und taste",
         "intro": "Nach Verben der Wahrnehmung und des Zustands steht das Adjektiv.",
         "items": [
           {
@@ -5814,7 +5814,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Unregelmäßige Formen",
+        "title": "Adjektive & Adverbien: Übung 3 — Unregelmäßige Formen",
         "intro": "fast, hard und late bleiben gleich; hardly und lately bedeuten etwas anderes.",
         "items": [
           {
@@ -5880,7 +5880,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Steigerung",
+        "title": "Adjektive & Adverbien: Übung 4 — Steigerung",
         "intro": "Kurze Wörter nehmen -er/-est, lange more/most. Achte auf die unregelmäßigen Formen.",
         "items": [
           {
@@ -6010,7 +6010,7 @@
     ],
     "sections": [
       {
-        "h2": "Warum die Bedeutung nicht zu erraten ist",
+        "h2": "Phrasal Verbs: Warum die Bedeutung nicht zu erraten ist",
         "body": "Bei den meisten Phrasal Verbs ergibt die Summe der Teile nicht die Bedeutung des Ganzen. Man lernt sie deshalb wie <strong>Vokabeln</strong>, nicht wie Grammatik.",
         "list": [
           "<em>give</em> = geben, aber <em>give up</em> = aufgeben, <em>give in</em> = nachgeben, <em>give away</em> = verschenken.",
@@ -6031,7 +6031,7 @@
         ]
       },
       {
-        "h2": "Die Pronomen-Regel",
+        "h2": "Phrasal Verbs: Die Pronomen-Regel",
         "body": "Das ist die Regel, an der die meisten Aufgaben hängen: Ein <strong>Pronomen</strong> als Objekt muss bei trennbaren Verben <strong>zwischen</strong> Verb und Partikel stehen.",
         "list": [
           "Richtig: <em>Turn <strong>it</strong> off.</em> · <em>Pick <strong>me</strong> up at eight.</em> · <em>Throw <strong>them</strong> away.</em>",
@@ -6064,7 +6064,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Phrasal Verbs: Typische Fehler deutscher Lernender",
         "body": "Die Fehler kommen fast immer aus der Wortstellung oder aus einer wörtlichen Übersetzung.",
         "list": [
           "<strong>Pronomen hinten gestellt.</strong> <em>Switch off it.</em> ✗ → <em>Switch <strong>it</strong> off.</em> ✓",
@@ -6077,7 +6077,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — Die richtige Bedeutung",
+        "title": "Phrasal Verbs: Übung 1 — Die richtige Bedeutung",
         "intro": "Wähle das Phrasal Verb, das in den Satz passt.",
         "items": [
           {
@@ -6143,7 +6143,7 @@
         ]
       },
       {
-        "title": "Übung 2 — Die Pronomen-Regel",
+        "title": "Phrasal Verbs: Übung 2 — Die Pronomen-Regel",
         "intro": "Bei trennbaren Verben steht ein Pronomen immer zwischen Verb und Partikel.",
         "items": [
           {
@@ -6199,7 +6199,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Trennbar oder untrennbar?",
+        "title": "Phrasal Verbs: Übung 3 — Trennbar oder untrennbar?",
         "intro": "Prüfe zuerst, ob Verb und Partikel getrennt werden dürfen.",
         "items": [
           {
@@ -6255,7 +6255,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Feste Wendungen und Formen",
+        "title": "Phrasal Verbs: Übung 4 — Feste Wendungen und Formen",
         "intro": "Achte auf die Form nach dreiteiligen Verben und auf die richtige Partikel.",
         "items": [
           {
@@ -6429,7 +6429,7 @@
         ]
       },
       {
-        "h2": "Verb + Präposition — feste Verbindungen",
+        "h2": "Präpositionen: Verb + Präposition — feste Verbindungen",
         "body": "Viele englische Verben haben eine feste Präposition, die man auswendig lernen muss — eine Übersetzung aus dem Deutschen hilft hier selten.",
         "list": [
           "<em>listen <strong>to</strong></em> — „Hör mir zu“ = <em>Listen <strong>to</strong> me.</em> (nicht <em>listen me</em>)",
@@ -6442,7 +6442,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Präpositionen: Typische Fehler deutscher Lernender",
         "body": "Die meisten Fehler entstehen, weil man die deutsche Präposition eins zu eins übersetzt — das funktioniert fast nie.",
         "list": [
           "✗ „I go <em>to</em> home.“ → ✓ „I go home.“ — nach <em>home</em> kein <em>to</em>.",
@@ -6458,7 +6458,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — in, on oder at? (Ort)",
+        "title": "Präpositionen: Übung 1 — in, on oder at? (Ort)",
         "intro": "Wähle die richtige Ortspräposition.",
         "items": [
           {
@@ -6524,7 +6524,7 @@
         ]
       },
       {
-        "title": "Übung 2 — in, on oder at? (Zeit)",
+        "title": "Präpositionen: Übung 2 — in, on oder at? (Zeit)",
         "intro": "Wähle die richtige Zeitpräposition.",
         "items": [
           {
@@ -6590,7 +6590,7 @@
         ]
       },
       {
-        "title": "Übung 3 — Richtung und Bewegung",
+        "title": "Präpositionen: Übung 3 — Richtung und Bewegung",
         "intro": "Wähle die richtige Präposition für Bewegung und Richtung.",
         "items": [
           {
@@ -6656,7 +6656,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Verb + Präposition",
+        "title": "Präpositionen: Übung 4 — Verb + Präposition",
         "intro": "Wähle die feste Präposition, die zum Verb gehört.",
         "items": [
           {
@@ -6792,7 +6792,7 @@
     ],
     "sections": [
       {
-        "h2": "a oder an? — Es geht um den Klang, nicht den Buchstaben",
+        "h2": "Artikel: a oder an? — Es geht um den Klang, nicht den Buchstaben",
         "body": "Das ist die einfachste Regel, aber der Trick steckt im Detail: Es kommt auf den <strong>Klang</strong> an, nicht auf den Buchstaben.",
         "list": [
           "<strong>a</strong> vor Konsonantklang: <em>a cat, a house, a European city</em> (klingt wie „ju“), <em>a university</em> (klingt wie „ju“), <em>a one-way street</em> (klingt wie „w“).",
@@ -6842,7 +6842,7 @@
         ]
       },
       {
-        "h2": "Typische Fehler deutscher Lernender",
+        "h2": "Artikel: Typische Fehler deutscher Lernender",
         "body": "Fast alle kommen daher, dass man den deutschen Artikel eins zu eins übersetzt.",
         "list": [
           "✗ „I like <em>the</em> football.“ → ✓ „I like football.“ — allgemeine Sportart, kein Artikel.",
@@ -6858,7 +6858,7 @@
     ],
     "practiceGroups": [
       {
-        "title": "Übung 1 — a oder an?",
+        "title": "Artikel: Übung 1 — a oder an?",
         "intro": "Entscheide nach dem Klang des folgenden Worts.",
         "items": [
           {
@@ -7046,7 +7046,7 @@
         ]
       },
       {
-        "title": "Übung 4 — Geografie und Fehlerkorrektur",
+        "title": "Artikel: Übung 4 — Geografie und Fehlerkorrektur",
         "intro": "Entscheide, ob <em>the</em> stehen muss oder nicht.",
         "items": [
           {

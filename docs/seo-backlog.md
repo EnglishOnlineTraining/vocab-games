@@ -288,7 +288,7 @@ Baseline and reasoning: `docs/gsc-review-2026-10-06.md`.
 Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
 1–5. Done (#109, #274): topic-named headings on the pilot pages, heading lint, sub-query maps
    (`docs/topic-subquery-maps.md`), `dateModified` on all topics, direct-answer openers on all 14
-   long openers. Rolling headings out beyond the pilots waits on item 7's data.
+   long openers. ✅ 2026-12-23: headings rolled out to all 18 topics (Shaun, after the title test).
 6. Done: the heading rule is in `.claude/skills/eol-blog-writer/SKILL.md`.
 7. **AI answer tracking · Shaun, monthly.** Log 5–10 target queries (AI Overview/Mode shown? we
    cited? which section? who wins?) in `docs/gsc-review-*.md`, and export Bing Webmaster → AI
