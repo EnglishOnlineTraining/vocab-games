@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /*
- * check-topic-headings.js — on a pilot topic page, every H2/H3 names the topic.
+ * check-topic-headings.js — on every topic page, every H2/H3 names the topic.
  *
  * AI search splits a page into chunks and may carry only the nearest headings
  * with each one, so a heading like "Typische Fehler" loses the topic the moment
@@ -49,4 +49,4 @@ if (errors.length) {
   console.error('check-topic-headings: ' + errors.length + ' heading(s) need the topic name.');
   process.exit(1);
 }
-console.log('check-topic-headings: ' + checked + ' heading(s) on ' + PILOT.size + ' pilot topic page(s) name their topic.');
+console.log('check-topic-headings: ' + checked + ' heading(s) on ' + PILOT.size + ' topic page(s) name their topic.');

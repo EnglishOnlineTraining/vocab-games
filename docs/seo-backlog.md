@@ -37,7 +37,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 | Pending |
 | 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 | Pending |
 | 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Pending |
-| 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Pending |
+| 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Done 2026-12-23: retitled pages ~8x citations, pages not retitled +20%; gate met, rollout is Shaun's call |
 | 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Pending |
 | Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) and the free-report gaps (26.8: Generative AI report baseline, Bing Keyword Research, Trends, PageSpeed, Rich Results) | 10.7, 18.7, 21, 26 | Pending |
 | 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
@@ -288,7 +288,7 @@ Baseline and reasoning: `docs/gsc-review-2026-10-06.md`.
 Treat as good practice (the Vertex-signals link to AI Mode is unconfirmed).
 1–5. Done (#109, #274): topic-named headings on the pilot pages, heading lint, sub-query maps
    (`docs/topic-subquery-maps.md`), `dateModified` on all topics, direct-answer openers on all 14
-   long openers. Rolling headings out beyond the pilots waits on item 7's data.
+   long openers. ✅ 2026-12-23: headings rolled out to all 18 topics (Shaun, after the title test).
 6. Done: the heading rule is in `.claude/skills/eol-blog-writer/SKILL.md`.
 7. **AI answer tracking · Shaun, monthly.** Log 5–10 target queries (AI Overview/Mode shown? we
    cited? which section? who wins?) in `docs/gsc-review-*.md`, and export Bing Webmaster → AI
