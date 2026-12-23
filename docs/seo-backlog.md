@@ -64,7 +64,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | Blocked: Shaun [S] | Shaun picks which pair to publish | Shaun picks | 17.2 |
 | 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | ✅ 2026-12-23: the PDF linked from `property-management-vocabulary.html` has the same md5 as `docs/wp-downloads/property-vocabulary.pdf` (PR #559, merged 2026-12-20) | None | None | 9.4 |
 | 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Blocked: Shaun [S] | Decide the suffix pattern | Shaun | 8 B10 |
-| 16 | LinkedIn article "what to check before booking" (drafted in `docs/linkedin/`): Shaun posts; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts the article, then re-run the questions 8 weeks later | Shaun | 16 |
+| 16 | LinkedIn articles (`docs/linkedin/`): texts ready (PR #583, 2026-12-23), Shaun posts on 21 Jan and 4 Feb; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts on 21 Jan and 4 Feb 2027, then re-run the questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | ✅ 2026-12-23 (curl): the live meta description names no textbook | None | None | 8 |
 | 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | ✅ 2026-12-23 (curl): `/interactive-exercises-in-class-screens/` 301s to its post, which returns 200; the rule is not needed | None | None | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | ✅ 2026-12-23 (curl; redirect applied per PR #511): the `/wilkommen/…` URL 301s to `/willkommen/`, which returns 200 | None | None | 24.2 |
@@ -387,8 +387,8 @@ Source: Bing AI-topics opportunity queries (49, Grammar & Language Structure). B
 Scope: Business English team training only. Source figures are direction only.
 1. Done 11-07: LinkedIn cited in 1 of 12 buyer answers, us in 0. Go on narrowly.
 2. Done: profile in Person `sameAs`; `/business-english/` links the profile.
-3–4. **Article "what to check before booking" · drafted, Shaun posts** (`docs/linkedin/`). Native
-   full text, one link to the money page; prices are Shaun's call.
+3–4. **Articles "what to check before booking" and "AI: what to ask" · texts ready (PR #583, 2026-12-23),
+   Shaun posts on 21 Jan and 4 Feb 2027** (`docs/linkedin/`). Native full text, one link to the money page; prices are Shaun's call.
 5. Each post: one real, anonymised training example (rule 1).
 6. Cadence: 1 post a week, 1 article a month; review after 8 weeks.
 7. **Measure:** 8 weeks after posting, re-run the item-1 questions; check LinkedIn as a referrer.
@@ -813,7 +813,7 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
    are the chat-style questions people type word for word; feed them to Tier 10 (chunk-ready
    headings) and 15b (AI-citation gaps), answering on the page that already ranks, in its first
    lines. High impressions + zero clicks = a question we rank for but don't answer. Query scope
-   rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON).
+   rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON). **Checked 2026-12-23 (PR #582): no activities page changed, none to re-measure.** Query+page data (1 Aug 2025 – 4 Dec 2026): all zero-click questions with 10+ impressions (72 on `^(how|what|why|wie|was|warum)\b`; the pull doc says 119) rank on WordPress pages, none on `activities.`. Biggest: `what-is-the-simple-past/`, `/using-past-progressive/`, `/writing-emails-in-english/`; next step is question headings there (WordPress, Shaun's OK).
 8. **Free-report gaps (added 2026-12-08, from an outside "8 free SEO reports" list) · at the December pull.**
    Already covered: Search Console Performance (this tier, regex in 26.7), Bing AI Performance (10.7),
    Keyword Planner (ad hoc). Add these, all free:
