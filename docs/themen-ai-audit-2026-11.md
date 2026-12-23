@@ -184,3 +184,27 @@ crawled" date; no export in the repo says so). All 18 pages are now retitled exc
 re-measure (about 2026-12-05) therefore compares batch 1 (live since 2026-11-09) against batch 2
 (live from this merge) as a timing comparison, plus `artikel`/`past-perfect` apart. Batch-1 vs
 batch-2 citation counts in the next Bing AI Performance export are the evidence.
+
+## Result of the title test (read 2026-12-23, Bing AI Performance, Pages)
+
+Source: Bing Webmaster Tools AI Performance, Pages tab, read in the browser (no export). "Earlier" is
+the 3-month total (23 Sep – 20 Dec) minus the 30-day total (23 Nov – 20 Dec), so it covers
+23 Sep – 22 Nov and includes two weeks after batch 1 went live. Bing calls the data a sample.
+
+| Group | Earlier (61 days) | Last 30 days (28 days) | Per day, earlier → last 30 |
+|---|---|---|---|
+| Batch 1 (7 pages, live 9 Nov) | 76 | 318 | 1.2 → 11.4 |
+| Batch 2 (6 pages, live 14 Nov) | 85 | 309 | 1.4 → 11.0 |
+| Not retitled: passiv, simple-past, linking-words | 1,263 | 710 | 20.7 → 25.4 |
+| artikel, past-perfect, praepositionen | 0 | 0 | 0 → 0 |
+
+Per page, last 30 days: future-tenses 134, present-perfect 133, reported-speech 77, present-tenses 64,
+if-saetze 45, relativsaetze 44, past-progressive 38, phrasal-verbs 31, gerund-infinitiv 24,
+modalverben 19, adjektive-adverbien 10, question-tags 8. All 12 of the indexed-but-uncited pages from
+this audit are now cited, except `praepositionen`.
+
+**Reading:** the retitled pages rose about eightfold; the three pages that were not retitled rose
+about 20%, so the site-wide rise explains only a small part. Batch 1 and batch 2 ended at the same
+level, so the timing comparison shows no difference between them. `artikel` and `past-perfect`
+still have no citations (not crawled when last checked); `praepositionen`, the one "list" title, has
+none either. Gate 10.7 (4–6 weeks of data) is met; the evidence supports rolling the title pattern out.
