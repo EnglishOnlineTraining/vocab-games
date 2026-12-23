@@ -1,21 +1,35 @@
 # LinkedIn article: AI in language training: what to ask your provider
 
-Status: DRAFT for Shaun to post himself from his personal profile. Not posted.
+**Post on: Thursday 4 February 2027** (proposed date)
+
+Status: ready to paste. Shaun posts it from his personal profile. Not posted.
 Audience: HR and L&D buyers of corporate language training. Money page: `/business-english/`.
-Source: a public "AI Product Manager" job ad from a large language-travel company (seen 2026-11-24). Shaun's call 2026-11-25: do not name the company. Paraphrased, no direct quotes (a quote would make it searchable).
-Before posting: the catch rate (14/14, 2/2 controls, Sonnet, 2026-11-24) is real; re-run before posting if the rules changed.
 
----
+## Notes for Shaun (do not paste)
 
-**Title:** A major language school is hiring someone to check its AI. Your provider should be doing the same.
+- Post as a native LinkedIn article. Copy from GitHub's rendered view so headings, bold and the link carry over.
+- Paste the title into the headline field and everything under "Article text" into the body. Stop at the end of the file.
+- The company is not named and the ad is paraphrased, not quoted (your call, 2026-11-25).
 
-**Article text:**
+### Sources and checks (2026-12-23)
+
+- Job ad: https://jobs.ef.com/en/sites/ef/job/3910/ (posted 24/11/2026, still online on 23/12/2026). The old line "most of the ad is about quality" was wrong: quality is one of five duties.
+- Planted-mistake test: `node scripts/review-eval.js --model sonnet`, re-run 2026-12-23 (cases in `data/review-eval.json`). Re-run if the reviewer, `STYLE.md` or the model changes before posting.
+- "Automatic checks" was narrowed: the software does not catch a wrong answer key or German text (tested by planting both on a copy of the repo).
+- The AI review happens only when you ask for one, so the text no longer says every piece gets it.
+- **Please confirm before posting:** "I read the result" and "I check [AI feedback] before it is sent" are your statements; the repo cannot prove them.
+
+## Title (headline field)
+
+A language company's job ad asks when AI is good enough. Ask your training provider the same.
+
+## Article text (paste from here)
 
 If your language-training provider uses AI, ask one question: how do you know the AI output is right? A good provider can show you the checks. A weak one says "a teacher looks at it".
 
-This month one of the largest language-travel companies advertised a new role: an AI Product Manager. The job is to find where AI helps students, from the first enquiry to the booking. But most of the ad is about quality. The person must build test sets, collect failure cases, set guardrails and decide when a model's output is good enough to ship. The ad even asks for someone who brings a working prototype to a meeting, not a slide.
+In November 2026 a large international language-travel company advertised a new role: an AI Product Manager. The job is to find where AI makes the biggest difference for students, from their first enquiry to the booking and beyond. One duty in the ad stands out: define quality and measure it. The person is to work with engineers on test sets, success measures, failure cases and guardrails, and to know when a model's output is good enough to release. The company also wants someone who brings a prototype where others would bring a slide.
 
-That is the right order. First prove the output is correct. Then put it in front of learners.
+That is a good standard for training too: know the output is good enough before learners see it.
 
 ## Why this matters when you buy training
 
@@ -23,10 +37,10 @@ AI makes practice material fast and cheap. It also makes mistakes that look corr
 
 ## What I do
 
-I use AI every day to build practice material. Every piece goes through three checks before a learner sees it:
+I use AI to build practice material, and I check it in three ways:
 
-1. **Automatic checks.** Software rejects a page if the answer key does not match the options, if the scoring is missing, or if the wrong language appears.
-2. **An AI reviewer with a test.** A second AI model reviews each page against a written style contract. I test that reviewer with 14 pages that each contain a planted mistake (a wrong answer key, a second correct option, a wrong fact, a text above the learners' level) and 2 with a harmless change. It flags all 14 mistakes and approves both harmless changes.
+1. **Automatic checks.** Software checks that each new exercise page is connected to scoring, that results go to the right place and that nothing was left unfinished. It does not judge whether the English is right.
+2. **An AI reviewer with a test.** When I ask for a review, a separate AI reviewer checks the change against my written rules. I test that reviewer with 14 planted mistakes (such as a wrong answer key, a second correct option, a wrong fact or a text above the learners' level) and 2 harmless changes. It catches all 14 mistakes and approves both harmless changes.
 3. **A teacher.** I read the result. When AI drafts written feedback for a learner, I check it before it is sent.
 
 ## Five questions to ask your provider
@@ -39,4 +53,4 @@ I use AI every day to build practice material. Every piece goes through three ch
 
 A provider who answers all five clearly is using AI well. One who cannot answer the second question is guessing.
 
-If you want to see how this works for a real team, look at how we build [Business English training for companies](https://englishonline.training/business-english/).
+Planning training for your team? See how we build [Business English training for companies](https://englishonline.training/business-english/).
