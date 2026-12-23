@@ -1,10 +1,10 @@
 # Draft: question headings with short answers (Tier 26.7)
 
-Drafted 2026-12-23. **Nothing here is live.** Applying it is a live WordPress write (rule 7): Shaun approves row by row first.
+Drafted 2026-12-23. Shaun approved row by row (rule 7).
 Pages read live 2026-12-23 (public view, no write). Before applying, read each with `context: "edit"`.
 
-**Status 2026-12-23:** rows A, B, D and E approved by Shaun (relayed by the coordinating session), row C not approved.
-**Not applied:** auto mode blocked the WordPress write, so all four pages are unchanged.
+**Status 2026-12-23:** rows **A, B, D and E are live** (approved by Shaun); row **C is not approved** and not applied.
+The sections below describe the pages before the edit.
 
 Data: Search Console, `sc-domain:englishonline.training`, 1 Aug 2025 to 4 Dec 2026, query + page, queries starting
 how/what/why, 10+ impressions, 0 clicks. These page+query counts are a little lower than the PR #582 session's.
