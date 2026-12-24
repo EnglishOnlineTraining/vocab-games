@@ -64,6 +64,10 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    - Do not create git worktrees or new clones by hand.
    - A read-only look at main needs no branch: `git fetch`, then `git show origin/main:<path>`.
    - Do not use the old clone at `Claude Files/vocab-games`; it can be far behind.
+   - **One exception: keep it current.** Desktop sessions load `.claude/` (agents, skills, hooks, settings)
+     from the main clone, not from their worktree. It stays on `main` with no local edits. After merging a
+     PR that changes `.claude/`, run `git -C ~/Documents/GitHub/vocab-games pull --ff-only`. If it is not on
+     `main`, has local edits or the pull fails, change nothing and tell Shaun.
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).
    Never push to `main`. Open a PR only when Shaun asks (`/kimi fix` opens its own labelled PR).
