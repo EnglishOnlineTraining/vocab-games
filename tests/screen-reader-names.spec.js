@@ -21,7 +21,10 @@ for (let g = 0; g < GROUPS; g++) {
     for (const file of PAGES.filter((_, i) => i % GROUPS === g)) {
       await page.goto('/' + file);
       await page.addStyleTag({ content: '.step,.screen,.game-panel{display:block!important}' });
-      problems.push(...await page.evaluate((f) => {
+      problems.push(...await page.evaluate(async (f) => {
+        // exercise.js names fields a page builds after DOMContentLoaded in its next animation
+        // frame; ours is queued after that one, so the names are there when it fires.
+        await new Promise((done) => requestAnimationFrame(done));
         const bad = [...document.querySelectorAll('input:not([type=hidden],[type=button],[type=submit],[type=reset]),textarea,select')]
           .filter((e) => e.getClientRects().length && !e.closest('[aria-hidden=true]') &&
             !(e.getAttribute('aria-label') || '').trim() && !e.getAttribute('aria-labelledby') && !e.title &&
