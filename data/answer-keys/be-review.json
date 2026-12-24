@@ -6,25 +6,25 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "look forward to hearing from you",
-     "accept": [
-      "look forward to hearing from you"
-     ],
-     "label": "1. Formal closing"
-    },
-    "g2": {
-     "correct": "3+ years of marketing experience",
-     "accept": [
-      "3+ years of marketing experience"
-     ],
-     "label": "2. Experience required?"
-    },
-    "g3": {
      "correct": "trade-off",
      "accept": [
       "trade-off"
      ],
-     "label": "3. the"
+     "label": "1. the"
+    },
+    "g2": {
+     "correct": "look forward to hearing from you",
+     "accept": [
+      "look forward to hearing from you"
+     ],
+     "label": "2. Formal closing"
+    },
+    "g3": {
+     "correct": "Transition",
+     "accept": [
+      "Transition"
+     ],
+     "label": "3. \"Now let's turn to the budget forecast...\""
     },
     "g4": {
      "correct": "must",
@@ -34,18 +34,18 @@
      "label": "4. Breach notifications"
     },
     "g5": {
-     "correct": "Reaching agreement",
-     "accept": [
-      "Reaching agreement"
-     ],
-     "label": "5. \"A solution that works for both sides.\""
-    },
-    "g6": {
      "correct": "Values, behaviors, and work environment",
      "accept": [
       "Values, behaviors, and work environment"
      ],
-     "label": "6. What is company culture?"
+     "label": "5. What is company culture?"
+    },
+    "g6": {
+     "correct": "deposit",
+     "accept": [
+      "deposit"
+     ],
+     "label": "6. The tenant paid a security"
     },
     "g7": {
      "correct": "The CEO",
@@ -55,11 +55,11 @@
      "label": "7. Who is at the top?"
     },
     "g8": {
-     "correct": "deposit",
+     "correct": "It increases engagement and innovation",
      "accept": [
-      "deposit"
+      "It increases engagement and innovation"
      ],
-     "label": "8. The tenant paid a security"
+     "label": "8. Main benefit of Theory Y?"
     }
    }
   },
@@ -68,60 +68,60 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "It increases engagement and innovation",
-     "accept": [
-      "It increases engagement and innovation"
-     ],
-     "label": "1. Main benefit of Theory Y?"
-    },
-    "g2": {
-     "correct": "Transition",
-     "accept": [
-      "Transition"
-     ],
-     "label": "2. \"Now let's turn to the budget forecast...\""
-    },
-    "g3": {
      "correct": "Unique Selling Proposition",
      "accept": [
       "Unique Selling Proposition"
      ],
-     "label": "3. What does USP stand for?"
+     "label": "1. What does USP stand for?"
     },
-    "g4": {
-     "correct": "coordination",
-     "accept": [
-      "coordination"
-     ],
-     "label": "4. Good"
-    },
-    "g5": {
+    "g2": {
      "correct": "Social",
      "accept": [
       "Social"
      ],
-     "label": "5. Rising eco-friendly product preference"
+     "label": "2. Rising eco-friendly product preference"
     },
-    "g6": {
+    "g3": {
+     "correct": "3+ years of marketing experience",
+     "accept": [
+      "3+ years of marketing experience"
+     ],
+     "label": "3. Experience required?"
+    },
+    "g4": {
+     "correct": "Reaching agreement",
+     "accept": [
+      "Reaching agreement"
+     ],
+     "label": "4. \"A solution that works for both sides.\""
+    },
+    "g5": {
      "correct": "To confirm the decisions and responsibilities",
      "accept": [
       "To confirm the decisions and responsibilities"
      ],
-     "label": "6. Purpose of Maya’s summary"
+     "label": "5. Purpose of Maya’s summary"
+    },
+    "g6": {
+     "correct": "Result",
+     "accept": [
+      "Result"
+     ],
+     "label": "6. Return on sales of 9.1 per cent"
     },
     "g7": {
+     "correct": "coordination",
+     "accept": [
+      "coordination"
+     ],
+     "label": "7. Good"
+    },
+    "g8": {
      "correct": "To show you are genuinely interested",
      "accept": [
       "To show you are genuinely interested"
      ],
-     "label": "7. Why research the company?"
-    },
-    "g8": {
-     "correct": "Two",
-     "accept": [
-      "Two"
-     ],
-     "label": "8. How many will attend the workshop?"
+     "label": "8. Why research the company?"
     }
    }
   },
@@ -130,46 +130,46 @@
    "multi": false,
    "gaps": {
     "g1": {
+     "correct": "Two",
+     "accept": [
+      "Two"
+     ],
+     "label": "1. How many will attend the workshop?"
+    },
+    "g2": {
      "correct": "Would",
      "accept": [
       "Would"
      ],
-     "label": "1. \""
-    },
-    "g2": {
-     "correct": "attached",
-     "accept": [
-      "attached"
-     ],
-     "label": "2. Please find the report"
+     "label": "2. \""
     },
     "g3": {
-     "correct": "competency",
-     "accept": [
-      "competency"
-     ],
-     "label": "3. An important"
-    },
-    "g4": {
      "correct": "deadline",
      "accept": [
       "deadline"
      ],
-     "label": "4. 15 November is a"
+     "label": "3. 15 November is a"
+    },
+    "g4": {
+     "correct": "attached",
+     "accept": [
+      "attached"
+     ],
+     "label": "4. Please find the report"
     },
     "g5": {
+     "correct": "That brings me to my final point",
+     "accept": [
+      "That brings me to my final point"
+     ],
+     "label": "5. \""
+    },
+    "g6": {
      "correct": "should",
      "accept": [
       "should"
      ],
-     "label": "5. Employees"
-    },
-    "g6": {
-     "correct": "Making a proposal",
-     "accept": [
-      "Making a proposal"
-     ],
-     "label": "6. \"We'd like to suggest a price of €50...\""
+     "label": "6. Employees"
     },
     "g7": {
      "correct": "vision",
@@ -179,11 +179,11 @@
      "label": "7. Describes what the company wants to become"
     },
     "g8": {
-     "correct": "department",
+     "correct": "eviction",
      "accept": [
-      "department"
+      "eviction"
      ],
-     "label": "8. Finance"
+     "label": "8. The landlord began"
     }
    }
   }
