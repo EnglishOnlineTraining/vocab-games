@@ -95,6 +95,7 @@ Other files cite these by number: **never renumber them**; add new rules at the 
     warning, a confirm) may stop the time-up hand-in; gates apply to the Submit button only. On
     2026-12-07 the uni writing tasks blocked it and live students' work was not sent. A new timed page
     must be added to `TIMED` in `tests/exam-pages.spec.js` (the test fails until it is).
+15. **Delegate broad repo searches to Explore and required checks to test-runner. Do single-file lookups directly.**
 
 ## The nine learning-design rules — apply to ALL learning material (Shaun, 2026-11-30)
 
