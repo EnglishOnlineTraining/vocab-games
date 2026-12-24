@@ -1,0 +1,213 @@
+{
+ "unit": "be-mercedes-change-turnaround",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "False",
+     "accept": [
+      "False"
+     ],
+     "label": "1. Recall was only about the brakes",
+     "why": "The text names batteries and alternators as well as brakes."
+    },
+    "g2": {
+     "correct": "True",
+     "accept": [
+      "True"
+     ],
+     "label": "2. CORE started before the recall",
+     "why": "CORE began in February 2005; the recall came in March 2005."
+    },
+    "g3": {
+     "correct": "The text does not say",
+     "accept": [
+      "The text does not say"
+     ],
+     "label": "3. Measures came from factory workers",
+     "why": "The text gives the number of measures, but not who suggested them."
+    },
+    "g4": {
+     "correct": "False",
+     "accept": [
+      "False"
+     ],
+     "label": "4. CORE took longer than planned",
+     "why": "It finished three months ahead of schedule."
+    },
+    "g5": {
+     "correct": "True",
+     "accept": [
+      "True"
+     ],
+     "label": "5. Return on sales more than doubled",
+     "why": "It rose from 3.5 to 9.1 per cent, which is more than twice as much."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "a request to bring a product back because it has a fault",
+     "accept": [
+      "a request to bring a product back because it has a fault"
+     ],
+     "label": "1. a recall",
+     "why": "A company recalls a product when a fault must be repaired."
+    },
+    "g2": {
+     "correct": "an action taken to reach a goal",
+     "accept": [
+      "an action taken to reach a goal"
+     ],
+     "label": "2. a measure",
+     "why": "In business, measures are actions, such as cutting material costs."
+    },
+    "g3": {
+     "correct": "because you choose to",
+     "accept": [
+      "because you choose to"
+     ],
+     "label": "3. voluntarily",
+     "why": "If you leave voluntarily, you agree to go; nobody forces you."
+    },
+    "g4": {
+     "correct": "earlier than planned",
+     "accept": [
+      "earlier than planned"
+     ],
+     "label": "4. ahead of schedule",
+     "why": "CORE was due to end in December but finished three months earlier."
+    },
+    "g5": {
+     "correct": "profit as a percentage of sales",
+     "accept": [
+      "profit as a percentage of sales"
+     ],
+     "label": "5. return on sales",
+     "why": "The text explains it as the profit left from every €100 of sales."
+    },
+    "g6": {
+     "correct": "Could you explain what you mean by that?",
+     "accept": [
+      "Could you explain what you mean by that?"
+     ],
+     "label": "6. Recall from Business Meetings: ask for clarification",
+     "why": "From Business Meetings: this polite question asks for clarification."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "made",
+     "accept": [
+      "made"
+     ],
+     "label": "1. Last year, the bakery chain Kornhof ___ a loss of €2 million.",
+     "why": "The partnership is “make a loss”."
+    },
+    "g2": {
+     "correct": "launched",
+     "accept": [
+      "launched"
+     ],
+     "label": "2. In January, the new director ___ a programme to save money.",
+     "why": "You launch a programme, a product or a campaign."
+    },
+    "g3": {
+     "correct": "cut",
+     "accept": [
+      "cut"
+     ],
+     "label": "3. The company did not want to ___ jobs, so it looked for other savings.",
+     "why": "The partnership is “cut jobs”."
+    },
+    "g4": {
+     "correct": "reduce",
+     "accept": [
+      "reduce"
+     ],
+     "label": "4. It changed its suppliers to ___ the cost of flour and energy.",
+     "why": "The partnership is “reduce the cost of something”."
+    },
+    "g5": {
+     "correct": "of",
+     "accept": [
+      "of"
+     ],
+     "label": "5. The new ovens were ready two weeks ahead ___ schedule.",
+     "why": "The fixed phrase is “ahead of schedule”."
+    },
+    "g6": {
+     "correct": "to",
+     "accept": [
+      "to"
+     ],
+     "label": "6. By December, the return on sales had risen from 1 per cent ___ 5 per cent.",
+     "why": "Use “from … to …” for the start and end figures."
+    }
+   }
+  },
+  "exD": {
+   "prefix": "exD-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "Problem",
+     "accept": [
+      "Problem"
+     ],
+     "label": "1. 1.3 million cars checked",
+     "why": "The recall was part of the difficult situation at the start."
+    },
+    "g2": {
+     "correct": "Action",
+     "accept": [
+      "Action"
+     ],
+     "label": "2. Money for employees who left",
+     "why": "This was something the company did to lower its costs."
+    },
+    "g3": {
+     "correct": "Result",
+     "accept": [
+      "Result"
+     ],
+     "label": "3. Record car sales",
+     "why": "Record sales came at the end, in 2007."
+    },
+    "g4": {
+     "correct": "Action",
+     "accept": [
+      "Action"
+     ],
+     "label": "4. Faster production",
+     "why": "Faster production was one of the CORE measures."
+    },
+    "g5": {
+     "correct": "Problem",
+     "accept": [
+      "Problem"
+     ],
+     "label": "5. Cost of reorganising Smart",
+     "why": "This cost was one reason for the loss in 2005."
+    },
+    "g6": {
+     "correct": "Result",
+     "accept": [
+      "Result"
+     ],
+     "label": "6. Return on sales of 9.1 per cent",
+     "why": "The higher return shows the effect of the changes."
+    }
+   }
+  }
+ }
+}
