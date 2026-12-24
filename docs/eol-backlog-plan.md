@@ -3,7 +3,7 @@
 _Site content, WordPress pages and posts, email capture, exam-material facts and the IELTS section.
 Owners: **CC** = Claude Code (repo + WordPress.com MCP, site 65893384); **Shaun** = decision or
 wp-admin. Every live WordPress edit needs Shaun's OK (`CLAUDE.md` rule 7); WordPress traps are in
-`docs/claude-reference/traps.md`. Other areas have their own files; `docs/backlog.md` is the index (rules for every backlog are there). **Last reviewed 2026-12-23.**_
+`docs/claude-reference/traps.md`. Other areas have their own files; `docs/backlog.md` is the index (rules for every backlog are there). **Last reviewed 2026-12-24.**_
 
 _Condensed 2026-11-15. Folded in: `docs/wordpress-todo.md` (now deleted). Moved out: the stale copy
 of SEO Tiers 9–13 (their four facts not already in `seo-backlog.md` went there) and the repo-health
@@ -14,14 +14,8 @@ old text: `git show dda0f4a1:docs/eol-backlog-plan.md` and `…:docs/wordpress-t
 
 | # | Item | Owner | Status | Next action | Waits on | Section |
 |---|---|---|---|---|---|---|
-| 1 | ✅ **Organization node `pm.me` (last remnant): retire `englishonlinetraining@pm.me` everywhere it still shows** (rule 3). Done: MailerLite reply-to and Apps Script result emails switched to `learn@` 2026-11-29; privacy policy (page 346) 2026-11-16; main-site `/llms.txt` (checked live 2026-12-01). **Done, checked live 2026-12-21 (PR #568): the homepage Organization node has no `pm.me`.** The rest of Tier 8 A2 (`@type`, description, phone, street) stays open in `seo-backlog.md` | Shaun | ✅ 2026-12-21 (checked live) | None | Shaun | Contact address |
-| 6b | ✅ 2026-12-06 (PR #511): post 2489 column softened to "Task words you often meet at this level" plus a note under the table. **Checked live 2026-12-21 (PR #568): the page reads "often meet at this level" and has no AFB column.** Was: post 2489 AFB column decision. Soften to "typical level" or drop the per-operator AFB column (Shaun; edit via API, `context: "edit"`). The edit is in the 5 Dec pending WP edits (`wp-pending-edits-2026-11-23.md`) | Shaun | ✅ 2026-12-06 (PR #511); checked live 2026-12-23: the table header is "Task words you often meet at this level", no AFB column | None | None | Exam material |
 | 9 | Plan upgrade (301s, no ads, plugins): deferred until daily users grow | Shaun | Parked | Revisit when daily users grow (Shaun to set a date) | Shaun | Decisions |
-| 11b | **Open:** find and repoint outside Calendly links (profiles, email signature, directory listings) to `/book-a-lesson/` or a MailerLite form (Shaun); GA Acquisition filtered to page path `sptrezise` shows the sources | Shaun | Blocked: Shaun [S] | Check GA Acquisition filtered to `sptrezise`; repoint each outside link | Shaun | Decisions |
-| 13 | **November 2026 website report, WordPress items** (1 Dec 2026; detail and numbers in `seo-backlog.md` Tier 29): (a) rewrite title and meta of the Zusammenfassung post (2032, after the 12-05 freeze) and of `mediation-englisch-abitur-verstehen`, `abitur-englisch-2027-aenderungen` (2520), `afb-123-explained`, `englisch-aufsatz-fehler-vermeiden`; (b) good-vs-bad emails page (1167, frozen to 12-05): add a "bad email examples" PDF and use the new keyword phrases in H2s and FAQ; (c) two 2023 posts with impressions and no clicks (`/willkommen/vor-und-nachteile-…`, `/welcome/blog-posts/pros-cons…`): update or redirect (rule 9); (d) check the three `-2` / undated duplicates and add a 301 or canonical; (e) 301 `/book-a-lesson/` and `/welcome/book-a-lesson/` (both 404 in the report) to a live corporate-training or contact page. **Conflict to check:** row 11 says page 168 `/book-a-lesson/` is live; the report says it returns 404. **Checked live 2026-12-23 (partly done):** `/book-a-lesson/` returns 200, so the conflict is settled; `/welcome/book-a-lesson/` 301s to it (e, done); `/welcome/blog-posts/pros-cons…` 301s to a live post (c, redirect done); the 2032 title is live (a, 2032 only); the bad-email PDF link on 1167 returns 200 (b). Not checked: the other (a) titles, (c) `/willkommen/…`, (d). Row stays open for those. | Shaun, CC | Blocked: Shaun [S] | CC drafts each edit, Shaun OKs it; settle the 168 `/book-a-lesson/` live-vs-404 conflict first | Shaun OKs each edit, CC drafts | WordPress |
-| 14 | **GA4 clean-up and key events** (1 Dec 2026; detail in `engineering-backlog.md` items 19–23): binned property 348756192, key events for `payhip_click` and `mailerlite_click` in 343028725 (done 2026-12-04: `file_download` is now a key event), the Ads booking conversion, the Internal Traffic filter (done 2026-12-04: the Ahrefs alert country is now Germany) | Shaun | Blocked: Shaun [S] | Mark `payhip_click` and `mailerlite_click` as key events; then the remaining items in engineering #19–22 | Shaun | Analytics |
-| ~~15~~ | ~~ESL double opt-in decision~~ ✅ 2026-12-06 (PR #513): form EOL Task Capture — ESL (206105745812358613, double opt-in) on the six `esl-*` pages; API-join path removed. Merge, then do one real test signup | Shaun | Email capture |
-| 16 | ✅ `lp-msa-writing-post`: Berlin's written MSA English exam tests writing (AV Prüfungen Nr. 17; Brandenburg's does not); post 3319 is scheduled for 2027-02-02 10:54 with featured image 3321 (done 2026-12-24, Shaun OK) (PR #586) | Shaun | ✅ 2026-12-24 | None | None | WordPress |
+| 14 | **GA4 clean-up:** star `payhip_click` as a key event once it first fires (link live, PR #562). The rest is done (2026-12-21, per dashboard) | Shaun | Blocked: Shaun [S] | Star it in GA4 admin | First `payhip_click` event | Analytics |
 
 ## Decisions that stand
 
@@ -55,6 +49,12 @@ _Reviewed 2026-12-04 — all still current._
 
 ## Recently done (content)
 
+✅ 2026-12-24 — #16 `lp-msa-writing-post`: Berlin's written MSA English exam tests writing (AV Prüfungen Nr. 17; Brandenburg's does not); post 3319 scheduled for 2027-02-02 10:54 with featured image 3321, Shaun OK (PR #586). (WordPress)
+✅ 2026-12-21 — #1 `englishonlinetraining@pm.me` retired everywhere it showed, homepage node checked live (PR #568); the rest of Tier 8 A2 stays open in `seo-backlog.md`. (Contact address)
+✅ 2026-12-06 — #6b post 2489 AFB column softened, checked live 2026-12-23 (PR #511). (Exam material)
+✅ 2026-12-21 — #11b outside Calendly links (per dashboard, 2026-12-21). (Decisions)
+✅ 2026-12-18 — #13 November report items (a)–(e): titles and meta, 1167 PDF and H2s, 2023 posts, duplicates (PR #508), `/book-a-lesson/` (curl 2026-12-24; per dashboard 2026-12-21). (WordPress)
+✅ 2026-12-21 — #15 ESL double opt-in form (PR #513) and Shaun's live test signup (PR #560; per dashboard). (Email capture)
 ✅ 2026-12-04 — #3 MailerLite delivery automations: all 8 forms test-signed-up and confirmed; Lead Magnet Delivery now branches on a `freebie` field set at signup, with re-entry (PRs #500, #501); ESL welcome added and sent to the 3 ESL subscribers (PRs #502, #503). The ESL double opt-in question is Open #15. (Email capture)
 ✅ 2026-12-01 — #12 Klett named on four public pages: text/task credits and meta reworded; the photo-source credit on `8c-taxi-ride-nyc.html` kept by Shaun's decision (#477, rule 4). (Decisions)
 ✅ 2026-12-01 — #10 Page 380's title non-breaking space: dropped by Shaun. (WordPress)
@@ -109,7 +109,7 @@ request via `ielts-exercise-draft`.
 
 ### Email capture · mostly done
 Own `signup.js` forms on all lead magnets (2026-10-15, #145); MSA practise results carry a signup
-(#211); corporate opt-in on 1965 (2026-10-29). **Open:** none from the signup tests (Open #3 done 2026-12-04); ESL double opt-in is Open #15. The old homepage hero
+(#211); corporate opt-in on 1965 (2026-10-29). **Open:** none from the signup tests (Open #3 done 2026-12-04; ESL double opt-in #15 done). The old homepage hero
 button ("Let's start a conversation") went with the `pub/ixion` theme. Hero button to a MailerLite form: proposal 2026-11-23 (PR #430), `docs/wp-hero-button-proposal.md`; switch on Welcome Sequence — Website Subscribers first.
 
 **Live signup tests, 2026-12-04 (Open #3): all 8 forms submitted with Shaun's OK (option 1).** Test address `learn@englishonline.training`. Checked first, read-only:
@@ -151,10 +151,10 @@ confirmation step (Shaun; engineering-backlog item 25).
 `abitur-englisch-2027.html` checked against the Berlin Prüfungsschwerpunkte, Fachbrief 9 and the
 Brandenburg calendar (#112); invented statistics in 14 packs replaced with sourced ones, refreshed to
 Pew 2024 and Gallup 2026 (2026-10-13); all 12 Aims, Nations and Media pack texts re-checked and the
-false "Adapted from" bylines corrected (#364). **Open:** Open #6b.
+false "Adapted from" bylines corrected (#364). Open #6b done.
 
 ### Contact address switch (2026-10-16) · mostly done
 `learn@` receives mail; every repo page, `scripts/schema.js`, the generators, 1965, 1966, 1996 and
-2224 use it (#168 and later). **Open:** Open #1. MailerLite reply-to can't be set through the
+2224 use it (#168 and later). Open #1 done. MailerLite reply-to can't be set through the
 connector: open each email → Settings → Reply-to → `learn@englishonline.training`, and check
 Settings → Account → default sender. The IT drip already uses `learn@`.
