@@ -64,7 +64,7 @@ test('dashboard deletes drafts and SRS identity but retains schedules and other 
   await page.screenshot({ path: testInfo.outputPath('local-data-deleted.png'), fullPage: true });
 });
 
-test('resume banners display identity as text, never markup', async ({ page }, testInfo) => {
+test('resume banners display identity as text, never markup', async ({ page }) => {
   await page.addInitScript(() => {
     window.__resumeInjection = 0;
     try { localStorage.setItem('eol_consent', 'denied'); } catch (e) {}
@@ -82,7 +82,6 @@ test('resume banners display identity as text, never markup', async ({ page }, t
   await expect(banner).toContainText('<b>10c</b>');
   await expect(banner.locator('img, b')).toHaveCount(0);
   expect(await page.evaluate(() => window.__resumeInjection)).toBe(0);
-  await page.screenshot({ path: testInfo.outputPath('resume-identity-escaped.png') });
 });
 
 test('expired drafts are removed and navigation saves the new current step', async ({ page }, testInfo) => {

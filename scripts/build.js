@@ -282,7 +282,7 @@ function branchBase() {
   }
 }
 // index.html, activities.html and the *-activities.html hubs mix generated blocks (<!-- NAME:START ... NAME:END -->)
-// with hand-written copy (title, meta, H1, subtitle, intro prose). Reset only the blocks to the
+// with hand-written copy (title, meta, H1, subtitle, intro prose, filter script). Reset only the blocks to the
 // base; keep the branch's own file elsewhere, so a hand edit can land in a PR. ponytail: blocks
 // are matched by name and must not nest; a block missing at base is left as built.
 const keepsCopy = (f) => f === 'index.html' || /^([\w-]+-)?activities\.html$/.test(f);

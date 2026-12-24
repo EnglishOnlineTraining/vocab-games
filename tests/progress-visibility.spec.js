@@ -7,7 +7,7 @@ const { test, expect } = require('@playwright/test');
 
 const UNIT = '8c-going-west';
 
-test('homepage search link keeps its anchor and lands on the search box', async ({ page }, testInfo) => {
+test('homepage search link keeps its anchor and lands on the search box', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.addInitScript(() => { try { localStorage.setItem('eol_consent', 'denied'); } catch (e) {} });
@@ -19,7 +19,6 @@ test('homepage search link keeps its anchor and lands on the search box', async 
   expect(box.y).toBeLessThan(100);
   await page.locator('#hub-q').fill('Canada');
   await expect(page).toHaveURL(/\/activities\.html\?q=Canada#hub-q$/);
-  await page.screenshot({ path: testInfo.outputPath('search-anchor-mobile.png') });
 });
 
 test('progress is visible on the homepage, hubs and dashboard', async ({ page }, testInfo) => {
