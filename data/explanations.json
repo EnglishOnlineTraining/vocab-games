@@ -24882,5 +24882,142 @@
         "g8": {"label":"8. Australians don't have a white Christmas, ___?","correct":"do they","why":"A negative statement gets a positive question tag with the same auxiliary: do they."}
       }
     }
+  },
+ "be-mercedes-change-turnaround": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {
+     "label": "1. Recall was only about the brakes",
+     "correct": "False",
+     "why": "The text names batteries and alternators as well as brakes."
+    },
+    "g2": {
+     "label": "2. CORE started before the recall",
+     "correct": "True",
+     "why": "CORE began in February 2005; the recall came in March 2005."
+    },
+    "g3": {
+     "label": "3. Measures came from factory workers",
+     "correct": "The text does not say",
+     "why": "The text gives the number of measures, but not who suggested them."
+    },
+    "g4": {
+     "label": "4. CORE took longer than planned",
+     "correct": "False",
+     "why": "It finished three months ahead of schedule."
+    },
+    "g5": {
+     "label": "5. Return on sales more than doubled",
+     "correct": "True",
+     "why": "It rose from 3.5 to 9.1 per cent, which is more than twice as much."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {
+     "label": "1. a recall",
+     "correct": "a request to bring a product back because it has a fault",
+     "why": "A company recalls a product when a fault must be repaired."
+    },
+    "g2": {
+     "label": "2. a measure",
+     "correct": "an action taken to reach a goal",
+     "why": "In business, measures are actions, such as cutting material costs."
+    },
+    "g3": {
+     "label": "3. voluntarily",
+     "correct": "because you choose to",
+     "why": "If you leave voluntarily, you agree to go; nobody forces you."
+    },
+    "g4": {
+     "label": "4. ahead of schedule",
+     "correct": "earlier than planned",
+     "why": "CORE was due to end in December but finished three months earlier."
+    },
+    "g5": {
+     "label": "5. return on sales",
+     "correct": "profit as a percentage of sales",
+     "why": "The text explains it as the profit left from every €100 of sales."
+    },
+    "g6": {
+     "label": "6. Recall from Business Meetings: ask for clarification",
+     "correct": "Could you explain what you mean by that?",
+     "why": "From Business Meetings: this polite question asks for clarification."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "gaps": {
+    "g1": {
+     "label": "1. Last year, the bakery chain Kornhof ___ a loss of €2 million.",
+     "correct": "made",
+     "why": "The partnership is “make a loss”."
+    },
+    "g2": {
+     "label": "2. In January, the new director ___ a programme to save money.",
+     "correct": "launched",
+     "why": "You launch a programme, a product or a campaign."
+    },
+    "g3": {
+     "label": "3. The company did not want to ___ jobs, so it looked for other savings.",
+     "correct": "cut",
+     "why": "The partnership is “cut jobs”."
+    },
+    "g4": {
+     "label": "4. It changed its suppliers to ___ the cost of flour and energy.",
+     "correct": "reduce",
+     "why": "The partnership is “reduce the cost of something”."
+    },
+    "g5": {
+     "label": "5. The new ovens were ready two weeks ahead ___ schedule.",
+     "correct": "of",
+     "why": "The fixed phrase is “ahead of schedule”."
+    },
+    "g6": {
+     "label": "6. By December, the return on sales had risen from 1 per cent ___ 5 per cent.",
+     "correct": "to",
+     "why": "Use “from … to …” for the start and end figures."
+    }
+   }
+  },
+  "exD": {
+   "prefix": "exD-",
+   "gaps": {
+    "g1": {
+     "label": "1. 1.3 million cars checked",
+     "correct": "Problem",
+     "why": "The recall was part of the difficult situation at the start."
+    },
+    "g2": {
+     "label": "2. Money for employees who left",
+     "correct": "Action",
+     "why": "This was something the company did to lower its costs."
+    },
+    "g3": {
+     "label": "3. Record car sales",
+     "correct": "Result",
+     "why": "Record sales came at the end, in 2007."
+    },
+    "g4": {
+     "label": "4. Faster production",
+     "correct": "Action",
+     "why": "Faster production was one of the CORE measures."
+    },
+    "g5": {
+     "label": "5. Cost of reorganising Smart",
+     "correct": "Problem",
+     "why": "This cost was one reason for the loss in 2005."
+    },
+    "g6": {
+     "label": "6. Return on sales of 9.1 per cent",
+     "correct": "Result",
+     "why": "The higher return shows the effect of the changes."
+    }
+   }
   }
+ }
 }
