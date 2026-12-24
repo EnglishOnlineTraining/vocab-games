@@ -815,7 +815,7 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
      estate" (170 impr, pos 22.3): fits the commercial real estate post and the CRE vocabulary
      page (9.4), so a 12.8 repoint, not a new page. Both unchecked; Shaun picks.
 6. **Per-page WordPress text drafted 2026-11-23 (PR #435):** exact titles, metas, one H2 and two links for 12 posts/pages from the `gsc-review-2026-11-24-per-page` rows marked "WordPress, after 5 Dec", in `docs/wp-pending-edits-2026-12-05-per-page.md`. Apply after 5 Dec, one change per page. The "30. April 2027" in post 2520's meta is unconfirmed.
-   ✅ Applied (curl 2026-12-24) except `/business-english/` (1965): the H2 and meta are **not** applied, still open.
+   ✅ All applied (curl 2026-12-24), including `/business-english/` (1965) H2 and meta, live 12-24 on Shaun's choice. Re-measure 1965 in the January pull (baseline "business englisch online coaching": 28 impr, pos 11.2).
 7. **Long-query pull (added 2026-11-24, from an outside "SEO tricks" list) · CC, at the December pull.**
    Filter Google queries to 8+ words (regex `^(?:\S+\s+){7,}\S+$`) and, separately, to queries that
    start with how/what/why/wie/was/warum, over the longest range the API gives (16 months). These

@@ -26,7 +26,7 @@ reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.
 |---|---|---|---|
 | 1 | Links from other sites to `activities.` (outreach: submissions, backlinks, unlinked mentions) | Shaun (forms and profiles) | SEO P1 #2, Tier 19.3 |
 | 2 | January Search Console pull and re-measures (link pass, repoint pass, template fix, question headings, CTR rewrites) | Due early January, on the Mac | SEO Tiers 12.8, 19, 20, 26, 29.3 |
-| 3 | `/business-english/` (1965): the drafted H2 and meta are not applied | Shaun OK | SEO Tier 26.6 |
+| 3 | WordPress Organization node: `@type`, phone and street still not set | Shaun | SEO P1 #4, Tier 8 A2 |
 | 4 | LinkedIn articles: post on 21 Jan and 4 Feb 2027 | Shaun | SEO P2 #16 |
 
 **Blocked / waiting on Shaun:** SEO P1 #2, #4, P2 #16; Content #14; Agents #13, #14, #15; Engineering #20.
