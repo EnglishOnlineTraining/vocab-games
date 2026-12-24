@@ -422,7 +422,7 @@ with no measured demand. No Abitur or MSA query in the exports has more than 13 
    in exam order. Page type: activities exercise page (Listening, Reading, Writing; msa-exercise-draft). Money page:
    **none identified in the repo; Shaun names one before the build (rule 11).** Beats 2 and 3: the only query with a
    clear "wants a whole test" intent and a page-1 position. Caveat: the query data is from October, not the 28-day window.
-2. **Done 2026-12-24: draft 3322 (PR #589), waits on Shaun.** **Vocabulary by theme: nations and tradition (WordPress guide).** Query: none measured in the exports; demand is
+2. **Done 2026-12-24: post 3322 scheduled for 2027-02-05 10:54, featured image 3325 (PR #589; Shaun OK). Nothing left to do.** **Vocabulary by theme: nations and tradition (WordPress guide).** Query: none measured in the exports; demand is
    inferred from the cluster (Abitur is the most-cited group, ~129 citations, 2026-11-07 AI-answers review). Gap: Tier 22
    names "nations" as the one open theme (science, media and aims are drafted or scheduled). Page type: WP guide, draft via
    the Tier 22 process. Money page: Payhip Interaktives Kommentar-Training (`payhip.com/b/wXjUl`), as in draft 3125.
@@ -436,7 +436,7 @@ with no measured demand. No Abitur or MSA query in the exports has more than 13 
 an existing post or page, so the action is a title or meta edit (after 5 Dec), not a new page. "Kommentar" (197 impr, pos 8.2):
 covered by the 2026-07-09 post; snippet only.
 
-✅ **Decided 2026-12-18** (per dashboard): item 1 shipped (PR #490), item 3 snippet fix only; item 2 (nations) is still open.
+✅ **Decided 2026-12-18** (per dashboard): item 1 shipped (PR #490), item 3 snippet fix only; item 2 (nations) was open then, scheduled 2026-12-24 (post 3322).
 
 **Ask Shaun:** pick 1, 2 or 3; name the MSA money page for option 1 (or confirm Payhip); say whether the Oct MSA query data is
 enough, or whether a fresh Google pull for "msa" and "abitur" queries should run first (Tier 26 tool, 28 days).
@@ -655,7 +655,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
   featured image yet (waits for Shaun's approval).
 - **Next themes (P1 #5):** "Vocabulary by theme" exists for science and technology (2837), media
   impact (2920, scheduled 6 Jan 2027), aims and ambitions (3125, scheduled 18 Jan 2027) and nations between tradition and
-  change (draft 3322, 2026-12-24, PR #589; featured image 3324 set; not scheduled, chosen slot 5 Feb 2027, 10:54). All four themes are covered. Skip closed reading/listening formats
+  change (3322, scheduled 2027-02-05 10:54, featured image 3325; Shaun OK 2026-12-24, PR #589; nothing left to do). All four themes are covered. Skip closed reading/listening formats
   (not in the Brandenburg written exam).
 
 ### Tier 23 — Blog keyword loop follow-ups (2026-11-13) · Shaun + CC
