@@ -2,7 +2,7 @@
 
 _One page for "what's open" across the project. Each area has one file; this page names them, says
 where a new item goes, and lists the top items across all of them. If a row here and its file
-disagree, the file wins: fix the row. Last reviewed 2026-12-23; last reorganised 2026-11-15 (files merged:
+disagree, the file wins: fix the row. Last reviewed 2026-12-24; last reorganised 2026-11-15 (files merged:
 `seo-todo.md`, `seo-titles-plan.md` → `seo-backlog.md`; `wordpress-todo.md` → `eol-backlog-plan.md`;
 repo-health → `engineering-backlog.md`)._
 
@@ -20,18 +20,18 @@ Exercise topics are in `topic-pool.json` and `esl-grammar-pool.json`, not in a b
 reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.md`,
 `business-email-pairs.md`, `homepage-roles-proposal.md`) are evidence for backlog items, not lists.
 
-## Top items across all areas (last reviewed 2026-12-23)
+## Top items across all areas (last reviewed 2026-12-24)
 
 | # | Item | Waits on | Where |
 |---|---|---|---|
-| 1 | Links into the activities site from WordPress posts that already rank (main lever for indexing: 17 of 255 pages indexed); batch 2 awaits OKs | Shaun OKs per row | SEO P1 #1 |
-| 2 | Snippet rewrites: 2032 and 965 title/meta live since 5 Dec; 1659 title live 6 Dec, content update 14 Dec | nothing open | SEO P1 #6 |
-| 3 | Core-update read-out, page by page (due 2 Dec); the AI-features setting is done by Shaun (2026-12-06, PR #510) | CC | SEO P2 #23 (Tier 28) |
-| 4 | November report, WordPress items (titles/meta, redirects, bad-email PDF) | Shaun OKs each edit, CC drafts | Content Open #13 |
+| 1 | Links from other sites to `activities.` (outreach: submissions, backlinks, unlinked mentions) | Shaun (forms and profiles) | SEO P1 #2, Tier 19.3 |
+| 2 | January Search Console pull and re-measures (link pass, repoint pass, template fix, question headings, CTR rewrites) | Due early January, on the Mac | SEO Tiers 12.8, 19, 20, 26, 29.3 |
+| 3 | WordPress Organization node: `@type`, phone and street still not set | Shaun | SEO P1 #4, Tier 8 A2 |
+| 4 | LinkedIn articles: post on 21 Jan and 4 Feb 2027 | Shaun | SEO P2 #16 |
 
-**Blocked / waiting on Shaun:** SEO P1 #2, #4, P2 #10, #14, #16, #23 (#19b closed 2026-12-06; P2 #12, #18, #20 closed 2026-12-23); Content #1, #11b, #13, #14; Agents #9, #13, #14, #15; Engineering #19–#22 (#18 done 2026-12-03; #20 waits only on Shaun's key-event step).
+**Blocked / waiting on Shaun:** SEO P1 #2, #4, P2 #16; Content #14; Agents #13, #14, #15; Engineering #20.
 
-**Recently done (last 7 days):** 2026-12-23 ticks after a live check: ESL double opt-in form (PR #513), hero buttons to the activities site, property PDF (PR #559), `/wilkommen/` redirect and post 2489 column (PR #511), 9g-australia description, post 1167 business link and H2, pm.me off the homepage Organization node (PR #568); 2026-11-29 template pause ended, no-JS banner and hub tap targets/jump links shipped (#459); 2026-11-30 "Search all exercises" lands on the search box; 2026-12-01 Klett removed from four public pages (#477), `/wilkommen/` live with its 301, Abitur-pack review date set; 2026-12-02 visible author line on exercise pages (#485), "Easier to read" keeps Start within reach (#471); 2026-12-03 first video on the IELTS true/false/not-given page (#497); 2026-12-04 MailerLite signup tests, `freebie` delivery split and ESL welcome (#500–#503), `file_download` key event and Ahrefs alerts to Germany (Shaun).
+**Recently done (last 7 days):** 2026-12-24 ticks (round 3): link batch 2, title suffixes, `/writing-emails-in-english/` rewrite, bad-email PDF, cut-list rewrites, GA4 clean-up, Brave batch 2; 2026-12-23 ticks after a live check: ESL double opt-in form (PR #513), hero buttons to the activities site, property PDF (PR #559), `/wilkommen/` redirect and post 2489 column (PR #511), 9g-australia description, post 1167 business link and H2, pm.me off the homepage Organization node (PR #568); 2026-11-29 template pause ended, no-JS banner and hub tap targets/jump links shipped (#459); 2026-11-30 "Search all exercises" lands on the search box; 2026-12-01 Klett removed from four public pages (#477), `/wilkommen/` live with its 301, Abitur-pack review date set; 2026-12-02 visible author line on exercise pages (#485), "Easier to read" keeps Start within reach (#471); 2026-12-03 first video on the IELTS true/false/not-given page (#497); 2026-12-04 MailerLite signup tests, `freebie` delivery split and ESL welcome (#500–#503), `file_download` key event and Ahrefs alerts to Germany (Shaun).
 
 Dated checks (24 Nov, 3–5 Dec, the blog queue to 3 Jan) are in the calendar at the top of `seo-backlog.md`.
 
@@ -39,11 +39,11 @@ Dated checks (24 Nov, 3–5 Dec, the blog queue to 3 Jan) are in the calendar at
 
 | File | Last reviewed |
 |---|---|
-| `seo-backlog.md` | 2026-12-23 |
-| `eol-backlog-plan.md` | 2026-12-23 |
+| `seo-backlog.md` | 2026-12-24 |
+| `eol-backlog-plan.md` | 2026-12-24 |
 | `ux-backlog.md` | 2026-12-23 |
-| `agent-backlog.md` | 2026-12-04 |
-| `engineering-backlog.md` | not reviewed in this pass (two GA4 rows ticked 2026-12-04) |
+| `agent-backlog.md` | 2026-12-24 |
+| `engineering-backlog.md` | 2026-12-24 (done rows moved out) |
 
 ## Rules for every backlog
 
