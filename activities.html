@@ -860,7 +860,7 @@ body{
     var p = new URLSearchParams();
     keys.forEach(function(k){ if (state[k]) p.set(k, state[k]); });
     var qs = p.toString();
-    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : ''));
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
   }
 
   document.querySelectorAll('.hub-group[data-filter] .hub-chip').forEach(function(ch){

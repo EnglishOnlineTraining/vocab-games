@@ -7,6 +7,21 @@ const { test, expect } = require('@playwright/test');
 
 const UNIT = '8c-going-west';
 
+test('homepage search link keeps its anchor and lands on the search box', async ({ page }, testInfo) => {
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.addInitScript(() => { try { localStorage.setItem('eol_consent', 'denied'); } catch (e) {} });
+  await page.goto('/index.html');
+  await page.locator('.header-cta').first().click();
+  await expect(page).toHaveURL(/\/activities\.html#hub-q$/);
+  const box = await page.locator('#hub-q').boundingBox();
+  expect(box.y).toBeGreaterThan(-100);
+  expect(box.y).toBeLessThan(100);
+  await page.locator('#hub-q').fill('Canada');
+  await expect(page).toHaveURL(/\/activities\.html\?q=Canada#hub-q$/);
+  await page.screenshot({ path: testInfo.outputPath('search-anchor-mobile.png') });
+});
+
 test('progress is visible on the homepage, hubs and dashboard', async ({ page }, testInfo) => {
   await page.addInitScript(() => { try { localStorage.setItem('eol_consent', 'denied'); } catch (e) {} });
 

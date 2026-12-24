@@ -353,7 +353,7 @@ function eolDraftOfferResume() {
   banner.innerHTML = '<p style="font-weight:700;margin:0 0 .4rem;font-size:.95rem">'
     + '💾 Unfinished work found</p>'
     + '<p style="font-size:.85rem;color:#6b7a8d;margin:0 0 .8rem">'
-    + d.state.name + ' — ' + (d.state.cls || '') + ' — saved '
+    + esc(d.state.name) + ' — ' + esc(d.state.cls || '') + ' — saved '
     + new Date(d.ts).toLocaleString('en-GB', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' })
     + '</p>'
     + '<button class="btn btn-gold btn-sm" id="eol-resume-yes" style="margin-right:.5rem">Resume</button>'

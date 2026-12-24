@@ -281,11 +281,11 @@ function branchBase() {
     return null;
   }
 }
-// index.html and the *-activities.html hubs mix generated blocks (<!-- NAME:START ... NAME:END -->)
+// index.html, activities.html and the *-activities.html hubs mix generated blocks (<!-- NAME:START ... NAME:END -->)
 // with hand-written copy (title, meta, H1, subtitle, intro prose). Reset only the blocks to the
 // base; keep the branch's own file elsewhere, so a hand edit can land in a PR. ponytail: blocks
 // are matched by name and must not nest; a block missing at base is left as built.
-const keepsCopy = (f) => f === 'index.html' || /^[\w-]+-activities\.html$/.test(f);
+const keepsCopy = (f) => f === 'index.html' || /^([\w-]+-)?activities\.html$/.test(f);
 const BLOCK = /<!-- (\w+):START[\s\S]*?<!-- \1:END -->/g;
 function keepHandEdits(abs, baseText) {
   const atBase = Object.fromEntries((baseText.match(BLOCK) || []).map((b) => [b.match(/^<!-- (\w+):/)[1], b]));
