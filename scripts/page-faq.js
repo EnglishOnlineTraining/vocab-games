@@ -553,8 +553,8 @@ module.exports = {
     {
       q: 'Was wird in der schriftlichen MSA-Prüfung Englisch geprüft?',
       a: 'In Brandenburg prüft die zentrale schriftliche Prüfung Hörverstehen und Leseverstehen, '
-        + 'je zur Hälfte gewichtet. In Berlin legen die zentralen Prüfungsunterlagen den Aufbau '
-        + 'fest; Lesen und Hören gehören dazu. Deine Lehrkraft kennt die Hefte der letzten Jahre.',
+        + 'je zur Hälfte gewichtet. In Berlin umfasst sie Hörverstehen, Leseverstehen und Schreiben '
+        + 'einschließlich Sprachmittlung. Deine Lehrkraft kennt die Hefte der letzten Jahre.',
     },
     {
       q: 'Gibt es auch eine mündliche MSA-Prüfung in Englisch?',
