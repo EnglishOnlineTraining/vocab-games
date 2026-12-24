@@ -64,6 +64,26 @@ test('dashboard deletes drafts and SRS identity but retains schedules and other 
   await page.screenshot({ path: testInfo.outputPath('local-data-deleted.png'), fullPage: true });
 });
 
+test('resume banners display identity as text, never markup', async ({ page }) => {
+  await page.addInitScript(() => {
+    window.__resumeInjection = 0;
+    try { localStorage.setItem('eol_consent', 'denied'); } catch (e) {}
+  });
+  await page.goto('/10c-canada-environment.html');
+  await page.fill('#inp-name', '<img src=x onerror=window.__resumeInjection=1>');
+  await page.fill('#inp-class', '<b>10c</b>');
+  await page.click('[onclick="startExercises()"]');
+  await expect.poll(() => page.evaluate(() => localStorage.getItem('eol_draft_10c-canada-environment'))).not.toBeNull();
+
+  await page.reload();
+  const banner = page.locator('#eol-resume-banner');
+  await expect(banner).toBeVisible();
+  await expect(banner).toContainText('<img src=x onerror=window.__resumeInjection=1>');
+  await expect(banner).toContainText('<b>10c</b>');
+  await expect(banner.locator('img, b')).toHaveCount(0);
+  expect(await page.evaluate(() => window.__resumeInjection)).toBe(0);
+});
+
 test('expired drafts are removed and navigation saves the new current step', async ({ page }, testInfo) => {
   const unit = '8c-going-west';
   const key = 'eol_draft_' + unit;
