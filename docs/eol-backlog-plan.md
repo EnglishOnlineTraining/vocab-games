@@ -49,6 +49,7 @@ _Reviewed 2026-12-04 — all still current._
 
 ## Recently done (content)
 
+✅ 2026-12-24 — #16 `lp-msa-writing-post`: Berlin's written MSA English exam tests writing (AV Prüfungen Nr. 17; Brandenburg's does not); post 3319 scheduled for 2027-02-02 10:54 with featured image 3321, Shaun OK (PR #586). (WordPress)
 ✅ 2026-12-21 — #1 `englishonlinetraining@pm.me` retired everywhere it showed, homepage node checked live (PR #568); the rest of Tier 8 A2 stays open in `seo-backlog.md`. (Contact address)
 ✅ 2026-12-06 — #6b post 2489 AFB column softened, checked live 2026-12-23 (PR #511). (Exam material)
 ✅ 2026-12-21 — #11b outside Calendly links (per dashboard, 2026-12-21). (Decisions)
