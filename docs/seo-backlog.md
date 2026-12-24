@@ -5,7 +5,7 @@ as a new tier at the end, plus a line in "Priorities". Owners: **CC** = Claude C
 WordPress.com MCP); **Shaun** = decision, WP-admin or console UI. "Rule N" = `CLAUDE.md` rule N.
 Tier numbers are cited from code comments and other docs, so they never change. Other areas
 (content and WordPress, engineering, UX, agents) have their own files; `docs/backlog.md` is the
-index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-23.**_
+index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-24.**_
 
 _Condensed 2026-11-15: done items keep one line each; the full history (dated re-checks, evidence
 tables, run notes) is in git at commit `1c68c944` (`git show 1c68c944:docs/seo-backlog.md`).
@@ -34,12 +34,12 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | ~~2026-11-21~~ | Folded into the Tier 26 December pull (2026-12-01): Bing keyword and page export vs the 17 Oct baseline CTR: simple past 0.8%, linking words 0.9%, passive 0%, good vs bad email 0% | 17b | Folded |
 | ~~2026-11-23~~ | Folded into the Tier 26 December pull (2026-12-01): re-export the Bing AI-topics opportunity queries; compare bands | 15b.8 | Folded |
 | 2026-11-24 | Preview test: recheck the 10 pages *or* accept the 11-10 result and remove the `PREVIEW` blocks (Shaun) | 9.9 | Done: blocks removed 2026-12-18 |
-| 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 | Pending |
-| 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 | Pending |
-| 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Pending |
+| 2026-12-03 | Internal-link pass, run 2 (reminder fires) | 20 | Done: all rows live 18 and 20 Dec (per dashboard, 2026-12-20); next run 3 Jan |
+| 2026-12-04 | Re-measure 2032 and 2038 after link-pass run 1 | 20 | Folded into the January Search Console pull (per dashboard, 2026-12-22) |
+| 2026-12-05 | Freeze on 1061, 1167, 2032, 2038, 2039, 2066, 965 ends; repoint pass and snippet rewrites can go live after a fresh export | 12.3, 12.8, 19 | Done: freeze over; snippets live; repoint pass folded into the January Search Console pull (Shaun, 20 Dec) |
 | 2026-12-05 | `themen/` title test: batch 1 vs control in the monthly Bing AI export (batch 2 ~12-12) | 10.7, `docs/themen-ai-audit-2026-11.md` | Done 2026-12-23: retitled pages ~8x citations, pages not retitled +20%; gate met, rollout is Shaun's call |
-| 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Pending |
-| Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing still to come): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) and the free-report gaps (26.8: Generative AI report baseline, Bing Keyword Research, Trends, PageSpeed, Rich Results) | 10.7, 18.7, 21, 26 | Pending |
+| 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Done: 18 Dec blog review (27.3); New Year post 3122 published 17 Dec (27.2) |
+| Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing 2026-12-06, PR #516): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) and the free-report gaps (26.8: Generative AI report baseline, Bing Keyword Research, Trends, PageSpeed, Rich Results) | 10.7, 18.7, 21, 26 | Done; 26.7 pulled, 26.8 folded into the January pull |
 | 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
 
 ### P1 — highest value, do next
@@ -50,29 +50,29 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 
 | # | Item | Status | Next action | Waits on | Tier |
 |---|---|---|---|---|---|
-| 1 | `[QW]` **Links into the activities site from WordPress posts that already rank** (~20 targets: `themen/`, ESL, IELTS, business). The main domain holds the authority; this is the lever CC can draft. 15 Nov round (20 links, 11 posts) done; batch 2 drafted | In progress | Shaun OKs batch 2 per row (10 posts, 28 links: `docs/wp-activities-links-batch2-2026-11.md`); CC then drafts run 3 | Shaun OKs per row | 19.2, 20 |
+| 1 | `[QW]` **Links into the activities site from WordPress posts that already rank** (~20 targets: `themen/`, ESL, IELTS, business). The main domain holds the authority; this is the lever CC can draft. 15 Nov round (20 links, 11 posts) done; batch 2 drafted | ✅ 2026-12-18: batch 2 applied (per dashboard, 2026-12-18; run 2 rows done 20 Dec) | Monthly pass continues (Tier 20, next 3 Jan) | Shaun OKs per row | 19.2, 20 |
 | 2 | **More links from other sites to `activities.`** (4teachers, LinkedIn, Bildungsserver exist; check which pages they hit, then add more; candidate list in 19.3) | Blocked: Shaun [S] | Pick targets from `docs/backlink-candidates-2026-11.md` | Shaun | 19.3 |
-| 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Partly done: no `pm.me` on the homepage Organization node (curl 2026-12-23; PR #568 checked 2026-12-21). Open: the rest of the node (Tier 8 A2), Blocked: Shaun [S] | Find the setting (Jetpack, Customizer or a snippet plugin), enter the `scripts/schema.js` values | Shaun | 8 A2, 19b.4 |
+| 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Partly done: ✅ 2026-12-20 name, description and LinkedIn `sameAs` live (curl 2026-12-24); email already `learn@`. Open: `@type` is still `Organization`, no phone or street on the homepage node | Decide whether type, phone and street are still wanted | Shaun | 8 A2, 19b.4 |
 | 5 | `[QW]` **Keep the Abitur cluster growing**: it is the best-clicked and most-cited group. Next: vocabulary guides for the other three themes; more MSA pages from queries that land | Open | Shaun picks from the ranked list (Tier 17.4); CC drafts | Shaun picks, CC drafts | 17.4, 22 |
-| 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | Partly done (2026-12-06, PR #510): the scheduled task `wp-edits-after-freeze` applied title/meta on 2026-12-05 (curl 12-06). **Live:** 2032 SEO title "Zusammenfassung auf Englisch (Summary): Aufbau & Beispiel" and meta = drafted S1 text; 965 title "Business English Verbs: 37 Verbs for Work, with Examples" and a meta close to but not the drafted A/B wording. **Not applied:** 1659 (live title and meta still the "Current" text, not the drafted rewrite); 2032 lead/CTA/wording fixes not checked | Decide on 1659 (and whether 965's live wording stands); check 2032 H1, lead and CTA; 2520 not re-checked | CC drafts, Shaun OKs | 12.8, 19, 21 |
+| 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | ✅ Done: 2032 and 965 title/meta 2026-12-05 (PR #510); 1659 title 12-06, content 12-14 (PR #545); 2520 live (curl 12-24); 2032 lead, facts and CTA 12-18 | Repoint pass is in the January Search Console pull (12.8) | None | 12.8, 19, 21 |
 
 ### P2 — worth doing, waits on a decision
 
 | # | Item | Status | Next action | Waits on | Tier |
 |---|---|---|---|---|---|
-| 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | Analysis done 2026-12-11 (PR #532): `docs/seo-1061-analysis-2026-12.md`. Google 0 clicks, 224 impr, pos 43.8; no YouTube referrals in Stats; no live edit | Shaun decides whether to apply the rewrite proposal (title, meta, 4 new H2s) | Shaun | 19, 21 |
-| 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | Blocked: Shaun [S] | Shaun picks which pair to publish | Shaun picks | 17.2 |
+| 9 | `/writing-emails-in-english/` (1061): 419–575 impr at pos ~22, falling. Tier 21 per-page analysis after 12-05 | ✅ 2026-12-18: new title, meta, tables and FAQ live (curl 12-24) | Re-measure mid-January | None | 19, 21 |
+| 10 | Business-email pairs beyond 1167: follow-up pair built as WP draft 2934 | ✅ 2934 scheduled for 2027-01-18 (WordPress status `future`, checked 12-24) | Once live, link it from 1167 and 1061 | None | 17.2 |
 | 12 | Fix the property-management PDF: five wrong definitions and an old address (keep filename and URL) | ✅ 2026-12-23: the PDF linked from `property-management-vocabulary.html` has the same md5 as `docs/wp-downloads/property-vocabulary.pdf` (PR #559, merged 2026-12-20) | None | None | 9.4 |
-| 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | Blocked: Shaun [S] | Decide the suffix pattern | Shaun | 8 B10 |
+| 14 | WordPress title suffix pattern (B10); exercise titles are done (#132) | ✅ 2026-12-18: brand suffix dropped on 14 pages and 10 posts (per dashboard) | None | None | 8 B10 |
 | 16 | LinkedIn articles (`docs/linkedin/`): texts ready (PR #583, 2026-12-23), Shaun posts on 21 Jan and 4 Feb; re-run the item-1 questions 8 weeks later | Blocked: Shaun [S] | Shaun posts on 21 Jan and 4 Feb 2027, then re-run the questions 8 weeks later | Shaun | 16 |
 | 18 | `9g-australia-vocab-practice` description names the textbook (rule 4); it also ranks for the unit's searches. Ask before changing | ✅ 2026-12-23 (curl): the live meta description names no textbook | None | None | 8 |
 | 19b | ✅ Closed (2026-12-06, PR #510): curl 2026-12-06 resolves 200 on `/2026/10/18/interactive-exercises-classroom-screens/`. One Redirection 301 `/interactive-exercises-in-class-screens/` → `/2026/10/18/interactive-exercises-classroom-screens/` (Shaun in wp-admin). The 2026-12-01 curl shows it already 301s to the post, so check the live URL before adding the rule. Detail: `docs/wp-fixes-2026-11-19.md` §2 | ✅ 2026-12-23 (curl): `/interactive-exercises-in-class-screens/` 301s to its post, which returns 200; the rule is not needed | None | None | 24.1 |
 | 20 | `/wilkommen/vor-und-nachteile-…-unterricht/` 404s (15 impr); the live `/willkommen/` page needs the redirect, or accept | ✅ 2026-12-23 (curl; redirect applied per PR #511): the `/wilkommen/…` URL 301s to `/willkommen/`, which returns 200 | None | None | 24.2 |
 | 21 | `[QW]` Ideas from an outside SEO plan (2026-11-18): read the 9.9 preview test at 8–12 weeks, audit how the 155 discovered pages are linked, add OER directories and the repo link to the outside-link work | Open | CC audits how the 155 discovered pages are linked; preview-test read-out is Shaun's (9.9) | Shaun, CC | 25 |
-| 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google part done 2026-12-06 (PR #512, `docs/gsc-pull-2026-12-06.md`); Bing export done 2026-12-06 (PR #516, `docs/bing-pull-2026-12-06.md`, data in `docs/bing-data/2026-12-06/`); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
-| 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | CC does the page-by-page read-out (overdue since 12-02, Tier 28.4); Shaun confirms the AI-inclusion setting once (28.1) | Shaun, CC | 28 |
-| 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | Open | CC drafts per Tier 29; Shaun OKs each edit (1167, 2032 frozen to 12-05) | Shaun OKs, CC | 29 |
-| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | Batch 2 listed 2026-12-21 (Tier 31.2, 9 URLs); Brave `site:` counts (31.3) not fetched (CAPTCHA) | Shaun submits the 9 URLs and notes the counts in 31.3 | Shaun | 31 |
+| 22 | `[QW]` Use the `search-console` tool for the December pull; check whether a newer version fixes Bing positions (they read 0) | Google and Bing pulls done 2026-12-06 (PRs #512, #516); Bing-positions fix unchecked | Run the December pull on the Mac; check the tool version for the Bing-positions fix | Shaun, Mac | 26 |
+| 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | None | None | 28 |
+| 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | ✅ Done: snippets 12-05 and 12-18, bad-email PDF, 2023 posts (860, 842) live 12-18 (curl 12-24) | Re-measure CTR after 3 Jan | None | 29 |
+| 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | ✅ 2026-12-22: Shaun submitted the 9 URLs and checked `site:` (per dashboard, 2026-12-22) | None | None | 31 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -83,17 +83,17 @@ _Reviewed 2026-12-04 — items still valid unless struck. Revisit-by dates are p
 | **AI Overview targeting** (Tier 11): blocked on a Google capture source (Ahrefs "Insufficient plan"). 2026-12-06 (PR #517): **unparked, re-scoped** to Bing grounding queries → improve the page → re-export monthly, plus Shaun's monthly hand check in Google AI Mode; SERP-API capture stays parked | Unparked (re-scoped) | monthly |
 | **ChatGPT referrals vs sign-ups** (13.4) | Parked | 2027-02-01 |
 | **Unlinked mentions and old-domain links** (12.13) | Parked | 2027-02-01 |
-| **Video layer** (12.16): 3 Shorts and further topics (first video done, see Recently done) | Parked | 2027-01-31 |
-| **Google Business Profiles**: two old ones; Shaun checks both before anything (12.11) | Blocked: Shaun [S] | 2027-01-31 |
+| **Video layer** (12.16): 3 Shorts and further topics (first video done, see Recently done; second Short, `esl-question-formation`, public 2026-12-22, per dashboard) | Parked | 2027-01-31 |
+| **Google Business Profiles**: two old ones (12.11) | ✅ Skipped by Shaun, 2026-11-29 (per dashboard) | none |
 | **Own-data asset** from grader errors: needs school OK and a DSGVO check (12.12) | Parked | 2027-06-01 |
-| **Industry-vocabulary pages** beyond property/CRE/ESG: Shaun names which qualify (12.10, 17.3) | Blocked: Shaun [S] | 2027-03-01 |
+| **Industry-vocabulary pages** beyond property/CRE/ESG: Shaun names which qualify (12.10, 17.3) | Project management page live (PR #557, 17.3); more may follow, one every two weeks at most | 2027-03-01 |
 | **IELTS hub article** on the main site; "ielts" CTR 0.7% (17.6) | Parked | 2027-03-01 |
-| **Cut list** of zero-click WordPress posts (12.7). Obsolete: old posts are improved, not cut (Shaun, 2026-10-05) | Parked indefinitely | none |
-| **Good-vs-bad email page (1167):** a side-by-side image per pair with alt text, and a printable worksheet (image search is a second way in). Frozen until 12-05 (17b). Images, alt text and insertion plan prepared 2026-12-02 (PR #481): `docs/good-vs-bad-email-images.md`; Shaun uploads after 12-05 | Blocked: freeze to 2026-12-05 | 2026-12-06 |
-| **Bing URL lists**: tag-page meta fallback, multiple-H1/alt flags, the 33 crawled-not-indexed activities pages (18.2, 18.3, 18.7). 18.3 and 18.7 are folded into the Tier 26 December pull | Parked (folded) | 2026-12-31 |
-| **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed | Parked | 2027-03-01 |
+| **Cut list** of zero-click WordPress posts (12.7). Old posts are improved, not cut (Shaun, 2026-10-05). ✅ 7 of 8 rewrites live 12-20, last two items closed 12-22 (per dashboard). The 4 merge rows (1323, 601, 1238, 523) still return 200 | Parked indefinitely | none |
+| **Good-vs-bad email page (1167):** side-by-side image per pair with alt text, and a printable | ✅ Images with alt text live (per dashboard 12-18; curl 12-24); PDF linked (29.2) | none |
+| **Bing URL lists**: tag-page meta fallback, multiple-H1/alt flags, the 33 crawled-not-indexed activities pages (18.2, 18.3, 18.7). 18.3 and 18.7 are folded into the Tier 26 December pull | Parked (folded). ✅ 18.3 alt text done 2026-12-20 (36 images, per dashboard) | 2026-12-31 |
+| **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed | WordPress side live 2026-12-20; measure on the date | 2027-03-01 |
 | **Under-16 consent wording**: specialist advice if analytics numbers matter (8) | Parked indefinitely | none |
-| **Optional noindex of textbook-unit pages** reached by direct link only; Shaun names pages (19.5) | Blocked: Shaun [S] | 2027-03-01 |
+| **Optional noindex of textbook-unit pages** reached by direct link only; Shaun names pages (19.5) | ✅ 8 low-value pages noindexed 2026-12-21 (PR #566) | 2027-03-01 |
 
 ### Recently done (SEO)
 
@@ -218,7 +218,7 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   10-29; old-post improvements on 14 posts (10-05/06); post 32 rewritten 10-28; Wikimedia image
   self-hosted 10-13; `gr-*` pages post to the online sheet (#162).
 - **A1. AI crawlers:** not blocked; `robots.txt` allows all. Closed 11-06 (see Facts learned).
-- **A2. Organization node contradicts `scripts/schema.js` · Shaun · open (P1 #4).** Live 11-06:
+- **A2. Organization node contradicts `scripts/schema.js` · Shaun · partly done (P1 #4).** Live 11-06:
   name "English Online Training", email `englishonlinetraining@pm.me`, phone `017631304449`, street
   "Koloniestr.", `sameAs` LinkedIn (with `?isSelfProfile=true`) + Facebook; `WebSite` name and
   `og:site_name` "Improve your English skills". **Targets:** type EducationalOrganization +
@@ -228,6 +228,7 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   "Koloniestrasse"; display name (Users → Profile) "Shaun Trezise". Site Title change is Shaun's
   call (it changes every `<title>`). If no setting exposes the node, it needs a code change.
   **Partly done, checked live 2026-12-21 (PR #568):** email is `learn@englishonline.training`, `sameAs` has LinkedIn without `isSelfProfile`, no `pm.me`. `@type` is still `Organization`, and the description, phone and street are not re-checked: still open.
+  **2026-12-20:** name, description and `sameAs` patched (per dashboard; curl 12-24). Still open: `@type`, phone, street.
 - **A3. German posts marked English:** done (1.3.8, verified 10-21).
 - **A4. Two homepages compete for one query · Shaun · approved 2026-12-02, proposal v2 (PR #473).** Activities
   homepage rebuilt 10-09 (#116). `docs/homepage-roles-proposal.md` v2: WP = who is behind the site and
@@ -236,11 +237,12 @@ Crawl of every sitemap URL on both hosts. Activities host is technically clean; 
   Payhip packs). Shaun approved all three decisions (WP title/H1 teacher-led; hero "Free exercises →"
   first; retitle 1763) on 12-02. Open: WP edits (Shaun), `index.html` patch (must land on `main`: branch
   builds reset it), `schema.js` `&amp;` fix.
+  ✅ **2026-12-20:** WordPress side live (H1 and hero buttons, theme 1.3.22; 1763 retitled). Measure 2027-03-01.
 - **A5. Search terms in titles:** done. Hubs in #86; exercises get "– Englisch Klasse N" (#132,
   merged 2026-11-12). Measure at the December re-pull.
 - **B6 `/wilkommen/`:** leave (2272 is the 301 target of the old URL).
 - **B9 testimonials:** done (noindexed, linked).
-- **B10. Title suffix · Shaun · open (P2 #14).** Lengths fixed (all ≤ 65). 22 of 78 titles end
+- **B10. Title suffix · ✅ done 2026-12-18 (P2 #14, per dashboard).** Lengths fixed (all ≤ 65). 22 of 78 titles end
   `| English Online Training`, 3 `– Improve your English skills`, 53 neither.
 - **B11. Small fixes:** done except `/blog-posts/` sharing the homepage description (Jetpack
   behaviour; accept unless a setting turns up).
@@ -323,16 +325,16 @@ Source is a sales piece; only what fits this site.
   rate · 2026-11-15 (`CLAUDE.md` rule 12, #384); 3 freeze, 6 diagnose first → "Standing rules". 4 and 5
   became `CLAUDE.md` rules 8 and 9.
 - **B. Fix what exists:**
-  7. **Cut list (WordPress) · proposal 2026-12-11, waits on Shaun.** Zero clicks and < 50 impressions in 90 days, published > 3
+  7. **Cut list (WordPress) · ✅ 7 of 8 rewrites live 2026-12-20, last two items closed 12-22 (per dashboard); merge rows not done.** Zero clicks and < 50 impressions in 90 days, published > 3
      months ago: stub, merge, rewrite or keep (rule 9 applies). Proposal in `docs/wp-cut-list-2026-12.md`
      (PR #533): 17 posts, 8 rewrite, 4 merge, 5 keep, 0 stub; data is 56 days, re-pull 90 first.
-  8. **Repoint pass · CC drafted, waits on 12-05.** `docs/repoint-pass-2026-11.md` (#365): every
+  8. **Repoint pass · folded into the January Search Console pull (Shaun, 2026-12-20).** `docs/repoint-pass-2026-11.md` (#365): every
      candidate is frozen; confirm positions with a fresh export first.
 - **C. The offer:**
   9. **Self-qualify step on `/business-english/`** (link or embed a short `business-needs-analysis`) · **draft built 2026-11-15**: WP draft page 2925, noindex, not live. The 1965 link block waits on Shaun. **Done, checked live 2026-12-21 (PR #568): `/business-english-fit-check/` returns 200 and is linked from `/business-english/`; the edtech consulting link sits below the enquiry form.**
   10. **Industry-vocabulary pattern** ("[industry] English vocabulary", feeding `/business-english/`):
       only industries with real material; one page every two weeks at most; check volumes first.
-  11. **Two old Google Business Profiles · Shaun.** Check both accounts, including which website each
+  11. **Two old Google Business Profiles · ✅ skipped by Shaun, 2026-11-29 (per dashboard).** Check both accounts, including which website each
       lists (one pointing at `activities.` would explain "schöneberg berlin" at position 1); keep the
       one with more reviews; update it (current name, Koloniestr. exactly as the Impressum, `+49 176 3130 4449`,
       website `/business-english/`); mark the other permanently closed (don't delete: it loses
@@ -344,10 +346,10 @@ Source is a sales piece; only what fits this site.
       "Shaun Trezise"; old LEB backlinks landing on 404s) · parked.
   14. **Honest roundup** "Kostenlose Englisch-Übungen online: Seiten im Vergleich (2026)", us not
       first; then one personal note to each third-party list (no sequences, UWG §7) · **draft done 2026-11-15**
-      (WordPress draft 2921, five providers, sourced; waits on Shaun's review and featured image; PR #378). Outreach not started.
+      (WordPress draft 2921, five providers, sourced; waits on Shaun's review and featured image; PR #378). Outreach not started. ✅ Scheduled 2027-01-09, no year in the title, SEO title says 2027 (WordPress, 2026-12-24); outreach dropped (Shaun, 2026-12-20).
   15. **GEO queries** ("beste <query> 2026", "<query> Erfahrungen", "englishonline.training
       Erfahrungen") join the 10.7 log; check by hand, logged out.
-  16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability. ✅ First video live as click-to-load embed + VideoObject on `ielts-reading-true-false-not-given.html` (2026-12-03, PR #497); Shorts and other topics open.
+  16. **Video layer** (one video + 3 Shorts per pilot topic) · Shaun decides time, voice and suitability. ✅ First video live as click-to-load embed + VideoObject on `ielts-reading-true-false-not-given.html` (2026-12-03, PR #497); Shorts and other topics open. Second Short (`esl-question-formation`) public 2026-12-22 (per dashboard).
 
 ### Tier 13 — Lessons from the "everywhere engine" post (2026-10-10)
 1. **Open the Search Console "AI performance" report · done 2026-12-06 (PR #518).** Baseline in `docs/gsc-genai-baseline-2026-12-06.md` (54 clicks, 1,531 impressions over 3 months; CSVs in `docs/gsc-data/2026-12-06-genai/`).
@@ -399,9 +401,9 @@ Scope: Business English team training only. Source figures are direction only.
    **built 2026-11-15 as WordPress draft 2934** (`/good-vs-bad-follow-up-emails-in-english/`, not live;
    PR #385; text in `docs/business-email-pairs.md`). Held until Shaun publishes it: one new indexable page a
    week (12 rule 2); link from 1167 and 1061 only after 2026-12-05. Next: LinkedIn messages, out-of-office.
-   Real examples only, one at a time.
+   Real examples only, one at a time. ✅ 2934 is scheduled for 2027-01-18 (checked 2026-12-24).
 3. **Industry vocabulary candidates** (HR, PM, finance, hospitality, IT/UX) · Shaun says which
-   qualify. HR has a Quizlet set.
+   qualify. HR has a Quizlet set. ✅ Project management page live (PR #557, curl 2026-12-24).
 4. **Scale Abitur and MSA · Shaun decides volume (P1 #5).** Tier 22 did the writing guides.
    **MSA page 1 drafted 2026-11-23 (PR #427):** `msa-c-online-safety-workshop` (listening, tips matching, forum-reply writing). Rule 12 cap: merge after the week's other new pages are counted.
 5. **Done 2026-11-15 (PR #387).** Business-page internal links: proposal in `docs/business-english-link-edits.md`. Live check: 965, 1061 and 1019 already link to `/business-english/`; only 1167 needs one link (new sentence, apply after 5 Dec, Shaun OK). No live edit made. **Checked live 2026-12-23:** post 1167 body links to `/business-english/` ("corporate Business English training"). Done.
@@ -434,6 +436,8 @@ with no measured demand. No Abitur or MSA query in the exports has more than 13 
 an existing post or page, so the action is a title or meta edit (after 5 Dec), not a new page. "Kommentar" (197 impr, pos 8.2):
 covered by the 2026-07-09 post; snippet only.
 
+✅ **Decided 2026-12-18** (per dashboard): item 1 shipped (PR #490), item 3 snippet fix only; item 2 (nations) is still open.
+
 **Ask Shaun:** pick 1, 2 or 3; name the MSA money page for option 1 (or confirm Payhip); say whether the Oct MSA query data is
 enough, or whether a fresh Google pull for "msa" and "abitur" queries should run first (Tier 26 tool, 28 days).
 
@@ -448,8 +452,8 @@ impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and 
   simple-past example text and spelling box; passive → Year 9 pages; Kommentar guide 2038 (Gliederung,
   FAQ, links); post 1214 rewritten as online vs in class; property pages linked; IndexNow on;
   attachment pages redirect to their files.
-- **Open:** good-vs-bad images and worksheet on 1167 (P3, after the freeze); the ~21 Nov CTR
-  comparison (Calendar). The weekly Friday export is replaced by the monthly one (Tier 10.7, 21).
+- ✅ Images on 1167 live 2026-12-18 and PDF linked (29.2). ~~**Open:** good-vs-bad images and worksheet on 1167 (P3, after the freeze); the ~21 Nov CTR
+  comparison (Calendar)~~. The weekly Friday export is replaced by the monthly one (Tier 10.7, 21).
 - **Not acted on:** "msa" queries about Modern Standard Arabic; prompt-style Copilot queries.
 
 ### Tier 18 — Bing SEO report, Ahrefs crawl and IndexNow (2026-10-30)
@@ -457,7 +461,7 @@ impr / 62 clicks; activities 157 / 322 / 14) matched to pages, with a title and 
 2. Partly done: category descriptions added. **Open (P3):** ~110 tag pages and date archives use
    Jetpack's ~45-character fallback; get Bing's URL list before writing any.
 3. **Open (P3):** Bing's multiple-H1 and missing-alt flags don't reproduce; needs Bing's URL list.
-   **Crawled 2026-11-23 (PR #420, `docs/seo-crawl-h1-alt-2026-11-23.md`):** 0 multiple-H1 and 0 missing alt on 382 sitemap pages; 13 WordPress pages have empty `alt=""` on content images (fix after 5 Dec).
+   **Crawled 2026-11-23 (PR #420, `docs/seo-crawl-h1-alt-2026-11-23.md`):** 0 multiple-H1 and 0 missing alt on 382 sitemap pages; 13 WordPress pages have empty `alt=""` on content images (fix after 5 Dec). ✅ 2026-12-20: alt text added to 36 published images (per dashboard).
 4. Done 11-01: IndexNow skips pushes over 50 changed pages (`check-indexnow-threshold.js`).
 5. No action: Ahrefs notices are by design.
 6. No code action (read 11-15). WordPress IndexNow, 22 Sep – 12 Nov: 379 submissions, 87 indexed
@@ -478,6 +482,7 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
    `/using-past-progressive/` → `themen/past-progressive.html` and `gr-past-progressive.html`.
    **15 Nov round done 2026-11-15:** 20 links on 11 posts (4 `themen/`, 5 ESL, 5 IELTS, 6 Business), all live and
    checked; record in `docs/wp-activities-links-draft.md`, "Tier 19.2".
+   ✅ **Batch 2 applied 2026-12-18** (per dashboard).
    Batch 2 drafted 2026-11-18 (10 posts, 28 links): `docs/wp-activities-links-batch2-2026-11.md`. Shaun OKs per row.
 3. **More links from other sites · Shaun (P1 #2).** 4teachers, LinkedIn and Bildungsserver links
    exist (Shaun, 11-12); which pages they point to is unchecked. Candidates, each to check first:
@@ -488,9 +493,9 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
    **Submission material ready 2026-11-23 (PR #437):** `docs/outside-links-submission-pack-2026-11.md`
    ranks nine candidates by value and effort, with URL, process, copy and tags each. Shaun submits; none sent.
 4. School-page titles get search terms: done (#132, see 8 A5).
-5. Optional noindex of textbook-unit pages · Shaun names them (rule 9; `10g-cultural-diversity` stays).
+5. Optional noindex of textbook-unit pages · Shaun names them (rule 9; `10g-cultural-diversity` stays). ✅ PR #566.
    **2026-12-21:** Search Console showed 0 of 301 activities sitemap pages indexed (201 discovered, 99 crawled, not indexed). Shaun picked 8 low-value pages to noindex (`data/noindex.json`, group `low-value`) and WordPress batch 2 rows 4–10 to go live.
-6. **Root cause of "Crawled – not indexed" · 2026-11-23 (PR #431):** `docs/gsc-review-2026-11-24-root-cause.md`. No technical fault; host-level judgment plus no outside links, form-style start screens and near-zero crawl demand. Numbered fixes split into page-content (Shaun picks) and template (wait for the 19.1 pause). Nothing applied.
+6. **Root cause of "Crawled – not indexed" · 2026-11-23 (PR #431):** `docs/gsc-review-2026-11-24-root-cause.md`. No technical fault; host-level judgment plus no outside links, form-style start screens and near-zero crawl demand. ✅ Template fix live (PR #558, 2026-12-19); re-check in the January pull. Numbered fixes split into page-content (Shaun picks) and template (wait for the 19.1 pause). Nothing applied.
 - **Also found:** page 842 draft (P2 #7: republish or 301 to `/2023/04/05/learning-english-online/`);
   low-CTR page-1 posts 2032, 2520, 965 (P1 #6; 2032 and 965 title/meta live 2026-12-05, checked 2026-12-06, PR #510; 1659 title set to option B 2026-12-06: "Alternatives to Presentations: 27 Formats for Class and Work" → "27 Public Speaking Alternatives for Students and Teams", meta unchanged, PR #515); page 2–3 with demand: `/writing-emails-in-english/`
   (P2 #9), `/using-past-progressive/` (348, 22.1), homepage (219, 38.7).
@@ -501,12 +506,12 @@ indexed. No technical fault; Google pruned pages that earned nothing. No traffic
 1–2. Done (#351, #352): `themen/` exercise counts; answer sentence on the four ESL pages.
 6. Done: `FAQPage` on the Abitur, university and ESL hubs.
 8. Closed 11-06: the 403 is not a block (see Facts learned). Don't contact WordPress.com.
-3. **Homepage title says "Teams", H1 doesn't · Shaun (P2 #15).** Add "and teams" to the H1 subline or drop it from the title.
-4. **LinkedIn `sameAs` carries `?isSelfProfile=true` · Shaun (P1 #4).** Set
+3. ✅ **Homepage title says "Teams", H1 doesn't · Shaun (P2 #15).** Live 2026-12-24: title and H1 agree (neither says "Teams"). Add "and teams" to the H1 subline or drop it from the title.
+4. ✅ **LinkedIn `sameAs` carries `?isSelfProfile=true` · Shaun (P1 #4).** Fixed 2026-12-20 (curl 12-24). Set
    `https://www.linkedin.com/in/shaunptrezise` in the same setting as 8 A2.
 5. ✅ **`/english-for-students/` and `/fuer-eltern/` · Shaun (P2 #15).** **Done, checked live 2026-12-21 (PR #568): both carry `FAQPage`; no star glyph or `aggregateRating`.** One answer-sentence opener,
    remove the star glyph, a 4–5 question FAQ with `FAQPage` on both. Rule 8 list first.
-7. **Empty `alt` on `/common-questions-about-learning-english/` · Shaun (P2 #15).**
+7. **Empty `alt` on `/common-questions-about-learning-english/` · Shaun (P2 #15).** ✅ 2026-12-20: all published images have alt text (per dashboard).
 - **Triage 11-16:** the audit's eight gaps are exactly 19b.1–8 (same numbers); none is new. Live
   check: 1, 2, 6 done; 8 closed; 3 and 4 still open (title still says "Schools, plus Business
   English", `isSelfProfile=true` still in the homepage markup); 5 half live (`/english-for-students/`
@@ -550,6 +555,8 @@ Main site only; monthly (positions need weeks). Run on the Mac. A cloud task rem
 >    and paste its output into the batch's implementation record.
 
 **Runs:**
+
+- **Run 2 · ✅ live 2026-12-18 and 12-20** (per dashboard). Next run 3 Jan.
 
 - **Run 1 · 2026-11-06 · four links live.** Undo = restore the "Before" revision.
 
@@ -655,7 +662,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
 From the weekly blog-keyword-drafts run of 2026-11-11 (report and drafts in Shaun's local
 `blog-loop/reports/`, outside the repo). Snapshot: Search Console, 90 days to 2026-11-08.
 
-1. **Post 2032 "Zusammenfassung" refresh · SEO title and meta live (applied 2026-12-05 by `wp-edits-after-freeze`, curl 2026-12-06, PR #510); lead, CTA and wording fixes not checked.** "zusammenfassung englisch" rose
+1. **Post 2032 "Zusammenfassung" refresh · SEO title and meta live (applied 2026-12-05 by `wp-edits-after-freeze`, curl 2026-12-06, PR #510); lead, CTA and wording fixes not checked.** ✅ 2026-12-18: lead and facts live, CTA now "Zu den kostenlosen Übungen" (curl 12-24). "zusammenfassung englisch" rose
    9 → 25 impressions in a week (position 14.6); 2032 is the only ranking page. The 2026-11-05 edit
    retitled the post "Summary auf Englisch schreiben", taking "Zusammenfassung" out of the title and
    SEO title, while "summary englisch" ranks at 53. A fact-checked refresh draft exists (title, SEO
@@ -663,13 +670,13 @@ From the weekly blog-keyword-drafts run of 2026-11-11 (report and drafts in Shau
    2026-12-05 and for the Tier 20 re-measure from 2026-12-04, so the two changes are measured apart.
    Two items count as factual errors and may go in earlier if Shaun wants: Fehler 3 calls the Simple
    Past "falsch" against the tense section, and the pack paragraph says the pack has students write
-   overview sentences (exercise 2 is a choice task). Shaun decides.
+   overview sentences (exercise 2 is a choice task). Shaun decides. ✅ Done, see above.
    **Drafted 2026-11-23 (PR #428):** exact title, SEO title, meta, lead, CTA and the factual fixes in
    `docs/wp-pending-edits-2026-12-05-snippets.md` §2. Nothing applied. Note: 2032 and 965 both show
    `modified` 2026-11-23 20:45–20:46; check their revisions first.
 2. **2032 CTA button goes to the paid packs.** "✍️ Zum Übungspaket →" links
    `/english-for-students/#packs` (two paid Payhip packs) right under text about the free activities
-   packs. Relabel it, or point it at `abitur-writing-summaries.html`. Shaun decides; include it in item 1.
+   packs. Relabel it, or point it at `abitur-writing-summaries.html`. Shaun decides; include it in item 1. ✅ 2026-12-18 (curl 12-24).
 3. **Check a citation on `abitur-writing-summaries-aims-ambitions.html`.** Its footer cites an
    "Economist/YouGov Poll, Sept. 2026". Confirm the poll exists and says what the page uses, or
    remove the citation. CC.
@@ -683,6 +690,7 @@ From the weekly blog-keyword-drafts run of 2026-11-11 (report and drafts in Shau
 4. **"esg terminology" (25 impressions, 21.9, rising 7 → 12 → 25)** still reaches only
    `esg-vocabulary.pdf`. `esg-vocabulary.html` (Tier 9.4) should take it over; check in December
    whether it does before writing a post. CC, at the next loop run.
+   Checked in the 6 Dec pull (24 impr, 0 clicks, pos 19.8): re-check in January.
 5. **The blog loop must read this file's no-touch lists before choosing a refresh.** The 2026-11-11
    run picked 2032 without seeing Tier 12.3. Fix: add a line to the scheduled task's step 3
    (`~/.claude/scheduled-tasks/blog-keyword-drafts/SKILL.md`, outside the repo) to check
@@ -713,7 +721,7 @@ From Shaun's two exports of 2026-11-16 (Performance, last 28 days; Generative AI
    `alle-kostenlosen-…-2`) appear only in the AI-features export.
 
 ### Pending WordPress edits
-Ready-to-apply text for the Calendly meta, the 2032 CTA (23.2), the `/about/` repo link (25.4), the 24.2 redirect and the 2489 operators column: `docs/wp-pending-edits-2026-11-23.md` (PR #424). ✅ 2026-12-06 (PR #511): the 24.2 redirect and the 2489 column are applied, and post 1659's title/meta. Still open: the Calendly meta, the 2032 CTA (23.2) and the `/about/` repo link (25.4).
+Ready-to-apply text for the Calendly meta, the 2032 CTA (23.2), the `/about/` repo link (25.4), the 24.2 redirect and the 2489 operators column: `docs/wp-pending-edits-2026-11-23.md` (PR #424). ✅ 2026-12-06 (PR #511): the 24.2 redirect and the 2489 column are applied, and post 1659's title/meta. ✅ Since done: the Calendly meta (live since 30 Nov, curl 12-24), the 2032 CTA (12-18) and the `/about/` repo link (12-01).
 
 ### Tier 25 — Ideas from an outside SEO plan (2026-11-18) · Shaun + CC
 Compared "SEO Improvement Plan v2" with this file. Most of it repeats done work (two-problem split,
@@ -808,6 +816,7 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
      estate" (170 impr, pos 22.3): fits the commercial real estate post and the CRE vocabulary
      page (9.4), so a 12.8 repoint, not a new page. Both unchecked; Shaun picks.
 6. **Per-page WordPress text drafted 2026-11-23 (PR #435):** exact titles, metas, one H2 and two links for 12 posts/pages from the `gsc-review-2026-11-24-per-page` rows marked "WordPress, after 5 Dec", in `docs/wp-pending-edits-2026-12-05-per-page.md`. Apply after 5 Dec, one change per page. The "30. April 2027" in post 2520's meta is unconfirmed.
+   ✅ All applied (curl 2026-12-24), including `/business-english/` (1965) H2 and meta, live 12-24 on Shaun's choice. Re-measure 1965 in the January pull (baseline "business englisch online coaching": 28 impr, pos 11.2).
 7. **Long-query pull (added 2026-11-24, from an outside "SEO tricks" list) · CC, at the December pull.**
    Filter Google queries to 8+ words (regex `^(?:\S+\s+){7,}\S+$`) and, separately, to queries that
    start with how/what/why/wie/was/warum, over the longest range the API gives (16 months). These
@@ -815,7 +824,7 @@ Checked the backlog against open-source tools on GitHub; this was the one clear 
    headings) and 15b (AI-citation gaps), answering on the page that already ranks, in its first
    lines. High impressions + zero clicks = a question we rank for but don't answer. Query scope
    rules (15b, 21.4) apply. Run on the Mac (`analytics_query`, dimension `query`, then filter the JSON). **Checked 2026-12-23 (PR #582): no activities page changed, none to re-measure.** Query+page data (1 Aug 2025 – 4 Dec 2026): all zero-click questions with 10+ impressions (72 on `^(how|what|why|wie|was|warum)\b`; the pull doc says 119) rank on WordPress pages, none on `activities.`. Biggest: `what-is-the-simple-past/`, `/using-past-progressive/`, `/writing-emails-in-english/`; question headings **live 2026-12-23** (rows A, B, D, E; row C not approved); **re-measure in the January Search Console pull** (`docs/wp-drafts/question-headings-2026-12.md`, PR #584).
-8. **Free-report gaps (added 2026-12-08, from an outside "8 free SEO reports" list) · at the December pull.**
+8. **Free-report gaps (added 2026-12-08, from an outside "8 free SEO reports" list) · ~~at the December pull~~ folded into the January pull (Shaun, 2026-12-22).**
    Already covered: Search Console Performance (this tier, regex in 26.7), Bing AI Performance (10.7),
    Keyword Planner (ad hoc). Add these, all free:
    - **Search Console Generative AI report** (AI Overviews and AI Mode clicks/impressions): take the
@@ -837,7 +846,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
 (2977, 2974, 2849, 2560) wait for Shaun, so the loop's new-post limit was 0. The 2032 refresh and
 "esg terminology" stay under Tier 23.1 and 23.4.
 
-1. **"Past progressive" queries are rising fast · CC, at the next loop run with a free slot.**
+1. ✅ **"Past progressive" queries are rising fast** (refresh live since 5 Dec, curl 12-24).
    "past progressive" 63 → 89 impressions (pos 47.7), "past progressive examples" 66 → 81 (40.8),
    "past progressive tense" 20 → 31 (41.1) in a week; "past continuous" holds at 28 / 17.7. Look up
    which page ranks (`query=!<q>&breakdown=page`) before choosing between a refresh and a new post
@@ -849,7 +858,7 @@ From the weekly blog-keyword-drafts run of 2026-11-25 (report in Shaun's local
    title with "Past Continuous" and link `themen/past-progressive.html`, as proposed in
    `wp-pending-edits-2026-12-05-per-page.md`. WordPress edit, Shaun's OK first (rule 7). The 89-impr figure
    above is from the loop report outside the repo, so it is not checked here.
-2. **Seasonal post "Learn English in the new year" (learners) · Shaun, then CC.** It has been due
+2. ✅ **Seasonal post "Learn English in the new year" (learners)**, published 2026-12-17 (post 3122). It has been due
    since 2026-11-05, with a target publish date of 2026-12-11 (peak 1 Jan). It gets the next free
    slot, which needs Shaun to publish or decline some of the four waiting drafts. After about
    2026-12-21 it would land too late; move it to next season then.
@@ -909,7 +918,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    use the phrases in H2s and the FAQ. Frozen to 12-05. Ties to Tier 27.4 and the P3 worksheet idea.
    **2026-12-06: PDF ready for upload (PR #514).** `docs/wp-downloads/bad-email-examples.pdf` (5 pages, black on
    white; source `bad-email-examples.html`). Shaun uploads it to WordPress and adds the link, H2s and FAQ to 1167
-   himself; nothing was edited live. Note: 1167 is a *page*, not a post, and already ranks 8.5 for the head terms.
+   himself; nothing was edited live. ✅ PDF, H2s and FAQ live 2026-12-18 (curl 12-24). Note: 1167 is a *page*, not a post, and already ranks 8.5 for the head terms.
 3. **Low-CTR pages at positions 5–10 · CC drafts.** Rewrite title and meta description for
    `mediation-englisch-abitur-verstehen` (613 impr, 1.0%), `abitur-englisch-2027-aenderungen` (581, 1.4%;
    this is post 2520, P1 #6), `afb-123-explained` (402, 1.2%), `englisch-aufsatz-fehler-vermeiden`
@@ -925,6 +934,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
    the German page (ID 860) is a **draft, so its URL 404s today**: the update also needs a publish. The English
    one is page 842 (live, SEO title and meta already changed 2026-12-05) and overlaps post 1214, so the draft gives it
    a different job (the decision). Nothing applied live; each needs Shaun's OK.
+   ✅ Both live 2026-12-18 (curl 12-24: 860 and 842 return 200).
 5. **Possible duplicate URLs in Search Console · CC checked 2026-12-04 (PR #508), nothing to change.**
    All three `-2` / bare URLs already return **301 to the dated post** (WordPress's own redirect), and each
    dated post has a self canonical, no noindex and status 200. No 301 or canonical edit is needed.
@@ -958,7 +968,7 @@ removing a page follows rule 9 (≥ 600 words or a click in 90 days: only if Sha
      scripts read the flat file, so it stays. `robots.txt` points only at `sitemap-index.xml`. The
      overlap exists only if `sitemap.xml` is also submitted in Search Console or found by Ahrefs.
      Fix, no repo change: remove `sitemap.xml` from Search Console's sitemap list (Shaun). Do not
-     touch the aggregates on a branch (Known traps).
+     touch the aggregates on a branch (Known traps). ✅ `sitemap.xml` removed from Search Console 2026-12-20 (sitemap list checked 12-24).
    - **Orphan page:** every sitemap page has an inbound link. Only the two `class-page` entries in
      `data/noindex.json`, `year-7-class-wall.html` and `hansapark-ride-checklist.html`, have none, and
      both are noindex, so intended (class-only, shared by link). The 15 `test` pages are linked only
@@ -986,7 +996,8 @@ From the weekly blog-keyword-drafts run of 2026-12-16 (report in Shaun's local
 3. **Seasonal teacher lessons work · Shaun decides.** The Advent lesson (2982) is the site's top page: 131 clicks
    from 822 impressions, 16 Nov to 14 Dec. Proposed: a Valentine's Day lesson (go live by ~24 Jan), then Easter.
    There is no demand data yet. If yes, add both to the loop's `seasonal.md`. Dashboard `lp-valentine-lesson`.
-4. **Post 2921 goes live on 9 Jan with "(2026)" in its title · Shaun.** Change it before then (P3 12.14).
+   ✅ Valentine's post 3221 scheduled 23 Jan; Easter lesson is in `seasonal.md` (due mid-Jan), checked 2026-12-24.
+4. ✅ **Post 2921 goes live on 9 Jan with "(2026)" in its title.** Fixed: no year in the title, SEO title says 2027 (checked 2026-12-24).
 5. ✅ **Post 2048 says "11 interaktive Übungen"; the IT hub has 12 · Shaun OKs.** A one-word live edit.
    Dashboard `lp-2048-count`. **Done, checked live 2026-12-21 (PR #568): post 2048 says "12 interaktive Übungen".**
 6. **Seasonal calendar:** the performance-review and December out-of-office posts missed 2026. Both moved to 2027 in
@@ -1003,7 +1014,7 @@ JavaScript, one URL at a time) only asks the crawler to visit; it does not promi
 
 1. **Batch 1 · done 2026-12-05 (Shaun):** `englishonline.training/`, `activities.englishonline.training/`,
    `/themen/`, `/abitur-activities.html`, `/grammar-activities.html`.
-2. **Batch 2 · ready for Shaun to submit (listed 2026-12-21, PR #567; due was ~2026-12-19).** Shaun submits
+2. ✅ **Batch 2 · submitted by Shaun 2026-12-22** (per dashboard). ~~Ready for Shaun to submit (listed 2026-12-21, PR #567; due was ~2026-12-19).** Shaun submits
    these himself at `https://search.brave.com/submit-url`; CC does not submit. Nine URLs, all 200, no
    `noindex` on the page (checked with curl 2026-12-21):
    - `https://activities.englishonline.training/themen/linking-words.html` (617 Bing AI citations, Tier 21 data)
@@ -1020,9 +1031,10 @@ JavaScript, one URL at a time) only asks the crawler to visit; it does not promi
    purpose, the low-value set is from PR #566); the top Abitur guides on the main site were not picked because
    the repo does not list them and their WordPress URLs were not checked. The `themen/` pages are in the
    10.7 title test: submitting them does not change the test's control, but note it if the batch-2 AI
-   export moves. Indexable pages only (skip anything in `data/noindex.json`).
+   export moves.~~ Indexable pages only (skip anything in `data/noindex.json`).
 3. **Check:** search `site:activities.englishonline.training` and `site:englishonline.training` on
    search.brave.com before each batch; note the counts here. Stop submitting once the hubs show up, and
    let the crawler follow internal links.
    - **2026-12-21 (CC, plain fetch):** Brave returned a CAPTCHA/"Verify" page to a non-browser request, so no
      counts were taken. Shaun records the `site:` counts for both hosts by hand (leave 31.3 to him).
+   - ✅ **2026-12-22** (per dashboard): Brave `site:` shows no total; both hosts fill page 1 and beyond.

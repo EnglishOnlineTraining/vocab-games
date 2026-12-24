@@ -177,6 +177,8 @@ Nothing here is live. Live pages were read with `curl` (titles, metas, headings,
 
 ## Post 1965 — `/business-english/`
 
+✅ **Applied 2026-12-24** (H2 and meta, checked live). Re-measure in the January pull.
+
 **Query data:** "business englisch online coaching" (28 impr, pos 11.2)
 
 **Current (live, 2026-11-23):**
