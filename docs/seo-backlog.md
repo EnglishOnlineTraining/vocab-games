@@ -648,7 +648,7 @@ text analysis, discuss/assess, and write + text type had no guide; mediation (25
   featured image yet (waits for Shaun's approval).
 - **Next themes (P1 #5):** "Vocabulary by theme" exists for science and technology (2837), media
   impact (2920, scheduled 6 Jan 2027), aims and ambitions (3125, scheduled 18 Jan 2027) and nations between tradition and
-  change (draft 3322, 2026-12-24, PR #589; not scheduled, no featured image yet). All four themes are covered. Skip closed reading/listening formats
+  change (draft 3322, 2026-12-24, PR #589; featured image 3324 set; not scheduled, chosen slot 5 Feb 2027, 10:54). All four themes are covered. Skip closed reading/listening formats
   (not in the Brandenburg written exam).
 
 ### Tier 23 — Blog keyword loop follow-ups (2026-11-13) · Shaun + CC
