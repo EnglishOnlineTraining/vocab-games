@@ -451,7 +451,7 @@ rootBlocks.push(rootBlock('Quick practice &amp; tools', '', [
     'Four self-scoring quizzes, easy to hardest — no sign-up',
     rootCount(countFor('quiz', null), 'Quiz', 'Quizzes'), countFor('quiz', null) > 0),
   rootCard('level-test.html', '🎯', 'Level test',
-    'Adaptive test: your CEFR level (A1–C1) in 15–20 questions — no sign-up',
+    'Adaptive test: your CEFR level (A1–C1) from grammar and reading — no sign-up',
     rootCount(countFor('level', null), 'Test'), countFor('level', null) > 0),
   rootCard('klasse7-mini.html', '⚡', 'Mini-Übung Klasse 7',
     'Four quick questions each for Gymnasium and Oberschule — instant feedback',

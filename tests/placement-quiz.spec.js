@@ -20,6 +20,9 @@ const { test, expect } = require('@playwright/test');
  *   - Level = band theta sits in (B1 = 2.0–2.99); boundaries at 1/2/3/4
  *   - Stops at 15 questions unless theta is within 0.35 of a level boundary
  *     (then runs to 20)
+ *
+ * Reading part (after the grammar): a text at the grammar level, then one a
+ * level up (3+ of 5 right) or down. Overall = average of both, rounded down.
  */
 
 const PAGE = '/level-test.html';
@@ -58,15 +61,15 @@ async function answerWrongly(page) {
   }
 }
 
-// Answer until the results step appears. All-correct runs stop at 15
-// questions, all-wrong at 15 — anything past 25 means the stop rule broke.
+// Answer until the results step appears: at most 20 grammar + 10 reading
+// questions, so anything past 35 means a stop rule broke.
 async function answerUntilResults(page, how) {
-  for (let i = 0; i < 25; i++) {
+  for (let i = 0; i < 35; i++) {
     if (await page.locator('#step-2').isVisible().catch(() => false)) return;
     await expect(page.locator('#active-q')).toBeVisible();
     await how(page);
   }
-  throw new Error('quiz did not reach the results within 25 questions');
+  throw new Error('quiz did not reach the results within 35 questions');
 }
 
 async function answerAllCorrect(page) { await answerUntilResults(page, answerCorrectly); }
@@ -123,8 +126,9 @@ test.describe('Level Test — question flow', () => {
   test('question has clickable option buttons', async ({ page }) => {
     await clickStart(page);
     const buttons = page.locator('#q-options .quiz-opt');
-    await expect(buttons).toHaveCount(3);
-    for (let i = 0; i < 3; i++) await expect(buttons.nth(i)).toBeEnabled();
+    await expect(buttons).toHaveCount(4);   // three options + I don't know
+    await expect(buttons.last()).toHaveText('I don’t know');
+    for (let i = 0; i < 4; i++) await expect(buttons.nth(i)).toBeEnabled();
   });
 
   test('selecting an option highlights it and reveals Keep answer', async ({ page }) => {
@@ -204,7 +208,8 @@ test.describe('Level Test — scoring: all correct → C1', () => {
     expect(text).toContain('C1');
     expect(text).toContain('Advanced');
     // A clean run is far from every boundary, so the test stops at 15
-    expect(text).toContain('15 / 15');
+    expect(text).toContain('Grammar: C1 (15 / 15 correct)');
+    expect(text).toContain('Reading: C1 (5 / 5 correct)');   // no text above C1
   });
 
   test('C1 result shows exercise CTA links', async ({ page }) => {
@@ -231,7 +236,7 @@ test.describe('Level Test — scoring: all wrong → A1', () => {
     const text = await page.locator('#score-display').textContent();
     expect(text).toContain('A1');
     expect(text).toContain('Beginner');
-    expect(text).toContain('0 / 15');
+    expect(text).toContain('Grammar: A1 (0 / 15 correct)');
   });
 
   test('A1 result shows beginner-appropriate CTAs', async ({ page }) => {
@@ -258,12 +263,12 @@ test.describe('Level Test — result screen content', () => {
     expect(text).toContain('Your performance by level');
   });
 
-  test('shows disclaimer about grammar-based estimate', async ({ page }) => {
+  test('shows disclaimer about the estimate', async ({ page }) => {
     await clickStart(page);
     await answerAllCorrect(page);
     await waitForResults(page);
     const text = await page.locator('#score-display').textContent();
-    expect(text).toMatch(/grammar.based estimate/i);
+    expect(text).toMatch(/estimate from grammar and reading, not a full exam/i);
   });
 
   test('shows "Take the test again" button', async ({ page }) => {
@@ -408,8 +413,8 @@ test.describe('Level Test — optional extra feedback by email', () => {
     await answerAllWrong(page);
     await page.locator('#result-email').fill('student@example.com');
     await page.locator('#email-send').click();
-    await page.locator('#step-nav button', { hasText: 'Ex A' }).click();
-    await page.locator('#step-nav button', { hasText: 'Submit' }).click();
+    await page.locator('#step-nav button', { hasText: 'Test' }).click();
+    await page.locator('#step-nav button', { hasText: 'Result' }).click();
     await expect(page.locator('#step-2')).toBeVisible();
     await expect(page.locator('#result-email')).toBeDisabled();
     await expect(page.locator('#result-email')).toHaveValue('student@example.com');
@@ -423,8 +428,8 @@ test.describe('Level Test — optional extra feedback by email', () => {
     vm.createContext(ctx);
     vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'level-test-apps-script.gs'), 'utf8'), ctx);
     await page.goto(PAGE);
-    const fromPage = await page.evaluate(() => JSON.stringify({ POOL, LEVELS }));
-    expect(JSON.stringify({ POOL: ctx.POOL, LEVELS: ctx.LEVELS })).toBe(fromPage);
+    const fromPage = await page.evaluate(() => JSON.stringify({ POOL, LEVELS, READING, DONT_KNOW }));
+    expect(JSON.stringify({ POOL: ctx.POOL, LEVELS: ctx.LEVELS, READING: ctx.READING, DONT_KNOW: ctx.DONT_KNOW })).toBe(fromPage);
   });
 
   test('not requesting feedback sends nothing', async ({ page }) => {
@@ -445,7 +450,7 @@ test.describe('Level Test — step nav after finishing', () => {
     await clickStart(page);
     await answerAllCorrect(page);
     await waitForResults(page);
-    await page.locator('#step-nav button', { hasText: 'Ex A' }).click();
+    await page.locator('#step-nav button', { hasText: 'Test' }).click();
     await expect(page.locator('#step-1')).toBeVisible();
     await expect(page.locator('#active-q')).toHaveCount(0);
     await expect(page.locator('#quiz-card')).toContainText('Test finished');
@@ -520,7 +525,99 @@ test('choose and spot items render and are reviewed', async ({ page }) => {
     return { order, parts: spot.options, review: document.getElementById('summary-container').textContent,
       spot: spot.correct, choose: choose.correct };
   });
-  expect(out.order).toEqual(out.parts);
+  expect(out.order.slice(0, -1)).toEqual(out.parts);   // last is "I don’t know"
   expect(out.review).toContain('Mistake: ' + out.spot);
   expect(out.review).toContain('Correct: ' + out.choose);
+});
+
+test.describe('Level Test — reading part', () => {
+  test.setTimeout(90_000);
+
+  const ORDER = ['A1', 'A2', 'B1', 'B2', 'C1'];
+  const dontKnow = (page) => selectAndKeep(page, 'I don’t know');
+  const isReading = (page) => page.locator('#read-text').count();
+
+  // Grammar mastered up to one level, reading up to another.
+  async function run(page, grammar, reading) {
+    await clickStart(page);
+    await answerUntilResults(page, async (p) => {
+      const lvl = ORDER.indexOf(await p.locator('#active-q').getAttribute('data-level'));
+      const max = ORDER.indexOf(await isReading(p) ? reading : grammar);
+      if (lvl <= max) await answerCorrectly(p); else await dontKnow(p);
+    });
+    return page.locator('#score-display').textContent();
+  }
+
+  for (const [grammar, reading, overall] of [['B1', 'B1', 'B1'], ['B1', 'B2', 'B1'], ['B1', 'A2', 'A2'], ['B2', 'A1', 'B1'], ['A2', 'A1', 'A1']]) {
+    test(`grammar ${grammar} + reading ${reading} = ${overall}`, async ({ page }) => {
+      expect(await run(page, grammar, reading)).toContain(overall + ' — ');
+    });
+  }
+
+  test('the asked word is marked in the text, and "I don’t know" is reviewed', async ({ page }) => {
+    await clickStart(page);
+    for (let i = 0; i < 20 && !(await isReading(page)); i++) await dontKnow(page);
+    const q = await page.evaluate(() => currentPick.question);
+    await expect(page.locator('#read-text mark')).toHaveText(q.word);
+    await expect(page.locator('#q-stem')).toContainText(q.word);
+    await answerUntilResults(page, dontKnow);
+    const review = await page.locator('#summary-container').textContent();
+    expect(review).toContain(q.word);
+    expect(review).toContain('You chose: I don’t know');
+  });
+
+  test('every text and question is structurally valid', async ({ page }) => {
+    await page.goto(PAGE);
+    const problems = await page.evaluate(() => {
+      const out = [], seen = {};
+      LEVEL_ORDER.forEach(l => READING[l].forEach(t => {
+        if (t.qs.length !== 5) out.push(t.id + ' needs 5 questions');
+        t.qs.forEach(q => {
+          if (seen[q.id]) out.push('duplicate ' + q.id);
+          seen[q.id] = true;
+          if (new Set(q.options).size !== 4) out.push(q.id + ' needs 4 different options');
+          if (!q.options.includes(q.correct)) out.push(q.id + ' has no correct option');
+          if (!q.word === !q.stem) out.push(q.id + ' needs a word or a stem');
+          if (q.word && !new RegExp('\\b' + q.word + '\\b').test(t.text)) out.push(q.id + ' word is not in the text');
+          if (!q.why) out.push(q.id + ' has no why');
+        });
+      }));
+      return out;
+    });
+    expect(problems).toEqual([]);
+  });
+
+  test('the Apps Script accepts and explains reading and "I don’t know" answers', async ({ page }) => {
+    const logs = [];
+    page.on('console', msg => logs.push(msg.text()));
+    await run(page, 'B1', 'A2');
+    await page.locator('#result-email').fill('student@example.com');
+    await page.locator('#email-send').click();
+    const line = logs.find(l => l.includes('level-test email payload'));
+    const payload = JSON.parse(line.slice(line.indexOf('{')));
+
+    const fs = require('fs'), vm = require('vm'), path = require('path');
+    const mails = [];
+    const ctx = { MailApp: { sendEmail: m => mails.push(m) } };
+    vm.createContext(ctx);
+    vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'level-test-apps-script.gs'), 'utf8'), ctx);
+    const result = ctx.scoreAnswers(payload);
+    expect(result).not.toBeNull();
+    ctx.sendFeedback(payload.email, result);
+    expect(mails[0].body).toContain('Estimated level: A2');
+    expect(mails[0].body).toContain('Reading: ');
+    expect(mails[0].body).toContain('You chose: I don’t know');
+    expect(mails[0].body).not.toContain('undefined');
+  });
+
+  test('the email address can be pasted', async ({ page }) => {
+    await clickStart(page);
+    await page.evaluate(() => finishQuiz());
+    const blocked = await page.evaluate(() => {
+      const e = new ClipboardEvent('paste', { bubbles: true, cancelable: true });
+      document.getElementById('result-email').dispatchEvent(e);
+      return e.defaultPrevented;
+    });
+    expect(blocked).toBe(false);
+  });
 });

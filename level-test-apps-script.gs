@@ -269,6 +269,84 @@ var POOL = {
 };
 var LEVEL_ORDER = ['A1','A2','B1','B2','C1'];
 
+// ─── Reading part: two texts per level, all written for this site ──
+// Five questions a text: three words in context (`word` is marked in the text),
+// then two on meaning. `text` paragraphs are split on \n.
+var DONT_KNOW = 'I don’t know';
+var READING = {
+  A1: [
+    { id:'r_a1_1', title:'Mia’s Morning', text:'Mia gets up at seven o’clock. She is hungry, so she eats bread and cheese in the kitchen. Her brother Ben is still in bed. He is always late.\nMia puts her lunch in her bag and walks to the bus stop. It is cold today, so she wears a hat. The bus comes at eight. Ben runs to the bus stop, but the bus is gone. Now he has to walk.', qs:[
+      { id:'r_a1_1_1', word:'hungry', options:['She wants to eat.','She wants to sleep.','She wants to drink.','She wants to play.'], correct:'She wants to eat.', why:'She is hungry, so she eats bread and cheese.' },
+      { id:'r_a1_1_2', word:'late', options:['after the right time','before the right time','at the right time','for a short time'], correct:'after the right time', why:'Ben comes to the bus stop after the bus has gone.' },
+      { id:'r_a1_1_3', word:'wears', options:['has on her head','has in her bag','buys in a shop','gives to a friend'], correct:'has on her head', why:'You wear clothes on your body. A hat goes on your head.' },
+      { id:'r_a1_1_4', stem:'Why does Ben walk?', options:['He misses the bus.','He likes walking.','The bus is full.','He has no money.'], correct:'He misses the bus.', why:'Ben runs to the bus stop, but the bus is gone.' },
+      { id:'r_a1_1_5', stem:'Where does Mia eat her bread and cheese?', options:['at home','on the bus','at school','at the bus stop'], correct:'at home', why:'She eats in the kitchen.' } ] },
+    { id:'r_a1_2', title:'The New Neighbours', text:'There is a new family in the house next to Tom. They have a small garden and a big black dog. The dog is friendly, but it is very loud. At night Tom can’t sleep.\nOn Saturday Tom goes to the house. A girl opens the door. “Hello, I’m Lena,” she says. “Is it our dog? I am sorry!” Now the dog sleeps inside, and Tom and Lena walk it every day after school.', qs:[
+      { id:'r_a1_2_1', word:'friendly', options:['nice to people','afraid of people','angry with people','bigger than people'], correct:'nice to people', why:'A friendly dog likes people and is nice to them.' },
+      { id:'r_a1_2_2', word:'loud', options:['It makes a lot of noise.','It eats a lot of food.','It runs very fast.','It sleeps all day.'], correct:'It makes a lot of noise.', why:'The dog is loud, so Tom can’t sleep at night.' },
+      { id:'r_a1_2_3', word:'inside', options:['in the house','in the garden','on the street','at Tom’s school'], correct:'in the house', why:'“Inside” means in a building, not outdoors.' },
+      { id:'r_a1_2_4', stem:'Why does Tom go to the house?', options:['He can’t sleep because of the dog.','He wants to buy the dog.','He wants to see the garden.','He is a friend of Lena’s brother.'], correct:'He can’t sleep because of the dog.', why:'The dog is loud, and Tom can’t sleep at night.' },
+      { id:'r_a1_2_5', stem:'What do Tom and Lena do after school?', options:['They go out with the dog.','They watch TV.','They work in the garden.','They do their homework.'], correct:'They go out with the dog.', why:'Tom and Lena walk the dog every day after school.' } ] }
+  ],
+  A2: [
+    { id:'r_a2_1', title:'A Lost Phone', text:'Last Friday Sara took the train to visit her aunt. When she arrived, she noticed that her phone was missing. She was worried because all her photos were on it.\nHer aunt called the number, and an old man answered. He had found the phone on a seat and wanted to return it. They met at the station café an hour later. Sara thanked him and offered him ten euros, but he refused. “Just buy me a coffee,” he said with a smile. They talked until his train left.', qs:[
+      { id:'r_a2_1_1', word:'noticed', options:['saw that something was true','forgot something important','asked someone a question','told someone a secret'], correct:'saw that something was true', why:'To notice something is to see it or become aware of it.' },
+      { id:'r_a2_1_2', word:'return', options:['give back','keep','sell','repair'], correct:'give back', why:'The man wanted Sara to have her phone again.' },
+      { id:'r_a2_1_3', word:'refused', options:['said no','said yes','said thank you','said nothing'], correct:'said no', why:'He did not take the money. He asked for a coffee.' },
+      { id:'r_a2_1_4', stem:'How did Sara get her phone back?', options:['She met the man who found it.','Her aunt found it at home.','The train company sent it.','She found it on her seat.'], correct:'She met the man who found it.', why:'They met at the station café an hour later.' },
+      { id:'r_a2_1_5', stem:'What did the man want from Sara?', options:['a drink','some money','a photo','a train ticket'], correct:'a drink', why:'He said: “Just buy me a coffee.”' } ] },
+    { id:'r_a2_2', title:'The Cooking Club', text:'Our school started a cooking club in September. At first only four people joined, and our first soup was awful. It was much too salty, and nobody could finish it. But we practised every week, and slowly our food got better.\nIn December we invited our parents to dinner. We prepared three dishes, and we were all nervous. My father hardly ever eats vegetables, but he asked for more. Now the club is full, and new members have to wait until summer.', qs:[
+      { id:'r_a2_2_1', word:'awful', options:['very bad','very hot','very cheap','very healthy'], correct:'very bad', why:'The soup was too salty, and nobody could finish it.' },
+      { id:'r_a2_2_2', word:'nervous', options:['worried about what might happen','tired after a lot of work','bored because it took so long','angry with the other people'], correct:'worried about what might happen', why:'They did not know if their parents would like the food.' },
+      { id:'r_a2_2_3', word:'hardly ever', options:['almost never','almost always','once a day','only at school'], correct:'almost never', why:'“Hardly ever” means very, very rarely.' },
+      { id:'r_a2_2_4', stem:'What happened to the club?', options:['It became popular.','It moved to another school.','It lost most of its members.','It stopped after the dinner.'], correct:'It became popular.', why:'Only four people joined at first, and now the club is full.' },
+      { id:'r_a2_2_5', stem:'What do we learn about the father?', options:['He enjoyed the food.','He cooked one of the dishes.','He left the dinner early.','He wanted meat, not vegetables.'], correct:'He enjoyed the food.', why:'He hardly ever eats vegetables, but he asked for more.' } ] }
+  ],
+  B1: [
+    { id:'r_b1_1', title:'The Repair Café', text:'Once a month, the old library in our town turns into a repair café. People bring broken lamps, radios and chairs, and volunteers help to fix them for free. The organiser, Nadia, got the idea when her toaster broke. A new one would have cost less than the repair, and she thought that was ridiculous.\nNot everything can be saved, of course. About a third of the things still end up in the bin. Nadia doesn’t mind. What matters to her is that visitors learn to open a machine and look inside instead of giving up immediately. Some of them have since become volunteers themselves.', qs:[
+      { id:'r_b1_1_1', word:'volunteers', options:['people who work without pay','people who sell used things','people who work in a library','people who are learning a job'], correct:'people who work without pay', why:'They help “for free”.' },
+      { id:'r_b1_1_2', word:'ridiculous', options:['not sensible at all','very generous','completely normal','difficult to explain'], correct:'not sensible at all', why:'Nadia thinks it makes no sense that a repair costs more than a new toaster.' },
+      { id:'r_b1_1_3', word:'giving up', options:['stopping trying','paying more','asking for help','starting again'], correct:'stopping trying', why:'If you give up, you stop trying to do something.' },
+      { id:'r_b1_1_4', stem:'What is most important to Nadia?', options:['People try to repair things.','Every object is saved.','The library earns some money.','New machines become cheaper.'], correct:'People try to repair things.', why:'What matters to her is that visitors learn to open a machine and look inside.' },
+      { id:'r_b1_1_5', stem:'What have some visitors done?', options:['They have started to help others.','They have bought new machines.','They have opened their own cafés.','They have complained about the results.'], correct:'They have started to help others.', why:'Some of them have become volunteers themselves.' } ] },
+    { id:'r_b1_2', title:'Night Shift', text:'When Daniel started working nights at the bakery, his friends felt sorry for him. He had to get up at midnight, and he missed most of their parties. What they didn’t realise was how much he enjoyed it. The streets were silent when he cycled to work, and by four the whole building smelled of fresh bread.\nLast month his boss offered him a day shift with the same pay. Everyone assumed he would accept. Daniel thought about it over the weekend and turned it down. He finishes at eight, sleeps until the early afternoon and still has hours of daylight to himself.', qs:[
+      { id:'r_b1_2_1', word:'realise', options:['understand a fact','change a plan','tell a friend','tell a lie'], correct:'understand a fact', why:'His friends did not know or understand that he enjoyed the job.' },
+      { id:'r_b1_2_2', word:'assumed', options:['believed without checking','wanted very much','said in public','found out later'], correct:'believed without checking', why:'Everyone thought he would say yes, but nobody knew.' },
+      { id:'r_b1_2_3', word:'turned it down', options:['said no to the offer','asked for more money','waited a little longer','told all his friends'], correct:'said no to the offer', why:'To turn down an offer is to say no to it.' },
+      { id:'r_b1_2_4', stem:'Why does Daniel keep the night shift?', options:['The hours suit him.','It is better paid.','His boss needs him at night.','He can go to more parties.'], correct:'The hours suit him.', why:'He enjoys the quiet nights and has free time in daylight. The pay is the same.' },
+      { id:'r_b1_2_5', stem:'What did his friends think at first?', options:['His job was hard on him.','His job was well paid.','He was a lazy person.','He would soon be the boss.'], correct:'His job was hard on him.', why:'They felt sorry for him.' } ] }
+  ],
+  B2: [
+    { id:'r_b2_1', title:'Four Days', text:'When the software firm announced a four-day week, critics predicted that deadlines would slip and customers would complain. Twelve months on, the results are more subtle. Sales have held steady, and sick leave has fallen sharply. Yet the change has come at a price. To squeeze the same work into fewer hours, teams have cut back on informal conversation, and newer employees say they find it harder to get advice.\nManagers have begun to address this by keeping one morning a week free of meetings. Staff are reluctant to return to the old pattern, but few would now describe the scheme as a simple win. Its success, they argue, depends less on the number of days than on what people stop doing.', qs:[
+      { id:'r_b2_1_1', word:'subtle', options:['not obvious or simple','worse than expected','easy to measure','kept secret'], correct:'not obvious or simple', why:'The results are neither a clear success nor a clear failure.' },
+      { id:'r_b2_1_2', word:'address', options:['try to deal with','write about','refuse to discuss','blame others for'], correct:'try to deal with', why:'To address a problem is to start working on it.' },
+      { id:'r_b2_1_3', word:'reluctant', options:['not willing','not allowed','very keen','well prepared'], correct:'not willing', why:'Staff do not want to go back to the old pattern.' },
+      { id:'r_b2_1_4', stem:'What problem has the four-day week caused?', options:['New staff get less informal help.','Customers complain about late work.','More employees are off sick.','The firm is selling less.'], correct:'New staff get less informal help.', why:'Newer employees say they find it harder to get advice.' },
+      { id:'r_b2_1_5', stem:'According to staff, what makes the scheme work?', options:['dropping unnecessary tasks','adding more meetings','working longer days','hiring experienced people'], correct:'dropping unnecessary tasks', why:'Success depends “on what people stop doing”.' } ] },
+    { id:'r_b2_2', title:'The Map in the Attic', text:'The map had been lying in the attic for decades before Helen came across it. At first glance it was worthless: a faded sketch of the village, stained with coffee and torn along one edge. What caught her attention was a narrow path that no longer existed. It ran straight from the church to the river, crossing land that a developer was about to build on. If the path had once been public, the plans might have to be altered.\nThe local archive was sceptical, since anybody could have drawn the map. Helen was undeterred. She spent the winter going through old letters, and in March she found one that mentioned “the usual walk to the water”. It wasn’t proof, but it was enough to delay the project.', qs:[
+      { id:'r_b2_2_1', word:'came across', options:['found by chance','threw away','searched for','paid for'], correct:'found by chance', why:'To come across something is to find it without looking for it.' },
+      { id:'r_b2_2_2', word:'sceptical', options:['doubtful','excited','offended','unaware'], correct:'doubtful', why:'The archive was not convinced, because anybody could have drawn the map.' },
+      { id:'r_b2_2_3', word:'undeterred', options:['still determined to continue','deeply disappointed','unsure what to do next','unable to understand why'], correct:'still determined to continue', why:'The archive’s doubts did not stop her. She searched all winter.' },
+      { id:'r_b2_2_4', stem:'Why did the path matter?', options:['It could affect the building plans.','It was the quickest way to the church.','It showed who had drawn the map.','It made the map worth a lot of money.'], correct:'It could affect the building plans.', why:'If the path had been public, the plans might have to be altered.' },
+      { id:'r_b2_2_5', stem:'What did the letter achieve?', options:['It gained time but settled nothing.','It proved that the path was public.','It showed that the map was false.','It ended the project for good.'], correct:'It gained time but settled nothing.', why:'It wasn’t proof, but it was enough to delay the project.' } ] }
+  ],
+  C1: [
+    { id:'r_c1_1', title:'The Expert’s Blind Spot', text:'Expertise is usually regarded as an unqualified advantage, yet in teaching it can become a liability. The more fluent we are in a skill, the less aware we become of the steps it involves. Ask an experienced driver how to change gear and the account will be oddly sparse; decisions that once demanded full attention have sunk below the surface. Novices, meanwhile, are left to infer what has been omitted, and tend to blame themselves when they cannot.\nNone of this means that beginners make better teachers. What it does suggest is that experts need to recover a perspective they have lost, and that doing so takes deliberate effort. Watching a learner fail, patiently and without stepping in, may be the most instructive thing they can do.', qs:[
+      { id:'r_c1_1_1', word:'unqualified', options:['complete, without any limits','lacking official training','open to serious doubt','lasting only a short time'], correct:'complete, without any limits', why:'Here “unqualified” means total: an advantage with no “but”. It does not mean “without a qualification”.' },
+      { id:'r_c1_1_2', word:'liability', options:['a disadvantage','a legal contract','a rare talent','a reliable method'], correct:'a disadvantage', why:'“Yet” signals the contrast with “advantage”.' },
+      { id:'r_c1_1_3', word:'infer', options:['work out from clues','write down in detail','ask about directly','accept without question'], correct:'work out from clues', why:'Novices must guess the missing steps from what they are told.' },
+      { id:'r_c1_1_4', stem:'What is the writer’s main point?', options:['Experts often leave out steps without noticing.','Beginners should be taught by other beginners.','Experienced drivers make poor teachers.','Learners should take less responsibility.'], correct:'Experts often leave out steps without noticing.', why:'The more fluent we are, the less aware we are of the steps.' },
+      { id:'r_c1_1_5', stem:'What does the writer recommend to experts?', options:['observing mistakes without helping at once','explaining every step more slowly','learning a completely new skill','correcting errors as early as possible'], correct:'observing mistakes without helping at once', why:'“Watching a learner fail, patiently and without stepping in …”' } ] },
+    { id:'r_c1_2', title:'The Dark Square', text:'When the restorers unveiled the chapel ceiling, the reaction was anything but unanimous. Some visitors were enthralled by colours that had lain beneath centuries of soot. Others were dismayed, insisting that the gloom they had grown up with was an integral part of the work. The restorers conceded that both camps had a point. Any cleaning is irreversible, and what one generation dismisses as dirt the next may regard as evidence.\nFor that reason they had left a small dark square untouched in one corner, ostensibly for future researchers. Privately, one of them admitted to another motive: the patch spared them from having to argue. Anyone who doubted that the work had been necessary needed only to look up.', qs:[
+      { id:'r_c1_2_1', word:'unanimous', options:['shared by everybody','expressed in anger','expected in advance','reported in public'], correct:'shared by everybody', why:'Some visitors loved it and others did not, so the reaction was not unanimous.' },
+      { id:'r_c1_2_2', word:'conceded', options:['admitted','denied','proved','complained'], correct:'admitted', why:'To concede a point is to accept that the other side is partly right.' },
+      { id:'r_c1_2_3', word:'ostensibly', options:['according to the stated reason','as the result of an accident','without official permission','at considerable expense'], correct:'according to the stated reason', why:'The official reason was research. The next sentence gives the private one.' },
+      { id:'r_c1_2_4', stem:'Why were some visitors unhappy?', options:['They felt the darkness belonged to the work.','They thought the new colours were wrong.','They believed the soot had harmed the ceiling.','They had not been told about the plans.'], correct:'They felt the darkness belonged to the work.', why:'They saw the gloom as “an integral part of the work”.' },
+      { id:'r_c1_2_5', stem:'What was the unofficial purpose of the dark square?', options:['to show how much the cleaning had changed','to hide a mistake made by the restorers','to mark the place where work would continue','to please the visitors who liked the gloom'], correct:'to show how much the cleaning had changed', why:'Anyone who doubted the work could compare the square with the rest.' } ] }
+  ]
+};
+
+
 var LEVELS = [
   { code:'C1', name:'Advanced',
     text:'You handle complex grammar like inversion and participle clauses. Keep pushing with the hardest material on the site.',
@@ -310,6 +388,9 @@ var LEVELS = [
 var QUESTIONS = {};   // id → { q, level }
 LEVEL_ORDER.forEach(function(l) {
   POOL[l].forEach(function(q) { QUESTIONS[q.id] = { q: q, level: l }; });
+  READING[l].forEach(function(t) {
+    t.qs.forEach(function(q) { QUESTIONS[q.id] = { q: q, level: l, text: t.title }; });
+  });
 });
 
 // Validates the page's { level, answers: [[id, selected], ...] } against the
@@ -318,20 +399,20 @@ function scoreAnswers(data) {
   var level = null;
   LEVELS.forEach(function(lv) { if (lv.code === data.level) level = lv; });
   var answers = data.answers;
-  if (!level || !Array.isArray(answers) || answers.length < 1 || answers.length > 20) return null;
+  if (!level || !Array.isArray(answers) || answers.length < 1 || answers.length > 30) return null;
 
   var seen = {}, items = [], correct = 0, per = {};
   LEVEL_ORDER.forEach(function(l) { per[l] = { correct: 0, total: 0 }; });
   for (var i = 0; i < answers.length; i++) {
     var a = answers[i];
     var entry = Array.isArray(a) && QUESTIONS.hasOwnProperty(a[0]) ? QUESTIONS[a[0]] : null;
-    if (!entry || seen[a[0]] || entry.q.options.indexOf(a[1]) === -1) return null;
+    if (!entry || seen[a[0]] || (a[1] !== DONT_KNOW && entry.q.options.indexOf(a[1]) === -1)) return null;
     seen[a[0]] = true;
     var ok = a[1] === entry.q.correct;
     if (ok) correct++;
     per[entry.level].total++;
     if (ok) per[entry.level].correct++;
-    items.push({ q: entry.q, level: entry.level, selected: a[1], correct: ok });
+    items.push({ q: entry.q, text: entry.text, level: entry.level, selected: a[1], correct: ok });
   }
   var breakdown = LEVEL_ORDER.filter(function(l) { return per[l].total > 0; })
     .map(function(l) { return l + ': ' + per[l].correct + '/' + per[l].total; }).join(', ');
@@ -347,8 +428,8 @@ function fillGaps(stem, answer) {
 
 function sendFeedback(email, r) {
   var mistakes = r.items.filter(function(it) { return !it.correct; }).map(function(it) {
-    return '[' + it.level + '] ' + fillGaps(it.q.stem, it.q.correct)
-      + (it.q.type ? '\n   ' + (it.q.type === 'spot' ? 'Mistake' : 'Correct') + ': ' + it.q.correct : '')
+    return '[' + it.level + '] ' + (it.text ? 'Reading: ' + it.text + '\n   ' + (it.q.stem || 'What does “' + it.q.word + '” mean in this text?') : fillGaps(it.q.stem, it.q.correct))
+      + (it.q.type || it.text ? '\n   ' + (it.q.type === 'spot' ? 'Mistake' : 'Correct') + ': ' + it.q.correct : '')
       + '\n   You chose: ' + it.selected + '\n   ' + it.q.why;
   }).join('\n\n');
   var links = r.level.links.map(function(l) {
@@ -361,7 +442,7 @@ function sendFeedback(email, r) {
     + r.level.text + '\n\n'
     + (mistakes ? 'Questions you missed:\n\n' + mistakes + '\n\n' : 'You made no mistakes — well done!\n\n')
     + 'Exercises to work on next:\n' + links + '\n\n'
-    + 'This is a grammar-based estimate, not a full exam — speaking, listening and writing also count towards your real CEFR level.\n\n'
+    + 'This is an estimate from grammar and reading, not a full exam. Speaking, listening and writing also count towards your CEFR level.\n\n'
     + 'EnglishOnline.training — https://activities.englishonline.training/level-test.html';
   MailApp.sendEmail({ to: email, subject: 'Your English level test feedback', body: body, name: 'EnglishOnline.training' });
 }
