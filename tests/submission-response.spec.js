@@ -215,3 +215,39 @@ for (const status of [500, 200]) {
     }
   });
 }
+
+// Oct 2026: the script rejected requests ("malformed answers") but answered 200,
+// so the page told people their email was on its way.
+test('level test: a 200 that says "Not sent" is shown as a failure', async ({ page }) => {
+  await page.route((url) => url.hostname === 'script.google.com', (route) => route.fulfill({
+    status: 200, headers: { 'Access-Control-Allow-Origin': '*' }, body: 'Not sent: no — malformed answers' }));
+  await page.goto(ORIGIN + '/level-test.html');
+  await page.evaluate(() => {
+    buildSummary();
+    document.getElementById('result-email').value = 'student@example.test';
+    requestFeedback();
+  });
+  await expect(page.locator('#email-feedback')).toContainText('could not be sent');
+  await expect(page.locator('#email-send')).toBeEnabled();
+});
+
+test('level test script says OK only when it sent the email', async () => {
+  const fs = require('fs'), vm = require('vm'), path = require('path');
+  const rows = [], mails = [], props = {};
+  const ctx = {
+    MailApp: { sendEmail: m => mails.push(m) },
+    ContentService: { MimeType: {}, createTextOutput: t => ({ setMimeType: () => t }) },
+    SpreadsheetApp: { getActiveSpreadsheet: () => ({ getSheetByName: () => ({ appendRow: r => rows.push(r) }) }) },
+    LockService: { getScriptLock: () => ({ waitLock() {}, releaseLock() {} }) },
+    PropertiesService: { getScriptProperties: () => ({ getProperty: k => props[k], setProperty: (k, v) => { props[k] = v; } }) },
+    Utilities: { formatDate: () => '2026-10-06' },
+  };
+  vm.createContext(ctx);
+  vm.runInContext(fs.readFileSync(path.join(__dirname, '..', 'level-test-apps-script.gs'), 'utf8'), ctx);
+  const post = answers => ctx.doPost({ parameter: { payload: JSON.stringify(
+    { unit: 'level-test', email: 'student@example.test', level: 'B1', answers }) } });
+  expect(post([['a1_01', 'goes'], ['r_a1_1_1', 'I don’t know']])).toBe('OK');
+  expect(post([['not_in_pool', 'goes']])).toContain('Not sent');
+  expect(mails).toHaveLength(1);
+  expect(rows).toHaveLength(2);
+});
