@@ -2953,12 +2953,13 @@
   },
   {
     "file": "level-test.html",
-    "title": "English Level Test — Find Your CEFR Level (A1–C1)",
+    "title": "English Level Test — Estimate Your CEFR Level (A1–C1)",
     "year": "level",
     "schoolType": "level",
     "lang": "en",
     "topics": [],
     "skills": [
+      "reading",
       "grammar"
     ],
     "blurb": "English Level Test"
