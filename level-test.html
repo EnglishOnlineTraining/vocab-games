@@ -738,7 +738,7 @@ function requestFeedback() {
     btn.disabled = false;
     fb.style.background = 'rgba(192,57,43,.1)';
     fb.style.color = 'var(--red)';
-    fb.textContent = 'The request could not be sent. Please check your connection and try again.';
+    fb.textContent = 'The feedback email could not be sent. Please try again later.';
   });
 }
 
@@ -787,6 +787,9 @@ function sendResults(email) {
     body: 'payload=' + encodeURIComponent(JSON.stringify(payload))
   }).then(function(response) {
     if (!response.ok) throw new Error('Feedback request failed with HTTP ' + response.status);
+    return response.text();
+  }).then(function(reply) {
+    if (reply !== 'OK') throw new Error('Feedback email not sent: ' + reply);
   });
 }
 

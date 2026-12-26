@@ -21,8 +21,9 @@ function doPost(e) {
       : (e.postData ? e.postData.contents : '');
     var data = JSON.parse(raw);
     if (data.unit !== 'level-test') return text('Ignored');
-    handleLevelTest(data);
-    return text('OK');
+    // The page shows an error unless this says OK, so a request that sent no mail must not.
+    var status = handleLevelTest(data);
+    return text(status === 'yes' ? 'OK' : 'Not sent: ' + status);
   } catch (err) {
     return text('Error: ' + err.message);
   }
@@ -55,6 +56,7 @@ function handleLevelTest(data) {
   // and the regex above allows it); the rest is computed here.
   sheet.appendRow([new Date(), safeCell(cap(email, 254)),
     result ? result.level.code : '', result ? result.score : '', result ? result.breakdown : '', status]);
+  return status;
 }
 
 // Daily counters in script properties, keyed by date; old days are cleared.
