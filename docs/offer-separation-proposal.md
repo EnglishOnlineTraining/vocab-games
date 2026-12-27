@@ -1,6 +1,6 @@
 # Proposal: separate the offers on englishonline.training
 
-**Status:** draft, 2026-12-27. **Nothing is live.** Shaun approves each part before any edit (rule 7).
+**Status:** 2026-12-27. **Live: the exam-preparation wording on `/about/` only.** Shaun approves each other part before any edit (rule 7).
 **Goal (Shaun, 2026-12-27):** clear separation between School, IELTS, Business and Academic (university).
 Live pages read with curl on 2026-12-27.
 
@@ -86,4 +86,4 @@ No page is deleted, redirected or set to noindex.
 4. **TOEIC, IELTS and TOEFL preparation:** not offered. Remove it from `/about/` (Exam preparation and
    Services) and use "Free practice is also available for IELTS Academic."
 
-Still needed: Shaun's go-ahead for each live edit.
+The menu change was offered on 2026-12-27 and not approved. Still needed: Shaun's go-ahead for each other live edit.
