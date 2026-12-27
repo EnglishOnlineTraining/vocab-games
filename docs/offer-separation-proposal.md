@@ -45,10 +45,10 @@ What option A needs:
 | Homepage, "Want extra help before a big test?" | "…free exercises, an Abitur practice pack, or lessons with me." | "…free exercises or an Abitur practice pack." |
 | Homepage, line under "What are you learning for?" | "Most learners here are school students, but there are free exercises for university and work too." | "Free exercises for school, university and IT. Paid training for companies." |
 | Homepage, Business card | "Business English. Emails, presentations, meetings and business writing for professionals." | "**Training for teams.** Business English courses for companies, on site in Berlin or online. Paid: €75 per 60 minutes, plus VAT." Button: "See company training →" |
-| `/about/`, Exam preparation and Services | "Direct preparation is also available for TOEIC, IELTS and TOEFL…" | **Shaun decides.** If not offered: "Free practice is also available for IELTS Academic." |
+| `/about/`, Exam preparation and Services | "Direct preparation is also available for TOEIC, IELTS and TOEFL…" | "Free practice is also available for IELTS Academic." |
 
 **Lost (rule 8):** the words "lessons with me"; the card title "Business English" (the words stay in the card
-text and hero button). No link, form or section is lost.
+text and hero button); the TOEIC and TOEFL mentions on About. No link, form or section is lost.
 
 ## 3. Page clean-up: one audience, one main button
 
@@ -77,11 +77,13 @@ No page is deleted, redirected or set to noindex.
 1. School, Für Eltern, Academic, Business and About edits (WordPress API, `context: "edit"`, verify each write).
 2. Menu.
 3. One theme update: section 2 homepage text and the accent colours.
-4. IELTS WordPress page, if approved.
 
-## 5. Decisions for Shaun
+## 5. Decisions (Shaun, 2026-12-27)
 
-1. Option A: yes or no?
-2. IELTS: link to the existing hub now, or build a WordPress page too?
-3. IT English: under Business, or its own place in the menu?
-4. Is direct TOEIC, IELTS and TOEFL preparation still offered?
+1. **Structure:** option A, one homepage and four landing pages.
+2. **IELTS:** the menu links to the existing hub, `ielts-activities.html`. No WordPress page now.
+3. **IT English:** under Business. It leaves the top menu; Business and the footer link to it.
+4. **TOEIC, IELTS and TOEFL preparation:** not offered. Remove it from `/about/` (Exam preparation and
+   Services) and use "Free practice is also available for IELTS Academic."
+
+Still needed: Shaun's go-ahead for each live edit.
