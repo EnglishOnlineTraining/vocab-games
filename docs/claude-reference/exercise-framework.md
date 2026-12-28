@@ -229,6 +229,10 @@ telling a phone which colour scheme the design supports. **`node scripts/build-h
   cropped and blurred, which is what the site had before.
 
 It also injects, where needed:
+- **Section cards:** `ielts-activities.html`, `uni-activities.html` and `business-activities.html` have their own card
+  (`SECTION_CARDS` in `scripts/page-image.js`), rendered from `scripts/og-section.html` by
+  `node scripts/build-og-card.js og-card-ielts` (or `-academic`, `-business`). The WordPress pages `/business-english/`
+  and `/university-english/` use copies in the theme's `cards/` folder: after a re-render, update both.
 - **a `<noscript>` banner** (German + English) on the **189 pages that render blank without
   JavaScript** — `.step`, `.screen`, `.exercise` and `.game-panel` are all `display:none` until JS
   runs, so a student with JS off previously saw a header and nothing else, with no explanation;

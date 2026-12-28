@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Section share card</title>
+<!-- One template for the section cards; build-og-card.js opens it as og-section.html#ielts. Colours and shapes as in film.css. -->
+<style>
+@font-face{font-family:"Schibsted Grotesk";font-weight:400 900;src:url("../fonts/schibsted-grotesk-latin-wght-normal.woff2") format("woff2")}
+body{margin:0;width:1200px;height:630px;overflow:hidden;position:relative;background:#fcfefd;color:#141414;font:600 38px/1.25 "Schibsted Grotesk"}
+i{position:absolute;mix-blend-mode:multiply;background:linear-gradient(112deg,#fff0 38%,#ffffff52 46%,#ffffff1f 53%,#fff0 60%),var(--c)}
+.a{--c:var(--f);inset:0 70px 60px 0;clip-path:var(--cut)}
+.b{--c:var(--g);width:430px;height:330px;right:-90px;bottom:-70px;rotate:-7deg;border-radius:6px}
+main{position:absolute;inset:56px 0 0 70px}
+.logo{display:flex;align-items:center;gap:16px;font-weight:900;font-size:34px;letter-spacing:-.03em}
+h1{margin:70px 0 22px;font-weight:900;font-size:140px;line-height:.9;letter-spacing:-.05em}
+p{margin:0;max-width:700px;text-wrap:balance}
+</style>
+<i class="a"></i><i class="b"></i>
+<main><div class="logo"><svg width="53" height="46" viewBox="0 0 30 26"><rect x="1" y="1" width="18" height="18" rx="2" fill="#ff9a4a" stroke="#141414" stroke-width=".8"/><rect x="11" y="7" width="18" height="18" rx="2" fill="#4cc9c4" stroke="#141414" stroke-width=".8"/><path d="M11 7h8v12h-8z" fill="#4c7a38"/></svg>englishonline.training</div><h1></h1><p></p></main>
+<script>
+const [f,g,cut,h,p]={
+ielts:['#4cc9c4','#ffdd3c','polygon(0 0,94% 0,100% 100%,0 100%)','IELTS<br>Academic','Free reading and writing practice'],
+academic:['#ffdd3c','#ff9a4a','polygon(0 0,100% 0,100% 72%,90% 72%,90% 100%,0 100%)','Academic<br>English','Free practice for essays, data and presentations'],
+business:['#9aaaff','#4cc9c4','polygon(0 0,91% 0,91% 26%,100% 26%,100% 100%,0 100%)','Business<br>English','Training for teams. Free exercises online.']
+}[location.hash.slice(1)];
+for(const [k,v] of [['--f',f],['--g',g],['--cut',cut]])document.body.style.setProperty(k,v);
+document.querySelector('h1').innerHTML=h;document.querySelector('p').textContent=p;
+</script></html>
