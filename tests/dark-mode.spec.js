@@ -32,8 +32,9 @@ function lowContrast(minimum = 4.5) {
   const behind = (el) => {
     const layers = [];
     for (let e = el; e; e = e.parentElement) {
-      if (getComputedStyle(e).backgroundImage !== 'none') return null;   // a gradient or photo cannot be measured
       const c = parse(getComputedStyle(e).backgroundColor);
+      // A gradient or photo cannot be measured, except film.css's sheet: a faint light streak on a solid colour.
+      if (getComputedStyle(e).backgroundImage !== 'none' && !(c.a === 1 && e.matches('.site-header,.welcome-hero,main.wrap>h1'))) return null;
       if (c.a > 0) layers.push(c);
       if (c.a === 1) break;
     }
@@ -114,7 +115,11 @@ for (const file of OTHERS) {
     await page.route((url) => url.hostname !== 'localhost', (route) => route.abort());
     await page.goto('/' + file);
     if (KNOWN_HUBS.includes(file)) return;   // contrast only: the afterEach checks still run
-    await page.addStyleTag({ content: '.screen,.step{display:block!important}' });
+    await page.addStyleTag({ content: '.screen,.step{display:block!important} *{transition:none!important}' });
     expect(await page.evaluate(lowContrast, 3)).toEqual([]);
+    // film.css changed the light colours too: gold text became yellow, teal or orange.
+    if (!await page.locator('link[href$="film.css"]').count()) return;
+    await page.emulateMedia({ colorScheme: 'light' });
+    expect(await page.evaluate(lowContrast, 3), 'light mode').toEqual([]);
   });
 }

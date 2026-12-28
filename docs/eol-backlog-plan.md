@@ -16,6 +16,7 @@ old text: `git show dda0f4a1:docs/eol-backlog-plan.md` and `…:docs/wordpress-t
 |---|---|---|---|---|---|---|
 | 9 | Plan upgrade (301s, no ads, plugins): deferred until daily users grow | Shaun | Parked | Revisit when daily users grow (Shaun to set a date) | Shaun | Decisions |
 | 14 | **GA4 clean-up:** star `payhip_click` as a key event once it first fires (link live, PR #562). The rest is done (2026-12-21, per dashboard) | Shaun | Blocked: Shaun [S] | Star it in GA4 admin | First `payhip_click` event | Analytics |
+| 18 | **Separate the offers** (School, IELTS, Business, Academic): `docs/offer-separation-proposal.md` | Shaun | Blocked: Shaun [S] | Structure decided and `/about/` wording live 2026-12-27; approve the rest (menu, pages, theme) | Shaun | WordPress |
 
 ## Decisions that stand
 

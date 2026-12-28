@@ -14,7 +14,9 @@ module.exports = defineConfig({
     // The real submission hosts resolve to nowhere. page.route() catches what a test
     // checks, but a vocab test's "left" beacon fires as the browser closes, after the
     // route is gone, and wrote ~400 "Test Student" rows into the Year 9 sheet (Nov 2026).
-    launchOptions: { args: ['--host-resolver-rules=MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND'] },
+    // --proxy-server=direct://: behind a proxy (cloud sessions set HTTPS_PROXY) the proxy resolves the
+    // host, so the rule alone let requests through (2026-12-28).
+    launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND'] },
   },
   webServer: {
     // python3 -m http.server, but with a listen backlog of 128 instead of

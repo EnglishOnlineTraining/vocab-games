@@ -69,8 +69,10 @@ test('open banner at phone width: the end of the page scrolls clear, padding goe
   await page.setViewportSize({ width: 375, height: 800 });
   await open(page);
   const banner = page.locator('#eol-consent');
-  const height = await banner.evaluate((e) => e.offsetHeight);
-  expect(await page.evaluate(() => parseFloat(document.body.style.paddingBottom))).toBe(height);
+  // film.css's font arrives late and makes the banner a line taller: the padding must follow
+  await expect.poll(() => banner.evaluate((e) => parseFloat(document.body.style.paddingBottom) - e.offsetHeight)).toBe(0);
+  await page.setViewportSize({ width: 320, height: 800 });
+  await expect.poll(() => banner.evaluate((e) => parseFloat(document.body.style.paddingBottom) - e.offsetHeight)).toBe(0);
   await page.evaluate(() => window.scrollTo(0, document.documentElement.scrollHeight));
   await page.locator('.eol-consent-link').click({ trial: true, timeout: 5000 });
   await page.locator('#eol-consent .no').click();

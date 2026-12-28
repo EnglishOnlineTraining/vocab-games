@@ -289,7 +289,9 @@ const keepsCopy = (f) => f === 'index.html' || /^([\w-]+-)?activities\.html$/.te
 const BLOCK = /<!-- (\w+):START[\s\S]*?<!-- \1:END -->/g;
 function keepHandEdits(abs, baseText) {
   const atBase = Object.fromEntries((baseText.match(BLOCK) || []).map((b) => [b.match(/^<!-- (\w+):/)[1], b]));
-  const mine = fs.readFileSync(abs, 'utf8');
+  let mine = fs.readFileSync(abs, 'utf8');
+  // The site bar needs film.css, which sits in the HEAD block: no bar while HEAD is still the old one.
+  if (!atBase.BAR) mine = mine.replace(/<!-- BAR:START[\s\S]*?<!-- BAR:END -->\n?/, '');
   fs.writeFileSync(abs, mine.replace(BLOCK, (b, n) => atBase[n] || b));
 }
 function restoreShared(base) {
