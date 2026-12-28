@@ -184,20 +184,26 @@
 :root body :is(.q-num,.match-num,.statement-num,.def-num,.tech-num,.role-letter){color:var(--fg);background:none}
 :root body .passage-copy summary{color:var(--fg)}
 :root body .welcome-focus{background:#fff6;border-color:#141414;margin:18px 0 0}
-/* "Easier to read" on a phone: exam.css makes the header compact, so give the sheet its side padding back */
+/* "Easier to read" on a phone: exam.css makes the header compact, so give the sheet its side padding back.
+   exam.js loads exam.css after this file: the second :root makes these rules win. */
 @media(max-width:700px){
-html.eol-dyslexia body>.step .welcome-hero{padding:10px 5vw 22px calc(50vw - 50%);margin-bottom:6px}
-html.eol-dyslexia body>.step .welcome-hero h1{font-size:1.6rem;line-height:1.2;letter-spacing:0;text-wrap:wrap}
-html.eol-dyslexia body>.step .welcome-hero h1::before{display:none}
-html.eol-dyslexia .eol-crumb{padding-block:6px}
-html.eol-dyslexia body>.step .welcome-sub{margin-top:8px;font-size:1rem}
-html.eol-dyslexia body>.step .ov-card{padding-inline:0}
+:root.eol-dyslexia:root body>.step .welcome-hero{padding:10px 5vw 18px calc(50vw - 50%);margin-bottom:6px}
+:root.eol-dyslexia:root body>.step .welcome-hero h1{font-size:1.6rem;line-height:1.2;letter-spacing:0;text-wrap:wrap}
+:root.eol-dyslexia:root body>.step .welcome-hero h1::before{display:none}
+:root.eol-dyslexia:root .eol-crumb{padding-block:6px 0;margin-bottom:0}
+:root.eol-dyslexia:root body>.step .exercise-overview{margin-bottom:4px}
+:root.eol-dyslexia:root body>.step .welcome-sub{margin-top:8px;font-size:1rem}
+:root.eol-dyslexia:root body>.step .ov-card{padding-inline:0}
+:root.eol-dyslexia:root body>.step .exercise-overview{gap:0}
+:root.eol-dyslexia:root body>.step .card-title{font-size:1.125rem;margin-bottom:8px}
 }
 /* california-exercises.html builds its noun labels with inline colours */
 :root body span[style*="background:var(--gold)"]{color:#141414!important}
 :root body span[style*="background:var(--blue);color:#fff"]{color:var(--on)!important}
 :root body select{max-width:100%;min-width:0}
 :root body .welcome-hero p[style*="var(--muted)"]{color:#141414!important}
+/* gold was dark enough to read as text; the film colours are not */
+:root body :is(.order-letter,.tf-n,.para-num,.gap-num-lead,.summary-ex,.bar-label){color:var(--fg)!important}
 /* footer */
 :root body :is(.site-footer,.eol-footer){background:#141414;color:#fff;margin:64px 0 0;padding:36px max(16px,4.5vw);text-align:left;font-size:1rem;border:0}
 @media(prefers-color-scheme:dark){:root body :is(.site-footer,.eol-footer){background:#000}}
@@ -217,7 +223,7 @@ html.eol-dyslexia body>.step .ov-card{padding-inline:0}
 :root body .cta-button{margin:0 8px 10px 0!important}
 :root body .eol-gap-mark.is-ok{color:var(--ok)}
 :root body .eol-gap-mark.is-wrong{color:var(--no)}
-@media(max-width:820px){:root body .app-header .header-logo{display:none}}
+@media(max-width:820px){:root body .sec-tab~.header-logo{display:none}}
 :root body .cat-label{background:var(--tint)!important;color:var(--fg)!important}
 :root body .email-header{border-bottom:1px solid var(--line)}
 :root body #word-count{color:var(--soft)!important;font-weight:700}
@@ -261,3 +267,5 @@ html.eol-dyslexia body>.step .ov-card{padding-inline:0}
 :root body .ti-card{background:none;border:0;border-top:2px solid var(--fg);border-radius:0;box-shadow:none}
 @media print{:root body .bar,:root body .sec-tab{display:none}
 :root body :is(.site-header,.welcome-hero,main.wrap>h1){background:none;clip-path:none;padding-block:0;margin-right:0}}
+/* "Easier to read": exam.css widens the letter spacing on .step; let the headings follow it */
+:root.eol-dyslexia:root body>.step *{letter-spacing:inherit;word-spacing:inherit}

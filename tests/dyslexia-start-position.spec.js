@@ -33,6 +33,13 @@ test.describe('Start button position at 375px', () => {
     await page.screenshot({ path: 'test-results/dyslexia-start-position.png', fullPage: true });
     expect(top).toBeLessThan(MAX_TOP);
 
+    // the heading once started 21px left of the screen (exam.css beat film.css)
+    for (const sel of ['.welcome-title', '.welcome-sub']) {
+      const [left, right] = await page.locator('#step-0 ' + sel).evaluate(e => { const r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect(); return [b.left, innerWidth - b.right]; });
+      expect(left).toBeGreaterThanOrEqual(0);
+      expect(right).toBeGreaterThanOrEqual(0);
+    }
+
     const cards = page.locator('#step-0 .ov-card');
     await expect(cards).toHaveCount(4);
     for (const c of await cards.all()) {

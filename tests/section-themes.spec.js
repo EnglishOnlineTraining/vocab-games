@@ -29,6 +29,20 @@ for (const colorScheme of ['light', 'dark']) {
   });
 }
 
+test('a page in no section keeps a link back in its phone header', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto('/esl-articles.html');
+  await expect(page.locator('.app-header .header-logo:visible').first()).toBeVisible();
+});
+
+test('the 404 page is styled at any depth', async ({ page }) => {
+  await page.route('**/themen/nope.html', (r) => r.fulfill({ contentType: 'text/html', body: fs.readFileSync(path.join(ROOT, '404.html'), 'utf8') }));
+  await page.goto('/themen/nope.html');
+  await expect(page.locator('.site-header')).toHaveCSS('background-color', 'rgb(201, 211, 209)');
+  expect(await page.locator('.bar .sec-link').evaluateAll((a) => a.map((x) => new URL(x.href).pathname)))
+    .toEqual(['/', '/ielts-activities.html', '/uni-activities.html', '/business-activities.html']);
+});
+
 test('timed tests keep their own look; university and IELTS bars have no German', () => {
   const pages = fs.readdirSync(ROOT).filter((f) => f.endsWith('.html')).map((f) => [f, fs.readFileSync(path.join(ROOT, f), 'utf8')]);
   const exams = pages.filter(([, h]) => /<script[^>]+src=["']exam\.js/.test(h));
