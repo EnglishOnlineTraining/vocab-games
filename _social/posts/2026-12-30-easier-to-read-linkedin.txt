@@ -1,0 +1,13 @@
+at: 2026-12-30T08:30+01:00
+to: linkedin
+link: https://activities.englishonline.training/esl-articles.html
+---
+One choice I made for students with dyslexia (LRS in Germany): the easier version of an exercise is the same exercise.
+
+The exercise linked here, on a, an and the, has an "Easier to read" button at the top. It changes the display, following the British Dyslexia Association style guide: larger sans-serif text, more space between lines, letters and words, and no italics. The tasks stay the same.
+
+Any student can switch it on. Nobody has to ask for it or explain why, and the page remembers the choice on that device.
+
+You can do the same with a worksheet: a sans-serif font, at least 12 pt, 1.5 line spacing, and bold instead of italics.
+
+What do you change first when you adapt a text for your class?

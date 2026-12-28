@@ -102,3 +102,14 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
 - Blog posts also appear on LinkedIn on their publish day (WordPress auto-sharing: Jetpack Social is connected to LinkedIn and Facebook). So don't
   schedule a LinkedIn post for a blog post that was just published: the 28 Dec New Year lesson post was
   swapped for AFB 1-2-3 (last on LinkedIn 6 Oct).
+
+## 2026-12-28 — week 5 (posts of 22–28 Dec)
+
+- All posts of 22 and 23 Dec went out (posted.json); the three for 28 Dec are timed for 12:00, 14:00 and 17:30 today.
+  Workflow runs green; Make scenario 8779277 has no errors since 21 Dec.
+- PR #561 was merged without edits. The later swap of the 28 Dec LinkedIn post (PR #569) is already noted under 2026-12-22.
+- The next "Social campaigns" email had not arrived by the time of this run (last one 21 Dec), so no new data and no mix change.
+- WordPress also shares new blog posts to Facebook, so this week's Facebook posts link exercise pages and the
+  new German Abitur post goes on X.
+- X posts since the 2026-11-24 top-up: 9 sent, 1 due today, 2 planned this week (12).
+- No posts on 31 Dec and 1 Jan; the week's 7 posts are on 29 and 30 Dec and 4 Jan.
