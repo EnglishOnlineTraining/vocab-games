@@ -134,7 +134,10 @@
     b.querySelector('.yes').addEventListener('click', function () { set(GRANTED); close(); loadGtm(); });
     document.body.appendChild(b);
     // The banner is fixed over the page: leave room so the last buttons can scroll clear of it.
-    document.body.style.paddingBottom = b.offsetHeight + 'px';
+    // Runs again when the banner grows: the web font arrives after it, or the phone is turned.
+    function pad() { if (b.isConnected) document.body.style.paddingBottom = b.offsetHeight + 'px'; }
+    pad();
+    if (window.ResizeObserver) new ResizeObserver(pad).observe(b);
   }
 
   // A way back to the banner, in whatever footer the page has.
