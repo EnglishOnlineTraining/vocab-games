@@ -142,14 +142,13 @@ opt-in and double opt-in. So:
   **Needs a redeploy** (paste `apps-script.gs` into the **online** sheet's Apps
   Script → Deploy → Manage deployments → edit → New version, which keeps the URL). Until then,
   IELTS rows land in per-unit tabs with blank Name/Class and the email in its own column.
-- **Newsletter (Shaun's call 2026-10-13: no API key in Apps Script).** The feedback step does
-  the sign-up. When Claude drafts feedback for a row with Newsletter = `yes` and Added to
-  MailerLite blank, it adds the address to the MailerLite IELTS group through the MailerLite
-  connector, then the row gets Added to MailerLite = the date. Never add a `no` row.
-  The group is **"EOL – IELTS"**, id `201247435492688912` (created 2026-10-13).
-  **Open before first use:** test that a contact added through the connector gets
-  MailerLite's confirmation email. The privacy policy promises double opt-in, so do not add real
-  learners until that is confirmed.
+- **Newsletter (changed 2026-12-28).** When the box is ticked, `eolNewsletterSignup()` in
+  `exercise.js` posts the address to the MailerLite form "EOL Task Capture — IELTS"
+  (`208118258688067008`, double opt-in, group "EOL – IELTS" `201247435492688912`), after the sheet
+  has accepted the work. MailerLite sends the confirmation email; nobody joins before clicking it.
+  The sheet keeps `Newsletter` = `yes`/`no` as the record. **No feedback step adds addresses any
+  more**, and `Added to MailerLite` stays blank. `yes` rows from before this change were never
+  signed up. Tested in `tests/submission-response.spec.js`.
 - Tested by `test-ielts-email.js` (build validator).
 
 ### What the Make scenario does

@@ -712,6 +712,33 @@ function eolEmailPayload(payload) {
   return payload;
 }
 
+/* The newsletter box on #inp-email pages: a ticked box posts the address to the "EOL Task
+   Capture — IELTS" MailerLite form (double opt-in), once the work itself is accepted.
+   ponytail: same endpoint and fields as signup.js, which can only render its own form with a
+   second email field; share the request if a third page type needs it. */
+var EOL_NEWSLETTER_URL = 'https://assets.mailerlite.com/jsonp/2491182/forms/208118258688067008/subscribe';
+
+function eolNewsletterSignup() {
+  if (!state.email || !state.newsletter) return;
+  var msg = document.createElement('p');
+  msg.id = 'eol-newsletter-status';
+  msg.setAttribute('role', 'status');
+  msg.style.cssText = 'font-size:.85rem;margin-top:.6rem';
+  document.getElementById('submit-success').appendChild(msg);
+  var data = new FormData();
+  data.append('fields[email]', state.email);
+  data.append('ml-submit', '1');
+  data.append('anticsrf', 'true');
+  fetch(EOL_NEWSLETTER_URL, { method: 'POST', body: data })
+    .then(function(r) { return r.json().then(function(j) { return r.ok && !!j && j.success === true; }); })
+    .catch(function() { return false; })
+    .then(function(ok) {
+      msg.textContent = ok
+        ? 'Newsletter: please click the link in the email we just sent you.'
+        : 'The newsletter sign-up did not work. Your answers were sent.';
+    });
+}
+
 function startExercises() {
   var err = document.getElementById('welcome-error');
   if (document.getElementById('inp-email')) return eolStartWithEmail(err);
@@ -1541,6 +1568,7 @@ function submitToSheet() {
     document.getElementById('submit-fallback').style.display = 'block';
     eolSaveProgress();
     eolDraftClear();
+    eolNewsletterSignup();
   }).catch(function() {
     btn.disabled = false;
     btn.textContent = 'Submit to Teacher';

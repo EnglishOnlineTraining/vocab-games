@@ -26,6 +26,8 @@
  *   it-activities.html, it-*.html        201429308373206244   EOL – IT English (monthly drip)
  *   lead-story-structures.html           200478242193278763   General
  *   esl-*.html exercise pages            206105745812358613   EOL – ESL
+ *   ielts-*.html (tick box on the start card, sent by exercise.js, not this file)
+ *                                        208118258688067008   EOL – IELTS
  *   WP /business-english/ (page 1965)    202582978405074821   Corporate enquiries (opt-in box beside the enquiry form)
  *
  * Each lead form also sets the subscriber field `freebie` (FREEBIE below), which the

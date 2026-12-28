@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 const ORIGIN = `http://eol.test:${process.env.TEST_PORT || 8791}`;
 
 test.use({
-  launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP eol.test 127.0.0.1, MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND'] },
+  launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP eol.test 127.0.0.1, MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND, MAP assets.mailerlite.com ~NOTFOUND'] },
 });
 
 async function mockSubmissions(page, status = 500) {
@@ -212,6 +212,42 @@ for (const status of [500, 200]) {
     } else {
       await expect(page.locator('#done-title')).toHaveText('Submitted successfully!');
       await expect(page.locator('#done-message')).toContainText('has been sent');
+    }
+  });
+}
+
+// The IELTS newsletter tick box signs the learner up through the MailerLite form (double
+// opt-in). Only a ticked box may send the address, and only after the work itself is in.
+for (const c of [
+  { name: 'ticked: signs up once, after the work is accepted', ticked: true, signup: { success: true }, says: 'click the link' },
+  { name: 'ticked, sign-up refused: says so, the work still counts', ticked: true, signup: { success: false }, says: 'did not work' },
+  { name: 'not ticked: nothing goes to MailerLite', ticked: false },
+]) {
+  test(`IELTS newsletter box ${c.name}`, async ({ page }) => {
+    const mock = await mockSubmissions(page, 500);
+    const signups = [];
+    await page.route((url) => url.hostname === 'assets.mailerlite.com', async (route) => {
+      signups.push({ url: route.request().url(), body: route.request().postData() });
+      await route.fulfill({ status: 200, headers: { 'Access-Control-Allow-Origin': '*' }, contentType: 'application/json', body: JSON.stringify(c.signup) });
+    });
+    await page.goto(ORIGIN + '/ielts-writing-task2-opinion-essay.html');
+    await page.fill('#inp-email', 'student@example.test');
+    if (c.ticked) await page.check('#inp-newsletter');
+    await page.evaluate(() => { startExercises(); showStep(TOTAL_STEPS); submitToSheet(); });
+    await expect(page.locator('#submit-fallback')).toBeVisible();
+    expect(signups).toHaveLength(0);   // the work was not accepted yet
+
+    mock.status = 200;
+    await page.evaluate(() => submitToSheet());
+    await expect(page.locator('#submit-success')).toBeVisible();
+    if (c.ticked) {
+      await expect(page.locator('#eol-newsletter-status')).toContainText(c.says);
+      expect(signups).toHaveLength(1);
+      expect(signups[0].url).toContain('/forms/208118258688067008/subscribe');
+      expect(signups[0].body).toContain('student@example.test');
+    } else {
+      await expect(page.locator('#eol-newsletter-status')).toHaveCount(0);
+      expect(signups).toHaveLength(0);
     }
   });
 }
