@@ -12,7 +12,7 @@
  * missing, open scripts/og-card.html in a browser at 1200x630 and screenshot it
  * to og-card.png by hand — the file is the source of truth either way.
  *
- * Run: node scripts/build-og-card.js [og-card|og-card-site]
+ * Run: node scripts/build-og-card.js [og-card|og-card-site|og-card-ielts|og-card-academic|og-card-business]
  *      (optionally PLAYWRIGHT_DIR=/path/to/node_modules)
  */
 
@@ -25,7 +25,9 @@ const ROOT = path.join(__dirname, '..');
 // WordPress media library).
 const NAME = (process.argv[2] || 'og-card').replace(/\.(html|png)$/, '');
 const OUT = path.join(ROOT, NAME + '.png');
-const SRC = path.join(__dirname, NAME + '.html');
+// The section cards share one template, scripts/og-section.html.
+const SECTION = (NAME.match(/^og-card-(ielts|academic|business)$/) || [])[1];
+const SRC = path.join(__dirname, SECTION ? `og-section.html#${SECTION}` : NAME + '.html');
 
 let chromium;
 try {
