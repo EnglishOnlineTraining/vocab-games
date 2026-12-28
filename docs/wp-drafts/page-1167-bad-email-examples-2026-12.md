@@ -1,7 +1,7 @@
 # Draft: page 1167, good vs bad email examples (AI target 7)
 
 Drafted 2026-12-11 from `docs/ai-citation-analysis-2026-12-06.md` section 3, target 7, and
-`docs/wp-pending-edits-2026-12-05-per-page.md` (post 1167). **Nothing here is live.** Applying it is a live
+`docs/wp-pending-edits-2026-12-05-per-page.md` (post 1167). **Live:** A (heading) and C (link) were in the live content on 2026-12-28 (page last modified 2026-12-18 15:09). Applying it is a live
 WordPress write (rule 7): Shaun approves it first. Read live 2026-12-11 with `context: "edit"`, no write.
 Live page last modified 2026-11-23 20:46 (batch link pass). **1167 is a WordPress page, not a post**
 (`/wp/v2/pages/1167`; `/wp/v2/posts/1167` returns 404).
