@@ -1,6 +1,6 @@
 # Draft: post 2032, Zusammenfassung / Summary (AI target 2)
 
-Drafted 2026-12-11 from `docs/ai-citation-analysis-2026-12-06.md` section 3, target 2. **Nothing here is live.**
+Drafted 2026-12-11 from `docs/ai-citation-analysis-2026-12-06.md` section 3, target 2. **Live:** block A was in the live content on 2026-12-28 (post last modified 2026-12-18 15:08).
 Applying it is a live WordPress write (rule 7): Shaun approves it first. Read live 2026-12-11 with
 `context: "edit"`, no write. **Live post was modified 2026-12-10 07:25**, after the analysis; this draft is written
 against that state.
