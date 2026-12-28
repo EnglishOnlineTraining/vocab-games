@@ -116,9 +116,11 @@ function renderCard(c, style) {
       + (c.startLabel || 'Start exercise →') + '</a>']
       .concat((c.extraLinks || []).map(l =>
         '      <a class="' + l.cls + '" href="' + l.href + '">' + l.label + '</a>'));
+    // German cards (the gr-* pages with no hand-written card); same test as deTitle() in build-hub.js.
+    const de = (t) => (/^gr-/.test(c.href) && /[äöüß]/i.test(t || '') ? ' lang="de"' : '');
     return '  <div class="gr-topic-card">\n'
-      + '    <h2>' + esc(c.title) + '</h2>\n'
-      + '    <p>' + esc(c.meta) + '</p>\n'
+      + '    <h2' + de(c.title) + '>' + esc(c.title) + '</h2>\n'
+      + '    <p' + de(c.meta) + '>' + esc(c.meta) + '</p>\n'
       + '    <div class="gr-topic-links">\n' + links.join('\n') + '\n'
       + '    </div>\n'
       + '  </div>';

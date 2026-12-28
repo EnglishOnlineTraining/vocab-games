@@ -264,7 +264,7 @@ colBlocks.push(colBlock('grammar-section', '📘', 'All levels · No sign-up', '
 ]));
 
 colBlocks.push(colBlock('tools', '🔤', 'Exam prep', 'Vocabulary Tools', [
-  colCard('klasse7-mini.html', '⚡', 'Mini-Übung Klasse 7',
+  colCard('klasse7-mini.html', '⚡', de('Mini-Übung Klasse 7'),
     'Four quick questions each for Gymnasium &amp; Oberschule — instant feedback', '1 Quick check')
 ]));
 
@@ -453,7 +453,7 @@ rootBlocks.push(rootBlock('Quick practice &amp; tools', '', [
   rootCard('level-test.html', '🎯', 'Level test',
     'Adaptive test: your CEFR level (A1–C1) from grammar and reading — no sign-up',
     rootCount(countFor('level', null), 'Test'), countFor('level', null) > 0),
-  rootCard('klasse7-mini.html', '⚡', 'Mini-Übung Klasse 7',
+  rootCard('klasse7-mini.html', '⚡', de('Mini-Übung Klasse 7'),
     'Four quick questions each for Gymnasium and Oberschule — instant feedback',
     '1 Quick check', true)
 ]));
