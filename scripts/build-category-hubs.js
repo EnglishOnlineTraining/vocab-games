@@ -117,7 +117,7 @@ function renderCard(c, style) {
       .concat((c.extraLinks || []).map(l =>
         '      <a class="' + l.cls + '" href="' + l.href + '">' + l.label + '</a>'));
     return '  <div class="gr-topic-card">\n'
-      + '    <h2>' + c.icon + ' ' + esc(c.title) + '</h2>\n'
+      + '    <h2>' + esc(c.title) + '</h2>\n'
       + '    <p>' + esc(c.meta) + '</p>\n'
       + '    <div class="gr-topic-links">\n' + links.join('\n') + '\n'
       + '    </div>\n'

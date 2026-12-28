@@ -181,7 +181,7 @@ function eolPractiseSignup(inner) {
   box.id = 'eol-signup-card';
   box.className = 'card';
   box.style.marginTop = '1.25rem';
-  box.innerHTML = '<h3 style="color:var(--blue);font-size:1.05rem;margin-bottom:.4rem;text-align:center">📧 Gratis MSA-Prüfungs-Checkliste</h3>'
+  box.innerHTML = '<h3 style="color:var(--blue);font-size:1.05rem;margin-bottom:.4rem;text-align:center">Gratis MSA-Prüfungs-Checkliste</h3>'
     + '<p style="font-size:.88rem;color:var(--muted);text-align:center;margin-bottom:1rem">Trag dich ein, und wir schicken dir eine kostenlose MSA-Prüfungs-Checkliste per E-Mail. Freiwillig — du kannst diesen Schritt überspringen.</p>'
     + '<div class="eol-signup" data-ml-form="' + formId + '" data-lang="de"></div>';
   inner.appendChild(box);
@@ -349,10 +349,10 @@ function eolDraftOfferResume() {
   if (!d) return;
   var banner = document.createElement('div');
   banner.id = 'eol-resume-banner';
-  banner.style.cssText = 'background:#f5e6b0;border:2px solid #c9a227;border-radius:10px;padding:1rem 1.2rem;margin:1rem auto;max-width:560px;text-align:center;font-family:var(--font,"Segoe UI",system-ui,sans-serif)';
+  banner.style.cssText = 'background:var(--callout,#f5e6b0);border:2px solid var(--gold,#c9a227);border-radius:6px;padding:1rem 1.2rem;margin:1rem auto;max-width:560px;text-align:center;font-family:var(--font,"Segoe UI",system-ui,sans-serif)';
   banner.innerHTML = '<p style="font-weight:700;margin:0 0 .4rem;font-size:.95rem">'
-    + '💾 Unfinished work found</p>'
-    + '<p style="font-size:.85rem;color:#6b7a8d;margin:0 0 .8rem">'
+    + 'Unfinished work found</p>'
+    + '<p style="font-size:.85rem;color:var(--muted,#6b7a8d);margin:0 0 .8rem">'
     + esc(d.state.name) + ' — ' + esc(d.state.cls || '') + ' — saved '
     + new Date(d.ts).toLocaleString('en-GB', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' })
     + '</p>'
@@ -563,7 +563,7 @@ function showToast(message, duration) {
   duration = duration || 2500;
   var toast = document.createElement('div');
   toast.textContent = message;
-  toast.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#1a3a5c;color:#fff;padding:.75rem 1.5rem;border-radius:8px;font-size:.9rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .3s;box-shadow:0 2px 8px rgba(0,0,0,.3)';
+  toast.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#141414;color:#fff;padding:.75rem 1.5rem;border-radius:8px;font-size:.9rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .3s;box-shadow:0 2px 8px rgba(0,0,0,.3)';
   document.body.appendChild(toast);
   setTimeout(function() {
     toast.style.opacity = '0';
@@ -1302,7 +1302,7 @@ function renderFocusWords(containerId, labels) {
            +  '<ul class="fw-list">' + focus.map(eolFocusRow).join('') + '</ul>';
     } else {
       html += '<p class="fw-note">Every word you checked was right first time. '
-           +  'Nothing to focus on — well done. 🎉</p>';
+           +  'Nothing to focus on — well done.</p>';
     }
     if (f.solid.length) {
       html += '<p class="fw-note">Right first time: ' + f.solid.length + ' word'
@@ -1364,7 +1364,7 @@ function renderExplanations(containerId, items) {
     ? '<div class="card"><div class="card-title">' + title + ' — the ones to review (' + wrong.length + ')</div>'
         + wrong.map(eolExplRow).join('') + '</div>'
     : '<div class="card"><div class="card-title">' + title + '</div>'
-        + '<p style="font-size:.92rem;color:var(--green-text,#1d7a42);margin:0">Everything correct — nothing to review. 🎉</p></div>';
+        + '<p style="font-size:.92rem;color:var(--green-text,#1d7a42);margin:0">Everything correct — nothing to review.</p></div>';
   var toggle = '<div style="text-align:center;margin:.1rem 0 .7rem">'
     + '<button type="button" class="btn btn-outline btn-sm" onclick="eolToggleAllExpl(this)">Show all ' + title.toLowerCase() + '</button></div>';
   var all = '<div class="card" id="expl-all" style="display:none"><div class="card-title">All ' + title.toLowerCase() + '</div>'
@@ -1521,7 +1521,7 @@ function submitToSheet() {
     console.log('Sheet/Webhook URL:', SHEET_URL);
     setTimeout(function() {
       btn.style.display = 'none';
-      showToast('✅ Test submission logged to console');
+      showToast('Test submission logged to console');
       document.getElementById('submit-success').style.display = 'block';
       document.getElementById('submit-fallback').style.display = 'block';
       eolDraftClear();
@@ -1536,7 +1536,7 @@ function submitToSheet() {
   }).then(function(response) {
     if (!response.ok) throw new Error('Submission failed with HTTP ' + response.status);
     btn.style.display = 'none';
-    showToast('✅ Submitted to teacher!');
+    showToast('Submitted to teacher!');
     document.getElementById('submit-success').style.display = 'block';
     document.getElementById('submit-fallback').style.display = 'block';
     eolSaveProgress();
@@ -1644,7 +1644,7 @@ function initListening(elementId, script, opts) {
 
   var supported = ('speechSynthesis' in window) && (typeof SpeechSynthesisUtterance !== 'undefined');
   if (!supported) {
-    el.innerHTML = '<div class="listen-player"><div class="listen-title">🎧 Listening</div>'
+    el.innerHTML = '<div class="listen-player"><div class="listen-title">Listening</div>'
       + '<p class="listen-status" style="color:var(--red-text,#c0392b)">Sorry, your browser can\'t play this listening audio. '
       + 'Please try a different browser (e.g. Chrome, Edge or Safari) or ask your teacher.</p></div>';
     return;
@@ -1652,7 +1652,7 @@ function initListening(elementId, script, opts) {
 
   var playsUsed = 0, playing = false;
   el.innerHTML = '<div class="listen-player">'
-    + '<div class="listen-title">🎧 Listening</div>'
+    + '<div class="listen-title">Listening</div>'
     + '<button type="button" class="btn btn-gold listen-play" id="' + elementId + '-play">▶ Play recording</button>'
     + '<div class="listen-status" id="' + elementId + '-status" aria-live="polite"></div>'
     + '<div class="listen-plays" id="' + elementId + '-plays"></div>'
@@ -1795,8 +1795,8 @@ document.addEventListener('paste', function(e) {
   if (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA') {
     e.preventDefault();
     var msg = document.createElement('div');
-    msg.textContent = '✏️ Pasting is not allowed';
-    msg.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#1a3a5c;color:#fff;padding:.55rem 1.2rem;border-radius:8px;font-size:.85rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .4s';
+    msg.textContent = 'Pasting is not allowed';
+    msg.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#141414;color:#fff;padding:.55rem 1.2rem;border-radius:8px;font-size:.85rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .4s';
     document.body.appendChild(msg);
     setTimeout(function() {
       msg.style.opacity = '0';
@@ -1809,8 +1809,8 @@ document.addEventListener('copy', function(e) {
   if (e.target.id === 'copy-block') return;
   e.preventDefault();
   var msg = document.createElement('div');
-  msg.textContent = '🚫 Copying is not allowed';
-  msg.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#1a3a5c;color:#fff;padding:.55rem 1.2rem;border-radius:8px;font-size:.85rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .4s';
+  msg.textContent = 'Copying is not allowed';
+  msg.style.cssText = 'position:fixed;bottom:1.5rem;left:50%;transform:translateX(-50%);background:#141414;color:#fff;padding:.55rem 1.2rem;border-radius:8px;font-size:.85rem;font-family:inherit;z-index:9999;pointer-events:none;opacity:1;transition:opacity .4s';
   document.body.appendChild(msg);
   setTimeout(function() {
     msg.style.opacity = '0';
@@ -2125,7 +2125,7 @@ function eolInjectChrome() {
     + '@media(prefers-reduced-motion:reduce){.eol-skip{transition:none}}'
     + '.eol-skip-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:10000;'
       + 'display:flex;align-items:center;justify-content:center;padding:1rem}'
-    + '.eol-skip-box{background:#fff;border-radius:12px;padding:1.5rem 1.75rem;max-width:380px;'
+    + '.eol-skip-box{background:var(--card,#fff);border-radius:12px;padding:1.5rem 1.75rem;max-width:380px;'
       + 'width:100%;box-shadow:0 8px 32px rgba(0,0,0,.25);text-align:center;'
       + 'font-family:var(--font,"Segoe UI",system-ui,sans-serif)}'
     + '.eol-skip-title{font-size:1rem;color:var(--text,#1d2b3a);margin:0 0 .5rem;font-weight:700}'

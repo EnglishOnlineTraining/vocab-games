@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 const ORIGIN = `http://eol.test:${process.env.TEST_PORT || 8791}`;
 
 test.use({
-  launchOptions: { args: ['--host-resolver-rules=MAP eol.test 127.0.0.1'] },
+  launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP eol.test 127.0.0.1, MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND'] },
 });
 
 async function mockSubmissions(page, status = 500) {

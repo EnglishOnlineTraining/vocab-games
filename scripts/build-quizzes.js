@@ -76,7 +76,6 @@ function page(qz) {
     // step 2 — results
     + '<section id="step-2" class="step">\n  <div class="step-inner">\n'
     + '    <div style="text-align:center;padding:1.5rem 0 1rem">\n'
-    + '      <div style="font-size:2.5rem;margin-bottom:.75rem">🏁</div>\n'
     + '      <h2 class="ex-title" style="text-align:center">Quiz complete!</h2>\n'
     + '      <p class="ex-subtitle" style="text-align:center;margin-bottom:0">Here is how you did.</p>\n    </div>\n'
     + '    <div id="score-display" style="display:none"></div>\n'

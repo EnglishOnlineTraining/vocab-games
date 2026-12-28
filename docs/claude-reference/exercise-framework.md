@@ -247,7 +247,7 @@ additionally takes the framework out of global scope, where every page's inline 
 Either change needs the framework restructured first, so the `<script src="exercise.js">` include
 stays synchronous.
 
-**Icons — `scripts/build-icons.js`.** The mark (rounded square in `--blue`, gold tick) is defined
+**Icons — `scripts/build-icons.js`.** The mark (two overlapping film squares on a white tile) is defined
 as geometry and rasterised in pure Node, so `icon.svg`, `favicon.ico`, `apple-touch-icon.png`,
 `icon-192.png`, `icon-512.png` and `site.webmanifest` are all regenerable and byte-identical on
 re-run — no binary blobs nobody can reproduce. `icon.svg` carries its own
@@ -279,6 +279,31 @@ of the framework is now true again — but it was wrong for months, so re-check 
 **Related fix in `exercise.js`:** the injected skip link pointed at `#eol-skip-target`, an id that
 exists on no page — it only ever worked through its JS click handler. It now points at the active
 step's real id and `eolSyncActiveStep` keeps it in sync.
+
+### 5e-0. Section themes — `film.css` (added 2026-12-28)
+
+One look for the whole site; one colour and shape per section, so a visitor sees which offer they are in.
+
+| Section | Colour | Pages |
+|---|---|---|
+| School | orange | year, MSA, Abitur, `gr-`, `themen/` |
+| IELTS | teal | `ielts-` |
+| Academic | yellow | `uni-` |
+| Business | blue | `be-`, `it-`, vocabulary landing pages |
+| none | grey | start page, search, ESL, quizzes, progress |
+
+- **A new page needs nothing.** `filmSection()` in `build-head.js` reads the section from the file name
+  (same table as the sitemaps); `hasFilm()` decides whether the page gets the look at all.
+- **Timed tests never load it** (`exam.js` pages, and everything on `teacher-tests.html`).
+- The Abitur packs, lead pages and other one-off pages keep their own CSS for now.
+- `film.css` is linked last in the HEAD block and wins over `style.css` and a page's own `<style>`. Change a
+  colour there, not in the pages. It sets the old names too (`--blue`, `--gold`, …). Text on `var(--gold)`
+  must be `#141414`: the film colours stay light in dark mode. Text on `var(--blue)` must be `var(--on)`.
+- The `BAR` block is the site bar, or on exercises the section tab. `uni-` and `ielts-` pages say "Parents".
+- The font (Schibsted Grotesk, OFL) is served from `fonts/`: no Google Fonts request (GDPR).
+- No decorative emoji: `film.css` hides `.ov-icon`, `.welcome-flag`, `.card-icon`, `.group-icon`.
+- On a branch, the hubs, `*-review.html` and `themen/` show the new look only after `build.js --full`.
+- Check: `tests/section-themes.spec.js`, `tests/dark-mode.spec.js`, `tests/dyslexia-start-position.spec.js`.
 
 ### 5e-bis. Per-category hub cards — `scripts/build-category-hubs.js` (added 2026-09-09)
 

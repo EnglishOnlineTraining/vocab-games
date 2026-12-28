@@ -1,0 +1,263 @@
+/* film.css: the look of the whole site. One coloured film sheet at the top of a page says
+   which section it is in: School, IELTS, Academic or Business. The working area stays plain.
+   scripts/build-head.js links this file last in every <head>, so it wins over style.css and
+   the hubs' own <style>. It also sets --sec, --f, --tint and --cut for the page's section.
+   Timed tests do not load it. No Google Fonts: the font is served from here (GDPR). */
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-wght-italic.woff2) format("woff2");font-weight:400 900;font-style:italic;font-display:swap}
+:root{--bg:#fcfefd;--fg:#141414;--soft:#4a5150;--line:#d5dddb;--card:#fff;--on:#fff;
+ --ok:#1b6b3a;--ok-bg:#dcf3e3;--no:#a3211b;--no-bg:#fde4e1;--warn-bg:#fff0c2;
+ --tS:#ffe8d6;--tI:#d6f4f2;--tA:#fff4bf;--tB:#e4e8ff;--tG:#eef2f1;color-scheme:light;
+ --school:#ff9a4a;--ielts:#4cc9c4;--academic:#ffdd3c;--business:#9aaaff;
+ --school-cut:polygon(0 0,100% 0,95% 100%,0 93%);--ielts-cut:polygon(0 0,94% 0,100% 100%,0 100%);
+ --academic-cut:polygon(0 0,100% 0,100% 72%,90% 72%,90% 100%,0 100%);--business-cut:polygon(0 0,91% 0,91% 26%,100% 26%,100% 100%,0 100%);
+ --f:#c9d3d1;--tint:var(--tG);--cut:polygon(0 0,100% 0,97% 100%,0 96%);
+ /* the names the older styles use */
+ --blue:var(--fg);--ink:var(--fg);--blue-mid:var(--fg);--blue-lt:var(--tint);--gold:var(--f);--gold-lt:var(--tint);--teal:var(--fg);--teal-text:var(--fg);--dark:var(--fg);--mid:var(--soft);--muted:var(--soft);--border:var(--line);--white:var(--card);--text:var(--fg);--brand-title:var(--fg);--nav-bg:var(--bg);--inset:var(--card);--info:var(--tint);--callout:var(--tint);--green-text:var(--ok);--red-text:var(--no);--orange:var(--f);--orange-dark:var(--fg);--orange-deeper:var(--fg);--orange-soft:var(--tint);--ink-soft:var(--soft);--accent:var(--fg);--accent-dark:var(--fg);--red:var(--no);--green:var(--ok);--inset:var(--card);
+ --radius:6px;--shadow:none;--shadow-lg:none;--shadow-hover:none;--font:"Schibsted Grotesk",Arial,sans-serif;}
+@media(prefers-color-scheme:dark){:root{--bg:#0b0d10;--fg:#f5f7f6;--soft:#b4bcbb;--line:#333a40;--card:#14181c;--on:#141414;
+ --ok:#7fe0a0;--ok-bg:#12361f;--no:#ffaba3;--no-bg:#43160f;--warn-bg:#3d3208;
+ --tS:#43230d;--tI:#0c3a38;--tA:#3b3206;--tB:#242b5a;--tG:#1b2025;color-scheme:dark}}
+:root body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:500 1.0625rem/1.6 var(--font);overflow-x:clip}
+:root body *,:root body *::before,:root body *::after{box-sizing:border-box}
+:root body :focus-visible{outline:3px solid var(--fg);outline-offset:3px;border-radius:4px}
+:root body a{color:var(--fg);text-underline-offset:.2em}
+/* site bar (build-head.js writes it on every page but the exercises, which get .sec-tab in their own header) */
+:root body .bar{position:sticky;top:0;z-index:60;min-height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-inline:max(16px,4.5vw);background:var(--bg);border-bottom:1px solid var(--line)}
+:root body .bar a{color:var(--fg);text-decoration:none;font-weight:600;font-size:1rem}
+:root body .bar svg{width:30px;height:26px;vertical-align:-7px;margin-right:6px}
+:root body .bar .logo{font-weight:900;font-size:1.125rem;letter-spacing:-.03em;padding-block:10px}
+:root body .bar div{display:flex;flex-wrap:wrap}
+:root body .bar div a{padding:10px 12px;border-radius:4px}
+:root body .bar div a:hover{text-decoration:underline}
+:root body .bar a[aria-current],:root body .sec-tab{background:var(--f);color:#141414}
+:root body .sec-tab{flex:none;font-weight:700;font-size:1rem;padding:10px 14px;border-radius:4px;text-decoration:none}
+/* page header: one film sheet with the section name and the title on it */
+:root body :is(.site-header,.welcome-hero,main.wrap>h1){position:relative;color:#141414;background:linear-gradient(112deg,#fff0 38%,#ffffff52 46%,#ffffff1f 53%,#fff0 60%),var(--f);clip-path:var(--cut);text-align:left;border:0;box-shadow:none;overflow:visible}
+:root body .site-header{margin:0 6vw 0 0;padding:clamp(44px,6vw,84px) 9vw clamp(52px,6vw,90px) max(16px,4.5vw)}
+:root body .site-header>*{max-width:1100px;margin-inline:max(0px,calc((91vw - 1100px)/2)) 0}
+:root body .site-header::after,:root body .site-header .logo{display:none}
+:root body :is(.site-header,.welcome-hero) :is(p,span,a,strong,h1,li,div){color:#141414}
+:root body :is(.site-header,.welcome-hero) h1::before,:root body main.wrap>h1::before{content:var(--sec);display:block;font-size:1.125rem;font-weight:700;letter-spacing:0;line-height:1.4;margin-bottom:10px}
+:root body .site-header h1{font-size:clamp(2.25rem,5.4vw,4.75rem);font-weight:900;letter-spacing:-.045em;line-height:1;margin-block:0;text-wrap:balance;overflow-wrap:break-word}
+:root body .site-header p{font-size:clamp(1.0625rem,1.6vw,1.25rem);margin-top:16px}
+/* text pages */
+:root body :is(h2,h3,h4){color:var(--fg);font-weight:900;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+:root body .container{max-width:1132px;margin-inline:auto;padding:clamp(28px,4vw,56px) 16px}
+:root body :is(th,td){background:none;color:var(--fg)}
+:root body table{background:none!important}
+/* buttons: film colour = start here, black = everything else */
+:root body :is(.btn,.header-cta,.submit,.cta-button){display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:0;border-radius:5px!important;background:var(--fg)!important;color:var(--on)!important;font:600 1.0625rem/1.2 var(--font);text-decoration:none;box-shadow:none;cursor:pointer;transform:none}
+:root body :is(.btn,.header-cta,.submit):hover{text-decoration:underline;transform:none}
+:root body .btn.btn-gold{background:var(--f)!important;color:#141414!important}
+:root body :is(.btn-outline){background:none!important;color:var(--fg)!important;box-shadow:inset 0 0 0 2px var(--fg)}
+:root body :is(.site-header,.welcome-hero) :is(.btn,.header-cta){background:#141414!important;color:#fff!important}
+:root body .site-header .header-cta-alt{background:none!important;color:#141414!important;box-shadow:inset 0 0 0 2px #141414}
+:root body .btn:disabled{opacity:.5}
+/* lists: lines, not boxes */
+:root body .breadcrumb{background:none;border:0;margin:0 auto;max-width:1132px;padding:14px 16px 0}
+:root body .breadcrumb a{font-weight:600;font-size:1rem;display:inline-block}
+:root body .page-title{font-size:clamp(1.75rem,3.2vw,2.5rem);font-weight:900}
+:root body .page-subtitle{font-size:1.125rem;color:var(--fg);max-width:65ch}
+:root body .page-count{font-size:1rem!important;color:var(--soft)!important}
+:root body .info-box{background:var(--tint);border:0;color:var(--fg);font-size:1.0625rem}
+:root body :is(.group-heading,.year-heading){font-size:clamp(1.625rem,3vw,2.375rem);font-weight:900;border:0;margin:44px 0 12px;padding:0;color:var(--fg);display:block;scroll-margin-top:80px}
+:root body .hub-jump a{border:0!important;background:var(--tint)!important;color:var(--fg)!important;border-radius:5px!important;font-size:1rem!important}
+:root body .hub-jump a:hover{background:var(--f)!important;color:#141414!important}
+:root body :is(.cards-grid,.gr-hub-list){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5vw;padding:0;list-style:none}
+:root body :is(.activity-card,.exercise-card,.gr-topic-card,.group-card){background:none;border:0;border-top:2px solid var(--fg);border-radius:0;box-shadow:none;padding:16px 0 28px;gap:6px;width:100%;text-align:left;color:var(--fg);transform:none;text-decoration:none;display:flex;flex-direction:column;align-items:flex-start}
+:root body :is(.card-title,.group-title,.gr-topic-card h2){font-size:clamp(1.3125rem,2vw,1.6875rem);font-weight:900;letter-spacing:-.03em;line-height:1.12;color:var(--fg);margin:0}
+:root body :is(.card-meta,.group-meta,.gr-topic-card p){font-size:1.0625rem;line-height:1.5;color:var(--soft)}
+:root body :is(.activity-card,.group-card):is(:hover,:focus-visible) :is(.card-title,.group-title,h3){background:var(--hi,var(--f));color:#141414}
+:root body :is(.card-tag,.exercise-count,.school-count){background:none;padding:0;margin:0;border-radius:0;font-size:1rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--fg)}
+/* start page */
+:root body .top-bar,:root body .header-nav{justify-content:flex-start;font-size:1.0625rem;gap:4px 18px;margin-bottom:18px}
+:root body .header-ctas{justify-content:flex-start}
+:root body .header-nav{margin-block:18px 0}
+:root body .site-header .btn-row{justify-content:flex-start}
+:root body .header-divider{display:none}
+:root body .header-nav a{text-decoration:underline;font-weight:600}
+:root body .year-block{margin-bottom:20px}
+:root body .years-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px}
+:root body .year-card{background:none;border:0;border-top:2px solid var(--fg);border-radius:0;box-shadow:none;padding:14px 0 26px;gap:8px}
+:root body .year-card-title{font-size:1.75rem;font-weight:900}
+:root body .year-badge{display:none}
+:root body .school-link{border:0;border-radius:5px;background:var(--tS);grid-template-columns:1fr;padding:12px 14px}
+:root body .school-link:hover{background:#ff9a4a;color:#141414}
+:root body .school-link:hover *{color:#141414}
+:root body :is(.school-name){font-size:1.125rem;color:var(--fg)}
+:root body .school-meta{font-size:1rem}
+:root body .school-count{grid-row:auto;grid-column:1;justify-self:start}
+:root body .group-card:is([href^=msa],[href^=abitur],[href^=klasse7],[href^=themen],[href^=grammar]){--hi:var(--school)}
+:root body .group-card[href^=ielts]{--hi:var(--ielts)}
+:root body .group-card[href^=uni]{--hi:var(--academic)}
+:root body .group-card:is([href^=business],[href^=it-]){--hi:var(--business)}
+:root body .group-card::before{content:"";width:56px;height:14px;margin-bottom:6px;background:var(--hi,var(--f))}
+:root body .home-intro{font-size:1.125rem;color:var(--fg);max-width:70ch}
+/* exercises: calm working area */
+:root body .app-header{position:sticky;top:0;background:var(--bg);color:var(--fg);box-shadow:none;border-bottom:1px solid var(--line)}
+:root body .header-inner{max-width:1100px;margin:auto;padding:8px 16px;min-height:56px;gap:14px}
+:root body .header-logo{color:var(--fg);font-size:1rem!important;font-weight:600;opacity:1!important}
+:root body .header-meta{font-size:.9375rem;margin-left:auto;opacity:1;min-width:0;flex:0 1 auto}
+:root body .header-meta strong{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:root body .header-meta strong{color:var(--fg)}
+:root body .dyslexia-btn{color:var(--fg);border-color:var(--fg);border-radius:5px;font-size:.9375rem;min-height:40px}
+:root body .dyslexia-btn[aria-pressed=true]{background:var(--f);color:#141414}
+:root body .progress-track{background:var(--line);height:6px}
+:root body .progress-fill{background:var(--f)}
+:root body .eol-crumb{max-width:1100px;font-size:.9375rem;padding:10px 16px}
+:root body .step-nav{border-color:var(--line);justify-content:center}
+:root body .step-nav-btn{border-radius:5px;font-size:.9375rem;min-height:44px;padding:6px 14px;color:var(--fg);background:none;border:2px solid var(--line)}
+:root body .step-nav-btn.visited{border-color:var(--fg)}
+:root body .step-nav-btn.current{background:var(--f);border-color:var(--f);color:#141414}
+:root body .step-inner{max-width:792px;padding:24px 16px 40px}
+:root body .welcome-hero{margin:-10px max(-4vw,-14px) 28px calc(50% - 50vw);padding:40px 8vw 60px calc(50vw - 50%)}
+:root body .welcome-flag,:root body .ov-icon,:root body .card-icon,:root body .group-icon{display:none}
+:root body .welcome-hero h1{font-size:clamp(2.125rem,5vw,3.5rem);font-weight:900;letter-spacing:-.045em;line-height:1;margin:0;text-wrap:balance;overflow-wrap:break-word}
+:root body .welcome-sub{max-width:56ch;margin:16px 0 0;font-size:1.0625rem}
+:root body .exercise-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+:root body .ov-card{border:0;border-top:2px solid var(--fg);border-radius:0;background:none;padding:12px 0 18px;font-size:1rem;line-height:1.45}
+:root body .ov-card strong{font-size:1.125rem;font-weight:800}
+:root body .ov-card.locked{opacity:1}
+:root body :is(.card,.submit-summary,.listen-player){background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:none;padding:clamp(18px,3vw,28px)}
+:root body .card .card-title{font-size:1.3125rem;margin-bottom:12px}
+:root body .ex-badge{background:var(--f);color:#141414;border-radius:4px;font-size:1rem;text-transform:none;letter-spacing:0;padding:4px 12px}
+:root body .ex-title{font-size:clamp(1.75rem,4vw,2.625rem);font-weight:900;letter-spacing:-.035em;line-height:1.08}
+:root body .ex-subtitle{font-size:1.125rem;color:var(--fg)}
+:root body .reading-text{font-size:1.125rem;line-height:1.7}
+:root body .gap-text{font-size:1.125rem;line-height:2.5}
+:root body .gap-num{font-size:.9375rem;font-weight:700;color:var(--fg);vertical-align:baseline;margin-right:6px}
+:root body .form-label{font-size:1.0625rem}
+:root body :is(.form-hint,.transform-hint,.form-check){font-size:1rem}
+:root body :is(.form-input,.form-textarea,.gap-select,textarea){border:2px solid var(--fg);border-radius:5px;background:var(--bg);color:var(--fg);font:500 1.0625rem/1.5 var(--font);padding:9px 12px;min-height:46px}
+:root body .gap-select{background:var(--tint);border-color:var(--fg);padding:5px 8px;min-height:42px;max-width:100%;line-height:1.3}
+:root body :is(.form-input,.form-textarea,.gap-select):focus{border-color:var(--fg);outline:3px solid var(--f);outline-offset:1px}
+:root body .gap-correct{background:var(--ok-bg);border-color:var(--ok);color:var(--ok)}
+:root body .gap-wrong{background:var(--no-bg);border-color:var(--no);color:var(--no)}
+:root body .word-bank{background:var(--tint);border:0;padding:16px 18px}
+:root body .word-bank strong{font-size:1.0625rem;text-transform:none;letter-spacing:0;color:var(--fg)}
+:root body .word-bank span{background:var(--bg);color:var(--fg);font-size:1rem;padding:5px 10px}
+:root body :is(.level-badge,.section-badge){background:var(--f);color:#141414;border-radius:4px;font-size:.9375rem;text-transform:none;letter-spacing:0}
+:root body .section-instructions{border:0;border-radius:6px;font-size:1.0625rem}
+:root body .gap-sentence{font-size:1.125rem}
+:root body .transform-num{border-radius:4px;color:#141414;width:28px;height:28px;font-size:1rem}
+:root body .transform-original{font-size:1.125rem;font-style:normal}
+:root body .feedback{font-size:1.0625rem;border-radius:5px}
+:root body .feedback.ok{background:var(--ok-bg);color:var(--ok)}
+:root body .feedback.err{background:var(--no-bg);color:var(--no)}
+:root body .feedback.warn{background:var(--warn-bg);color:var(--fg)}
+:root body .summary-row{font-size:1.0625rem}
+:root body .summary-ex{color:var(--fg);font-size:.9375rem;text-transform:none;letter-spacing:0}
+:root body :is(.expl-q,.expl-a,.expl-why){font-size:1.0625rem}
+:root body .expl-correct{color:var(--ok)}
+:root body .expl-your{color:var(--no)}
+:root body .expl-row.expl-wrong{border-left-color:var(--no)}
+:root body .expl-row.expl-ok{border-left-color:var(--ok)}
+:root body .eol-skip-box{background:var(--card)}
+:root body :is(.qo-box,.related-ex){background:none;border:0;border-top:2px solid var(--fg);border-radius:0;padding:18px 0 0;font-size:1.0625rem;color:var(--fg)}
+:root body :is(.qo-box,.related-ex) h2,:root body .qo-facts dt{color:var(--fg)}
+:root body :is(.qo-box,.related-ex) h2{font-size:1.5rem;font-weight:900}
+:root body .related-ex-col h3{font-size:1.125rem;text-transform:none;letter-spacing:0;color:var(--fg)}
+:root body .related-ex-topic{border-top:1px solid var(--line)}
+:root body .eol-intro h2{font-size:1.3125rem}
+:root body :is(.qo-en,.related-ex-en){color:var(--soft)!important}
+/* cookie question (consent.js) and My progress */
+:root body #eol-consent{background:var(--card);color:var(--fg);border-top:2px solid var(--fg);box-shadow:none;font:500 .9375rem/1.45 var(--font)}
+:root body #eol-consent a{color:var(--fg)}
+:root body #eol-consent button{border-color:var(--fg);border-radius:5px}
+:root body #eol-consent .no{color:var(--fg)}
+:root body #eol-consent .yes{background:var(--fg);color:var(--on)}
+:root body #eol-consent button:focus-visible{outline-color:var(--fg)}
+:root body .empty-state a{background:var(--fg);color:var(--on);border-radius:5px;font-size:1.0625rem}
+/* directory page: three boxes with inline colours, and the counters */
+:root body main>section>a[style]{background:none!important;border:0!important;border-top:2px solid var(--fg)!important;border-radius:0!important;box-shadow:none!important;padding:14px 0!important;color:var(--fg)!important}
+:root body main>section>a[style] span{color:var(--fg)!important;opacity:1!important;font-size:1.0625rem!important}
+:root body main>section>a[style]:hover span:first-child{text-decoration:underline}
+:root body .stats{justify-content:flex-start;text-align:left;padding:0}
+:root body .stats *{color:#141414;text-transform:none;letter-spacing:0}
+:root body .stat-label{font-size:1rem}
+:root body button{font-family:inherit}
+:root body .level-btn.active{color:var(--on)}
+:root body .level-btn .level-badge{color:#141414}
+/* parts whose old colours assumed a navy page: text on var(--blue), numbers on var(--gold) */
+:root body :is(.pos-chip.active,.eol-signup button){background:var(--fg);color:var(--on)}
+:root body :is(.q-num,.match-num,.statement-num,.def-num,.tech-num,.role-letter){color:var(--fg);background:none}
+:root body .passage-copy summary{color:var(--fg)}
+:root body .welcome-focus{background:#fff6;border-color:#141414;margin:18px 0 0}
+/* "Easier to read" on a phone: exam.css makes the header compact, so give the sheet its side padding back */
+@media(max-width:700px){
+html.eol-dyslexia body>.step .welcome-hero{padding:10px 5vw 22px calc(50vw - 50%);margin-bottom:6px}
+html.eol-dyslexia body>.step .welcome-hero h1{font-size:1.6rem;line-height:1.2;letter-spacing:0;text-wrap:wrap}
+html.eol-dyslexia body>.step .welcome-hero h1::before{display:none}
+html.eol-dyslexia .eol-crumb{padding-block:6px}
+html.eol-dyslexia body>.step .welcome-sub{margin-top:8px;font-size:1rem}
+html.eol-dyslexia body>.step .ov-card{padding-inline:0}
+}
+/* california-exercises.html builds its noun labels with inline colours */
+:root body span[style*="background:var(--gold)"]{color:#141414!important}
+:root body span[style*="background:var(--blue);color:#fff"]{color:var(--on)!important}
+:root body select{max-width:100%;min-width:0}
+:root body .welcome-hero p[style*="var(--muted)"]{color:#141414!important}
+/* footer */
+:root body :is(.site-footer,.eol-footer){background:#141414;color:#fff;margin:64px 0 0;padding:36px max(16px,4.5vw);text-align:left;font-size:1rem;border:0}
+@media(prefers-color-scheme:dark){:root body :is(.site-footer,.eol-footer){background:#000}}
+:root body :is(.site-footer,.eol-footer) :is(a,small,button,div,p,span){color:#fff}
+:root body [tabindex='-1']:focus{outline:none}
+:root body :is(.skip-link,.eol-skip){background:#141414!important;color:#fff!important}
+:root body .eol-faq :is(h2,dt){color:var(--fg)}
+:root body .eol-faq dt{font-size:1.1875rem}
+:root body .eol-faq dd{font-size:1.0625rem;border-bottom:1px solid var(--line)}
+:root body main ul:not([class]),:root body main ol:not([class]){padding-left:1.3em}
+:root body main ul.cards-grid{padding:0}
+:root body .page-subtitle :is(a,span,small),:root body p.page-subtitle{font-size:1.0625rem!important}
+:root body .eol-video-note{font-size:.9375rem}
+:root body .eol-footer *{text-align:left;justify-content:flex-start}
+:root body .eol-footer>*{max-width:1100px;margin-inline:auto}
+:root body .card :is(p,li):not([class]){font-size:1.0625rem!important}
+:root body .cta-button{margin:0 8px 10px 0!important}
+:root body .eol-gap-mark.is-ok{color:var(--ok)}
+:root body .eol-gap-mark.is-wrong{color:var(--no)}
+@media(max-width:820px){:root body .app-header .header-logo{display:none}}
+:root body .cat-label{background:var(--tint)!important;color:var(--fg)!important}
+:root body .email-header{border-bottom:1px solid var(--line)}
+:root body #word-count{color:var(--soft)!important;font-weight:700}
+@media(max-width:820px){
+:root body .bar{padding-inline:12px}
+:root body .site-header{margin-right:3vw}
+:root body .years-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+:root body :is(.cards-grid,.gr-hub-list,.years-grid){grid-template-columns:minmax(0,1fr)}
+:root body .exercise-overview{gap:0 14px}
+:root body .header-logo[href^='https://englishonline.training']{display:none}
+:root body .header-inner{gap:10px}
+}
+@media(max-width:700px){
+/* shallower notches, so they stay clear of the text */
+:root{--academic-cut:polygon(0 0,100% 0,100% 78%,95.5% 78%,95.5% 100%,0 100%);--business-cut:polygon(0 0,95.5% 0,95.5% 20%,100% 20%,100% 100%,0 100%)}
+:root body .welcome-hero{padding-right:6vw}
+/* the logo and the two links for grown-ups on the first row, the four sections on the second */
+:root body .bar{position:static;flex-wrap:wrap;gap:0 4px;padding:4px 12px 6px}
+:root body .bar .logo{margin-right:auto}
+:root body .bar .logo span{display:none}
+:root body .bar div{display:contents}
+:root body .bar div a{padding:12px 6px}
+:root body .bar a.sec-link{order:1;flex:1 1 0;text-align:center;font-size:.9375rem}
+:root body .bar::after{content:"";order:0;width:100%}
+}
+/* topic pages (themen/) */
+:root body .th-header{display:none}
+:root body main.wrap{max-width:852px;padding:0 16px}
+:root body main.wrap>.crumbs{font-size:.9375rem;padding:12px 0;margin:0}
+:root body main.wrap>h1{margin:0 max(-4vw,-14px) 24px calc(50% - 50vw);padding:36px 5vw 52px calc(50vw - 50%);font-size:clamp(1.875rem,4.4vw,3.125rem);font-weight:900;letter-spacing:-.04em;line-height:1.04;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+:root body .lede{font-size:1.125rem;color:var(--fg)}
+:root body .card h2{font-size:1.625rem}
+:root body :is(.rules-box,.topic-table th){background:var(--tint)}
+:root body .rules-box{border:0}
+:root body .pw-sel{background:var(--bg);color:var(--fg);border:2px solid var(--fg);font-size:1.0625rem;min-height:42px}
+:root body .pw-sel.pw-right{background:var(--ok-bg);border-color:var(--ok)}
+:root body .pw-sel.pw-wrong{background:var(--no-bg);border-color:var(--no)}
+:root body .rel-list a{background:var(--tint);color:var(--fg);border-radius:5px;font-size:1rem;padding:10px 14px}
+:root body .ti-card{background:none;border:0;border-top:2px solid var(--fg);border-radius:0;box-shadow:none}
+@media print{:root body .bar,:root body .sec-tab{display:none}
+:root body :is(.site-header,.welcome-hero,main.wrap>h1){background:none;clip-path:none;padding-block:0;margin-right:0}}

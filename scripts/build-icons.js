@@ -5,7 +5,7 @@
  * The repo had no favicon at all, so every page 404'd on /favicon.ico and
  * browsers/phones had nothing to show in tabs, bookmarks or on a home screen.
  * Rather than commit binaries nobody can regenerate, the mark is defined here
- * as maths (rounded square in --blue, gold tick) and rasterised deterministically:
+ * as maths (two overlapping film squares on a white tile) and rasterised deterministically:
  * re-running this script produces byte-identical files, so icons never churn in git.
  *
  * Outputs (repo root):
@@ -24,13 +24,15 @@ const zlib = require('zlib');
 
 const ROOT = path.join(__dirname, '..');
 
-const BLUE = [0x1a, 0x3a, 0x5c];
-const GOLD = [0xc9, 0xa2, 0x27];
-
 // --- geometry, in a 0..1 unit square -------------------------------------
-const RADIUS = 0.22;                       // rounded-square corner radius
-const TICK = [[0.28, 0.53], [0.44, 0.69], [0.74, 0.33]];
-const TICK_WIDTH = 0.115;                  // stroke width, round caps/joins
+// The same mark as FILM_LOGO in build-head.js: school orange, IELTS teal, and where they overlap.
+const RADIUS = 0.22;                       // the tile's corner radius
+const TILE = [0xfc, 0xfe, 0xfd];
+const SHEETS = [                           // x0, y0, x1, y1, colour; later ones lie on top
+  [0.14, 0.19, 0.60, 0.65, [0xff, 0x9a, 0x4a]],
+  [0.40, 0.35, 0.86, 0.81, [0x4c, 0xc9, 0xc4]],
+  [0.40, 0.35, 0.60, 0.65, [0x4c, 0x7a, 0x38]],
+];
 
 function sdRoundedRect(x, y, r) {
   // distance from (x,y) to the edge of the unit square with corner radius r
@@ -40,20 +42,7 @@ function sdRoundedRect(x, y, r) {
   return Math.hypot(ax, ay) + Math.min(Math.max(qx, qy), 0) - r;
 }
 
-function sdSegment(px, py, a, b) {
-  const vx = b[0] - a[0], vy = b[1] - a[1];
-  const wx = px - a[0], wy = py - a[1];
-  const t = Math.max(0, Math.min(1, (wx * vx + wy * vy) / (vx * vx + vy * vy)));
-  return Math.hypot(wx - t * vx, wy - t * vy);
-}
-
-function sdTick(x, y) {
-  let d = Infinity;
-  for (let i = 0; i < TICK.length - 1; i++) {
-    d = Math.min(d, sdSegment(x, y, TICK[i], TICK[i + 1]));
-  }
-  return d - TICK_WIDTH / 2; // round caps and joins fall out of the distance field
-}
+const sdBox = (x, y, [x0, y0, x1, y1]) => Math.max(x0 - x, x - x1, y0 - y, y - y1);
 
 /** Anti-aliased coverage of a signed distance, in pixels of the target size. */
 function coverage(d, size) {
@@ -71,9 +60,10 @@ function render(size) {
     for (let ix = 0; ix < size; ix++) {
       const x = (ix + 0.5) / size, y = (iy + 0.5) / size;
       const bg = coverage(sdRoundedRect(x, y, RADIUS), size);
-      const fg = coverage(sdTick(x, y), size) * bg;
       const o = (iy * size + ix) * 4;
-      for (let c = 0; c < 3; c++) px[o + c] = blend(BLUE[c], GOLD[c], fg === 0 ? 0 : fg / Math.max(bg, fg));
+      for (let c = 0; c < 3; c++) {
+        px[o + c] = SHEETS.reduce((v, s) => blend(v, s[4][c], coverage(sdBox(x, y, s), size)), TILE[c]);
+      }
       px[o + 3] = Math.round(255 * bg);
     }
   }
@@ -135,22 +125,11 @@ function ico(size, pngBuf) {
   return Buffer.concat([header, entry, pngBuf]);
 }
 
-// The SVG favicon flips in dark mode: a dark navy square disappears into a dark
-// tab strip, so there the square goes light and the tick goes navy. The raster
-// icons below cannot do this, which is why the SVG is listed first in the head.
+const hex = (c) => '#' + c.map((n) => n.toString(16).padStart(2, '0')).join('');
+const pc = (n) => +(n * 100).toFixed(2);
 const SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="englishonline.training">
-  <style>
-    .bg { fill: #1a3a5c }
-    .tick { stroke: #c9a227 }
-    @media (prefers-color-scheme: dark) {
-      .bg { fill: #f7f9fc }
-      .tick { stroke: #1a3a5c }
-    }
-  </style>
-  <rect class="bg" width="100" height="100" rx="${RADIUS * 100}"/>
-  <path class="tick" d="M${TICK.map(p => `${+(p[0] * 100).toFixed(2)} ${+(p[1] * 100).toFixed(2)}`).join(' L')}"
-        fill="none" stroke-width="${TICK_WIDTH * 100}"
-        stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="100" height="100" rx="${RADIUS * 100}" fill="${hex(TILE)}"/>
+${SHEETS.map(([x0, y0, x1, y1, c]) => `  <path d="M${pc(x0)} ${pc(y0)}H${pc(x1)}V${pc(y1)}H${pc(x0)}z" fill="${hex(c)}"/>`).join('\n')}
 </svg>
 `;
 
@@ -162,8 +141,8 @@ const MANIFEST = {
   scope: './',
   display: 'standalone',
   lang: 'de',
-  background_color: '#f7f9fc',
-  theme_color: '#1a3a5c',
+  background_color: '#fcfefd',
+  theme_color: '#141414',
   icons: [
     { src: 'icon.svg', type: 'image/svg+xml', sizes: 'any' },
     { src: 'icon-192.png', type: 'image/png', sizes: '192x192' },
