@@ -16,7 +16,7 @@ module.exports = defineConfig({
     // route is gone, and wrote ~400 "Test Student" rows into the Year 9 sheet (Nov 2026).
     // --proxy-server=direct://: behind a proxy (cloud sessions set HTTPS_PROXY) the proxy resolves the
     // host, so the rule alone let requests through (2026-12-28).
-    launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND'] },
+    launchOptions: { args: ['--proxy-server=direct://', '--host-resolver-rules=MAP hook.eu1.make.com ~NOTFOUND, MAP script.google.com ~NOTFOUND, MAP assets.mailerlite.com ~NOTFOUND'] },
   },
   webServer: {
     // python3 -m http.server, but with a listen backlog of 128 instead of

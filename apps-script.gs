@@ -129,9 +129,9 @@ function routeSubmission(ss, data) {
 
   // ----- IELTS: one tab for every ielts-* unit -----
   // IELTS learners send an email address and a newsletter opt-in, never a name
-  // (privacy policy, §7). "Feedback sent" and "Added to MailerLite" are left blank
-  // for the feedback step to fill in: it adds opted-in addresses to MailerLite and
-  // marks the row, so no API key is kept here. See submission-routing.md.
+  // (privacy policy, §7). "Feedback sent" is left blank for the feedback step.
+  // "Added to MailerLite" is no longer used: the page signs opted-in learners up itself
+  // (eolNewsletterSignup in exercise.js). See submission-routing.md.
   if (unit.indexOf('ielts-') === 0) {
     appendDynamic(ss, 'IELTS',
       ['Timestamp', 'Unit', 'Email', 'Newsletter', 'Feedback sent', 'Added to MailerLite'],
