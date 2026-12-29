@@ -75,7 +75,9 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    Without being asked, only the monthly item-fixes task may set auto-merge, on a PR labelled `low-risk` that
    only widens answer keys; `scripts/check-low-risk.js` blocks anything else (2026-12-21).
 7. **Don't change production email routing, Make scenarios or live WordPress pages without asking**
-   (see Known traps).
+   (see Known traps). WordPress work the connector can do, featured images included, is Claude's job: get Shaun's
+   OK if it is needed, then do it and verify it. Never list it as his step or ask him to paste it in. If auto mode
+   blocks an approved edit, ask for his OK in that session, then retry (Shaun, 2026-12-29).
 8. **List what a rewrite loses before Shaun approves it.** For any WordPress edit or rebuilt page,
    first line: "nothing lost", or name each missing element of the old version (exercise links,
    tables, forms, quizzes, schema, internal links, CTAs, noindex state).

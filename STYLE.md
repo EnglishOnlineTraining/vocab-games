@@ -21,7 +21,7 @@
   do not regenerate unrelated pages, do not "improve" files the issue didn't name.
 - **Never** edit `exercise.js`, `style.css`, `scripts/**`, or the workflow files as part
   of an exercise task — only when the issue explicitly targets them.
-- **Never** add dependencies. This repo has no `package.json` and no build toolchain;
+- **Never** add dependencies. `package.json` is for the Playwright tests only;
   every page is a standalone HTML file.
 - **Never** change submission behaviour: `SHEET_URL` routing per year group, the Make
   webhook URLs, `TEACHER_EMAIL`, grading tables, and `isTestMode()` are off-limits.
@@ -121,8 +121,8 @@ A " (provisional)" verdict (10–14 answers since the fix) never adds a lesson o
 
 ## 4. What AI must never touch
 
-- **WordPress** (page 1763 and friends) — the repo holds no WP credentials; label
-  updates there are a documented manual step (`data/wordpress-1763.json` is the source
-  of truth for the numbers).
+- **WordPress** (page 1763 and friends): Kimi never edits it. Claude follows `CLAUDE.md`
+  rule 7 and Known traps (`data/wordpress-1763.json` is the source of truth for the
+  numbers).
 - **Live webhook/Make scenario settings** — code-side constants only.
 - **`_crdt_document` / WP block-editor state** — see CLAUDE.md "Known traps".
