@@ -91,7 +91,7 @@ _Reviewed 2026-12-04 — items still valid unless struck. Revisit-by dates are p
 | **Cut list** of zero-click WordPress posts (12.7). Old posts are improved, not cut (Shaun, 2026-10-05). ✅ 7 of 8 rewrites live 12-20, last two items closed 12-22 (per dashboard). The 4 merge rows (1323, 601, 1238, 523) still return 200 | Parked indefinitely | none |
 | **Good-vs-bad email page (1167):** side-by-side image per pair with alt text, and a printable | ✅ Images with alt text live (per dashboard 12-18; curl 12-24); PDF linked (29.2) | none |
 | **Bing URL lists**: tag-page meta fallback, multiple-H1/alt flags, the 33 crawled-not-indexed activities pages (18.2, 18.3, 18.7). 18.3 and 18.7 are folded into the Tier 26 December pull | Parked (folded). ✅ 18.3 alt text done 2026-12-20 (36 images, per dashboard) | 2026-12-31 |
-| **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed | WordPress side live 2026-12-20; measure on the date | 2027-03-01 |
+| **Homepage split** (8 A4, `docs/homepage-roles-proposal.md`): unmeasured until the hubs are indexed. Decide with it whether the activities homepage goes German (Tier 32.1) | WordPress side live 2026-12-20; measure on the date | 2027-03-01 |
 | **Under-16 consent wording**: specialist advice if analytics numbers matter (8) | Parked indefinitely | none |
 | **Optional noindex of textbook-unit pages** reached by direct link only; Shaun names pages (19.5) | ✅ 8 low-value pages noindexed 2026-12-21 (PR #566) | 2027-03-01 |
 
@@ -557,6 +557,23 @@ Main site only; monthly (positions need weeks). Run on the Mac. A cloud task rem
 **Runs:**
 
 - **Run 2 · ✅ live 2026-12-18 and 12-20** (per dashboard). Next run 3 Jan.
+
+- **Run 1b · 2026-11-16 · four links live** (extra pass on the open candidates, from a 28-day GSC export
+  18 Oct–15 Nov, not 3 months). Undo = restore the "Before" revision.
+
+  | # | Source (WP id) | Anchor | Target | Baseline pos · impr (28d) | Revision · Before |
+  |---|---|---|---|---|---|
+  | 1 | 2379 | [a revised IQB list] | 2521 | 6.9 · 105 | 2942 · 2792 |
+  | 2 | 2368 | [operator list for the Abitur from 2027] | 2521 | 6.9 · 105 | 2943 · 2791 |
+  | 3 | 2042 | [Sprachmittlungsaufgabe (mediation)] | 2559 | 6.1 · 59 | 2944 · 2046 |
+  | 4 | 2217 | [Mediation] | 2559 | 6.1 · 59 | 2945 · 2842 |
+
+  Skipped: 2042 "Typische Fehler" → 2536 (weak anchor, Shaun). No natural anchor yet for 2371
+  (and-but-therefore; 2378 uses the structure without naming it) or 2217 as a target. Frozen to 5 Dec:
+  2039, 2066 and the run-1 targets. 842 waits on its republish-or-301 decision.
+  **Re-measure 2521 and 2559 from 2026-12-14.**
+  Logged here 2026-12-29 (the branch was never merged): all four links checked live that day; the
+  re-measure has no result recorded yet.
 
 - **Run 1 · 2026-11-06 · four links live.** Undo = restore the "Before" revision.
 
@@ -1038,3 +1055,16 @@ JavaScript, one URL at a time) only asks the crawler to visit; it does not promi
    - **2026-12-21 (CC, plain fetch):** Brave returned a CAPTCHA/"Verify" page to a non-browser request, so no
      counts were taken. Shaun records the `site:` counts for both hosts by hand (leave 31.3 to him).
    - ✅ **2026-12-22** (per dashboard): Brave `site:` shows no total; both hosts fill page 1 and beyond.
+
+### Tier 32 — Google AI Mode advice on activities indexing (2026-12-11) · Shaun decides
+Three Google AI Mode answers compared with this file and the repo. Already covered: links from the main
+site (19.2), outside links (19.3, 25.3), search-shaped titles (17b), `lang="de"` on `themen/`, MSA and
+Abitur pages, valid JSON-LD (387 blocks parse) and `LearningResource` on exercise pages. Not adopted:
+merging pages (rule 9), textbook names in copy (rule 4), German on class pages (Language rule), `Quiz`
+schema. Its "sitemap image bug" and "JS-only content" claims are false here (pillar pages carry
+1,000–2,800 words of static text).
+1. **German activities homepage · Shaun, with the homepage split (P3, 8 A4).** `index.html` is
+   `lang="en"`, `og:locale="en_GB"`, English H1; only the title adds "Englisch Übungen Klasse 7–10".
+   Option: `lang="de"`, German title, H1, meta and intro (e.g. "Kostenlose Englisch-Übungen für Klasse
+   7–10, MSA & Abitur"), since the German-school queries are its audience. Decide together with
+   `docs/homepage-roles-proposal.md`; rule 8 list first.
