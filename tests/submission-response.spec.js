@@ -202,7 +202,7 @@ for (const status of [500, 200]) {
   test(`university standalone submission handles a ${status} response`, async ({ page }) => {
     const mock = await mockSubmissions(page, status);
     await page.goto('/uni-pm-vocabulary.html');
-    await page.evaluate(() => doSubmit());
+    await page.evaluate(() => doSubmit(false, true));
 
     await expect.poll(() => mock.requests.length).toBe(1);
     await expect(page.locator('#s-done')).toHaveClass(/active/);

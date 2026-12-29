@@ -75,7 +75,11 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    Without being asked, only the monthly item-fixes task may set auto-merge, on a PR labelled `low-risk` that
    only widens answer keys; `scripts/check-low-risk.js` blocks anything else (2026-12-21).
 7. **Don't change production email routing, Make scenarios or live WordPress pages without asking**
-   (see Known traps).
+   (see Known traps). WordPress work the connector can do, featured images included, is Claude's job: get Shaun's
+   OK if it is needed, then do it and verify it. Never list it as his step or ask him to paste it in. If auto mode
+   blocks an approved edit, ask for his OK in that session, then retry (Shaun, 2026-12-29).
+   After an exercise PR merges, check its hub card and set the counts on page 1763 from
+   `data/wordpress-1763.json`, in the same session. Shaun has approved this count update in advance (2026-12-29).
 8. **List what a rewrite loses before Shaun approves it.** For any WordPress edit or rebuilt page,
    first line: "nothing lost", or name each missing element of the old version (exercise links,
    tables, forms, quizzes, schema, internal links, CTAs, noindex state).
@@ -85,18 +89,20 @@ Other files cite these by number: **never renumber them**; add new rules at the 
     only: no colour, no grey fills, no `print-color-adjust: exact`; tell boxes apart with solid, dashed or
     dotted borders. Use the PRINTABLE block in `.claude/skills/eduki-worksheet/assets/worksheet-template.html`
     and `.claude/skills/eduki-worksheet/scripts/check-worksheet.sh <file> --bw`. Otherwise colour is fine.
-11. **Every new SEO-driven page brief carries a commercial-intent tag** (lesson pages exempt, Shaun,
-    2026-11-30): the one money page it feeds (`/business-english/`, a Payhip pack, an eduki listing),
-    linked from the new page. Backlog Tier 12.1 in `docs/seo-backlog.md`.
+    A new online print page gets the "sections never split" test from `tests/10c-canada-vocab-test-print.spec.js`.
+11. **Every new or rewritten SEO-driven page names the one money page it feeds** (`/business-english/`,
+    a Payhip pack, an eduki listing) and links to it. Lesson pages exempt (Shaun, 2026-11-30).
 12. **Publishing cap: 2 new indexable SEO-driven pages a week across both sites, no batches.** Lesson pages
-    are exempt (Shaun, 2026-10-15). Backlog Tier 12.2 in `docs/seo-backlog.md`.
+    are exempt (Shaun, 2026-10-15): never block or delay one on indexing grounds.
 13. **Printed exams: the task box goes at the start**, before the text. **LRS papers** (Shaun, 2026-11-30):
     a number on every text line, portrait, 60–70 characters per line (BDA guidance), sans-serif ≥ 12 pt,
     1.5 line spacing. LRS line breaks differ from the standard paper, so the marking guide gives both line
     references. Spelling: rule 2.
 14. **Time up = immediate automatic submission, on every online test** (Shaun, 2026-12-07). Whatever is on
     the page is sent at once. No submit gate (word count, required headings or words, a "not finished"
-    warning, a confirm) may stop the time-up hand-in; gates apply to the Submit button only. On
+    warning, a confirm) may stop the time-up hand-in. On the Submit button, word count, required words
+    and unfinished sections may only warn: after one warning the student can always hand in, or go on to the
+    next task. A minimum-time lock may stay (Shaun, 2026-12-29). On
     2026-12-07 the uni writing tasks blocked it and live students' work was not sent. A new timed page
     must be added to `TIMED` in `tests/exam-pages.spec.js` (the test fails until it is).
 15. **Delegate broad repo searches to Explore and required checks to test-runner. Do single-file lookups directly.**
