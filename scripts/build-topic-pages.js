@@ -530,6 +530,8 @@ const EXTRA_PUBLIC_PAGES = [
   'lead-msa-checkliste.html',
   'lead-story-structures.html',
   'lead-teachers-three-tasks.html',
+  // Printable teacher handouts: standalone pages, no exercise.js.
+  'handout-if-clauses-polite-requests.html',
 ];
 EXTRA_PUBLIC_PAGES.forEach(f => { if (!NOINDEX.has(f) && fs.existsSync(path.join(ROOT, f))) urls.push(BASE + '/' + f); });
 
