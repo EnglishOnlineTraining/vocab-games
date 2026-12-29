@@ -55,7 +55,7 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    real classrooms. Internal files (the topic pools, `docs/`) may keep the textbook names.
    Exception (Shaun, 2026-12-01): a photo or image source credit keeps the textbook name
    (e.g. "Photo source: Klett, *Orange Line 4*, Unit 1"); text and task credits do not.
-5. **Never work in the main clone** (`~/Documents/GitHub/vocab-games`) (Shaun, 2026-11-15):
+5. **Never work in the main clone** (`~/Claude Files/Code/vocab-games`) (Shaun, 2026-11-15):
    - Work in your own worktree on a new branch from `origin/main`. Never switch, create or commit on a
      branch in the main clone: another session's uncommitted work may be there (on 2026-11-12 two
      sessions switched it between their branches twice in an hour).
@@ -66,7 +66,7 @@ Other files cite these by number: **never renumber them**; add new rules at the 
    - Do not use the old clone at `Claude Files/vocab-games`; it can be far behind.
    - **One exception: keep it current.** Desktop sessions load `.claude/` (agents, skills, hooks, settings)
      from the main clone, not from their worktree. It stays on `main` with no local edits. After merging a
-     PR that changes `.claude/`, run `git -C ~/Documents/GitHub/vocab-games pull --ff-only`. If it is not on
+     PR that changes `.claude/`, run `git -C ~/"Claude Files/Code/vocab-games" pull --ff-only`. If it is not on
      `main`, has local edits or the pull fails, change nothing and tell Shaun.
 6. **Pushing to `main` publishes to students immediately.** Commit on your own branch after the checks
    in "Definition of done". Push a branch only to share work (cloud: the branch the session names).

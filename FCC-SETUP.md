@@ -23,7 +23,7 @@ Leave this terminal running. The proxy should be available at `http://127.0.0.1:
 ### Terminal 2: start the client
 
 ```sh
-cd /Users/strezise/Documents/GitHub/vocab-games
+cd "/Users/strezise/Claude Files/Code/vocab-games"
 fcc-claude
 ```
 

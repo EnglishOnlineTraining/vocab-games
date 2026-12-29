@@ -51,7 +51,7 @@ Optional boxes ("Before you read", not marked) can be left out.
 
 ## 3. Record
 
-Run from the repo root (`~/Documents/GitHub/vocab-games`):
+Run from the repo root (`~/"Claude Files/Code/vocab-games"`):
 
 ```bash
 node .claude/skills/youtube-exercise-demo/record-demo.js <unit> ~/Movies/eol-demos/<unit> ~/Movies/eol-demos/<unit>/writing.json --keep-frames

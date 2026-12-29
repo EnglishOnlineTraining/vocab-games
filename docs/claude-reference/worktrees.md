@@ -4,7 +4,7 @@
 > never work in the main clone.
 
 - Work in your own worktree on a new branch from `origin/main`. Never switch, create or commit on a
-  branch in the main clone (`~/Documents/GitHub/vocab-games`): another session's uncommitted work may be
+  branch in the main clone (`~/Claude Files/Code/vocab-games`): another session's uncommitted work may be
   there (on 2026-11-12 two sessions switched it between their branches twice in an hour).
 - A session the desktop app or `/coordinate` starts already has a worktree. Any other desktop
   session enters one with the app's `EnterWorktree`. Cloud sessions use their own fresh clone.
