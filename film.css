@@ -108,6 +108,11 @@
 :root body .eol-crumb{max-width:1100px;font-size:.9375rem;padding:10px 16px}
 :root body .step-nav{border-color:var(--line);justify-content:center}
 :root body .step-nav-btn{border-radius:5px;font-size:.9375rem;min-height:44px;padding:6px 14px;color:var(--fg);background:none;border:2px solid var(--line)}
+:root body .step-nav-btn.locked{opacity:1;color:var(--soft)}
+:root body .hub-chip i{opacity:1}
+:root body .hc-badge{background:var(--tint);color:var(--fg)}
+:root body .crumbs a{text-decoration:underline}
+:root body .hub-chip.active{color:var(--on)}
 :root body .step-nav-btn.visited{border-color:var(--fg)}
 :root body .step-nav-btn.current{background:var(--f);border-color:var(--f);color:#141414}
 :root body .step-inner{max-width:792px;padding:24px 16px 40px}
@@ -269,3 +274,15 @@
 :root body :is(.site-header,.welcome-hero,main.wrap>h1){background:none;clip-path:none;padding-block:0;margin-right:0}}
 /* "Easier to read": exam.css widens the letter spacing on .step; let the headings follow it */
 :root.eol-dyslexia:root body>.step *{letter-spacing:inherit;word-spacing:inherit}
+/* computer screens: a pale tint of the section colour behind the page instead of wide white edges.
+   Exercise steps keep their white cards; lists and text pages get one white sheet. Same idea in the WordPress theme. */
+@media(min-width:900px){
+:root body{background:var(--tint)}
+:root body :is(.container,main.wrap){background:var(--bg);border-radius:6px;padding:36px 48px 48px;margin-block:24px 40px}
+:root body main.wrap{margin-top:0}
+/* boxes that lie straight on the tinted page */
+:root body .step-inner :is(.info-box,.word-bank,.rel-list a):not(.card *){background:var(--card)}
+:root body .step-inner .word-bank:not(.card *) span{background:var(--tint)}
+}
+@media(min-width:900px) and (prefers-color-scheme:dark){:root body{background:linear-gradient(#0b0d1073,#0b0d1073),var(--tint)}}
+@media print{:root body{background:none}}
