@@ -262,7 +262,7 @@ test('uni-c2-writing-task: a wrong release code keeps the assessment locked', as
   await expect(page.locator('#s-rules')).not.toHaveClass(/active/);
 });
 
-for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report', 'uni-b2-writing-assessment']) {
+for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report', 'uni-b2-writing-assessment', 'uni-pm-vocabulary']) {
   test(`${file}: a double click and the timer send one row`, async ({ page }) => {
     let posts = 0;
     page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
@@ -295,6 +295,30 @@ test('uni-b2-writing-assessment: an incomplete email warns first, then can be su
   expect(w.text).toContain('Polite email language (Week 4): 0 found (need 2)');
   expect(got.sent).toMatchObject({ word_count: 5, handed_in: 'button', polite_used: '', process_used: 'ticket' });
 });
+
+// Shaun, 2026-12-29: the same on every timed test: after the minimum time, one warning, then hand in.
+for (const file of ['uni-writing-task', 'uni-c2-writing-task', 'uni-c1-planning-report', 'uni-pm-vocabulary']) {
+  test(`${file}: unfinished work warns first, then can be submitted anyway`, async ({ page }) => {
+    let posts = 0;
+    page.on('request', (r) => { if (r.method() === 'POST' && SHEETS.includes(new URL(r.url()).hostname)) posts++; });
+    await page.exposeFunction('__posts', () => posts);
+    const p = PAGES.find((x) => x.file === file);
+    const answer = `document.querySelectorAll('#s-exam textarea, #s-exam input[type="text"]').forEach((t) => { t.value = ''; t.dispatchEvent(new Event('input', { bubbles: true })); });
+      window.__locked = document.getElementById('sub-btn').disabled;`;
+    const click = `(async () => {
+      const card = document.getElementById('vc-card');
+      document.getElementById('sub-btn').click();
+      window.__warn = { locked: window.__locked, shown: card.style.display, posts: await __posts(), phase: examPhase };
+      document.getElementById('keep-btn').click();
+      window.__warn.after = card.style.display;
+      document.getElementById('sub-btn').click();
+      document.getElementById('anyway-btn').click();
+    })()`;
+    await sit(page, { ...p, end: [click] }, { answer });   // sit() checks that one row arrives
+    expect(await page.evaluate(() => window.__warn)).toEqual({ locked: true, shown: 'block', posts: 0, phase: 'running', after: 'none' });
+    expect(posts).toBe(1);
+  });
+}
 
 test('uni-b2-writing-assessment: the language bank counts word forms, not parts of other words', async ({ page }) => {
   await page.goto('/uni-b2-writing-assessment.html');

@@ -113,7 +113,7 @@ body.exam-mode input[type=text]{-webkit-user-select:text;user-select:text}
         <li class="red">🚫 <strong>Do not switch tabs, open other windows, or use other applications.</strong> Every tab switch is logged and sent to your teacher.</li>
         <li class="red">🚫 <strong>Do not use AI tools, dictionaries, or translation engines</strong> during the test.</li>
         <li>📝 The test has <strong>20 questions</strong> in two sections: <strong>Section A</strong> — match the term to each definition (dropdown); <strong>Section B</strong> — type the term that matches each definition.</li>
-        <li>✅ All 20 questions must be answered before you can submit.</li>
+        <li>✅ Try to answer all 20 questions. If some are empty, you see a warning first, and you can still submit.</li>
         <li>⏳ The Submit button unlocks after <strong>2 minutes</strong>.</li>
         <li>🔒 Your session is monitored. Integrity data (tab switches, paste attempts, typing patterns) is submitted alongside your answers.</li>
         <li>🖥 Entering <strong>full screen</strong> is strongly recommended.</li>
@@ -154,9 +154,16 @@ body.exam-mode input[type=text]{-webkit-user-select:text;user-select:text}
       Tab switches: <span id="ts-disp">0</span> &nbsp;|&nbsp;
       Paste attempts: <span id="pa-disp">0</span>
     </div>
+    <!-- Empty answers: a warning only, the student may always submit -->
+    <div class="card" id="vc-card" role="alert" style="display:none">
+      <h3 id="vc-msg"></h3>
+      <p style="margin:12px 0">You can still submit, but you can only submit once.</p>
+      <button class="btn btn-primary" id="keep-btn" onclick="document.getElementById('vc-card').style.display='none'">Go back</button>
+      <button class="btn btn-outline" id="anyway-btn" onclick="doSubmit(false,true)" style="margin-left:10px">Submit anyway</button>
+    </div>
     <div id="submit-area">
       <button class="btn btn-primary" id="sub-btn" onclick="doSubmit()" disabled>Submit test</button>
-      <div id="time-gate-msg">⏳ Submit unlocks after 2 minutes and once all 20 questions are answered</div>
+      <div id="time-gate-msg">⏳ Submit unlocks after 2 minutes</div>
     </div>
   </div>
 </div>
@@ -255,7 +262,7 @@ function buildQuestions(){
 function startExam(){
   examStart(autoSubmit);
   buildQuestions();
-  setTimeout(()=>{gateOpen=true;document.getElementById('time-gate-msg').textContent='✅ You may submit once all 20 questions are answered.';checkReady()},GATE_MINS*60*1000);
+  setTimeout(()=>{gateOpen=true;document.getElementById('time-gate-msg').textContent='✅ You may now submit when ready.';checkReady()},GATE_MINS*60*1000);
   show('s-exam');
 }
 
@@ -278,10 +285,19 @@ function updateProgress(){document.getElementById('progress-disp').textContent=a
 function snap(){if(t0)snapshots.push({t:Math.round((Date.now()-t0)/1000),answered:answeredCount()})}
 
 /* ── READY CHECK ── */
-function checkReady(){document.getElementById('sub-btn').disabled=!(gateOpen&&answeredCount()>=Q_TOTAL)}
+function checkReady(){document.getElementById('sub-btn').disabled=!gateOpen}
 
 /* ── SUBMIT ── */
-function doSubmit(){
+function doSubmit(timeUp,anyway){   // timeUp: hand in as it stands; anyway: the student has seen the warning
+  if(payload)return;   // once only: a double click, or the timer after a click, must not send a second row
+  const card=document.getElementById('vc-card'),empty=Q_TOTAL-answeredCount();
+  if(empty&&!timeUp&&!anyway){
+    document.getElementById('vc-msg').textContent=`⚠️ Questions without an answer: ${empty}`;
+    card.style.display='block';
+    document.getElementById('keep-btn').focus();
+    return;
+  }
+  card.style.display='none';
   snap();
   const results=[];
   let correct=0;
@@ -309,7 +325,7 @@ function doSubmit(){
 function autoSubmit(){
   if(!document.getElementById('s-exam').classList.contains('active'))return;
   // fill unanswered with blanks so scoring still works, then submit
-  doSubmit();
+  doSubmit(true);
 }
 
 /* ── REVIEW ── */

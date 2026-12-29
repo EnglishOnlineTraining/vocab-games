@@ -150,7 +150,7 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
         <li class="red">🚫 <strong>Do not use AI tools</strong> (ChatGPT, translation engines, grammar checkers, etc.) during the assessment.</li>
         <li>📝 Write approximately <strong>250 words</strong> (200–320) in response to your assigned scenario.</li>
         <li>✅ Use at least <strong>2 multiword verbs, 2 relationship verbs, and 1 linker</strong> from the unit word banks shown on screen.</li>
-        <li>⏳ The Submit button unlocks after <strong>10 minutes</strong> of writing time.</li>
+        <li>⏳ The Submit button unlocks after <strong>10 minutes</strong> of writing time. If something is missing, you see a warning first, and you can still submit.</li>
         <li>🔒 Your session is monitored. Integrity data (tab switches, paste attempts, typing patterns) is submitted alongside your writing.</li>
         <li>🖥 Entering <strong>full screen</strong> is strongly recommended to minimise distractions.</li>
       </ul>
@@ -215,11 +215,13 @@ body.exam-mode textarea{-webkit-user-select:text;user-select:text}
       </div>
     </div>
 
-    <!-- Vocab check result (appears on failed submit attempt) -->
-    <div class="card" id="vc-card" style="display:none">
+    <!-- Requirements check: a warning only, the student may always submit -->
+    <div class="card" id="vc-card" role="alert" style="display:none">
       <h3>📋 Vocabulary check — requirements not yet met</h3>
-      <p id="vc-msg" style="color:#c53030;font-size:.9rem;margin-bottom:8px"></p>
       <ul class="vc-list" id="vc-list"></ul>
+      <p style="margin:12px 0">You can still submit, but you can only submit once.</p>
+      <button class="btn btn-primary" id="keep-btn" onclick="document.getElementById('vc-card').style.display='none';essay.focus()">Keep writing</button>
+      <button class="btn btn-outline" id="anyway-btn" onclick="doSubmit(false,true)" style="margin-left:10px">Submit anyway</button>
     </div>
 
     <div id="submit-area">
@@ -392,8 +394,7 @@ function snap(){if(t0)snapshots.push({t:Math.round((Date.now()-t0)/1000),w:wc(es
    SUBMIT READINESS
 ================================================================ */
 function checkReady(){
-  const n=wc(essay.value);
-  document.getElementById('sub-btn').disabled=!(gateOpen&&n>=MIN_W&&n<=MAX_W);
+  document.getElementById('sub-btn').disabled=!gateOpen;
 }
 
 /* ================================================================
@@ -410,27 +411,27 @@ function vocabCheck(){
 /* ================================================================
    SUBMIT
 ================================================================ */
-function doSubmit(timeUp){   // timeUp: hand in as it stands, even with requirements missing
+function doSubmit(timeUp,anyway){   // timeUp: hand in as it stands; anyway: the student has seen the warning
   if(payload)return;   // once only: a double click, or the timer after a click, must not send a second row
-  snap();
   const vc=vocabCheck();
 
-  // Show vocab check result regardless
   const card=document.getElementById('vc-card');
   const list=document.getElementById('vc-list');
   list.innerHTML='';
   const row=(lbl,found,req)=>{const li=document.createElement('li');li.className=found>=req?'ok':'fail';li.textContent=`${lbl}: ${found} found (need ${req})`;list.appendChild(li)};
+  const n=wc(essay.value),lenOk=n>=MIN_W&&n<=MAX_W;
+  list.innerHTML=`<li class="${lenOk?'ok':'fail'}">Length: ${n} words (target ${MIN_W}–${MAX_W})</li>`;
   row('Multiword verbs',vc.mvF.length,2);
   row('Relationship verbs',vc.rvF.length,2);
   row('Linkers',vc.lkF.length,1);
 
-  if(!vc.ok&&!timeUp){
-    document.getElementById('vc-msg').textContent='⚠️ Please use all the required vocabulary before submitting.';
+  if(!(vc.ok&&lenOk)&&!timeUp&&!anyway){
     card.style.display='block';
-    card.scrollIntoView({behavior:'smooth'});
+    document.getElementById('keep-btn').focus();
     return;
   }
   card.style.display='none';
+  snap();
 
   const el=Math.round((Date.now()-t0)/1000);
   payload={
