@@ -116,11 +116,7 @@ Apply to every item. Most come from earlier tiers; the tier is named so the reas
 - **Live WordPress edits:** Shaun approves each (rule 7); list what a rewrite loses first (rule 8);
   never delete, stub or noindex a page with ≥ 600 words or a click in 90 days (rule 9). Edit with
   content fetched using `context: "edit"`, re-read after every write. Pages 1763 and 1997: API only.
-- **Money page per brief (12.1).** Every new page or rewrite names the one money page it feeds
-  (`/business-english/`, a Payhip pack, an eduki listing) and links to it.
-- **Publishing rate (12.2).** At most 2 new indexable *SEO-driven* pages a week across both sites,
-  no batches. **Lesson pages are exempt** (Shaun, 2026-10-15): he adds activities as he uses them
-  in class; never block or delay one on indexing grounds.
+- **Money page and publishing rate (12.1, 12.2):** `CLAUDE.md` rules 11 and 12.
 - **No new `themen/` pages while indexing is poor (9.5).** Add sections to existing ones.
 - **Tutor-search impressions are welcome** (Shaun, 2026-10-16). Never strip signals (schema,
   `LocalBusiness`, address, wording) to shed them, on either host. #149 did and was reverted.

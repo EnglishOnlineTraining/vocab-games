@@ -14,7 +14,8 @@
 - **Never** push directly to `main`. AI work = branch → PR → CI → Claude review →
   merge by Shaun, or by Claude when Shaun asks. Nothing reaches `main` without a green build graph AND a Claude review.
 - **English-only task content.** Gymnasium pages (`7g/8g/9g/10g`) never contain German;
-  Oberschule pages contain German only when the issue explicitly asks. (Exempt by design:
+  Oberschule pages contain German only when the issue explicitly asks. University (`uni-`)
+  pages contain no German at all. (Exempt by design:
   the German site chrome injected by `exercise.js`, the `themen/` pages, the ten `gr-*`
   pages, and the official grade scale `Note 1 (Sehr gut) …`.)
 - **Minimal diff.** Touch only what the task requires. Do not reformat untouched code,
@@ -59,6 +60,8 @@ step navigation, the progress bar, and the submit screen.
 - **Exactly one right answer.** Every wrong option must be wrong in this sentence and
   this text, not just different from the key ("train" next to "subway" is also right).
   Read each distractor into the gap before keeping it.
+- **Question order:** gap and matching questions never follow the order of the word list or
+  info box above them. (Reading questions still follow the order of the text.)
 - **Reading texts:** bold the target structure on its first 2–3 occurrences and nothing
   else. Keep texts within the CEFR length band (A2 80–120 words, B1 120–180, B1/B2
   150–200, B2/C1 180–250).
