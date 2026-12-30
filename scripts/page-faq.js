@@ -625,9 +625,9 @@ module.exports = {
       a: 'Kostenlose Online-Übungen zur Vorbereitung auf IELTS Academic, ohne Anmeldung: Leseverstehen '
         + '(True/False/Not Given, Matching Headings, Satz- und Zusammenfassungs-Ergänzung), Writing Task 1 '
         + '(Liniendiagramme, Balkendiagramme und Tabellen, Prozessdiagramme), Writing Task 2 (Meinungsaufsatz, '
-        + 'Diskussionsaufsatz, Problem-Lösungs-Aufsatz), Speaking Part 2 (Cue Card), eine gemischte Wiederholung und ein Wortschatz-Glossar. '
+        + 'Diskussionsaufsatz, Problem-Lösungs-Aufsatz), Listening Part 1 (Formular ausfüllen), Speaking Part 2 (Cue Card), eine gemischte Wiederholung und ein Wortschatz-Glossar. '
         + 'Die Übungen selbst sind auf Englisch, '
-        + 'denn auch in der Prüfung liest, schreibst und sprichst du nur Englisch.',
+        + 'denn auch in der Prüfung hörst, liest, schreibst und sprichst du nur Englisch.',
     },
     {
       lang: 'de',

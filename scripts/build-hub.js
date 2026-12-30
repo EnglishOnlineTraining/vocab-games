@@ -246,7 +246,7 @@ colBlocks.push(colBlock('msa', '🎧', 'Oberschule · Exam prep', 'MSA ' + de('(
 
 colBlocks.push(colBlock('ielts', '🎯', 'Self-study · Exam prep', 'IELTS Academic', [
   colCard('ielts-activities.html', '🎯', 'IELTS Academic',
-    'Reading, Writing Task 1 &amp; 2 and Speaking Part 2 practice',
+    'Listening, Reading, Writing and Speaking practice',
     count(countFor('ielts', null), 'Exercise')),
   colCard('ielts-vocabulary-glossary.html', '📖', 'IELTS Vocabulary Glossary',
     'Searchable glossary &amp; matching practice — 85 terms', '1 Resource')
@@ -406,7 +406,7 @@ if (fs.existsSync(path.join(ROOT, 'msa-review.html'))) {
 const ieltsUnits = countFor('ielts', null);
 rootBlocks.push(rootBlock('Exam practice: MSA &amp; IELTS', '', msaCards.concat([
   rootCard('ielts-activities.html', '🎯', 'IELTS Academic',
-    ieltsUnits ? 'Reading, Writing Task 1 &amp; 2 and Speaking Part 2 practice' : 'Coming soon',
+    ieltsUnits ? 'Listening, Reading, Writing and Speaking practice' : 'Coming soon',
     rootCount(ieltsUnits, 'Exercise'), ieltsUnits > 0),
   rootCard('ielts-vocabulary-glossary.html', '📖', 'IELTS Vocabulary Glossary',
     'Searchable glossary &amp; matching practice — 85 terms', '1 Resource', true)

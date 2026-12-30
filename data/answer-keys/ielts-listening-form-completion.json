@@ -1,0 +1,258 @@
+{
+ "unit": "ielts-listening-form-completion",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "Merrick",
+     "accept": [
+      "Merrick"
+     ],
+     "label": "1. Surname: Daniel ___",
+     "why": "He spells it: “M, E, double R, I, C, K”. “Double R” means RR, and a spelling mistake loses the mark."
+    },
+    "g2": {
+     "correct": "815",
+     "accept": [
+      "815"
+     ],
+     "label": "2. Phone: 07700 900 ___",
+     "why": "The woman asks “eight one nine?”, and he corrects her: “No, it’s a five. Eight one five.”"
+    },
+    "g3": {
+     "correct": "16",
+     "accept": [
+      "16",
+      "sixteen"
+     ],
+     "label": "3. Address: ___ Mill Lane",
+     "why": "She asks if it is sixty, and he says “No, sixteen. One six.”"
+    },
+    "g4": {
+     "correct": "architecture",
+     "accept": [
+      "architecture"
+     ],
+     "label": "4. Subject at university: ___",
+     "why": "He started in engineering, “but I changed last year, so now I’m doing architecture”."
+    },
+    "g5": {
+     "correct": "9",
+     "accept": [
+      "9",
+      "nine"
+     ],
+     "label": "5. Length of rental: ___ months",
+     "why": "A year is too long for him: “nine months would be enough”."
+    },
+    "g6": {
+     "correct": "bookcase",
+     "accept": [
+      "bookcase",
+      "book case",
+      "book-case",
+      "a bookcase"
+     ],
+     "label": "6. Items: bed, wardrobe and ___",
+     "why": "There is already a desk in the flat, so he asks her to “add a bookcase”."
+    },
+    "g7": {
+     "correct": "pine",
+     "accept": [
+      "pine"
+     ],
+     "label": "7. Wardrobe made of ___",
+     "why": "Oak costs more, so he says “I’ll take the pine one”."
+    },
+    "g8": {
+     "correct": "42.50",
+     "accept": [
+      "42.50",
+      "42.5",
+      "42,50",
+      "£42.50",
+      "42 50"
+     ],
+     "label": "8. Price per month: £___",
+     "why": "£48 is the normal price. With the student rate, “it comes down to forty-two pounds fifty”."
+    },
+    "g9": {
+     "correct": "Friday",
+     "accept": [
+      "Friday",
+      "on Friday"
+     ],
+     "label": "9. Delivery day: ___",
+     "why": "She offers Thursday, but he has lectures. “Yes, Friday morning is free.”"
+    },
+    "g10": {
+     "correct": "bakery",
+     "accept": [
+      "bakery"
+     ],
+     "label": "10. Driver: use the entrance next to the ___",
+     "why": "The entrance by the pharmacy is always locked. It is “the one next to the bakery”."
+    }
+   },
+   "typed": true
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "Whitlock",
+     "accept": [
+      "Whitlock"
+     ],
+     "label": "1. Surname: ___",
+     "why": "The speaker spells it: “W, H, I, T, L, O, C, K”. You can’t hear the H in the name, so listen to the spelling."
+    },
+    "g2": {
+     "correct": "492016",
+     "accept": [
+      "492016",
+      "492 016",
+      "4 9 2 0 1 6"
+     ],
+     "label": "2. Reference number: ___",
+     "why": "“Four, nine, two, oh, one, six”: in numbers, “oh” means 0."
+    },
+    "g3": {
+     "correct": "6.45",
+     "accept": [
+      "6.45",
+      "6:45",
+      "6 45",
+      "quarter to seven",
+      "a quarter to seven",
+      "18.45",
+      "18:45"
+     ],
+     "label": "3. Coach leaves at: ___ pm",
+     "why": "“A quarter to seven” is 6.45. Six thirty is when you should be there."
+    },
+    "g4": {
+     "correct": "13",
+     "accept": [
+      "13",
+      "thirteen",
+      "£13"
+     ],
+     "label": "4. Price per hour: £___",
+     "why": "“Thirteen, not thirty”: the stress is on the second part of “thirTEEN”."
+    },
+    "g5": {
+     "correct": "Parry",
+     "accept": [
+      "Parry"
+     ],
+     "label": "5. Surname: ___",
+     "why": "“P, A, double R, Y”. The name sounds like “Perry”, so the spelling decides."
+    },
+    "g6": {
+     "correct": "23",
+     "accept": [
+      "23",
+      "23rd",
+      "twenty-third",
+      "twenty third",
+      "the 23rd",
+      "23 rd"
+     ],
+     "label": "6. Moving date: ___ August",
+     "why": "“The twenty-third of August, not the twenty-first.”"
+    },
+    "g7": {
+     "correct": "17.5",
+     "accept": [
+      "17.5",
+      "17,5",
+      "17 1/2",
+      "17½",
+      "seventeen and a half"
+     ],
+     "label": "7. Weight of suitcase: ___ kg",
+     "why": "“Seventeen and a half” is 17.5."
+    },
+    "g8": {
+     "correct": "C94E",
+     "accept": [
+      "C94E",
+      "C 9 4 E",
+      "C-9-4-E",
+      "C 94 E",
+      "C94 E"
+     ],
+     "label": "8. Door code: ___",
+     "why": "“C, nine, four, E”: a code can mix letters and numbers."
+    }
+   },
+   "typed": true
+  },
+  "exC": {
+   "prefix": "exC-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "seven",
+     "accept": [
+      "seven"
+     ],
+     "label": "1. They will meet at ___ o’clock.",
+     "why": "The woman suggests six, but the man asks “Can we say seven?” and she agrees."
+    },
+    "g2": {
+     "correct": "green",
+     "accept": [
+      "green"
+     ],
+     "label": "2. The customer buys the ___ one.",
+     "why": "He has a blue one already and finds the gray one dull: “I’ll take the green one.”"
+    },
+    "g3": {
+     "correct": "three",
+     "accept": [
+      "three"
+     ],
+     "label": "3. The customer needs ___ tickets.",
+     "why": "“Four, please. Oh, wait, my brother can’t come now. So that’s three.”"
+    },
+    "g4": {
+     "correct": "train",
+     "accept": [
+      "train"
+     ],
+     "label": "4. The man will travel to the conference by ___.",
+     "why": "He explains why he won’t drive or take the bus: “So I’ve booked a seat on the train.”"
+    },
+    "g5": {
+     "correct": "Thursdays",
+     "accept": [
+      "Thursdays"
+     ],
+     "label": "5. From next week, the evening class is on ___.",
+     "why": "Monday and Wednesday are the old days: “from next week it’ll be on Thursdays”."
+    },
+    "g6": {
+     "correct": "In other words",
+     "accept": [
+      "In other words"
+     ],
+     "label": "6. I waited an hour for the bus, and then the train was late. ___, it was a slow journey.",
+     "why": "The speaker says the same idea again in a shorter way (from ielts-speaking-part2-cue-card.html)."
+    },
+    "g7": {
+     "correct": "Not Given",
+     "accept": [
+      "Not Given"
+     ],
+     "label": "7. Text: “The library opened in 1962.” Statement: “The library is the oldest building in the town.” ___",
+     "why": "The text gives a date but says nothing about other buildings (from ielts-reading-true-false-not-given.html)."
+    }
+   }
+  }
+ }
+}
