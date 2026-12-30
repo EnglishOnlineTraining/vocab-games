@@ -41,6 +41,7 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2026-12-04 – 12-18 | Blog loop: re-measure 965 (12-04), 1506 (12-09), 1036 (12-18); seasonal New Year post due by 12-11 (needs a free slot) | 27 | Done: 18 Dec blog review (27.3); New Year post 3122 published 17 Dec (27.2) |
 | Early Dec | Monthly pull (Google done 2026-12-06, PR #512; Bing 2026-12-06, PR #516): Search Console and Bing clicks/impressions through the `search-console` tool (Tier 26); Bing exports still for AI Performance, positions and IndexNow; plus the long-query pull (26.7) and the free-report gaps (26.8: Generative AI report baseline, Bing Keyword Research, Trends, PageSpeed, Rich Results) | 10.7, 18.7, 21, 26 | Done; 26.7 pulled, 26.8 folded into the January pull |
 | 26 Nov – 3 Jan | Blog queue goes live: 2703 (26 Nov), 2765 (29 Nov), 2799 (2 Dec), 2800 (5 Dec), 2837 (8 Dec), 2838 (11 Dec), 2839 (14 Dec), 2849 (17 Dec, held), 2854 (20 Dec), 2855 (29 Dec), 2856 (3 Jan). Spot-check each live | 15b.6, 22 | Pending |
+| 2027-01-06 | Check that Google has indexed page 860 (indexing requested 2026-12-30) | 33 | Pending |
 | 2027-01-10 | Easter English lesson for teachers falls due in the blog loop (drafted by the 13 Jan run) | 33 | Pending |
 | 2027-01-16 and 01-29 | Six-week holds end: past progressive (16 Jan); 2032, 1167, 2559 (29 Jan) | 33 | Pending |
 
@@ -1074,11 +1075,13 @@ From the weekly blog-keyword-drafts run of 2026-12-30 (report in Shaun's local
 already leads to one of our pages, and each was edited in the last six weeks, has too few impressions, or is
 handled elsewhere.
 
-1. **Google still has page 860 (German online vs Präsenz) stored as a 404 · Shaun OKs.** URL inspection 2026-12-30:
+1. **Google still has page 860 (German online vs Präsenz) stored as a 404 · fix applied, CC re-checks 6 Jan.** URL inspection 2026-12-30:
    "Not found (404)", last crawled 2026-11-30, before the page was republished on 12-18 (Tier 30.1). Live check the same
    day: 200, not noindexed, in the sitemap. No impressions since 11-29; before that its main question had about 140 in
    90 days at position 5. Fix: Request indexing in Search Console, plus one link from page 929 ("Wie kann ich Englisch
    lernen?"). None of the 7 likeliest pages checked links to it. The link is a live edit (rule 7). Dashboard `lp-860-reindex`.
+   ✅ **Done 2026-12-30 (Shaun OK):** indexing requested; link live on 929 (revision before: 3224, after: 3354). Open: check
+   that Google has indexed it, at the 6 Jan loop run.
 2. **Post 2562: Google has not crawled the 12-18 refresh** (last crawl 12-08; the page is indexed). Count the
    six-week measurement from the next crawl, not from 12-18. CC, monthly review. Dashboard `lp-860-reindex`.
 3. **"professional english for real estate agents" is rising (61 → 77 impressions, position 54.7) · Shaun, 18 Jan.**
