@@ -272,6 +272,7 @@ const SKILL_LABELS = {
   reading: ['Leseverstehen', 'Reading'],
   writing: ['Schreiben', 'Writing'],
   listening: ['Hörverstehen', 'Listening'],
+  speaking: ['Sprechen', 'Speaking'],
   vocabulary: ['Wortschatz', 'Vocabulary'],
   grammar: ['Grammatik', 'Grammar'],
 };
@@ -280,6 +281,7 @@ const RESOURCE_TYPES = {
   reading: 'Reading comprehension',
   writing: 'Writing task',
   listening: 'Listening comprehension',
+  speaking: 'Speaking practice',
   vocabulary: 'Vocabulary practice',
   grammar: 'Grammar exercise',
 };
