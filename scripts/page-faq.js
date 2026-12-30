@@ -606,9 +606,10 @@ module.exports = {
     },
     {
       q: 'Will the exercises tell me my band score?',
-      a: 'No. Reading and language questions are marked right or wrong, and the writing tasks come with a '
-        + 'self-check list, but no website can give you a reliable band score. Use the exercises to practise '
-        + 'one skill at a time.',
+      a: 'Only the full reading practice test does. It shows an estimated band for Reading, based on average '
+        + 'scores published by ielts.org. Treat it as a rough guide, not an official result. The shorter '
+        + 'exercises show which answers are right or wrong, and the writing tasks come with a self-check '
+        + 'list. They do not give a band.',
     },
     {
       q: 'Are these official IELTS materials?',
