@@ -25,6 +25,8 @@ publishes to GitHub Pages). Shaun uploads to YouTube himself: never upload, post
 
 ## 1. Pick the page
 
+Read [`performance.md`](performance.md) first: it holds the results of past Shorts and what to change next.
+
 Take the first unticked page in [`topics.md`](topics.md), unless Shaun names one. Read its tier
 note: it says the audience language and whether the page has explanations.
 
@@ -63,7 +65,8 @@ answers **one select gap wrong on purpose** (one that has an explanation), press
 ends on the score card, the explanation for the wrong gap, and a CTA caption with the page
 link. A caption bar (`bottom: 200px`, above the Shorts UI) narrates every step for muted
 viewers. Steps hold ≥ 4 s; the video must stay **under 3 minutes** — the recorder warns when
-it doesn't.
+it doesn't. That is the limit, not the goal: viewers left after 5–34 s on average, so see
+"Length" in `performance.md`.
 
 Add `--horizontal` only when Shaun asks for a long-form video: then each step holds ≥ 11 s
 (YouTube ignores chapters under 10 s), no hook card or caption bar is shown, and
@@ -124,11 +127,11 @@ Base every claim on what the video shows: `timeline.json` and the stills, not th
 `explanationShown` is false, don't mention explanations anywhere.
 
 **Short (default):**
-- **Title** — ≤ 60 characters so it doesn't truncate in the feed; **default to a question
-  that names the pain point** (channel analytics 2026-11: the question-title Short
-  outperformed statement titles ~20× on feed distribution), main search phrase first, 2–3
-  hashtags at the end (e.g. `#englishgrammar #learnenglish`), no clickbait beyond what the
-  video shows: `Still mixing up a and an? #englishgrammar #learnenglish`.
+- **Title** — ≤ 60 characters so it doesn't truncate in the feed; **start with the main
+  search phrase**, then the pain point. A question is fine if it holds the search phrase, but
+  a question alone does not bring views (`performance.md`, 2026-12-30). 2–3 hashtags at the
+  end, no clickbait beyond what the video shows:
+  `IELTS Matching Headings: the word trap to avoid #ielts #learnenglish`.
 - **Description** — first ~100 characters: what it practises + the page link
   `https://activities.englishonline.training/<unit>.html` (Shorts show little text; the link
   must come first). 1–2 sentences on how the exercise works, link to
@@ -171,7 +174,8 @@ Upload file → "With timing".
 
 Tick the page in `topics.md` with the date, and add a note if anything differed (e.g. "no
 explanation shown"). That is the only repo change, so commit it on a branch and don't push
-without asking. Give Shaun the folder path, the MP4 and `youtube.md`.
+without asking. Give Shaun the folder path, the MP4 and `youtube.md`, and remind him to upload it
+once only. Seven days after the upload, add its results to `performance.md`.
 
 ## Language
 
