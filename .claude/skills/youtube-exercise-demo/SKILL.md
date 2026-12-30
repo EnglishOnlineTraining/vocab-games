@@ -158,7 +158,8 @@ reuse the page's own items. Quizzes don't attach to Shorts on all channels — o
 pinned comment there.
 
 **Notes for Shaun** — flag what he should know before uploading: the captions are burned in
-so the video works muted (suggest YouTube Studio's free audio library for background music),
+so the video works muted (background music from YouTube Studio's free audio library only when there is no voice:
+never put music under a voice, Shaun, 2026-12-30; the Studio editor saves music permanently),
 the German site text visible on screen ("Übungsmodus", "Übung abgeschlossen!", "Note 2
 (Gut)") on English-audience videos, and anything odd in the stills.
 
