@@ -20,11 +20,14 @@ const crypto = require('crypto');
 const ROOT = path.join(__dirname, '..', '_social');
 const POSTS = path.join(ROOT, 'posts');
 const STATE = path.join(ROOT, 'posted.json');
+const SLIDES = path.join(ROOT, 'slides');
 const NETWORKS = ['facebook', 'linkedin', 'x'];
 // A post more than this late (a broken token fixed days later) is recorded as missed, not sent stale.
 const MAX_LATE_MS = 24 * 3600 * 1000;
 // X counts every link as 23 characters, whatever its length.
 const X_LIMIT = 280, X_LINK = 23, LINKEDIN_LIMIT = 3000;
+// LinkedIn's documents API is versioned and a version lives about a year. Raise this (YYYYMM) when it errors.
+const LINKEDIN_VERSION = '202608';
 
 function parse(file, src) {
   const cut = src.indexOf('\n---\n');
@@ -45,10 +48,27 @@ function parse(file, src) {
   for (const n of to) if (!NETWORKS.includes(n)) throw new Error(`${file}: unknown network "${n}" (use ${NETWORKS.join(', ')})`);
   if (head.link && !/^https:\/\/\S+$/.test(head.link)) throw new Error(`${file}: "link:" must be one https:// URL`);
   if (!text) throw new Error(`${file}: the post text is empty`);
+  if (head.slides && !/^[\w-]+$/.test(head.slides)) throw new Error(`${file}: "slides:" must be a folder name in _social/slides/`);
+  if (head.slides && to.includes('x')) throw new Error(`${file}: slides go to facebook and linkedin only, not x`);
   const xLen = [...text].length + (head.link ? 2 + X_LINK : 0);
   if (to.includes('x') && xLen > X_LIMIT) throw new Error(`${file}: too long for X (${xLen}/${X_LIMIT}, link counts as ${X_LINK})`);
   if (to.includes('linkedin') && text.length > LINKEDIN_LIMIT) throw new Error(`${file}: too long for LinkedIn`);
-  return { file, at: Date.parse(head.at), to, link: head.link || '', text };
+  return { file, at: Date.parse(head.at), to, link: head.link || '', text, slides: head.slides || '' };
+}
+
+// A deck is _social/slides/<name>/: slides.txt (the source), 1.png, 2.png … (Facebook) and slides.pdf
+// (LinkedIn), rendered by scripts/build-social-slides.js.
+const deckTexts = src => src.replace(/\r\n/g, '\n').trim().split(/\n---\n/).map(s => s.trim());
+function loadDeck(name, dir = SLIDES) {
+  const at = f => path.join(dir, name, f);
+  if (!fs.existsSync(at('slides.txt'))) throw new Error(`slides "${name}": no slides.txt in _social/slides/${name}/`);
+  const texts = deckTexts(fs.readFileSync(at('slides.txt'), 'utf8'));
+  const images = texts.map((_, i) => at(`${i + 1}.png`));
+  for (const f of [...images, at('slides.pdf')])
+    if (!fs.existsSync(f)) throw new Error(`slides "${name}": ${path.basename(f)} is missing, run node scripts/build-social-slides.js ${name}`);
+  // Alt text: the slide's own words, without the line markers.
+  const plain = t => t.replace(/^[#>+] /gm, '').replace(/\n+/g, ' ');
+  return { title: plain(texts[0].split('\n')[0]), alts: texts.map(plain), images, pdf: at('slides.pdf') };
 }
 
 function loadPosts(dir = POSTS) {
@@ -88,46 +108,101 @@ function utm(link, network, file) {
   return u.toString();
 }
 
-async function send(network, post, env, fetch) {
+// LinkedIn's posts API reads these characters as markup unless they are escaped.
+const escapeLinkedIn = s => s.replace(/[\\|{}@[\]()<>#*_~]/g, '\\$&');
+
+async function call(fetch, url, opts) {
+  const res = await fetch(url, opts);
+  const body = await res.text();
+  if (res.status === 401 && new URL(url).host === 'api.linkedin.com')
+    throw new Error('LinkedIn token expired (they last 60 days): renew it, see docs/social-media-setup.md');
+  if (!res.ok) throw new Error(`HTTP ${res.status}: ${body.slice(0, 300)}`);
+  let json = {}; try { json = JSON.parse(body); } catch { /* uploads answer with an empty body */ }
+  return { json, id: (res.headers && res.headers.get('x-restli-id')) || json.id || (json.data && json.data.id) || '' };
+}
+
+// Facebook: upload each image unpublished, then publish one Page post that holds them all.
+async function sendFacebookSlides(post, deck, env, fetch) {
+  const [page, token] = need(env, 'FB_PAGE_ID', 'FB_PAGE_TOKEN');
+  const body = new URLSearchParams({ message: [post.text, post.link].filter(Boolean).join('\n\n'), access_token: token });
+  for (const [i, file] of deck.images.entries()) {
+    const form = new FormData();
+    form.set('access_token', token);
+    form.set('published', 'false');
+    form.set('alt_text_custom', deck.alts[i]);
+    form.set('source', new Blob([fs.readFileSync(file)], { type: 'image/png' }), path.basename(file));
+    const { id } = await call(fetch, `https://graph.facebook.com/v23.0/${page}/photos`, { method: 'POST', body: form });
+    body.set(`attached_media[${i}]`, JSON.stringify({ media_fbid: id }));
+  }
+  return (await call(fetch, `https://graph.facebook.com/v23.0/${page}/feed`, { method: 'POST', body })).id;
+}
+
+// LinkedIn: a PDF post is shown as pages the reader swipes through.
+async function sendLinkedInSlides(post, deck, env, fetch, wait) {
+  const [token, person] = need(env, 'LINKEDIN_TOKEN', 'LINKEDIN_PERSON_ID');
+  const owner = `urn:li:person:${person}`, api = 'https://api.linkedin.com/rest/';
+  const headers = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json',
+    'X-Restli-Protocol-Version': '2.0.0', 'LinkedIn-Version': LINKEDIN_VERSION };
+  const { json: { value } } = await call(fetch, `${api}documents?action=initializeUpload`,
+    { method: 'POST', headers, body: JSON.stringify({ initializeUploadRequest: { owner } }) });
+  await call(fetch, value.uploadUrl, { method: 'PUT', headers: { Authorization: headers.Authorization }, body: fs.readFileSync(deck.pdf) });
+  // The PDF is processed after the upload. Not ready after a minute = a failed send, retried next hour.
+  let status;
+  for (let i = 0; i < 12 && status !== 'AVAILABLE'; i++) {
+    await wait(5000);
+    ({ json: { status } } = await call(fetch, `${api}documents/${encodeURIComponent(value.document)}`, { headers }));
+    if (status === 'PROCESSING_FAILED') break;
+  }
+  if (status !== 'AVAILABLE') throw new Error(`LinkedIn did not finish the PDF (status ${status})`);
+  const commentary = escapeLinkedIn([post.text, post.link].filter(Boolean).join('\n\n'));
+  return (await call(fetch, `${api}posts`, { method: 'POST', headers, body: JSON.stringify({
+    author: owner, commentary, visibility: 'PUBLIC',
+    distribution: { feedDistribution: 'MAIN_FEED', targetEntities: [], thirdPartyDistributionChannels: [] },
+    content: { media: { title: deck.title, id: value.document } },
+    lifecycleState: 'PUBLISHED', isReshareDisabledByAuthor: false }) })).id;
+}
+
+// Sends one post and returns the network's id for it.
+async function send(network, post, env, fetch, { slidesDir, wait }) {
   post = { ...post, link: utm(post.link, network, post.file) };
-  let res;
+  if (post.slides) {
+    const deck = loadDeck(post.slides, slidesDir);
+    return network === 'facebook' ? sendFacebookSlides(post, deck, env, fetch) : sendLinkedInSlides(post, deck, env, fetch, wait);
+  }
   if (network === 'facebook') {
     const [page, token] = need(env, 'FB_PAGE_ID', 'FB_PAGE_TOKEN');
     const body = new URLSearchParams({ message: post.text, access_token: token });
     if (post.link) body.set('link', post.link);
     // ponytail: Graph API version pinned; Meta retires a version about 2 years after release. Bump when it errors.
-    res = await fetch(`https://graph.facebook.com/v23.0/${page}/feed`, { method: 'POST', body });
+    return (await call(fetch, `https://graph.facebook.com/v23.0/${page}/feed`, { method: 'POST', body })).id;
   } else if (network === 'linkedin') {
     const [token, person] = need(env, 'LINKEDIN_TOKEN', 'LINKEDIN_PERSON_ID');
     const share = { shareCommentary: { text: post.text }, shareMediaCategory: post.link ? 'ARTICLE' : 'NONE' };
     if (post.link) share.media = [{ status: 'READY', originalUrl: post.link }];
     // ugcPosts is unversioned, so there is no LinkedIn-Version header to expire every year.
-    res = await fetch('https://api.linkedin.com/v2/ugcPosts', {
+    return (await call(fetch, 'https://api.linkedin.com/v2/ugcPosts', {
       method: 'POST',
       headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json', 'X-Restli-Protocol-Version': '2.0.0' },
       body: JSON.stringify({ author: `urn:li:person:${person}`, lifecycleState: 'PUBLISHED',
         specificContent: { 'com.linkedin.ugc.ShareContent': share },
         visibility: { 'com.linkedin.ugc.MemberNetworkVisibility': 'PUBLIC' } }),
-    });
-    if (res.status === 401) throw new Error('LinkedIn token expired (they last 60 days): renew it, see docs/social-media-setup.md');
+    })).id;
   } else {
     const [key, secret, token, tokenSecret] = need(env, 'X_API_KEY', 'X_API_SECRET', 'X_ACCESS_TOKEN', 'X_ACCESS_SECRET');
     const url = 'https://api.x.com/2/tweets';
-    res = await fetch(url, {
+    return (await call(fetch, url, {
       method: 'POST',
       headers: { Authorization: oauthHeader('POST', url, { key, secret, token, tokenSecret }), 'Content-Type': 'application/json' },
       body: JSON.stringify({ text: post.link ? `${post.text}\n\n${post.link}` : post.text }),
-    });
+    })).id;
   }
-  const body = await res.text();
-  if (!res.ok) throw new Error(`HTTP ${res.status}: ${body.slice(0, 300)}`);
-  return body;
 }
 
 // Returns the number of failures. State is saved after every send, so a crash mid-run never
 // loses the record of what already went out.
 async function run({ now = Date.now(), dryRun = false, env = process.env, fetch = globalThis.fetch,
-  dir = POSTS, statePath = STATE, log = console.log } = {}) {
+  dir = POSTS, statePath = STATE, slidesDir = SLIDES, log = console.log,
+  wait = ms => new Promise(r => setTimeout(r, ms)) } = {}) {
   const posts = loadPosts(dir);
   const state = fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, 'utf8')) : {};
   const save = () => fs.writeFileSync(statePath, JSON.stringify(state, null, 2) + '\n');
@@ -140,8 +215,8 @@ async function run({ now = Date.now(), dryRun = false, env = process.env, fetch 
       if (now - post.at > MAX_LATE_MS) { log(`MISSED ${post.file} → ${network} (over 24 h late)`); record('missed ' + new Date(now).toISOString()); continue; }
       if (dryRun) { log(`would post ${post.file} → ${network}`); continue; }
       try {
-        await send(network, post, env, fetch);
-        record('posted ' + new Date(now).toISOString());
+        const id = await send(network, post, env, fetch, { slidesDir, wait });
+        record(`posted ${new Date(now).toISOString()} ${id}`.trim());
         log(`posted ${post.file} → ${network}`);
       } catch (e) {
         failures++;
@@ -155,11 +230,15 @@ async function run({ now = Date.now(), dryRun = false, env = process.env, fetch 
 if (require.main === module) {
   const arg = process.argv[2];
   if (arg === '--check') {
-    try { console.log(`✓ ${loadPosts().length} social post file(s) valid`); }
+    try {
+      const posts = loadPosts();
+      for (const p of posts) if (p.slides) loadDeck(p.slides);
+      console.log(`✓ ${posts.length} social post file(s) valid`);
+    }
     catch (e) { console.error('✗ ' + e.message); process.exit(1); }
   } else {
     run({ dryRun: arg === '--dry-run' }).then(f => process.exit(f ? 1 : 0), e => { console.error(e); process.exit(1); });
   }
 }
 
-module.exports = { parse, oauthHeader, run, utm };
+module.exports = { parse, oauthHeader, run, utm, loadPosts, deckTexts, escapeLinkedIn };
