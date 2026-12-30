@@ -2865,6 +2865,13 @@
             "meta": "85 words that come up often in IELTS reading and writing, each with a plain-English definition — search them or practise with the matching game.",
             "startLabel": "Open glossary →",
             "extraLinks": []
+          },
+          {
+            "href": "ielts-speaking-part2-cue-card.html",
+            "icon": "🗣️",
+            "title": "IELTS Speaking Part 2 Practice — Cue Card with Model Answer",
+            "meta": "a cue card with a model answer, drills on adding detail and explaining words you forget, and a timer for your own talk.",
+            "tag": "Speaking"
           }
         ]
       }

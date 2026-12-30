@@ -6,60 +6,60 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "slight fall",
-     "accept": [
-      "slight fall"
-     ],
-     "label": "1. There was a"
-    },
-    "g2": {
      "correct": "Opponents",
      "accept": [
       "Opponents"
      ],
-     "label": "2. Review (Discussion Essay):"
+     "label": "1. Review (Discussion Essay):"
     },
-    "g3": {
-     "correct": "False",
-     "accept": [
-      "False"
-     ],
-     "label": "3. plant community a better guide → number of walks the best guide"
-    },
-    "g4": {
-     "correct": "I agree with",
-     "accept": [
-      "I agree with"
-     ],
-     "label": "4."
-    },
-    "g5": {
-     "correct": "Part-time work has both advantages and disadvantages for students.",
-     "accept": [
-      "Part-time work has both advantages and disadvantages for students."
-     ],
-     "label": "5. Paragraph on part-time work"
-    },
-    "g6": {
+    "g2": {
      "correct": "is made",
      "accept": [
       "is made"
      ],
-     "label": "6. Paper"
+     "label": "2. Paper"
     },
-    "g7": {
-     "correct": "airtight packets",
-     "accept": [
-      "airtight packets"
-     ],
-     "label": "7. seeds are dried and sealed in"
-    },
-    "g8": {
+    "g3": {
      "correct": "fluctuated slightly",
      "accept": [
       "fluctuated slightly"
      ],
-     "label": "8. bus journeys"
+     "label": "3. bus journeys"
+    },
+    "g4": {
+     "correct": "slight fall",
+     "accept": [
+      "slight fall"
+     ],
+     "label": "4. There was a"
+    },
+    "g5": {
+     "correct": "False",
+     "accept": [
+      "False"
+     ],
+     "label": "5. plant community a better guide → number of walks the best guide"
+    },
+    "g6": {
+     "correct": "Part-time work has both advantages and disadvantages for students.",
+     "accept": [
+      "Part-time work has both advantages and disadvantages for students."
+     ],
+     "label": "6. Paragraph on part-time work"
+    },
+    "g7": {
+     "correct": "My hands were shaking, and I’d forgotten half of what I’d prepared.",
+     "accept": [
+      "My hands were shaking, and I’d forgotten half of what I’d prepared."
+     ],
+     "label": "7. Add a detail: “I felt very nervous before the interview."
+    },
+    "g8": {
+     "correct": "airtight packets",
+     "accept": [
+      "airtight packets"
+     ],
+     "label": "8. seeds are dried and sealed in"
     }
    }
   },
@@ -68,11 +68,11 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "Overall, the older the students were, the more time they spent on homework.",
+     "correct": "I agree with",
      "accept": [
-      "Overall, the older the students were, the more time they spent on homework."
+      "I agree with"
      ],
-     "label": "1. Overview: homework hours"
+     "label": "1."
     },
     "g2": {
      "correct": "because",
@@ -82,46 +82,46 @@
      "label": "2. Flights were cancelled"
     },
     "g3": {
-     "correct": "True",
-     "accept": [
-      "True"
-     ],
-     "label": "3. connected homes to schools and bus stops → some paths led to bus stops"
-    },
-    "g4": {
-     "correct": "To sum up, while starting early has some benefits, I believe most children gain more from starting at seven, when they are ready to learn.",
-     "accept": [
-      "To sum up, while starting early has some benefits, I believe most children gain more from starting at seven, when they are ready to learn."
-     ],
-     "label": "4. Conclusion: school starting age"
-    },
-    "g5": {
-     "correct": "Online learning makes education more accessible.",
-     "accept": [
-      "Online learning makes education more accessible."
-     ],
-     "label": "5. Paragraph on online lessons"
-    },
-    "g6": {
      "correct": "before being",
      "accept": [
       "before being"
      ],
-     "label": "6. The bottles are cleaned"
+     "label": "3. The bottles are cleaned"
     },
-    "g7": {
-     "correct": "Not Given",
-     "accept": [
-      "Not Given"
-     ],
-     "label": "7. was announced in 2014 → was completed in 2014 (review)"
-    },
-    "g8": {
+    "g4": {
      "correct": "by",
      "accept": [
       "by"
      ],
-     "label": "8. rose"
+     "label": "4. rose"
+    },
+    "g5": {
+     "correct": "Overall, the older the students were, the more time they spent on homework.",
+     "accept": [
+      "Overall, the older the students were, the more time they spent on homework."
+     ],
+     "label": "5. Overview: homework hours"
+    },
+    "g6": {
+     "correct": "True",
+     "accept": [
+      "True"
+     ],
+     "label": "6. connected homes to schools and bus stops → some paths led to bus stops"
+    },
+    "g7": {
+     "correct": "Online learning makes education more accessible.",
+     "accept": [
+      "Online learning makes education more accessible."
+     ],
+     "label": "7. Paragraph on online lessons"
+    },
+    "g8": {
+     "correct": "I missed my family and my own town.",
+     "accept": [
+      "I missed my family and my own town."
+     ],
+     "label": "8. Explain the word “homesick”:"
     }
    }
   },
@@ -130,60 +130,60 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "almost half",
+     "correct": "Not Given",
      "accept": [
-      "almost half"
+      "Not Given"
      ],
-     "label": "1. 49%"
+     "label": "1. was announced in 2014 → was completed in 2014 (review)"
     },
     "g2": {
+     "correct": "To sum up, while starting early has some benefits, I believe most children gain more from starting at seven, when they are ready to learn.",
+     "accept": [
+      "To sum up, while starting early has some benefits, I believe most children gain more from starting at seven, when they are ready to learn."
+     ],
+     "label": "2. Conclusion: school starting age"
+    },
+    "g3": {
      "correct": "Although",
      "accept": [
       "Although"
      ],
-     "label": "2. Review (Opinion Essay):"
-    },
-    "g3": {
-     "correct": "True",
-     "accept": [
-      "True"
-     ],
-     "label": "3. more than 5,000 → over five thousand"
+     "label": "3. Review (Opinion Essay):"
     },
     "g4": {
-     "correct": "believe",
-     "accept": [
-      "believe"
-     ],
-     "label": "4. Many people"
-    },
-    "g5": {
-     "correct": "whereas",
-     "accept": [
-      "whereas"
-     ],
-     "label": "5."
-    },
-    "g6": {
      "correct": "At the next stage",
      "accept": [
       "At the next stage"
      ],
-     "label": "6. The bottles are sorted."
+     "label": "4. The bottles are sorted."
     },
-    "g7": {
-     "correct": "costly",
-     "accept": [
-      "costly"
-     ],
-     "label": "7. regeneration is both slow and"
-    },
-    "g8": {
+    "g5": {
      "correct": "to",
      "accept": [
       "to"
      ],
-     "label": "8. cycling climbed"
+     "label": "5. cycling climbed"
+    },
+    "g6": {
+     "correct": "almost half",
+     "accept": [
+      "almost half"
+     ],
+     "label": "6. 49%"
+    },
+    "g7": {
+     "correct": "True",
+     "accept": [
+      "True"
+     ],
+     "label": "7. more than 5,000 → over five thousand"
+    },
+    "g8": {
+     "correct": "whereas",
+     "accept": [
+      "whereas"
+     ],
+     "label": "8."
     }
    }
   }
