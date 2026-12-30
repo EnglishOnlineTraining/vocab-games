@@ -117,7 +117,7 @@ Work in your own worktree on a new branch from `origin/main` (CLAUDE.md rule 5).
    **Read the scorecard** (`_social/scorecard.md`, made on Sunday evening): engagements by network and format.
    Facebook fills itself in. For LinkedIn, ask Shaun in the report for a new analytics export about once a month
    (90 days, Creator analytics). For each scheduled post in the export, add or replace a row in `_social/metrics.csv`
-   (`linkedin,<post file>,<impressions>,<engagements>`): match on the post id in `posted.json`, or, for posts
+   (`linkedin,<post file>,<impressions>,<engagements>`): match on the post id in `_social/posted.json`, or, for posts
    without one, on the date if only one post went out that day. Skip any you can't match. Then run
    `node scripts/social-scorecard.js`. Judge a format only when the card says there are enough posts to compare.
 
