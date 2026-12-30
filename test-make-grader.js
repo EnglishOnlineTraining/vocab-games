@@ -141,6 +141,25 @@ for (const f of units) {
   }
 }
 
+// 7c. A page that sends the visible option text (optText in its payload: the it-* pages)
+//     while its option values are a/b/c must still grade: the right option's text scores,
+//     every other option's text does not. Item analysis read 0 % on all 20 gaps of
+//     it-working-in-it although learners had answered well (found 2026-12-30).
+let textUnits = 0;
+for (const f of units) {
+  const key = JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8')), src = pageOf[key.unit];
+  if (!src || !/function optText\(/.test(src)) continue;
+  textUnits++;
+  const pairs = (id, sk) => X.gapDetail(src, { prefix: key.sections[sk].prefix, answers: {} }, id).pairs;
+  const right = gradeSubmission(submissionFor(key, (g, id, sk) => pairs(id, sk).find(p => p.value === g.correct).text), key);
+  check(right.correct === right.total, key.unit + ': right option texts scored ' + right.correct + '/' + right.total);
+  for (const i of [0, 1]) {
+    const wrong = gradeSubmission(submissionFor(key, (g, id, sk) => pairs(id, sk).filter(p => p.value !== g.correct)[i].text), key);
+    check(wrong.correct === 0, key.unit + ': wrong option texts scored ' + wrong.correct + '/' + wrong.total);
+  }
+}
+check(textUnits > 0, 'no page sends option text: case 7c tests nothing');
+
 // 8. An unknown unit must degrade to a message, not throw.
 check(gradeSubmission({ unit: 'nope' }, null).text.startsWith('No answer key'), 'unknown unit not handled');
 

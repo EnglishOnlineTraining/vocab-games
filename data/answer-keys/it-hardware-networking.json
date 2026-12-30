@@ -8,7 +8,8 @@
     "a1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "is mirrored on two drives"
      ],
      "label": "1. In RAID 1, the data...",
      "why": "The text says the drives are mirrored in a RAID 1 configuration."
@@ -16,7 +17,8 @@
     "a2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "more RAM"
      ],
      "label": "2. Option B is better for virtualisation because...",
      "why": "The text says Option B has 128 GB of RAM, better for running virtual machines."
@@ -24,7 +26,8 @@
     "a3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "a central switch"
      ],
      "label": "3. Workstations are connected to...",
      "why": "The text says all workstations are connected to a central switch."
@@ -32,7 +35,8 @@
     "a4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "the router"
      ],
      "label": "4. LAN/internet traffic is managed by...",
      "why": "The text says the router manages traffic between the LAN and the internet."
@@ -40,7 +44,8 @@
     "a5": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "filter incoming traffic"
      ],
      "label": "5. The firewall's job is to...",
      "why": "The text says the firewall filters incoming traffic."
@@ -48,7 +53,8 @@
     "a6": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "Option B"
      ],
      "label": "6. T. Krüger recommends...",
      "why": "The text says the recommendation is Option B."
@@ -62,7 +68,8 @@
     "b1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "CPU"
      ],
      "label": "1. The 'brain' of the computer",
      "why": "The CPU is the 'brain' that executes instructions."
@@ -70,7 +77,8 @@
     "b2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "RAM"
      ],
      "label": "2. Lost when the computer is switched off",
      "why": "Data in RAM is lost when the computer is switched off."
@@ -78,7 +86,8 @@
     "b3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "SSD"
      ],
      "label": "3. No moving parts, faster than a hard drive",
      "why": "An SSD has no moving parts and is much faster than a traditional hard drive."
@@ -86,7 +95,8 @@
     "b4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "router"
      ],
      "label": "4. Forwards data packets between networks",
      "why": "The router forwards data packets between different networks."
@@ -94,7 +104,8 @@
     "b5": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "switch"
      ],
      "label": "5. Connects devices inside the office",
      "why": "Inside the office, devices are connected through a switch."
@@ -102,7 +113,8 @@
     "b6": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "LAN"
      ],
      "label": "6. Computers in the building share the same ___",
      "why": "All computers in the building belong to the same LAN."
@@ -110,7 +122,8 @@
     "b7": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "bandwidth"
      ],
      "label": "7. Video conferences use a lot of ___",
      "why": "Video conferences use a lot of bandwidth."
@@ -124,7 +137,8 @@
     "c1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "is mirrored"
      ],
      "label": "1. Data ___ between the two drives",
      "why": "‘Data’ is treated as singular here, so the passive uses ‘is mirrored’."
@@ -132,7 +146,8 @@
     "c2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "are kept"
      ],
      "label": "2. The servers ___ in a locked room",
      "why": "‘Servers’ is plural, so the passive uses ‘are kept’."
@@ -140,7 +155,8 @@
     "c3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "is filtered"
      ],
      "label": "3. Incoming traffic ___ by the firewall",
      "why": "‘Traffic’ is singular/uncountable, so the passive uses ‘is filtered’."
@@ -148,7 +164,8 @@
     "c4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "are created"
      ],
      "label": "4. Backups ___ every night",
      "why": "‘Backups’ is plural, so the passive uses ‘are created’."
@@ -156,7 +173,8 @@
     "c5": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "is managed"
      ],
      "label": "5. The network ___ by two administrators",
      "why": "‘The network’ is singular, so the passive uses ‘is managed’."
@@ -164,7 +182,8 @@
     "c6": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "is tested"
      ],
      "label": "6. New hardware ___ before it is installed",
      "why": "‘Hardware’ is singular/uncountable, so the passive uses ‘is tested’."
@@ -172,7 +191,8 @@
     "c7": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "are assigned"
      ],
      "label": "7. IP addresses ___ automatically",
      "why": "‘IP addresses’ is plural, so the passive uses ‘are assigned’."
