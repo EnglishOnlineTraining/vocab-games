@@ -11,7 +11,7 @@ published", read 2026-12-30. The numbers are small. Treat the findings as patter
 - **Traffic source** (Reach tab) says whether the feed or search found the Short. Always read it next to views.
 - **Average view duration** and **still watching at 0:30** show where people leave.
 - **Stayed to watch** covers the Shorts feed only. For a search-led Short it rests on very few
-  feed viewers (about 1 to 14 here), so don't rank Shorts by it.
+  feed viewers (about 1 to 14 feed views here), so don't rank Shorts by it.
 
 ## Results on 2026-12-30
 
@@ -37,8 +37,8 @@ published", read 2026-12-30. The numbers are small. Treat the findings as patter
 4. **People leave early.** Average time watched was 5 to 34 seconds on videos of 68 to 99 seconds. At 0:30, 0%
    (pronouns), 6% (questions) and 25% (True/False/Not Given) were still watching. The score card and the
    explanation at the end reach almost nobody.
-5. **A question in the title is not enough.** Question titles got 266, 115, 20, 9 and 8 views. This
-   replaces the 2026-11 note that question titles do about 20 times better.
+5. **A question in the title is not enough.** The six uploads with question titles got 266, 186, 115, 20, 9
+   and 8 views; the three with statement titles got 84, 53 and 30. This replaces the 2026-11 note that question titles do about 20 times better.
 6. **The same Short uploaded twice got 266 and 8 views** with the same title, description and length.
 
 ## What is only a guess

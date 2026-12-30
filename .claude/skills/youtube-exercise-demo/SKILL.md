@@ -131,7 +131,7 @@ Base every claim on what the video shows: `timeline.json` and the stills, not th
   search phrase**, then the pain point. A question is fine if it holds the search phrase, but
   a question alone does not bring views (`performance.md`, 2026-12-30). 2–3 hashtags at the
   end, no clickbait beyond what the video shows:
-  `IELTS Matching Headings: the word trap to avoid #ielts #learnenglish`.
+  `IELTS Matching Headings: avoid this trap #ielts #english`.
 - **Description** — first ~100 characters: what it practises + the page link
   `https://activities.englishonline.training/<unit>.html` (Shorts show little text; the link
   must come first). 1–2 sentences on how the exercise works, link to
