@@ -78,7 +78,7 @@ const CLAMP = 'display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:verti
 
 const SKILL_TAG = {
   grammar: 'Grammar', reading: 'Reading', writing: 'Writing',
-  vocabulary: 'Vocabulary', listening: 'Listening'
+  vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking'
 };
 
 function esc(s) {

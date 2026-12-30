@@ -19207,6 +19207,121 @@
    }
   }
  },
+ "ielts-speaking-part2-cue-card": {
+  "exA": {
+   "review": false,
+   "gaps": {
+    "g1": {
+     "label": "1. ___ how I learned, I joined a class",
+     "correct": "As for",
+     "why": "“As for” moves the talk to the next point on the card: how the speaker learned."
+    },
+    "g2": {
+     "label": "2. ___, we didn’t swim at all",
+     "correct": "To begin with",
+     "why": "The sentence describes the first lessons, so it needs a phrase for the start: “To begin with”."
+    },
+    "g3": {
+     "label": "3. ___ was trusting the water",
+     "correct": "What I found hardest",
+     "why": "The next sentence says the speaker panicked, so this part answers “what was difficult about it”."
+    },
+    "g4": {
+     "label": "4. ___, my problem wasn’t strength, it was fear",
+     "correct": "In other words",
+     "why": "The speaker says the same idea again in a clearer way: “In other words”."
+    },
+    "g5": {
+     "label": "5. ___, I’m surprised how proud I was",
+     "correct": "Looking back",
+     "why": "“Looking back” introduces what the speaker thinks now about something in the past."
+    },
+    "g6": {
+     "label": "6. ___ it mattered so much is that …",
+     "correct": "The main reason",
+     "why": "The sentence explains why it mattered, as the last line of the card asks: “The main reason”."
+    },
+    "g7": {
+     "label": "7. ___, it took me about six months",
+     "correct": "All in all",
+     "why": "The speaker is closing the talk, so a summing-up phrase fits: “All in all”."
+    }
+   }
+  },
+  "exB": {
+   "gaps": {
+    "g1": {
+     "label": "1. Add a detail: “The café is on a quiet street near the river. ___”",
+     "correct": "You can hear the water from the tables outside.",
+     "why": "It adds a detail about the place; the first option only repeats the sentence, and the third changes the topic."
+    },
+    "g2": {
+     "label": "2. Add a detail: “I go there about twice a month. ___”",
+     "correct": "I usually go on Sunday mornings, when it’s half empty.",
+     "why": "It says when and why that time; “two times every month” only repeats “twice a month”."
+    },
+    "g3": {
+     "label": "3. Add a detail: “My grandfather taught me to cook. ___”",
+     "correct": "He never used a recipe; he just told me to taste everything.",
+     "why": "It shows how he taught; the second option says the same thing again."
+    },
+    "g4": {
+     "label": "4. Add a detail: “The exam was harder than I expected. ___”",
+     "correct": "For example, I ran out of time and left two questions blank.",
+     "why": "It gives an example of how the exam was hard; the first option turns the same sentence round."
+    },
+    "g5": {
+     "label": "5. Add a detail: “I felt very nervous before the interview. ___”",
+     "correct": "My hands were shaking, and I’d forgotten half of what I’d prepared.",
+     "why": "It shows what nervous felt like; “really anxious” is only another word for “very nervous”."
+    },
+    "g6": {
+     "label": "6. Add a detail: “It was the best present I’ve ever received. ___”",
+     "correct": "I still have it on my desk, ten years later.",
+     "why": "It proves the point with a detail; the first option repeats it."
+    }
+   }
+  },
+  "exC": {
+   "gaps": {
+    "g1": {
+     "label": "1. Explain the word “stapler”: ___",
+     "correct": "It’s a thing you use to join sheets of paper with a small piece of metal.",
+     "why": "It says what the thing does, so the examiner knows what you mean; “in an office” could be anything."
+    },
+    "g2": {
+     "label": "2. Explain the word “landlord”: ___",
+     "correct": "the person who owns my flat and rents it to me",
+     "why": "A landlord owns the flat; the person next door is a neighbour."
+    },
+    "g3": {
+     "label": "3. Explain the word “waterproof”: ___",
+     "correct": "a jacket that keeps the rain out",
+     "why": "“Waterproof” means that water cannot get through, so “keeps the rain out” has the same meaning."
+    },
+    "g4": {
+     "label": "4. Explain the word “homesick”: ___",
+     "correct": "I missed my family and my own town.",
+     "why": "“Homesick” is about missing home, not about being ill."
+    },
+    "g5": {
+     "label": "5. Explain the word “postpone”: ___",
+     "correct": "They moved the meeting to a later date.",
+     "why": "To postpone something is to move it to a later time, not to stop it."
+    },
+    "g6": {
+     "label": "6. The course was expensive. ___, it was worth the money.",
+     "correct": "Nevertheless",
+     "why": "“Worth the money” contrasts with “expensive”, so a contrast linker is needed (from ielts-writing-task2-opinion-essay.html)."
+    },
+    "g7": {
+     "label": "7. My rent went up ___ 500 to 600 euros last year.",
+     "correct": "from",
+     "why": "“From … to …” gives the start and end figures (from ielts-writing-task1-describing-trends.html)."
+    }
+   }
+  }
+ },
  "ielts-writing-task1-describing-trends": {
   "exA": {
    "review": false,
