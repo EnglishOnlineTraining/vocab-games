@@ -2873,6 +2873,13 @@
             "meta": "85 words that come up often in IELTS reading and writing, each with a plain-English definition — search them or practise with the matching game.",
             "startLabel": "Open glossary →",
             "extraLinks": []
+          },
+          {
+            "href": "ielts-listening-form-completion.html",
+            "icon": "🎧",
+            "title": "IELTS Listening Part 1 Practice — Form Completion with Audio",
+            "meta": "fill in a form from a phone call, then train names, numbers and corrections with short recordings and transcripts.",
+            "tag": "Listening"
           }
         ]
       }
