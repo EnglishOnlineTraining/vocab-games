@@ -22,8 +22,8 @@ published", read 2026-12-30. The numbers are small. Treat the findings as patter
 | ielts-reading-true-false-not-given (`V4-xFaIOY5c`) | 30 Nov | 1:28 | 115 | 29 | 25% | 0:21 | 42.2% | Search 92% |
 | abitur-text-analysis-gandhi-south-africa (`UKZMh4SmY_I`) | 2 Dec | 1:39 | 84 | 27 | 32% | 0:07 | 38.6% | Search 80% |
 | ielts-reading-matching-headings (`NCfQz_LX-as`) | 1 Dec | 1:14 | 53 | 16 | 30% | 0:13 | 57.7% | Search 75% |
-| abitur-writing-summaries-science-technology (`plyMSiBd7jQ`) | 16 Dec | 1:29 | 30 | 10 | 33% | 0:15 | 37.0% | not read |
-| be-professional-emails (`QIrYmnXDFVU`) | 10 Dec | 1:24 | 20 | 6 | 30% | 0:34 | 42.9% | not read |
+| abitur-writing-summaries-science-technology (`plyMSiBd7jQ`) | 16 Dec | 1:29 | 30 | 10 | 33% | 0:15 | 37.0% | Search 93% |
+| be-professional-emails (`QIrYmnXDFVU`) | 10 Dec | 1:24 | 20 | 6 | 30% | 0:34 | 42.9% | Search 50%, feed 40% |
 | esl-participle-clauses (`UgUI0m8APT8`) | 28 Dec | 1:21 | 9 | 0 | 0% | 0:00 | 0.0% | not read (2 days old) |
 | esl-question-formation, repeat (`gGHjw0lDNbw`) | 23 Dec | 1:15 | 8 | 2 | 25% | 0:05 | 22.2% | Feed 5 views, search 3 |
 
@@ -31,8 +31,8 @@ published", read 2026-12-30. The numbers are small. Treat the findings as patter
 
 1. **High views did not mean high interest.** The top Short had 266 views but 26 engaged views. The IELTS
    True/False/Not Given Short had 29 engaged views from 115 views.
-2. **Exam Shorts are found through search.** Search brought 75–92% of views for the two IELTS Shorts and the
-   Gandhi Short. Search terms included "ielts reading test", "ielts matching headings tips" and "english analysis".
+2. **Exam Shorts are found through search.** Search brought 75–93% of views for the two IELTS and the two
+   Abitur Shorts. Search terms included "ielts reading test", "ielts matching headings tips" and "englisch summary schreiben".
 3. **General grammar Shorts depend on the feed**, where about 93% of viewers swiped away.
 4. **People leave early.** Average time watched was 5 to 34 seconds on videos of 68 to 99 seconds. At 0:30, 0%
    (pronouns), 6% (questions) and 25% (True/False/Not Given) were still watching. The score card and the
@@ -57,6 +57,9 @@ published", read 2026-12-30. The numbers are small. Treat the findings as patter
   as early as the page allows; don't save the only useful point for the end.
 - **Length:** test one cut of 45 seconds or less. The recorder walks through the whole page and has no short
   mode, so record with `--keep-frames` and trim. Keep hook, one mistake, its explanation and the link.
+- **Link:** web links in Shorts descriptions are not clickable
+  ([YouTube Help](https://support.google.com/youtube/answer/13748639?hl=en)). Show the page address on screen and
+  point to the channel profile links; suggest a related video where one fits.
 - **One change at a time:** change topic, length or hook, not all three, or the result can't be read.
 - **One upload per Short:** check the Shorts list in Studio before uploading. Never re-upload for more reach.
 
