@@ -1,0 +1,43 @@
+name: Social scorecard
+
+# Refreshes _social/metrics.csv (Facebook) and _social/scorecard.md every Sunday evening, so Monday's
+# social-posts run can see which post formats get reactions (scripts/social-scorecard.js).
+on:
+  schedule:
+    - cron: '10 16 * * 0'   # GitHub runs schedules hours late on this repo; Sunday 16:10 UTC leaves slack
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-scorecard
+  cancel-in-progress: false
+
+jobs:
+  scorecard:
+    runs-on: ubuntu-latest
+    steps:
+      # ADMIN_PAT for the same reason as social-post.yml.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          token: ${{ secrets.ADMIN_PAT || github.token }}
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - name: Update the scorecard
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: node scripts/social-scorecard.js
+      - name: Save it
+        if: always()
+        run: |
+          git config user.name "eol-social-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add _social/metrics.csv _social/scorecard.md
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update social scorecard [skip ci]"
+          git pull --rebase origin main
+          git push origin HEAD:main

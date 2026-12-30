@@ -11,12 +11,33 @@ timer: `docs/social-media-setup.md`. Brand voice: `VOICE.md`, read it before wri
 **Approval = Shaun merging the PR.** Never merge it, never push post files to `main`, never post
 through an API directly. Claude owns everything up to the PR, and the checks after.
 
+## Goal and formats (Shaun, 2026-12-30)
+
+**Main goal: learners using the site.** Until 2026-12-30 every post was text plus a link, and LinkedIn got
+8 engagements from 2,057 impressions in 90 days. Link posts have the lowest average engagement on both
+Facebook and LinkedIn (Socialinsider 2026; mostly brand pages, so test it here). The week's 7 posts are now:
+
+| Format | A week | How |
+|---|---|---|
+| Slides | 1 deck, used on Facebook **and** LinkedIn on different days with different text | `slides:` header. 6 to 8 slides, one idea each, ≤ 30 words a slide. Slide 1 works alone: a question or a common mistake. Quiz decks put the answer on the next slide. Last slide: what the free page adds |
+| Text only | 1, on Facebook or LinkedIn | no `link:`. The whole tip is in the post |
+| Link | the other 4, X included | as before |
+
+- **Give people a reason to reply.** Slides and text-only posts end with one real question a reader can answer
+  from their own experience ("Which phrase do you use most?"). Only the link line may follow it. Never "Comment
+  YES", "Tag a friend" or "Like if": that is engagement bait. X rates replies, quotes and shares above
+  likes, and has no weight for bookmarks (its published `param.rs`, checked 2026-12-30).
+- **Say it in the first line.** Start with the mistake, the question or the example, not with who the post is for.
+- **Never automate replies, likes or comments.** Shaun answers people himself.
+- Every phrase and fact on a slide must be on the linked page, like the text. Look at every rendered slide before
+  opening the PR, and put the images in the PR body so Shaun can check them there.
+
 ## Networks and audiences
 
 | Network | Audience | Posts a week | Voice |
 |---|---|---|---|
 | `facebook` | learners (school and adult), English | 3 | "you"; one skill or task; CTA = the free exercise |
-| `linkedin` | teachers **and** professionals/HR, English | 2 | teachers: a general teaching issue (see below), CTA = free exercises for their class or a question to colleagues; professionals: business English pages (`be-*`, business emails, meetings), CTA = "Need English training for your team? Get in touch." Aim for one of each a week |
+| `linkedin` | teachers **and** professionals/HR, English | 2 | teachers: a general teaching issue (see below), CTA = free exercises for their class or a question to colleagues; professionals: business English pages (`be-*`, business emails, meetings), CTA = a question, or "Need English training for your team? Get in touch." on link posts. Aim for one of each a week |
 | `x` | learners and teachers, English | 2 | more casual allowed, max one emoji, ≤ 280 chars (a link counts 23) |
 
 - WordPress also shares every new blog post to LinkedIn, German ones included. Shaun keeps that on
@@ -41,7 +62,8 @@ through an API directly. Claude owns everything up to the PR, and the checks aft
 - `at:` times: Berlin time with offset (`+01:00` winter, `+02:00` from the last Sunday of March to the
   last Sunday of October), **between 07:00 and 21:00** (the Make timer runs hourly 07–21, so a post goes
   out up to an hour after its time). Spread across weekdays; at most one post per network a day.
-  Good slots: Facebook 17:00–19:00, LinkedIn 08:00–09:00 or 12:00, X 12:00–18:00.
+  Slots: 15:00, 16:00 or 17:00 on every network, because Shaun can answer comments between 15:00 and 18:00
+  on weekdays (2026-12-30). Use the full hour: the timer runs on the hour.
 - File name `YYYY-MM-DD-short-name-<network>.txt` (date = the `at:` date).
 
 ## Rules (all from CLAUDE.md / VOICE.md; a post that breaks one is not opened)
@@ -92,6 +114,13 @@ Work in your own worktree on a new branch from `origin/main` (CLAUDE.md rule 5).
    less of what didn't. GA4 Direct traffic is mostly students in class, so ignore it here. If the email
    doesn't exist yet, say so in the report once.
 
+   **Read the scorecard** (`_social/scorecard.md`, made on Sunday evening): engagements by network and format.
+   Facebook fills itself in. For LinkedIn, ask Shaun in the report for a new analytics export about once a month
+   (90 days, Creator analytics). For each scheduled post in the export, add or replace a row in `_social/metrics.csv`
+   (`linkedin,<post file>,<impressions>,<engagements>`): match on the post id in `posted.json`, or, for posts
+   without one, on the date if only one post went out that day. Skip any you can't match. Then run
+   `node scripts/social-scorecard.js`. Judge a format only when the card says there are enough posts to compare.
+
    **Adjust the mix from results** (Shaun, 2026-11-24). The audiences and numbers in the table are
    the starting point, not fixed. Once there are at least 4 weeks of data, shift the mix towards what
    brings visits: which audience on each network (e.g. more professional posts on LinkedIn if they
@@ -113,7 +142,8 @@ Work in your own worktree on a new branch from `origin/main` (CLAUDE.md rule 5).
      `englishonline.training`). Skip anything in `data/noindex.json`, timed tests and class-only
      unit pages for X and LinkedIn.
    Don't repeat a page posted to the same network in the last 6 weeks (`_social/posts/` file names).
-6. **Write** the posts (table above), then `node scripts/social-post.js --check` and the fact-check.
+   Posts already on `main` for these days count towards the week (a deck may be merged ahead).
+6. **Write** the posts (tables above), render the deck (`node scripts/build-social-slides.js <name>`), then `node scripts/social-post.js --check` and the fact-check.
 7. **Write the manual posts** (section below) into `_social/manual/`.
 8. **Open one PR**: "Social posts, week of <Tuesday date>". Body: a table (when, network, page, text),
    then a "To post by hand" section with each manual post's full text ready to copy, then the step-1

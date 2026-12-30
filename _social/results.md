@@ -113,3 +113,12 @@ One line each, from posts Shaun deleted or rewrote before merging. Follow all of
   new German Abitur post goes on X.
 - X posts since the 2026-11-24 top-up: 9 sent, 1 due today, 2 planned this week (12).
 - No posts on 31 Dec and 1 Jan; the week's 7 posts are on 29 and 30 Dec and 4 Jan.
+
+## 2026-12-30: formats and times changed (Shaun)
+
+- Why: every post so far was text plus a link, and LinkedIn got 8 engagements from 2,057 impressions in 90 days.
+- Now: one slide deck a week (Facebook and LinkedIn), one text-only post, four link posts. Posts go out at 15:00 to
+  17:00, when Shaun can answer. Main goal: learners using the site.
+- First deck: `formal-or-friendly` (Facebook 6 Jan, LinkedIn 7 Jan). Slide posts carry the tagged link in
+  the text, not in a card, so they also test the `og:url` theory of 2026-12-21.
+- Review in mid-February: slides then have at least 4 posts on Facebook. Text-only posts need longer.
