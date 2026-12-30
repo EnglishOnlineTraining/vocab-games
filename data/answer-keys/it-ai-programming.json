@@ -8,7 +8,8 @@
     "a1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "every line is understood by a human"
      ],
      "label": "1. Advantage of conventional programming?",
      "why": "The text says every line is written and understood by a human in conventional programming."
@@ -16,7 +17,8 @@
     "a2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "up to 40 per cent faster"
      ],
      "label": "2. AI assistants make routine tasks...",
      "why": "The text says developers complete routine tasks up to 40 per cent faster with AI tools."
@@ -24,7 +26,8 @@
     "a3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "millions of open-source examples"
      ],
      "label": "3. AI assistants draw suggestions from...",
      "why": "The text says AI assistants draw on millions of open-source examples."
@@ -32,7 +35,8 @@
     "a4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "may contain bugs the developer does not notice"
      ],
      "label": "4. One risk of AI-suggested code?",
      "why": "The text says suggested code may contain bugs the developer does not notice."
@@ -40,7 +44,8 @@
     "a5": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "can resemble existing licensed code"
      ],
      "label": "5. Why does the IP question exist?",
      "why": "The text says suggestions can resemble existing licensed code."
@@ -48,7 +53,8 @@
     "a6": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "use Copilot internally with strict review for customer code"
      ],
      "label": "6. The recommendation is to...",
      "why": "The text recommends adopting Copilot internally but keeping strict review for customer-facing code."
@@ -62,7 +68,8 @@
     "b1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "debugging"
      ],
      "label": "1. Finding and fixing errors in code",
      "why": "‘Debugging’ means finding and fixing errors in code."
@@ -70,7 +77,8 @@
     "b2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "code review"
      ],
      "label": "2. Colleagues check your code before merging",
      "why": "A ‘code review’ is when colleagues check your code before it is merged."
@@ -78,7 +86,8 @@
     "b3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "algorithm"
      ],
      "label": "3. A step-by-step procedure",
      "why": "An ‘algorithm’ is a step-by-step procedure for solving a problem."
@@ -86,7 +95,8 @@
     "b4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "Open-source"
      ],
      "label": "4. Can be read, modified, shared by anyone",
      "why": "‘Open-source’ software can be read, modified and shared by anyone."
@@ -94,7 +104,8 @@
     "b5": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "intellectual property"
      ],
      "label": "5. Copyright and patents protect...",
      "why": "Copyright and patents protect intellectual property."
@@ -102,7 +113,8 @@
     "b6": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "bias"
      ],
      "label": "6. Unbalanced training data causes...",
      "why": "Unbalanced training data can cause a model to show bias."
@@ -110,7 +122,8 @@
     "b7": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "SDLC"
      ],
      "label": "7. Describes all phases of development",
      "why": "The ‘SDLC’ (Software Development Life Cycle) describes all phases from planning to maintenance."
@@ -124,7 +137,8 @@
     "c1": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "that"
      ],
      "label": "1. Copilot is a tool ___ suggests code",
      "why": "‘That’ introduces a defining relative clause about a thing (a tool)."
@@ -132,7 +146,8 @@
     "c2": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "however"
      ],
      "label": "2. Slower; ___, it gives full control",
      "why": "‘X; however, Y’ is the standard pattern for a contrast after a semicolon."
@@ -140,7 +155,8 @@
     "c3": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "Although"
      ],
      "label": "3. ___ AI tools are fast, suggestions must be checked",
      "why": "‘Although X, Y’ is the standard pattern for a concession at the start of a sentence."
@@ -148,7 +164,8 @@
     "c4": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "who"
      ],
      "label": "4. A developer ___ uses AI tools...",
      "why": "‘Who’ introduces a defining relative clause about a person."
@@ -156,7 +173,8 @@
     "c5": {
      "correct": "b",
      "accept": [
-      "b"
+      "b",
+      "whereas"
      ],
      "label": "5. Copilot uses open-source code, ___ conventional programming...",
      "why": "‘X, whereas Y’ is the standard pattern for a direct contrast between two clauses."
@@ -164,7 +182,8 @@
     "c6": {
      "correct": "c",
      "accept": [
-      "c"
+      "c",
+      "that"
      ],
      "label": "6. Bias is a problem ___ can cause unfair results",
      "why": "‘That’ introduces a defining relative clause about a thing (a problem)."
@@ -172,7 +191,8 @@
     "c7": {
      "correct": "a",
      "accept": [
-      "a"
+      "a",
+      "which"
      ],
      "label": "7. The code ___ the AI suggested...",
      "why": "‘Which’ introduces a defining relative clause about a thing (the code)."
