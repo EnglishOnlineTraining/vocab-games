@@ -18,6 +18,7 @@
  * Matching must mirror exercise.js exactly or Make and the page will disagree:
  *   checkDropdowns       ok = sel.value === answers[k]        (strict, case-sensitive)
  *   checkDropdownsMulti  ok = answers[k].indexOf(sel.value)   (exact, any of a list)
+ *                        (it-* pages: accept also holds the option's text, which they send)
  *   checkTyped           ok = normAns(val) in accept.map(normAns) (case-insensitive,
  *                        apostrophe-normalised) — section carries `typed: true`
  * Dropdown `accept` is exact-match. Typed `accept` stores the canonical spellings;
@@ -97,6 +98,12 @@ function build() {
     const fieldUses = {};
     for (const c of calls) c.field = fieldOf(c), fieldUses[c.field] = (fieldUses[c.field] || 0) + 1;
 
+    // The it-* pages send the visible option text (optText), not the a/b/c value, so
+    // their keys accept both: graders and item analysis read the text, first_<scoreKey>
+    // the value. ponytail: spotted by the helper's name; a page that sends text another
+    // way reads 0 % again, and test-make-grader.js 7c only covers pages with optText().
+    const sendsText = /function optText\(/.test(src);
+
     const sections = {};
     for (const c of calls) {
       const authoredGaps = (EXPL[unit] && EXPL[unit][c.scoreKey] && EXPL[unit][c.scoreKey].gaps) || {};
@@ -106,8 +113,15 @@ function build() {
         const raw = c.answers[g];
         const accept = Array.isArray(raw) ? raw.slice() : [raw];
         if (!accept.length) continue;
+        const correct = accept[0];
+        if (sendsText && !c.typed) {
+          const d = X.gapDetail(src, c, g);
+          for (const p of (d ? d.pairs : [])) {
+            if (accept.includes(p.value) && !accept.includes(p.text)) accept.push(p.text);
+          }
+        }
         const a = authoredGaps[g] || {};
-        const entry = { correct: accept[0], accept: accept, label: a.label || derivedLabel(src, c, g) };
+        const entry = { correct: correct, accept: accept, label: a.label || derivedLabel(src, c, g) };
         if (a.why) entry.why = a.why;
         out[g] = entry;
         gaps++;

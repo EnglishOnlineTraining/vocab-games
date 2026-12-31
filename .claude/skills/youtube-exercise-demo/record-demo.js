@@ -246,7 +246,7 @@ process.on('exit', () => server.kill());
 
   const ts = (ms) => { const s = Math.floor(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
   timeline[0].ms = 0; // YouTube needs the first chapter at 0:00
-  if (VERT && end > SHORT_MAX_MS) console.warn(`Video is ${Math.round(end / 1000)} s: over the 3-minute Shorts limit — re-record with --horizontal instead of cutting teaching.`);
+  if (VERT && end > SHORT_MAX_MS) console.warn(`Video is ${Math.round(end / 1000)} s: over the 3-minute Shorts limit — trim steps or drop one.`);
   if (!VERT && timeline.length < 3) console.warn(`Only ${timeline.length} chapters: YouTube needs 3, so leave CHAPTERS out of the description.`);
   fs.writeFileSync(path.join(out, 'timeline.json'), JSON.stringify({ unit, vertical: VERT, durationMs: end, wrongGap: wrongId, explanationShown, timeline }, null, 2));
   if (!VERT) {

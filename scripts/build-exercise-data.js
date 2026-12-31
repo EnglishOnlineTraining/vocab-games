@@ -119,12 +119,14 @@ const SKILL_OVERRIDES = {
   '9g-ireland-emigration.html':        ['reading', 'writing', 'grammar'],
   '9g-new-zealand-maori-voices.html':  ['reading', 'writing'],
   'ielts-reading-matching-headings.html': ['reading'],
+  'ielts-speaking-part2-cue-card.html': ['speaking'],
+  'ielts-listening-form-completion.html': ['listening'],
   'uni-c1-vocab-practice.html':        ['vocabulary'],
   'uni-c2-vocab-practice.html':        ['vocabulary'],
   '10g-south-africa-vocab-practice.html': ['vocabulary'],
   '10g-crossing-borders-vocab-practice.html': ['vocabulary'],
 };
-const SKILL_ORDER = ['reading', 'writing', 'listening', 'vocabulary', 'grammar'];
+const SKILL_ORDER = ['reading', 'writing', 'listening', 'speaking', 'vocabulary', 'grammar'];
 
 function schoolFromPrefix(f) {
   if (LEGACY_UNPREFIXED[f]) return LEGACY_UNPREFIXED[f];

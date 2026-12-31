@@ -1,0 +1,183 @@
+{
+ "unit": "ielts-speaking-part2-cue-card",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "As for",
+     "accept": [
+      "As for"
+     ],
+     "label": "1. ___ how I learned, I joined a class",
+     "why": "“As for” moves the talk to the next point on the card: how the speaker learned."
+    },
+    "g2": {
+     "correct": "To begin with",
+     "accept": [
+      "To begin with"
+     ],
+     "label": "2. ___, we didn’t swim at all",
+     "why": "The sentence describes the first lessons, so it needs a phrase for the start: “To begin with”."
+    },
+    "g3": {
+     "correct": "What I found hardest",
+     "accept": [
+      "What I found hardest"
+     ],
+     "label": "3. ___ was trusting the water",
+     "why": "The next sentence says the speaker panicked, so this part answers “what was difficult about it”."
+    },
+    "g4": {
+     "correct": "In other words",
+     "accept": [
+      "In other words"
+     ],
+     "label": "4. ___, my problem wasn’t strength, it was fear",
+     "why": "The speaker says the same idea again in a clearer way: “In other words”."
+    },
+    "g5": {
+     "correct": "Looking back",
+     "accept": [
+      "Looking back"
+     ],
+     "label": "5. ___, I’m surprised how proud I was",
+     "why": "“Looking back” introduces what the speaker thinks now about something in the past."
+    },
+    "g6": {
+     "correct": "The main reason",
+     "accept": [
+      "The main reason"
+     ],
+     "label": "6. ___ it mattered so much is that …",
+     "why": "The sentence explains why it mattered, as the last line of the card asks: “The main reason”."
+    },
+    "g7": {
+     "correct": "All in all",
+     "accept": [
+      "All in all"
+     ],
+     "label": "7. ___, it took me about six months",
+     "why": "The speaker is closing the talk, so a summing-up phrase fits: “All in all”."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "You can hear the water from the tables outside.",
+     "accept": [
+      "You can hear the water from the tables outside."
+     ],
+     "label": "1. Add a detail: “The café is on a quiet street near the river. ___”",
+     "why": "It adds a detail about the place; the first option only repeats the sentence, and the third changes the topic."
+    },
+    "g2": {
+     "correct": "I usually go on Sunday mornings, when it’s half empty.",
+     "accept": [
+      "I usually go on Sunday mornings, when it’s half empty."
+     ],
+     "label": "2. Add a detail: “I go there about twice a month. ___”",
+     "why": "It says when and why that time; “two times every month” only repeats “twice a month”."
+    },
+    "g3": {
+     "correct": "He never used a recipe; he just told me to taste everything.",
+     "accept": [
+      "He never used a recipe; he just told me to taste everything."
+     ],
+     "label": "3. Add a detail: “My grandfather taught me to cook. ___”",
+     "why": "It shows how he taught; the second option says the same thing again."
+    },
+    "g4": {
+     "correct": "For example, I ran out of time and left two questions blank.",
+     "accept": [
+      "For example, I ran out of time and left two questions blank."
+     ],
+     "label": "4. Add a detail: “The exam was harder than I expected. ___”",
+     "why": "It gives an example of how the exam was hard; the first option turns the same sentence round."
+    },
+    "g5": {
+     "correct": "My hands were shaking, and I’d forgotten half of what I’d prepared.",
+     "accept": [
+      "My hands were shaking, and I’d forgotten half of what I’d prepared."
+     ],
+     "label": "5. Add a detail: “I felt very nervous before the interview. ___”",
+     "why": "It shows what nervous felt like; “really anxious” is only another word for “very nervous”."
+    },
+    "g6": {
+     "correct": "I still have it on my desk, ten years later.",
+     "accept": [
+      "I still have it on my desk, ten years later."
+     ],
+     "label": "6. Add a detail: “It was the best present I’ve ever received. ___”",
+     "why": "It proves the point with a detail; the first option repeats it."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "It’s a thing you use to join sheets of paper with a small piece of metal.",
+     "accept": [
+      "It’s a thing you use to join sheets of paper with a small piece of metal."
+     ],
+     "label": "1. Explain the word “stapler”: ___",
+     "why": "It says what the thing does, so the examiner knows what you mean; “in an office” could be anything."
+    },
+    "g2": {
+     "correct": "the person who owns my flat and rents it to me",
+     "accept": [
+      "the person who owns my flat and rents it to me"
+     ],
+     "label": "2. Explain the word “landlord”: ___",
+     "why": "A landlord owns the flat; the person next door is a neighbour."
+    },
+    "g3": {
+     "correct": "a jacket that keeps the rain out",
+     "accept": [
+      "a jacket that keeps the rain out"
+     ],
+     "label": "3. Explain the word “waterproof”: ___",
+     "why": "“Waterproof” means that water cannot get through, so “keeps the rain out” has the same meaning."
+    },
+    "g4": {
+     "correct": "I missed my family and my own town.",
+     "accept": [
+      "I missed my family and my own town."
+     ],
+     "label": "4. Explain the word “homesick”: ___",
+     "why": "“Homesick” is about missing home, not about being ill."
+    },
+    "g5": {
+     "correct": "They moved the meeting to a later date.",
+     "accept": [
+      "They moved the meeting to a later date."
+     ],
+     "label": "5. Explain the word “postpone”: ___",
+     "why": "To postpone something is to move it to a later time, not to stop it."
+    },
+    "g6": {
+     "correct": "Nevertheless",
+     "accept": [
+      "Nevertheless"
+     ],
+     "label": "6. The course was expensive. ___, it was worth the money.",
+     "why": "“Worth the money” contrasts with “expensive”, so a contrast linker is needed (from ielts-writing-task2-opinion-essay.html)."
+    },
+    "g7": {
+     "correct": "from",
+     "accept": [
+      "from"
+     ],
+     "label": "7. My rent went up ___ 500 to 600 euros last year.",
+     "why": "“From … to …” gives the start and end figures (from ielts-writing-task1-describing-trends.html)."
+    }
+   }
+  }
+ }
+}

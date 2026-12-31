@@ -43,6 +43,9 @@ asks for a privacy policy URL; use the englishonline.training privacy page.
 **The token expires after 60 days.** When it does, the workflow run fails with "LinkedIn token
 expired". Repeat step 3, then `gh secret set LINKEDIN_TOKEN`. The person ID never changes.
 
+**Slide posts** use LinkedIn's versioned documents API with the same token and scopes. A version lasts about
+a year: when LinkedIn rejects it, raise `LINKEDIN_VERSION` in `scripts/social-post.js` to a recent `YYYYMM`.
+
 ## X
 
 1. Go to developer.x.com and sign up for a developer account. **Check the current free allowance
@@ -76,6 +79,12 @@ and 21:00. The cron in `social-post.yml` stays as a backup; `concurrency` stops 
 Add a test post with an `at:` time in the past and only that network in `to:`, merge it, then run
 the workflow by hand: GitHub → **Actions → Social media posts → Run workflow**. Check the run log
 and the network, then delete the test post on the network.
+
+## Scorecard
+
+`.github/workflows/social-scorecard.yml` runs every Sunday with the Facebook secrets above
+(`pages_read_engagement` covers reactions and shares). If it fails with a permissions error on comments,
+create the Page token again with `pages_read_user_content` added.
 
 ## Reddit and YouTube
 

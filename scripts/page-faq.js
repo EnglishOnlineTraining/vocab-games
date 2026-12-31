@@ -606,9 +606,10 @@ module.exports = {
     },
     {
       q: 'Will the exercises tell me my band score?',
-      a: 'No. Reading and language questions are marked right or wrong, and the writing tasks come with a '
-        + 'self-check list, but no website can give you a reliable band score. Use the exercises to practise '
-        + 'one skill at a time.',
+      a: 'Only the full reading practice test does. It shows an estimated band for Reading, based on average '
+        + 'scores published by ielts.org. Treat it as a rough guide, not an official result. The shorter '
+        + 'exercises show which answers are right or wrong, and the writing tasks come with a self-check '
+        + 'list. They do not give a band.',
     },
     {
       q: 'Are these official IELTS materials?',
@@ -624,9 +625,9 @@ module.exports = {
       a: 'Kostenlose Online-Übungen zur Vorbereitung auf IELTS Academic, ohne Anmeldung: Leseverstehen '
         + '(True/False/Not Given, Matching Headings, Satz- und Zusammenfassungs-Ergänzung), Writing Task 1 '
         + '(Liniendiagramme, Balkendiagramme und Tabellen, Prozessdiagramme), Writing Task 2 (Meinungsaufsatz, '
-        + 'Diskussionsaufsatz, Problem-Lösungs-Aufsatz), eine gemischte Wiederholung und ein Wortschatz-Glossar. '
+        + 'Diskussionsaufsatz, Problem-Lösungs-Aufsatz), Listening Part 1 (Formular ausfüllen), Speaking Part 2 (Cue Card), eine gemischte Wiederholung und ein Wortschatz-Glossar. '
         + 'Die Übungen selbst sind auf Englisch, '
-        + 'denn auch in der Prüfung liest und schreibst du nur Englisch.',
+        + 'denn auch in der Prüfung hörst, liest, schreibst und sprichst du nur Englisch.',
     },
     {
       lang: 'de',

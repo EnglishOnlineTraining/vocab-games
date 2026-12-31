@@ -2647,6 +2647,18 @@
     "blurb": "Lesen & Erkennen · Regelmäßig & unregelmäßig · Fragen & Verneinung · Schreiben"
   },
   {
+    "file": "ielts-listening-form-completion.html",
+    "title": "IELTS Listening Part 1 Practice — Form Completion with Audio",
+    "year": "ielts",
+    "schoolType": "ielts",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "listening"
+    ],
+    "blurb": "The phone call · Names and numbers · When a speaker changes their mind · Help a study partner"
+  },
+  {
     "file": "ielts-reading-matching-headings.html",
     "title": "IELTS Matching Headings Practice — Free Academic Reading Exercise",
     "year": "ielts",
@@ -2706,6 +2718,18 @@
       "grammar"
     ],
     "blurb": "Mixed Revision A · Mixed Revision B · Mixed Revision C"
+  },
+  {
+    "file": "ielts-speaking-part2-cue-card.html",
+    "title": "IELTS Speaking Part 2 Practice — Cue Card with Model Answer",
+    "year": "ielts",
+    "schoolType": "ielts",
+    "lang": "en",
+    "topics": [],
+    "skills": [
+      "speaking"
+    ],
+    "blurb": "A model answer · Say more · When you forget a word · Give your own talk"
   },
   {
     "file": "ielts-writing-task1-describing-trends.html",

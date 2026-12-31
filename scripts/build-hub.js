@@ -56,8 +56,8 @@ function deTitle(e) { return e.lang === 'de' && /[äöüÄÖÜß]/.test(e.title 
 const YEAR_LABEL = { 7: 'Year 7', 8: 'Year 8', 9: 'Year 9', 10: 'Year 10', msa: 'MSA', abitur: 'Abitur', ielts: 'IELTS Academic', uni: 'University', it: 'IT English', business: 'Business English', grammar: 'Grammar (in German)', esl: 'ESL Grammar', quiz: 'Quiz', level: 'Level test', other: 'Other' };
 const YEAR_ORDER = [7, 8, 9, 10, 'abitur', 'msa', 'ielts', 'uni', 'it', 'business', 'esl', 'grammar', 'quiz', 'level', 'other'];
 const SCHOOL_LABEL = { gymnasium: 'Gymnasium', oberschule: 'Oberschule' };
-const SKILL_LABEL = { reading: 'Reading', grammar: 'Grammar', writing: 'Writing', vocabulary: 'Vocabulary', listening: 'Listening' };
-const SKILL_ORDER = ['grammar', 'reading', 'writing', 'vocabulary', 'listening'];
+const SKILL_LABEL = { reading: 'Reading', grammar: 'Grammar', writing: 'Writing', vocabulary: 'Vocabulary', listening: 'Listening', speaking: 'Speaking' };
+const SKILL_ORDER = ['grammar', 'reading', 'writing', 'vocabulary', 'listening', 'speaking'];
 
 // ---- counts ----
 function countBy(fn) { const c = {}; exercises.forEach(e => { const k = fn(e); (Array.isArray(k) ? k : [k]).forEach(v => { if (v != null) c[v] = (c[v] || 0) + 1; }); }); return c; }
@@ -246,7 +246,7 @@ colBlocks.push(colBlock('msa', '🎧', 'Oberschule · Exam prep', 'MSA ' + de('(
 
 colBlocks.push(colBlock('ielts', '🎯', 'Self-study · Exam prep', 'IELTS Academic', [
   colCard('ielts-activities.html', '🎯', 'IELTS Academic',
-    'Reading question types, Writing Task 1 &amp; Task 2 practice',
+    'Listening, Reading, Writing and Speaking practice',
     count(countFor('ielts', null), 'Exercise')),
   colCard('ielts-vocabulary-glossary.html', '📖', 'IELTS Vocabulary Glossary',
     'Searchable glossary &amp; matching practice — 85 terms', '1 Resource')
@@ -406,7 +406,7 @@ if (fs.existsSync(path.join(ROOT, 'msa-review.html'))) {
 const ieltsUnits = countFor('ielts', null);
 rootBlocks.push(rootBlock('Exam practice: MSA &amp; IELTS', '', msaCards.concat([
   rootCard('ielts-activities.html', '🎯', 'IELTS Academic',
-    ieltsUnits ? 'Reading question types and Writing Task 1 &amp; 2 practice' : 'Coming soon',
+    ieltsUnits ? 'Listening, Reading, Writing and Speaking practice' : 'Coming soon',
     rootCount(ieltsUnits, 'Exercise'), ieltsUnits > 0),
   rootCard('ielts-vocabulary-glossary.html', '📖', 'IELTS Vocabulary Glossary',
     'Searchable glossary &amp; matching practice — 85 terms', '1 Resource', true)

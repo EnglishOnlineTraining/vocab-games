@@ -2851,6 +2851,22 @@
             "extraLinks": []
           },
           {
+            "href": "ielts-listening-form-completion.html",
+            "icon": "🎧",
+            "title": "Listening Part 1: Form Completion",
+            "meta": "Listen to a phone call and fill in a form, then train names, numbers and corrections with 13 short recordings. Transcripts included.",
+            "startLabel": "Start exercise →",
+            "extraLinks": []
+          },
+          {
+            "href": "ielts-speaking-part2-cue-card.html",
+            "icon": "🗣️",
+            "title": "Speaking Part 2: The Cue Card",
+            "meta": "Complete a model two-minute talk, practise adding detail and explaining words you forget, then give your own talk with a timer.",
+            "startLabel": "Start exercise →",
+            "extraLinks": []
+          },
+          {
             "href": "ielts-review.html",
             "icon": "🔁",
             "title": "Mixed Revision",

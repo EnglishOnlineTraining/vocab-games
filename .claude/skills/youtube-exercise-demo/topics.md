@@ -1,8 +1,11 @@
-# YouTube demo topics — work through in order
+# YouTube demo topics
 
-Tick a page when its primary video and required metadata are done
-(`- [x] … — YYYY-MM-DD — Long-form: <URL>` or `Short: <URL>`; subtitles are long-form only).
-A companion Short is optional, never required to tick the page, and is appended to the same row.
+**Each topic gets one full video and three Shorts** (Shaun, 2026-12-30). One line = one page = one topic.
+Once something is made, the line carries `full: no, shorts: 1/3` (`full:` takes the date when the full
+video is made). Tick the topic only at `full: YYYY-MM-DD, shorts: 3/3`. Make the full video before Short 2.
+Count a video when it is recorded and Shaun has not rejected it; a repeat upload does not count.
+`node .claude/skills/youtube-exercise-demo/topics-status.js` checks this file and says what is next.
+
 Order: global English-only audience first (biggest YouTube market, English UI), then IELTS
 (large search demand), then the German-audience grammar pages, then adult professional English.
 
@@ -11,24 +14,22 @@ don't mention explanations in the captions, description or quiz.
 
 ## Tier 1 — ESL grammar (global, English only) · why ✓
 
-- [x] esl-pronouns — Pronouns: I/me, he/she, my/mine, myself — 2026-11-23 (re-recorded: score-card + explanation ending, 68 s)
-- [x] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer)
-- [x] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02
-- [x] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10
-- [x] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 — Short: https://youtube.com/shorts/qqE0__4LOiY (76 s; duplicate gGHjw0lDNbw uploaded inadvertently 2026-12-23)
-- [x] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28 — Short: https://youtube.com/shorts/UgUI0m8APT8
+- [ ] esl-pronouns — Pronouns: I/me, he/she, my/mine, myself — 2026-11-23 (re-recorded: score-card + explanation ending, 68 s) · full: no, shorts: 1/3
+- [ ] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer) · full: no, shorts: 1/3
+- [ ] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02 · full: no, shorts: 1/3
+- [ ] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10 · full: no, shorts: 1/3
+- [ ] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 (76 s; Short 1: https://youtube.com/shorts/qqE0__4LOiY; duplicate gGHjw0lDNbw uploaded inadvertently 2026-12-23) · full: no, shorts: 1/3
+- [ ] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28 (Short 1: https://youtube.com/shorts/UgUI0m8APT8) · full: no, shorts: 1/3
 
 ## Tier 2 — IELTS Academic (global, English only) · why ✓
 
-These pages are long (700–900-word passages), so **long-form is the primary format**: a complete
-walkthrough can run 2–4 minutes without rushing. A separately authorised companion Short may
-focus on one task or mistake, not repeat the full walkthrough. The email gate is no blocker:
-checked 2026-11-01 on true-false-not-given and task2-opinion-essay, `?mode=practise` opens
-straight on Exercise A and the recorder finds every answer-key gap (29/29, 19/19). Each needs a
-`writing.json` answer for `exD-text`. Not yet recorded end to end.
+These pages are long (700–900-word passages), so the videos will run 2–4 minutes. The email
+gate is no blocker: checked 2026-11-01 on true-false-not-given and task2-opinion-essay,
+`?mode=practise` opens straight on Exercise A and the recorder finds every answer-key gap
+(29/29, 19/19). Each needs a `writing.json` answer for `exD-text`. Not yet recorded end to end.
 
-- [x] ielts-reading-true-false-not-given — True / False / Not Given — 2026-11-24, PR #458 (88 s, English UI except the German self-check rubric on the results screen)
-- [x] ielts-reading-matching-headings — Matching headings — 2026-11-30 (73 s; first recording failed on exD typing timeout, re-recorded with a shorter message)
+- [ ] ielts-reading-true-false-not-given — True / False / Not Given — 2026-11-24, PR #458 (88 s, English UI except the German self-check rubric on the results screen; a second Short, "False or Not Given?", is a private draft Shaun paused 2026-12-30, not counted) · full: no, shorts: 1/3
+- [ ] ielts-reading-matching-headings — Matching headings — 2026-11-30 (73 s; first recording failed on exD typing timeout, re-recorded with a shorter message) · full: no, shorts: 1/3
 - [ ] ielts-reading-sentence-summary-completion — Sentence and summary completion
 - [ ] ielts-writing-task1-describing-trends — Task 1 line graph: describing trends
 - [ ] ielts-writing-task1-tables-bar-charts — Task 1 bar chart and table
@@ -62,7 +63,7 @@ can stay English (it tests English). No explanations on the results screen.
 ## Tier 4 — Professional English (adults, English only) · why ✓
 
 - [ ] be-job-interviews — Job interviews
-- [x] be-professional-emails — Professional emails — 2026-12-09 (88 s; recorded in a Linux cloud session with ffmpeg in place of frames2mp4.swift; German site chrome on screen, flagged to Shaun)
+- [ ] be-professional-emails — Professional emails — 2026-12-09 (88 s; recorded in a Linux cloud session with ffmpeg in place of frames2mp4.swift; German site chrome on screen, flagged to Shaun) · full: no, shorts: 1/3
 - [ ] be-business-meetings — Business meetings
 - [ ] be-presentations — Presentations
 - [ ] be-negotiations — Negotiations
@@ -84,5 +85,7 @@ School-class pages (`8c-` … `10g-`, `msa-c-`, `abitur-`) follow the school cur
 used by Shaun's own classes; ask Shaun before making videos of them. Timed tests and vocab tests
 are excluded (anti-cheat; a video would give the answers away).
 
-- [x] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending)
-- [x] msa-c-american-dream — at Shaun's request 2026-12-07 (66 s; explanation ending; German site chrome on English page)
+- [ ] abitur-text-analysis-gandhi-south-africa — at Shaun's request 2026-11-30 (98 s; record-abitur.js; English captions on German page; no explanation ending) · full: no, shorts: 1/3
+- [ ] msa-c-american-dream — at Shaun's request 2026-12-07 (66 s; explanation ending; German site chrome on English page) · full: no, shorts: 1/3
+- [ ] abitur-writing-summaries-science-technology — public 2026-12-16 (89 s) · full: no, shorts: 1/3
+- [ ] abitur-writing-summaries-media-impact — at Shaun's request 2026-12-30 (35 s, computer voice; scheduled for 2027-01-05) · full: no, shorts: 1/3

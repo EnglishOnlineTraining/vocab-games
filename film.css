@@ -200,7 +200,7 @@
 :root.eol-dyslexia:root body>.step .welcome-sub{margin-top:8px;font-size:1rem}
 :root.eol-dyslexia:root body>.step .ov-card{padding-inline:0}
 :root.eol-dyslexia:root body>.step .exercise-overview{gap:0}
-:root.eol-dyslexia:root body>.step .card-title{font-size:1.125rem;margin-bottom:8px}
+:root.eol-dyslexia:root body>.step .card-title{font-size:1.125rem;line-height:1.3;margin-bottom:8px}
 }
 /* california-exercises.html builds its noun labels with inline colours */
 :root body span[style*="background:var(--gold)"]{color:#141414!important}

@@ -730,8 +730,8 @@
     "p": "2026-08-22"
   },
   "activities.html": {
-    "d": "2026-12-29",
-    "h": "b1:da852651d543",
+    "d": "2026-12-30",
+    "h": "b1:0b3ce4b4c3bc",
     "p": "2026-05-28"
   },
   "be-brand-positioning.html": {
@@ -890,14 +890,19 @@
     "p": "2026-08-13"
   },
   "handout-if-clauses-polite-requests.html": {
-    "d": "2026-12-29",
-    "h": "b1:e69ac998c869",
+    "d": "2026-12-30",
+    "h": "b1:d28c5e2e72eb",
     "p": "2026-12-29"
   },
   "ielts-activities.html": {
-    "d": "2026-12-28",
-    "h": "b1:6e8832be707e",
+    "d": "2026-12-30",
+    "h": "b1:2721e93438eb",
     "p": "2026-10-13"
+  },
+  "ielts-listening-form-completion.html": {
+    "d": "2026-12-30",
+    "h": "b1:238f532e35f5",
+    "p": "2026-12-30"
   },
   "ielts-reading-matching-headings.html": {
     "d": "2026-10-27",
@@ -920,9 +925,14 @@
     "p": "2026-10-13"
   },
   "ielts-review.html": {
-    "d": "2026-12-28",
-    "h": "b1:9af6a57b0de6",
+    "d": "2026-12-30",
+    "h": "b1:d77f2494f2be",
     "p": "2026-10-13"
+  },
+  "ielts-speaking-part2-cue-card.html": {
+    "d": "2026-12-30",
+    "h": "b1:52d6924330ab",
+    "p": "2026-12-30"
   },
   "ielts-vocabulary-glossary.html": {
     "d": "2026-12-22",
@@ -960,8 +970,8 @@
     "p": "2026-10-18"
   },
   "index.html": {
-    "d": "2026-12-29",
-    "h": "b1:7a0baf76c66c",
+    "d": "2026-12-30",
+    "h": "b1:f5a24584e217",
     "p": "2026-05-22"
   },
   "it-activities.html": {
