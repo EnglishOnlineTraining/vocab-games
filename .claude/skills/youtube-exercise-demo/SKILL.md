@@ -30,6 +30,10 @@ One run makes one video. A Short run produces:
 A full-video run (`--horizontal`) produces: `<unit>-demo.mp4` (1920×1080), `chapters.txt`, plus an
 `<unit>-demo.en.srt` (or `.de.srt` for `gr-`) that you write.
 
+The recorder overwrites `timeline.json` and `<unit>-short.mp4` on the next run. Rename them after each
+run by adding `-full`, `-short-1`, `-short-2` or `-short-3` before the extension, and keep each video's text
+in `youtube.md` under its own heading: `## Full video`, `## Short 1`, `## Short 2`, `## Short 3`.
+
 All of it goes in `~/Movies/eol-demos/<unit>/`, **never in the repo** (pushing to `main`
 publishes to GitHub Pages). Shaun uploads to YouTube himself: never upload, post or publish.
 
@@ -122,7 +126,7 @@ node .claude/skills/youtube-exercise-demo/record-abitur.js <unit> ~/Movies/eol-d
 multiple choice and Ex4 ordering from the page's own data, types the essay, ticks the rubric
 self-check, and ends on the "All Exercises Complete!" score screen. One Ex1 select is still
 answered wrong on purpose (a non-explanation one — the page has none) so the red ✗ moment is
-kept. Steps 4, 5 and 7 apply unchanged.
+kept. Steps 4, 5, 7 and 8 apply unchanged.
 
 ## 4. Check the video
 
@@ -133,10 +137,11 @@ the end, and look at them:
 mkdir -p /tmp/eol-check && swift -suppress-warnings .claude/skills/youtube-exercise-demo/check-frames.swift ~/Movies/eol-demos/<unit>/<unit>-short.mp4 /tmp/eol-check 1 10 24 …
 ```
 
-Confirm: the hook text is spelled right and fills the screen, the caption bar is visible and
-readable on every later still, no cookie banner, gaps visibly filled, a red ✗ on the wrong
-gap after Check, the score card, (when `timeline.json` says `"explanationShown": true`) the
-explanation, and the CTA caption at the end.
+For every video, confirm: no cookie banner, gaps visibly filled, a red ✗ on the wrong gap after
+Check, the score card and (when `timeline.json` says `"explanationShown": true`) the explanation.
+For a Short, also confirm that the hook text is spelled right and fills the screen, the caption bar is
+readable on every later still, and the CTA caption is there at the end. A full video has no hook card,
+caption bar or CTA caption; use `<unit>-demo.mp4` in the command above.
 
 Don't check with a browser: headless Chromium draws `<video>` frames blank, and the app's
 browser pane screenshots hardware-decoded video as black. Only `check-frames.swift` is reliable.
@@ -191,7 +196,46 @@ window from `chapters.txt`; you don't know exact click times, so don't time cues
 clicks. Last cue: the site link. Upload as YouTube Studio → Subtitles → Add language →
 Upload file → "With timing".
 
-## 7. Finish
+## 7. Publication safety — before and after every upload
+
+A topic has four videos: one full video and three different Shorts. **Upload each of the four only
+once.** One of them being online does not block the others; it does block a second upload of that
+same video. `topics.md` counts what is made, not what is online, so never read "not uploaded" from it.
+
+Before recording when local output for that video already exists, and again immediately before every
+upload:
+
+1. Read `topics.md` and the unit's `youtube.md`. If either records a YouTube URL for this video,
+   check that video in Studio and finish the bookkeeping without uploading another copy. A receipt
+   for one of the other three videos does not prove this one is online.
+2. In the relevant Studio list — **Videos** for the full video, **Shorts** for a Short — search for the
+   exact prepared title and the full exercise URL
+   (`https://activities.englishonline.training/<unit>.html`). Never search only for the local
+   unit slug. Public, scheduled, private and unlisted copies all count as existing uploads.
+3. The topic's other Shorts share that URL, so open each match and compare its title and point.
+   If one is this same video, stop: record it in `youtube.md` and `topics.md` and don't upload again.
+   If Studio is blank, the search did not apply, results are ambiguous, or authentication fails,
+   stop without publishing and without guessing.
+
+As soon as YouTube confirms publication, copy the video ID and URL and add a receipt for that video to
+the unit's `youtube.md`, before closing the dialog or doing any other work:
+
+```markdown
+## Publication — Full video
+
+- Canonical URL: <YouTube URL>
+- Video ID: <YouTube video ID>
+- Published: <YYYY-MM-DD>
+- Visibility: <actual visibility>
+```
+
+For a Short use `## Publication — Short 1` (or 2, 3). An older unlabelled `## Publication` receipt is
+Short 1. Then check that the same video ID appears with the right visibility in the relevant Studio
+list, and add its URL to the topic's line in `topics.md`. If the result of a publish click is unclear,
+never click Publish again: look in Studio and at the receipt first. Replacing or removing a video that
+is already online needs a separate explicit request from Shaun.
+
+## 8. Finish
 
 Update the topic's line in `topics.md` (`full:` date or `shorts:` count), and add a note if anything
 differed (e.g. "no explanation shown"). Tick it only at one full video and three Shorts. Run

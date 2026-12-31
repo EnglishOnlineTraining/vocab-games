@@ -18,8 +18,8 @@ don't mention explanations in the captions, description or quiz.
 - [ ] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer) · full: no, shorts: 1/3
 - [ ] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02 · full: no, shorts: 1/3
 - [ ] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10 · full: no, shorts: 1/3
-- [ ] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 (76 s) · full: no, shorts: 1/3
-- [ ] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28 · full: no, shorts: 1/3
+- [ ] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 (76 s; Short 1: https://youtube.com/shorts/qqE0__4LOiY; duplicate gGHjw0lDNbw uploaded inadvertently 2026-12-23) · full: no, shorts: 1/3
+- [ ] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28 (Short 1: https://youtube.com/shorts/UgUI0m8APT8) · full: no, shorts: 1/3
 
 ## Tier 2 — IELTS Academic (global, English only) · why ✓
 
