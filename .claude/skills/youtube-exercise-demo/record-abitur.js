@@ -206,7 +206,7 @@ process.on('exit', () => server.kill());
   if (!keepFrames) fs.rmSync(frames, { recursive: true, force: true });
 
   timeline[0].ms = 0;
-  if (end > SHORT_MAX_MS) console.warn(`Video is ${Math.round(end / 1000)} s: over the 3-minute Shorts limit — trim steps or drop one.`);
+  if (end > SHORT_MAX_MS) console.warn(`Video is ${Math.round(end / 1000)} s: over the 3-minute Shorts limit — stop and tell Shaun; this recorder has no horizontal mode.`);
   fs.writeFileSync(path.join(out, 'timeline.json'), JSON.stringify({ unit, vertical: true, durationMs: end, wrongGap: wrongSel, explanationShown: false, timeline }, null, 2));
   console.log(`Vertical Short: ${Math.round(end / 1000)} s, ${file}`);
 })().catch((e) => { console.error(e.message); process.exit(1); });

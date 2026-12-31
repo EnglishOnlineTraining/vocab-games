@@ -1,6 +1,8 @@
 # YouTube demo topics — work through in order
 
-Tick a page when its video, description, subtitles and quiz are done (`- [x] … — YYYY-MM-DD`).
+Tick a page when its primary video and required metadata are done
+(`- [x] … — YYYY-MM-DD — Long-form: <URL>` or `Short: <URL>`; subtitles are long-form only).
+A companion Short is optional, never required to tick the page, and is appended to the same row.
 Order: global English-only audience first (biggest YouTube market, English UI), then IELTS
 (large search demand), then the German-audience grammar pages, then adult professional English.
 
@@ -13,15 +15,17 @@ don't mention explanations in the captions, description or quiz.
 - [x] esl-articles — Articles: a, an, the, zero article — 2026-11-01 (re-recorded at 1080p, real writing answer)
 - [x] esl-present-simple-continuous — Present simple vs present continuous — 2026-11-02
 - [x] esl-countable-uncountable — Countable and uncountable nouns: much, many, few, little — 2026-11-10
-- [x] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 (76 s)
-- [x] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28
+- [x] esl-question-formation — Wh-questions: question words, word order, embedded questions — 2026-12-22 — Short: https://youtube.com/shorts/qqE0__4LOiY (76 s; duplicate gGHjw0lDNbw uploaded inadvertently 2026-12-23)
+- [x] esl-participle-clauses — Participle clauses: -ing, -ed, having + participle — 2026-12-28 — Short: https://youtube.com/shorts/UgUI0m8APT8
 
 ## Tier 2 — IELTS Academic (global, English only) · why ✓
 
-These pages are long (700–900-word passages), so the videos will run 2–4 minutes. The email
-gate is no blocker: checked 2026-11-01 on true-false-not-given and task2-opinion-essay,
-`?mode=practise` opens straight on Exercise A and the recorder finds every answer-key gap
-(29/29, 19/19). Each needs a `writing.json` answer for `exD-text`. Not yet recorded end to end.
+These pages are long (700–900-word passages), so **long-form is the primary format**: a complete
+walkthrough can run 2–4 minutes without rushing. A separately authorised companion Short may
+focus on one task or mistake, not repeat the full walkthrough. The email gate is no blocker:
+checked 2026-11-01 on true-false-not-given and task2-opinion-essay, `?mode=practise` opens
+straight on Exercise A and the recorder finds every answer-key gap (29/29, 19/19). Each needs a
+`writing.json` answer for `exD-text`. Not yet recorded end to end.
 
 - [x] ielts-reading-true-false-not-given — True / False / Not Given — 2026-11-24, PR #458 (88 s, English UI except the German self-check rubric on the results screen)
 - [x] ielts-reading-matching-headings — Matching headings — 2026-11-30 (73 s; first recording failed on exD typing timeout, re-recorded with a shorter message)
