@@ -74,6 +74,10 @@ body { font-family: var(--font); background: var(--bg); color: var(--text); min-
 .say-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: .1rem .35rem; min-width: 1.9rem; min-height: 1.6rem; font-size: .85rem; line-height: 1; cursor: pointer; vertical-align: middle; }
 .say-btn:hover { border-color: var(--teal); }
 html.no-voices .say-btn { display: none; }
+/* "Listen to the text" above a whole reading text (eolListenText in exercise.js). */
+.listen-text { position: sticky; z-index: 5; display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; margin-bottom: 8px; background: var(--card); }
+.listen-text .btn { min-height: 44px; }
+.listen-text .btn[hidden], html.no-voices .listen-text, html.no-en-voice .listen-text { display: none; }
 .progress-track { height: 6px; background: rgba(255,255,255,.2); }
 .progress-fill { height: 100%; background: var(--gold); transition: width .4s ease; width: 0%; }
 

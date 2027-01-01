@@ -595,6 +595,7 @@ function eolSkipModal(onConfirm) {
 }
 
 function showStep(n) {
+  eolPauseText();   // a text read aloud stops when the learner leaves the step
   document.querySelectorAll('.step').forEach(function(s) { s.classList.remove('active'); });
   document.getElementById('step-' + n).classList.add('active');
   document.getElementById('progress-fill').style.width = Math.round(n / TOTAL_STEPS * 100) + '%';
@@ -1635,9 +1636,7 @@ function eolSayBtn(text) {
   return '<button type="button" class="say-btn" data-say="' + t + '" aria-label="Listen: ' + t + '">🔊</button>';
 }
 
-function eolSpeak(text) {
-  if (!eolCanSpeak()) return;
-  window.speechSynthesis.cancel();
+function eolUtterance(text) {
   // "On the Beach / On the Bench": a pause, not "slash".
   var u = new SpeechSynthesisUtterance(String(text).replace(/\s+\/\s+/g, ', '));
   u.lang = 'en-GB';
@@ -1645,7 +1644,13 @@ function eolSpeak(text) {
   var gb = (window.speechSynthesis.getVoices() || []).filter(function(v) { return /^en[-_]GB/i.test(v.lang); })[0];
   var v = gb || eolPickVoice();
   if (v) u.voice = v;
-  window.speechSynthesis.speak(u);
+  return u;
+}
+
+function eolSpeak(text) {
+  if (!eolCanSpeak()) return;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(eolUtterance(text));
 }
 
 document.addEventListener('click', function(e) {
@@ -1659,9 +1664,70 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!td.querySelector('.say-btn')) td.insertAdjacentHTML('beforeend', ' ' + eolSayBtn(td.textContent.trim()));
   });
   var html = document.documentElement;
-  function check() { html.classList.toggle('no-voices', !(window.speechSynthesis.getVoices() || []).length); }
+  function check() {
+    var voices = window.speechSynthesis.getVoices() || [];
+    html.classList.toggle('no-voices', !voices.length);
+    // A German voice can say one word badly; a whole English text it makes useless.
+    html.classList.toggle('no-en-voice', !voices.some(function(v) { return /^en(-|_|$)/i.test(v.lang); }));
+  }
   setTimeout(check, 2000);
   if (window.speechSynthesis.addEventListener) window.speechSynthesis.addEventListener('voiceschanged', check);
+});
+
+/* ── Listen to a whole text ──
+   <div class="reading-text" data-listen> gets a "Listen to the text" button above it.
+   Opt-in per page, and only for practice texts: where reading itself is tested, the
+   sound would change the task. One button: listen, pause, go on from the same sentence.
+   It speaks one sentence at a time, because Chrome can stop a long text after about
+   15 s, and speechSynthesis.pause() does not work on Android. Nothing is sent or stored.
+   ponytail: sentences end at . ! or ? plus a space, so "Dr. Smith" gets a short extra
+   pause. Upgrade path: Intl.Segmenter. */
+var eolPauseText = function() {};   // the text being read, if any, puts its pause here
+
+function eolListenText(box) {
+  var parts = [], i = 0, run = 0, current = null;
+  Array.prototype.forEach.call(box.querySelectorAll('p'), function(p) {
+    parts = parts.concat(p.textContent.replace(/\s+/g, ' ').trim().replace(/([.!?]["\u201d\u2019]?) /g, '$1\n').split('\n').filter(Boolean));
+  });
+  if (!parts.length) return;
+  var bar = document.createElement('div');
+  bar.className = 'listen-text';
+  bar.innerHTML = '<button type="button" class="btn btn-outline">🔊 Listen to the text</button>'
+    + '<button type="button" class="btn btn-outline" hidden>Start again</button>';
+  box.parentNode.insertBefore(bar, box);
+  var main = bar.children[0], again = bar.children[1];
+
+  function label(text) { main.textContent = text; again.hidden = i === 0; }
+  function pause() {
+    if (!current) return;
+    run++; current = null;          // run: late events from a cancelled sentence are ignored
+    window.speechSynthesis.cancel();
+    label('▶ Go on listening');
+  }
+  function next(r) {
+    if (r !== run) return;
+    if (i >= parts.length) { i = 0; current = null; label('🔊 Listen to the text'); return; }
+    current = eolUtterance(parts[i]);   // kept in a variable: Chrome can lose onend otherwise
+    current.onend = function() { if (r === run) { i++; next(r); } };
+    current.onerror = function() { if (r === run) pause(); };
+    window.speechSynthesis.speak(current);
+  }
+  function play() {
+    window.speechSynthesis.cancel();
+    eolPauseText = pause;
+    var header = document.querySelector('.app-header');
+    bar.style.top = (header ? header.offsetHeight : 0) + 'px';   // stays in view under the sticky header
+    run++; next(run);
+    label('⏸ Pause');
+  }
+  main.onclick = function() { if (current) pause(); else play(); };
+  again.onclick = function() { i = 0; play(); main.focus(); };
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  if (!eolCanSpeak()) return;
+  Array.prototype.forEach.call(document.querySelectorAll('.reading-text[data-listen]'), eolListenText);
+  window.addEventListener('pagehide', function() { eolPauseText(); });
 });
 
 function initListening(elementId, script, opts) {
