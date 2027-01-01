@@ -8,11 +8,12 @@
 
 ## 1. Hard rules (never violate)
 
-- **Never** commit secrets, credentials, or `.env` files. Webhook URLs, the Apps Script
-  URL and `TEACHER_EMAIL` are documented constants in `CLAUDE.md` — use them exactly,
-  never invent or modify endpoints.
-- **Never** push directly to `main`. AI work = branch → PR → CI → Claude review →
-  merge by Shaun, or by Claude when Shaun asks. Nothing reaches `main` without a green build graph AND a Claude review.
+- **Never** commit secrets, credentials, or `.env` files. Webhook URLs and the Apps
+  Script URL are documented in `docs/claude-reference/submission-routing.md`, `TEACHER_EMAIL`
+  in `CLAUDE.md` — use them exactly, never invent or modify endpoints.
+- **Never** push directly to `main`. AI work = branch → PR → green CI → Claude review →
+  merge by Shaun, or by Claude when Shaun asks. One exception: an item-fixes PR labelled
+  `low-risk` may auto-merge without a review (`CLAUDE.md` rule 6).
 - **English-only task content.** Gymnasium pages (`7g/8g/9g/10g`) never contain German;
   Oberschule pages contain German only when the issue explicitly asks. University (`uni-`)
   pages contain no German at all. (Exempt by design:
@@ -36,7 +37,7 @@
 ```js
 var UNIT          = '<prefix>-<topic-slug>';  // kebab-case, must equal the filename slug
 var TOTAL_STEPS   = N;                        // number of exercise sections + 1
-var SHEET_URL     = '<year-correct webhook>'; // Y7/Y8 → Year-7 Make webhook; Y9/Y10/MSA → Year-9 (see CLAUDE.md)
+var SHEET_URL     = '<year-correct webhook>'; // Y7/Y8 → Year-7 Make webhook; Y9/Y10/MSA → Year-9 (see docs/claude-reference/submission-routing.md)
 var TEACHER_EMAIL = 'learn@englishonline.training';
 ```
 
