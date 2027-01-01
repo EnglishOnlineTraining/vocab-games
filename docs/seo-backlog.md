@@ -1099,7 +1099,7 @@ handled elsewhere.
 
 ### Tier 34 — Keyword targets after the January Ahrefs alert (2027-01-01) · Shaun + CC
 Source: Ahrefs "new keywords" email, 1 Jan 2027 (Germany): 3 keywords, all post 2032, volumes 50, 0 and 0. Checked
-against `docs/gsc-data/2026-12-06/`, the Bing export, the WordPress post list and five web searches for who ranks.
+against `docs/gsc-data/2026-12-06/`, the Bing export, the WordPress post list and ten web searches.
 
 **What the alert misses.** In the 28 days to 4 Dec, post 2032 had 1,800 Google impressions and 7 clicks at position 11.1.
 Ahrefs volume understates demand here; position is the limit. Use Search Console to judge pages we already have.
