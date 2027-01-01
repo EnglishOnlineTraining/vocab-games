@@ -146,7 +146,9 @@
 :root body .word-bank strong{font-size:1.0625rem;text-transform:none;letter-spacing:0;color:var(--fg)}
 :root body .word-bank span{background:var(--bg);color:var(--fg);font-size:1rem;padding:5px 10px}
 /* phones: copy of the word bank under the question being typed (exercise.js) */
-:root body .word-bank-near{margin:8px 0 16px;padding:8px;line-height:1.6}
+:root body .word-bank-near{margin:4px 0 16px;padding:8px;line-height:1.5}
+:root body .word-bank-near strong{display:none}
+:root body:has(.word-bank-near) :is(.bar,.app-header){position:relative}   /* room for the question; the iPhone hides it while typing anyway */
 :root body .word-bank-near span{margin:2px 0;padding:2px 6px}
 @media (max-width:640px){:root body .gap-inline{font-size:1.0625rem}}   /* under 16px the iPhone zooms in on focus */
 @media (min-width:641px),print{:root body .word-bank-near{display:none}}
