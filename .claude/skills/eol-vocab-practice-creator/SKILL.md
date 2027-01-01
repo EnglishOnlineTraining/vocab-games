@@ -54,6 +54,12 @@ Rules 2 and 3 are what make the page trustworthy: a student who scores well here
 
 ---
 
+## Learning design and access
+
+Apply the nine learning-design rules (`docs/learning-design-checks.md`; short list in `CLAUDE.md`) while
+you build. Before you hand over, go through them once more and tell Shaun which ones do not fit and why.
+For rule 9, test it: use the page with the keyboard only, at 320 px wide, and with one spelling slip.
+
 ## Step 1 — Settle these before writing content
 
 Ask only what you cannot reasonably infer:

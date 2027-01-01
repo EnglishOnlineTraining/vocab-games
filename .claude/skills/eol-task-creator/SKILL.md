@@ -132,7 +132,7 @@ Read `_template.html` (repo root) and replace every `TODO`.
 
 ### Step 4 — Apply learning design
 
-While building, apply these rules. They're based on evidence (retrieval practice, spacing, multimedia). Treat them as requirements. If one can't be met, tell Shaun why.
+While building, apply these rules. They're based on evidence (retrieval practice, spacing, multimedia). Treat them as requirements. If one can't be met, tell Shaun why. This is a short copy: if it differs from `docs/learning-design-checks.md`, that file is right.
 
 **1. Start with retrieval.** The first exercise begins with an optional recall prompt *before* any new text: "Write two things you already know about volcanoes." Include it in save/restore/payload, but NOT in validation or scoring. Recall strengthens memory.
 
@@ -144,7 +144,7 @@ While building, apply these rules. They're based on evidence (retrieval practice
 
 **5. Bold the target language.** In reading texts, bold the target structure on its first two or three occurrences. Bold nothing else.
 
-**6. No repetition.** Instructions appear once: either in the subtitle or in the labels, never both. If a text is played as audio, don't display the same words on screen—put transcripts *after* the listening task.
+**6. No repetition.** Instructions appear once: either in the subtitle or in the labels, never both. In a listening *task*, show the transcript only after the task. A Listen button next to a reading text is not repetition: keep the text on the screen.
 
 **7. Concrete writing prompts.** Free-write asks for a specific situation and audience: "Write to your exchange partner explaining why you missed the trip"—not "Write about X."
 
