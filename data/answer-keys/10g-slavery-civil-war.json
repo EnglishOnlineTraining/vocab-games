@@ -170,11 +170,11 @@
      "why": "A specific past year takes the simple past: ‘won’."
     },
     "g4": {
-     "correct": "had become",
+     "correct": "had won",
      "accept": [
-      "had become"
+      "had won"
      ],
-     "label": "4. The states left after Lincoln ___ president (become)",
+     "label": "4. The first states left after Lincoln ___ the election (win)",
      "why": "‘After’ + past perfect shows one action completed before another past action."
     },
     "g5": {

@@ -2662,9 +2662,9 @@
      "why": "‘In 1973’ is a finished, specific past time, so the simple past ‘joined’ is used."
     },
     "g3": {
-     "label": "3. Many students ___ abroad",
+     "label": "3. Many students ___ abroad since the first exchange programmes began.",
      "correct": "have studied",
-     "why": "The ongoing relevance of exchange programmes calls for the present perfect ‘have studied’."
+     "why": "‘Since’ + a starting point needs the present perfect: ‘have studied’."
     },
     "g4": {
      "label": "4. In 2016, the British people ___",
@@ -4630,8 +4630,8 @@
      "why": "A specific past year takes the simple past: ‘won’."
     },
     "g4": {
-     "label": "4. The states left after Lincoln ___ president (become)",
-     "correct": "had become",
+     "label": "4. The first states left after Lincoln ___ the election (win)",
+     "correct": "had won",
      "why": "‘After’ + past perfect shows one action completed before another past action."
     },
     "g5": {
@@ -11528,9 +11528,9 @@
      "why": "To be released from prison means to be set free."
     },
     "g5": {
-     "label": "5 — eleven official ___",
+     "label": "5 — twelve official ___",
      "correct": "languages",
-     "why": "South Africa has eleven official languages, among them English, Zulu and Afrikaans."
+     "why": "South Africa has twelve official languages, among them English, Zulu and, since 2023, South African Sign Language."
     },
     "g6": {
      "label": "6 — a peaceful ___",
@@ -14785,8 +14785,8 @@
     },
     "g4": {
      "label": "4. ___ learn in French",
-     "correct": "don't have to",
-     "why": "Parents can choose, so French is not necessary: 'don't have to'."
+     "correct": "have to",
+     "why": "The law says that most children in Quebec learn in French, so it is necessary: 'have to'."
     },
     "g5": {
      "label": "5. ___ respect the code of conduct",
@@ -15506,7 +15506,7 @@
     "g1": {
      "label": "1. ___ discrimination in sport should be everyone's responsibility, not just the referee's.",
      "correct": "Reporting",
-     "why": "A gerund can act as the subject of a sentence — \"Reporting\" (not the base form \"Report\" or the infinitive \"To report\") is the standard subject form here."
+     "why": "The -ing form (gerund) can be the subject of a sentence: \"Reporting discrimination …\"."
     },
     "g2": {
      "label": "2. The whole team is committed to ___ against racism at every match.",
@@ -15526,7 +15526,7 @@
     "g5": {
      "label": "5. ___ up against injustice takes real courage, especially in front of a crowd.",
      "correct": "Standing",
-     "why": "As the subject of the sentence, the -ing form is needed — \"Standing up\", not the base form \"Stand\" or the infinitive \"To stand\"."
+     "why": "The -ing form (gerund) can be the subject of a sentence: \"Standing up against injustice …\"."
     },
     "g6": {
      "label": "6. After ___ the incident, the referee spoke to both team captains.",
@@ -15560,7 +15560,7 @@
     "g3": {
      "label": "3. Many fans can't stand ___ (see) racist abuse go unpunished.",
      "correct": "seeing",
-     "why": "\"Can't stand\" behaves like other feeling verbs (enjoy, hate) and is followed by a gerund — \"seeing\", not the infinitive \"to see\"."
+     "why": "\"Can't stand\" is followed by the -ing form without \"to\": can't stand seeing."
     },
     "g4": {
      "label": "4. The club decided ___ (introduce) a stronger reporting system after the incident.",
@@ -22149,8 +22149,12 @@
     },
     "g3": {
      "label": "2. While we ___ (plan) our pitch…",
-     "correct": "were planning",
-     "why": "After while, the longer action in progress takes the past continuous."
+     "correct": "were planning / planned",
+     "accept": [
+      "were planning",
+      "planned"
+     ],
+     "why": "Both work after while: the past continuous stresses the longer action, the past simple is also fine."
     },
     "g4": {
      "label": "2. … the internet ___ (stop).",
@@ -22159,8 +22163,12 @@
     },
     "g5": {
      "label": "3. While she ___ (check) her phone…",
-     "correct": "was checking",
-     "why": "After while, the longer action in progress takes the past continuous."
+     "correct": "was checking / checked",
+     "accept": [
+      "was checking",
+      "checked"
+     ],
+     "why": "Both work after while: the past continuous stresses the longer action, the past simple is also fine."
     },
     "g6": {
      "label": "3. … the lecturer ___ (give) the deadline.",
@@ -24761,7 +24769,7 @@
      "why": "For one success in the past, use \"was able to\". \"Could\" is for general ability."
     },
     "g4": {
-     "label": "4. Last year the farm helpers ___ wear shorts. The boss said it was too hot for trousers.",
+     "label": "4. Last year the farm helpers ___ wear shorts. The boss said that was fine.",
      "correct": "were allowed to",
      "why": "\"Were allowed to\" is the past of \"may\". The boss gave permission."
     },

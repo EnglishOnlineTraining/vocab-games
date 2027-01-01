@@ -100,12 +100,12 @@
      "why": "Being late is not allowed — a prohibition takes 'mustn't'."
     },
     "g4": {
-     "correct": "don't have to",
+     "correct": "have to",
      "accept": [
-      "don't have to"
+      "have to"
      ],
      "label": "4. ___ learn in French",
-     "why": "Parents can choose, so French is not necessary: 'don't have to'."
+     "why": "The law says that most children in Quebec learn in French, so it is necessary: 'have to'."
     },
     "g5": {
      "correct": "must",
