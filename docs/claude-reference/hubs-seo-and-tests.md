@@ -165,6 +165,11 @@ them to its word list and to the feedback after each answer, never before an ans
 typing round (that would turn it into dictation). Hidden (`html.no-voices`) when the device
 has no voice. Covered by `tests/listen-buttons.spec.js`.
 
+**🔊 Listen to the text** (experiment, added 2027-01-01, one page: `9c-plastic-pollution`). Add
+`data-listen` to a `.reading-text` and `exercise.js` puts a listen / pause / go on button above it.
+Practice texts only, never a test of reading. Hidden when the device has no English voice. Nothing
+is counted or sent. Covered by `tests/listen-text.spec.js`. Ask Shaun before adding it to more pages.
+
 `tests/exam-pages.spec.js` sits every test through to submission with fixed random and a
 paused clock and compares what it sends (sheet, email, copy) against a recorded copy, so a
 change to `exam.js` that alters a test's submission fails there. It also covers the dyslexia
