@@ -7467,9 +7467,9 @@
    "prefix": "exA-",
    "gaps": {
     "g1": {
-     "label": "1. Companies must obtain:",
-     "correct": "Explicit consent",
-     "why": "The text says companies must obtain explicit consent before collecting data."
+     "label": "1. Companies must have:",
+     "correct": "A legal reason",
+     "why": "The text says companies must have a legal reason before they collect data. Consent is one legal reason."
     },
     "g2": {
      "label": "2. Time to report a data breach?",
@@ -7487,9 +7487,9 @@
    "prefix": "exB-",
    "gaps": {
     "g1": {
-     "label": "1. Companies ___ collect data without consent",
+     "label": "1. Companies ___ collect data without a legal reason",
      "correct": "must not",
-     "why": "‘Must not’ expresses a prohibition — collecting data without consent is forbidden."
+     "why": "‘Must not’ expresses a prohibition — collecting data without a legal reason is forbidden."
     },
     "g2": {
      "label": "2. Organizations ___ implement security measures",
@@ -10188,8 +10188,8 @@
     },
     "g5": {
      "label": "5. Users ___ from 40% to 65%",
-     "correct": "almost doubled",
-     "why": "The text describes this large increase as the users nearly doubling."
+     "correct": "rose sharply",
+     "why": "‘Rose sharply’ describes a large, fast increase: from 40% to 65%."
     },
     "g6": {
      "label": "6. Mobile access ___ during this period",

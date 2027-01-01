@@ -6,12 +6,12 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "Explicit consent",
+     "correct": "A legal reason",
      "accept": [
-      "Explicit consent"
+      "A legal reason"
      ],
-     "label": "1. Companies must obtain:",
-     "why": "The text says companies must obtain explicit consent before collecting data."
+     "label": "1. Companies must have:",
+     "why": "The text says companies must have a legal reason before they collect data. Consent is one legal reason."
     },
     "g2": {
      "correct": "72 hours",
@@ -40,8 +40,8 @@
      "accept": [
       "must not"
      ],
-     "label": "1. Companies ___ collect data without consent",
-     "why": "‘Must not’ expresses a prohibition — collecting data without consent is forbidden."
+     "label": "1. Companies ___ collect data without a legal reason",
+     "why": "‘Must not’ expresses a prohibition — collecting data without a legal reason is forbidden."
     },
     "g2": {
      "correct": "must",
