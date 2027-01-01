@@ -26,6 +26,7 @@ Condensed 2026-11-15: sections A–C are done (full tables: `git show dda0f4a1:d
 
 ## Done
 
+- **P1. Start is on the first phone screen again (2027-01-01):** the film title area had pushed it to about 1,130px on a 844px screen. Smaller title area, and the exercise overview now follows the name form on phones (`film.css`). Test: `tests/dyslexia-start-position.spec.js`. Pages with an extra card before the form still start lower.
 - **P2. WordPress hero buttons to the activities site (checked live 2026-12-23):** the homepage hero buttons "Free exercises →" and "Browse exercises →" link to `https://activities.englishonline.training/`; the menu keeps `/activities/`. The date and approval of the change are not recorded in this file (proposal: PR #430, `docs/wp-hero-button-proposal.md`).
 - **P1. "Search all exercises" lands on the search box (e31acfa6, 2026-11-30):** `index.html` links `activities.html#hub-q`; it was 971px down under three promo cards (page 36,549px).
 - **P2. Jump links on class hubs (#459, 2026-11-30):** chip row under the count, one per heading, built in `build-category-hubs.js`; none on ungrouped hubs.

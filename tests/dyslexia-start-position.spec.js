@@ -58,3 +58,17 @@ test.describe('Start button position at 375px', () => {
     expect(new Set(lefts).size).toBe(2);
   });
 });
+
+// The film title area pushed Start to about 1,130px on a phone with an 844px screen (2027-01-01).
+test.describe('Start button on the first phone screen', () => {
+  test.use({ viewport: { width: 390, height: 844 } });
+  for (const file of ['7g-british-food', 'msa-c-sports-day', 'be-job-interviews', 'uni-hedging-language', 'esl-participle-clauses']) {
+    test(`${file}: all of Start is visible and the overview follows it`, async ({ page }) => {
+      await page.goto(`/${file}.html`);
+      const start = await page.locator('#step-0 button.btn-gold').first().boundingBox();
+      expect(start.y + start.height).toBeLessThanOrEqual(844);
+      const overview = await page.locator('#step-0 .exercise-overview').boundingBox();
+      expect(overview.y).toBeGreaterThan(start.y);
+    });
+  }
+});
