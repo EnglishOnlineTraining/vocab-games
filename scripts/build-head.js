@@ -1198,7 +1198,7 @@ function introBlock(file, html) {
     // First reading paragraph with no gap in it (a gap would leave a stray number or blank in the quote).
     const rt = html.match(/<div\b[^>]*class="[^"]*\breading-text\b[^"]*"[^>]*>([\s\S]*?)<\/div>/i);
     const para = rt && (rt[1].match(/<p\b[^>]*>[\s\S]*?<\/p>/gi) || []).find((x) => !/<select|<input|<textarea|_{2,}/i.test(x) && wordCount(plainText(x)) >= 15);
-    if (para) excerpt = plainText(para);
+    if (para) excerpt = plainText(para.replace(/^(<p\b[^>]*>\s*)<(b|strong)\b[^>]*>\s*[A-Z]\s*<\/\2>/i, '$1'));   // drop a paragraph label ("A")
   }
   const unit = path.basename(file, '.html');
   const nExpl = Object.values(explanations[unit] || {}).reduce((n, sec) => n + Object.keys(sec.gaps || {}).length, 0);

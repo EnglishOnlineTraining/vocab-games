@@ -2276,3 +2276,34 @@ document.addEventListener('DOMContentLoaded', function() {
       .catch(function() {});
   }
 });
+
+/* ── Word bank next to a typed gap (phones) ──
+   On a phone the word bank scrolls away, and the iPhone keyboard also pushes sticky headers out of view.
+   So a copy sits directly under the question being answered. The original stays where it is. */
+document.addEventListener('focusin', function(e) {
+  var inp = e.target, GAPS = 'input[type="text"]';
+  if (!inp.matches(GAPS) || !window.matchMedia('(max-width:640px)').matches) return;
+  var step = inp.closest('.step'), bank = step && step.querySelector('.word-bank:not(.word-bank-near)');
+  if (!bank || bank.contains(inp)) return;
+  var block = inp;   // climb to the whole question: the largest box with no other question and no word bank in it
+  while (block.parentNode !== step && !block.parentNode.contains(bank) &&
+         (block === inp || /^(inline|contents)/.test(getComputedStyle(block).display) ||
+          block.parentNode.querySelectorAll(GAPS).length === block.querySelectorAll(GAPS).length)) block = block.parentNode;
+  var before = inp.getBoundingClientRect().top, old = document.querySelector('.word-bank-near');
+  if (old) old.remove();
+  var near = bank.cloneNode(true);
+  near.classList.add('word-bank-near');
+  near.setAttribute('aria-hidden', 'true');   // screen readers already have the original
+  near.removeAttribute('id');
+  near.querySelectorAll('[id]').forEach(function(x) { x.removeAttribute('id'); });
+  block.after(near);
+  window.scrollBy({ top: inp.getBoundingClientRect().top - before, behavior: 'instant' });   // the gap must not jump
+});
+// The keyboard has opened: scroll so the copy is above it, but keep the gap itself in view.
+if (window.visualViewport) visualViewport.addEventListener('resize', function() {
+  var near = document.querySelector('.word-bank-near'), inp = document.activeElement;
+  if (!near || !inp || inp.tagName !== 'INPUT' || !near.offsetHeight) return;
+  var v = visualViewport, over = near.getBoundingClientRect().bottom + 56 - (v.offsetTop + v.height);   // 56: iPhone's floating keyboard buttons
+  var room = inp.getBoundingClientRect().top - v.offsetTop - 80;   // 80: page header
+  if (over > 0 && room > 0) window.scrollBy(0, Math.min(over, room));
+});
