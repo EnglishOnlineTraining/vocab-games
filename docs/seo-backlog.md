@@ -5,7 +5,7 @@ as a new tier at the end, plus a line in "Priorities". Owners: **CC** = Claude C
 WordPress.com MCP); **Shaun** = decision, WP-admin or console UI. "Rule N" = `CLAUDE.md` rule N.
 Tier numbers are cited from code comments and other docs, so they never change. Other areas
 (content and WordPress, engineering, UX, agents) have their own files; `docs/backlog.md` is the
-index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-24.**_
+index and holds the cross-area top items and the rules for every backlog. **Last reviewed 2026-12-24; Tier 34 and its priority rows added 2027-01-01.**_
 
 _Condensed 2026-11-15: done items keep one line each; the full history (dated re-checks, evidence
 tables, run notes) is in git at commit `1c68c944` (`git show 1c68c944:docs/seo-backlog.md`).
@@ -44,6 +44,9 @@ Update this table whenever a re-measure date is set, moved, or met. Status: `Pen
 | 2027-01-06 | Check that Google has indexed page 860 (indexing requested 2026-12-30) | 33 | Pending |
 | 2027-01-10 | Easter English lesson for teachers falls due in the blog loop (drafted by the 13 Jan run) | 33 | Pending |
 | 2027-01-16 and 01-29 | Six-week holds end: past progressive (16 Jan); 2032, 1167, 2559 (29 Jan) | 33 | Pending |
+| 2027-02-08 – 02-14 | Two free publishing slots (rule 12): "Sprachniveau Englisch Abitur" post and, if the results check passes, one "Englisch Abitur 2027 + state" test page | 34 | Pending |
+| 2027-02-16 | St Patrick's Day English lesson live by this date (the day is 17 March) | 34 | Pending |
+| 2027-04-05 | Read-out of the Tier 34 pages, 8 weeks after publishing | 34 | Pending |
 
 ### P1 — highest value, do next
 
@@ -57,6 +60,7 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 2 | **More links from other sites to `activities.`** (4teachers, LinkedIn, Bildungsserver exist; check which pages they hit, then add more; candidate list in 19.3) | Blocked: Shaun [S] | Pick targets from `docs/backlink-candidates-2026-11.md` | Shaun | 19.3 |
 | 4 | **WordPress Organization node still shows the retired `englishonlinetraining@pm.me`** (rule 3), the old name and `?isSelfProfile=true` on LinkedIn. Find where the node is set and enter the `scripts/schema.js` values | Partly done: ✅ 2026-12-20 name, description and LinkedIn `sameAs` live (curl 2026-12-24); email already `learn@`. Open: `@type` is still `Organization`, no phone or street on the homepage node | Decide whether type, phone and street are still wanted | Shaun | 8 A2, 19b.4 |
 | 5 | `[QW]` **Keep the Abitur cluster growing**: it is the best-clicked and most-cited group. Next: vocabulary guides for the other three themes; more MSA pages from queries that land | Open | Shaun picks from the ranked list (Tier 17.4); CC drafts | Shaun picks, CC drafts | 17.4, 22 |
+| 26 | `[QW]` **New post: "Sprachniveau Englisch Abitur"** (German; students and parents). Over 100 searches a month in Germany for each of two word orders, difficulty "Easy" (Ahrefs free tool, Oct 2026); no page of ours covers it | Open | CC drafts; publish in the week of 8 Feb | Shaun: OK, money page | 34.1 |
 | 6 | `[QW]` **Snippet and repoint rewrites after the freeze** (12-05; **drafted 2026-11-23, PR #428**: `docs/wp-pending-edits-2026-12-05-snippets.md` for 2032, 965, 1659): Zusammenfassung 2032 (pos 9.8), Abitur 2027 Änderungen 2520 (6.1, not frozen: can go now), business verbs 965, the presentation-alternatives post 1659 (Bing: 142 impr, 1 click). Run the fresh export through `search-opportunities.js --csv` first | ✅ Done: 2032 and 965 title/meta 2026-12-05 (PR #510); 1659 title 12-06, content 12-14 (PR #545); 2520 live (curl 12-24); 2032 lead, facts and CTA 12-18 | Repoint pass is in the January Search Console pull (12.8) | None | 12.8, 19, 21 |
 
 ### P2 — worth doing, waits on a decision
@@ -76,6 +80,8 @@ _2026-11-19 drafts (read-only, nothing applied; PR #419): WP→activities links 
 | 23 | ✅ Core update read-out (done 2026-12-11, PR #529, `docs/core-update-readout-2026-12.md`; page by page, rewrite not delete); AI-features inclusion setting (done, 28.1); visible author line on exercise pages (done 2026-12-02, PR #485) | Done | None | None | 28 |
 | 24 | `[QW]` November report follow-ups: snippet rewrites for the low-CTR pages, "bad email examples" PDF, 2023-post redirects, duplicate-URL and 404 redirects, activities site audit items | ✅ Done: snippets 12-05 and 12-18, bad-email PDF, 2023 posts (860, 842) live 12-18 (curl 12-24) | Re-measure CTR after 3 Jan | None | 29 |
 | 25 | `[QW]` **Brave Search URL submissions, batch 2** (first 5 hubs sent by Shaun 2026-12-05). Brave is an independent index used by AI assistants; Claude has no referrals yet | ✅ 2026-12-22: Shaun submitted the 9 URLs and checked `site:` (per dashboard, 2026-12-22) | None | None | 31 |
+| 27 | `[QW]` **Test one "Englisch Abitur 2027 + state" page.** The 2026 versions for Bayern, NRW, BW and Niedersachsen each showed over 100 searches a month (Oct 2026). Who ranks is not checked yet | Open | CC checks the Google results for the four states, then proposes one or none | Shaun picks the state | 34.2 |
+| 28 | **St Patrick's Day English lesson** for teachers (lesson page, outside the rule 12 cap) | Open | CC drafts; live by 16 Feb | Shaun: OK | 34.3 |
 
 ### P3 — parked (low value now, or blocked)
 
@@ -1090,3 +1096,37 @@ handled elsewhere.
 4. **Next refresh candidates · CC, loop.** Past progressive (1097) from 16 Jan: "past progressive examples" is at
    27.8 over 28 days against 35.3 over 90. Then 2032 from 29 Jan for the "Zeitform" questions (48 impressions in
    28 days, positions 9–12).
+
+### Tier 34 — Keyword targets after the January Ahrefs alert (2027-01-01) · Shaun + CC
+Source: Ahrefs "new keywords" email, 1 Jan 2027 (Germany): 3 keywords, all post 2032, volumes 50, 0 and 0. Checked
+against `docs/gsc-data/2026-12-06/`, the Bing export, the WordPress post list and five web searches for who ranks.
+
+**What the alert misses.** In the 28 days to 4 Dec, post 2032 had 1,800 Google impressions and 7 clicks at position 11.1.
+Ahrefs volume understates demand here; position is the limit. Use Search Console to judge pages we already have.
+
+**Limits.** No fresh volumes: the Ahrefs plan blocks keyword data, and its free tool repeated its human check. The
+volumes below are from Shaun's Oct 2026 lookup, which gives only "over 100" or "under 100". The web searches are not
+Google's own order, so check Google before drafting.
+
+1. **"Sprachniveau Englisch Abitur" · CC drafts, Shaun OKs (P1 #26).** Results are mostly single university pages, each
+   with its own rule, plus Cambridge and Studyflix; no clear guide seen. Content: which level (GK and LK), where it
+   stands on the certificate, why universities ask for different proof. Link `level-test.html`. Quote primary sources
+   (KMK, Land, university) for every level or points claim. CEFR wording: the certificates section of `CLAUDE.md`.
+   Money page (rule 11): proposed Payhip Kommentar-Training (`payhip.com/b/wXjUl`), Shaun confirms. This topic was
+   planned as a LinkedIn article in Oct 2026: publish it on our site first.
+2. **"Englisch Abitur 2027" + state · one test page (P2 #27).** Post 2520 (Berlin and Brandenburg) had 454 impressions,
+   4 clicks, position 6.7 in the same 28 days. Check first whether searchers want past papers; if so, drop the idea.
+   One page only, no set of near-copies. Money page named before the draft.
+3. **St Patrick's Day lesson · CC drafts, Shaun OKs (P2 #28).** The Advent lesson (2982) had 103 clicks from 570
+   impressions to 4 Dec, the most of any page. British Council, Twinkl and onestopenglish rank for this one, so
+   build it on one original class activity. Valentine's (3221) is scheduled; Easter is due 10 Jan (Tier 33).
+4. **Post 2032 (Summary): measure only on 29 Jan.** The answers for "Zeitform", "Inhaltsangabe" and a sample summary went
+   live in December, after the export above. Post 2974 (Einleitungssatz) follows on 12 Jan: link the two, and check
+   that they don't compete.
+
+**Publishing slots (rule 12).** January and the week of 1 Feb are full; 15 posts are scheduled to 23 Feb. The first week with
+two free slots is 8–14 Feb. To go earlier, Shaun moves a scheduled post.
+
+**Not adopted.** "business english skills", "englisch lernen online", "simple past": average position 54 to 77, domain
+rating 3.2. New guides for "Bildbeschreibung Englisch" and "Charakterisierung Englisch": Studyflix, StudySmarter and
+Knowunity hold the top results.

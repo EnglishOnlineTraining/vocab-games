@@ -28,6 +28,7 @@ reviews (`gsc-review-*.md`, `repoint-pass-2026-11.md`, `themen-ai-audit-2026-11.
 | 2 | January Search Console pull and re-measures (link pass, repoint pass, template fix, question headings, CTR rewrites) | Due early January, on the Mac | SEO Tiers 12.8, 19, 20, 26, 29.3 |
 | 3 | WordPress Organization node: `@type`, phone and street still not set | Shaun | SEO P1 #4, Tier 8 A2 |
 | 4 | LinkedIn articles: post on 21 Jan and 4 Feb 2027 | Shaun | SEO P2 #16 |
+| 5 | New post "Sprachniveau Englisch Abitur" (added 2027-01-01) | CC drafts; Shaun OKs it and names the money page | SEO P1 #26, Tier 34.1 |
 
 **Blocked / waiting on Shaun:** SEO P1 #2, #4, P2 #16; Content #14; Agents #13, #14, #15; Engineering #20.
 
@@ -39,7 +40,7 @@ Dated checks (24 Nov, 3–5 Dec, the blog queue to 3 Jan) are in the calendar at
 
 | File | Last reviewed |
 |---|---|
-| `seo-backlog.md` | 2026-12-24 |
+| `seo-backlog.md` | 2026-12-24 (Tier 34 added 2027-01-01) |
 | `eol-backlog-plan.md` | 2026-12-24 |
 | `ux-backlog.md` | 2026-12-23 |
 | `agent-backlog.md` | 2026-12-24 |
