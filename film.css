@@ -246,7 +246,13 @@
 @media(max-width:700px){
 /* shallower notches, so they stay clear of the text */
 :root{--academic-cut:polygon(0 0,100% 0,100% 78%,95.5% 78%,95.5% 100%,0 100%);--business-cut:polygon(0 0,95.5% 0,95.5% 20%,100% 20%,100% 100%,0 100%)}
-:root body .welcome-hero{padding-right:6vw}
+:root body .welcome-hero{padding:20px 6vw 34px calc(50vw - 50%);margin-bottom:16px}
+:root body .welcome-hero h1{font-size:1.875rem}
+:root body .welcome-sub{margin-top:10px;line-height:1.45}
+/* Start belongs on the first screen: the exercise overview follows the name form here, not before it */
+:root body .step.active>.step-inner:has(>.welcome-hero){display:flex;flex-direction:column}
+:root body .step-inner>.exercise-overview{order:1}
+:root body .step-inner>:is(.eol-intro,.qo-box,.related-ex){order:2}
 /* the logo and the two links for grown-ups on the first row, the four sections on the second */
 :root body .bar{position:static;flex-wrap:wrap;gap:0 4px;padding:4px 12px 6px}
 :root body .bar .logo{margin-right:auto}
