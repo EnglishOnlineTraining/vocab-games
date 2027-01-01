@@ -2279,7 +2279,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 /* ── Word bank next to a typed gap (phones) ──
    On a phone the word bank scrolls away, and the iPhone keyboard also pushes sticky headers out of view.
-   So a copy sits directly under the question being answered. The original stays where it is. */
+   So a compact copy sits directly under the question being answered. The original stays where it is. */
 document.addEventListener('focusin', function(e) {
   var inp = e.target, GAPS = 'input[type="text"]';
   if (!inp.matches(GAPS) || !window.matchMedia('(max-width:640px)').matches) return;
@@ -2289,21 +2289,40 @@ document.addEventListener('focusin', function(e) {
   while (block.parentNode !== step && !block.parentNode.contains(bank) &&
          (block === inp || /^(inline|contents)/.test(getComputedStyle(block).display) ||
           block.parentNode.querySelectorAll(GAPS).length === block.querySelectorAll(GAPS).length)) block = block.parentNode;
-  var before = inp.getBoundingClientRect().top, old = document.querySelector('.word-bank-near');
+  var near = bank.cloneNode(true), old = document.querySelector('.word-bank-near');
   if (old) old.remove();
-  var near = bank.cloneNode(true);
   near.classList.add('word-bank-near');
   near.setAttribute('aria-hidden', 'true');   // screen readers already have the original
   near.removeAttribute('id');
   near.querySelectorAll('[id]').forEach(function(x) { x.removeAttribute('id'); });
   block.after(near);
-  window.scrollBy({ top: inp.getBoundingClientRect().top - before, behavior: 'instant' });   // the gap must not jump
+  eolCalm = { block: block, inp: inp };
+  eolCalmScroll('instant');
+  eolCalmWait(500);
 });
-// The keyboard has opened: scroll so the copy is above it, but keep the gap itself in view.
-if (window.visualViewport) visualViewport.addEventListener('resize', function() {
-  var near = document.querySelector('.word-bank-near'), inp = document.activeElement;
-  if (!near || !inp || inp.tagName !== 'INPUT' || !near.offsetHeight) return;
-  var v = visualViewport, over = near.getBoundingClientRect().bottom + 56 - (v.offsetTop + v.height);   // 56: iPhone's floating keyboard buttons
-  var room = inp.getBoundingClientRect().top - v.offsetTop - 80;   // 80: page header
-  if (over > 0 && room > 0) window.scrollBy(0, Math.min(over, room));
+
+// One calm movement: the question always goes to the top of the visible area, its words directly below.
+// The iPhone also scrolls by itself while the keyboard opens. Never scroll during that (Shaun, 2027-01-01: the
+// two movements added up and hid the gap). Wait until the screen is still, then correct only if something is hidden.
+var eolCalm = null, eolCalmTimer;
+function eolCalmScroll(behavior) {
+  var v = window.visualViewport, top = v ? v.offsetTop : 0, gap = eolCalm.inp.getBoundingClientRect();
+  var start = Math.max(eolCalm.block.getBoundingClientRect().top, gap.top - 220);   // a very long question: keep the gap in view
+  window.scrollBy({ top: start - top - 8, behavior: behavior });
+}
+function eolCalmWait(ms) {
+  clearTimeout(eolCalmTimer);
+  eolCalmTimer = setTimeout(function() {
+    var c = eolCalm, near = document.querySelector('.word-bank-near');
+    if (!c || !near || document.activeElement !== c.inp) return;
+    var v = window.visualViewport, top = v ? v.offsetTop : 0, bottom = top + (v ? v.height : innerHeight) - 66;   // 66: the iPhone's floating keyboard buttons
+    if (c.block.getBoundingClientRect().top < top || near.getBoundingClientRect().bottom > bottom) {
+      eolCalmScroll(window.matchMedia('(prefers-reduced-motion:reduce)').matches ? 'instant' : 'smooth');
+    }
+    eolCalm = null;   // once per gap: after this the page moves only when the student moves it
+  }, ms);
+}
+if (window.visualViewport) ['resize', 'scroll'].forEach(function(t) {
+  visualViewport.addEventListener(t, function() { if (eolCalm) eolCalmWait(200); });
 });
+document.addEventListener('touchmove', function() { eolCalm = null; }, { passive: true });
