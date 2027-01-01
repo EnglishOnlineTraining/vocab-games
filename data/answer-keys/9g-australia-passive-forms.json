@@ -25,10 +25,11 @@
     "g3": {
      "correct": "have been informed",
      "accept": [
-      "have been informed"
+      "have been informed",
+      "were informed"
      ],
      "label": "3 — his parents ___ (inform)",
-     "why": "No past time is given and the news still matters now, so the present perfect passive fits."
+     "why": "No past time is given and the news still matters now, so the present perfect passive fits. The simple past 'were informed' is right too."
     },
     "g4": {
      "correct": "was called off",

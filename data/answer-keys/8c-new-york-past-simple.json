@@ -547,10 +547,11 @@
     "g2": {
      "correct": "Ben didn't like the subway.",
      "accept": [
-      "Ben didn't like the subway."
+      "Ben didn't like the subway.",
+      "Ben did not like the subway."
      ],
      "label": "2. Ben doesn't like the subway.",
-     "why": "doesn't → didn't; the verb stays in the base form."
+     "why": "doesn't → didn't (or did not); the verb stays in the base form."
     },
     "g3": {
      "correct": "Did you take photos in the park?",
@@ -579,10 +580,11 @@
     "g6": {
      "correct": "We didn't see the Empire State Building.",
      "accept": [
-      "We didn't see the Empire State Building."
+      "We didn't see the Empire State Building.",
+      "We did not see the Empire State Building."
      ],
      "label": "6. We don't see the Empire State Building.",
-     "why": "don't → didn't; the verb stays in the base form."
+     "why": "don't → didn't (or did not); the verb stays in the base form."
     }
    },
    "typed": true

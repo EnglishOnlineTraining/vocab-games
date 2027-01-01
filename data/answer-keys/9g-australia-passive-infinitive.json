@@ -151,10 +151,12 @@
     "g1": {
      "correct": "was just told",
      "accept": [
-      "was just told"
+      "was just told",
+      "have just been told",
+      "'ve just been told"
      ],
      "label": "1. You won't believe what I ___ (just / tell)",
-     "why": "Past passive: was + told, with 'just' after the auxiliary."
+     "why": "Passive with 'just' after the first auxiliary: was just told. The present perfect 'have just been told' also fits, because it is fresh news."
     },
     "g2": {
      "correct": "was last seen",
@@ -197,10 +199,12 @@
     "g6": {
      "correct": "were told",
      "accept": [
-      "were told"
+      "were told",
+      "had been told",
+      "'d been told"
      ],
      "label": "6. What we ___ (tell) at the hostel",
-     "why": "Past passive with 'we': were + past participle."
+     "why": "Past passive with 'we': were + past participle. 'had been told' also fits: the advice came before the tour."
     },
     "g7": {
      "correct": "was told",

@@ -132,10 +132,12 @@
     "g1": {
      "correct": "was warned",
      "accept": [
-      "was warned"
+      "was warned",
+      "had been warned",
+      "'d been warned"
      ],
      "label": "Jim ___ (warn) of the dangers before he left.",
-     "why": "Simple past passive: the warning happened before he left. was + past participle."
+     "why": "Simple past passive: was + past participle. 'had been warned' also fits, because the warning came before he left."
     },
     "g2": {
      "correct": "was told",
@@ -177,10 +179,11 @@
      "correct": "will be put up",
      "accept": [
       "will be put up",
-      "are being put up"
+      "are being put up",
+      "are going to be put up"
      ],
      "label": "More warning signs ___ (put up) soon.",
-     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\"."
+     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\". So does 'are going to be put up'."
     },
     "g7": {
      "correct": "was killed",

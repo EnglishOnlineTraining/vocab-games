@@ -16216,7 +16216,7 @@
     "g3": {
      "label": "3 — his parents ___ (inform)",
      "correct": "have been informed",
-     "why": "No past time is given and the news still matters now, so the present perfect passive fits."
+     "why": "No past time is given and the news still matters now, so the present perfect passive fits. The simple past 'were informed' is right too.", "accept": ["have been informed", "were informed"]
     },
     "g4": {
      "label": "4 — a search ___ (call off) at sunset",
@@ -16550,7 +16550,7 @@
     "g1": {
      "label": "Jim ___ (warn) of the dangers before he left.",
      "correct": "was warned",
-     "why": "Simple past passive: the warning happened before he left. was + past participle."
+     "why": "Simple past passive: was + past participle. 'had been warned' also fits, because the warning came before he left.", "accept": ["was warned", "had been warned", "'d been warned"]
     },
     "g2": {
      "label": "He ___ (tell) that swimming in rock pools can be dangerous.",
@@ -16588,11 +16588,8 @@
     "g6": {
      "label": "More warning signs ___ (put up) soon.",
      "correct": "will be put up",
-     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\".",
-     "accept": [
-      "will be put up",
-      "are being put up"
-     ]
+     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\". So does 'are going to be put up'.",
+     "accept": ["will be put up", "are being put up", "are going to be put up"]
     },
     "g7": {
      "label": "The kid who ___ (kill) by a croc just last week.",
@@ -17885,10 +17882,8 @@
     "g1": {
      "label": "1. You won't believe what I ___ (just / tell)",
      "correct": "was just told",
-     "accept": [
-      "was just told"
-     ],
-     "why": "Past passive: was + told, with 'just' after the auxiliary."
+     "accept": ["was just told", "have just been told", "'ve just been told"],
+     "why": "Passive with 'just' after the first auxiliary: was just told. The present perfect 'have just been told' also fits, because it is fresh news."
     },
     "g2": {
      "label": "2. He ___ (last / see)",
@@ -17931,10 +17926,8 @@
     "g6": {
      "label": "6. What we ___ (tell) at the hostel",
      "correct": "were told",
-     "accept": [
-      "were told"
-     ],
-     "why": "Past passive with 'we': were + past participle."
+     "accept": ["were told", "had been told", "'d been told"],
+     "why": "Past passive with 'we': were + past participle. 'had been told' also fits: the advice came before the tour."
     },
     "g7": {
      "label": "7. I ___ (tell) by the guide",
@@ -24351,10 +24344,8 @@
     "g2": {
      "label": "2. Ben doesn't like the subway.",
      "correct": "Ben didn't like the subway.",
-     "accept": [
-      "Ben didn't like the subway."
-     ],
-     "why": "doesn't → didn't; the verb stays in the base form."
+     "accept": ["Ben didn't like the subway.", "Ben did not like the subway."],
+     "why": "doesn't → didn't (or did not); the verb stays in the base form."
     },
     "g3": {
      "label": "3. Do you take photos in the park?",
@@ -24383,10 +24374,8 @@
     "g6": {
      "label": "6. We don't see the Empire State Building.",
      "correct": "We didn't see the Empire State Building.",
-     "accept": [
-      "We didn't see the Empire State Building."
-     ],
-     "why": "don't → didn't; the verb stays in the base form."
+     "accept": ["We didn't see the Empire State Building.", "We did not see the Empire State Building."],
+     "why": "don't → didn't (or did not); the verb stays in the base form."
     }
    }
   },
