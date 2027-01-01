@@ -113,6 +113,21 @@ A " (provisional)" verdict (10–14 answers since the fix) never adds a lesson o
   Checked by: `verify-exercise.js` (a time phrase at either end, fronted with and without
   the comma). The "by …" agent and the second passive are not checkable: review them.
 
+### 2.6 Design rules (Shaun, 2027-01-01)
+
+For new pages and for any change to how a page looks. They do not ask for a rewrite of old pages.
+Timed tests and printable pages are exempt: they have their own styles and rules.
+
+1. **Start on the first phone screen.** All of the Start button is visible at 390 × 844 px.
+2. **One main button per screen.** Style the other buttons more quietly (`btn-outline`).
+3. **Tap targets.** Buttons, menus and answer options are at least 44 px high; small text links at least 24 px.
+4. **Check three views:** 390 px wide, 1280 px wide, and 390 px with text at 200 %. Nothing scrolls sideways.
+5. **Spacing in new styles:** only 4, 8, 12, 16, 24, 32, 48 and 64 px.
+6. **Large titles:** line height 1.15 or more, so German umlauts do not touch the line above.
+7. **List pages:** the first exercise comes before extra links and long text.
+8. **Colours and fonts come from `film.css`** (sections and colours: `docs/claude-reference/exercise-framework.md`
+   §5e-0). Use movement only when it explains something.
+
 ## 3. Definition of done
 
 - [ ] `node scripts/verify-exercise.js <new-file>.html` — all checks pass
