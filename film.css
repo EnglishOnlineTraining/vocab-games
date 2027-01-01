@@ -39,10 +39,10 @@
 :root body .site-header::after,:root body .site-header .logo{display:none}
 :root body :is(.site-header,.welcome-hero) :is(p,span,a,strong,h1,li,div){color:#141414}
 :root body :is(.site-header,.welcome-hero) h1::before,:root body main.wrap>h1::before{content:var(--sec);display:block;font-size:1.125rem;font-weight:700;letter-spacing:0;line-height:1.4;margin-bottom:10px}
-:root body .site-header h1{font-size:clamp(2.25rem,5.4vw,4.75rem);font-weight:900;letter-spacing:-.045em;line-height:1;margin-block:0;text-wrap:balance;overflow-wrap:break-word}
+:root body .site-header h1{font-size:clamp(2.25rem,5.4vw,4.75rem);font-weight:900;letter-spacing:-.045em;line-height:1.15;margin-block:0;text-wrap:balance;overflow-wrap:break-word}
 :root body .site-header p{font-size:clamp(1.0625rem,1.6vw,1.25rem);margin-top:16px}
 /* text pages */
-:root body :is(h2,h3,h4){color:var(--fg);font-weight:900;letter-spacing:-.03em;line-height:1.12;text-wrap:balance}
+:root body :is(h2,h3,h4){color:var(--fg);font-weight:900;letter-spacing:-.03em;line-height:1.15;text-wrap:balance}
 :root body .container{max-width:1132px;margin-inline:auto;padding:clamp(28px,4vw,56px) 16px}
 :root body :is(th,td){background:none;color:var(--fg)}
 :root body table{background:none!important}
@@ -69,7 +69,7 @@
 :root body .hub-jump a:hover{background:var(--f)!important;color:#141414!important}
 :root body :is(.cards-grid,.gr-hub-list){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5vw;padding:0;list-style:none}
 :root body :is(.activity-card,.exercise-card,.gr-topic-card,.group-card){background:none;border:0;border-top:2px solid var(--fg);border-radius:0;box-shadow:none;padding:16px 0 28px;gap:6px;width:100%;text-align:left;color:var(--fg);transform:none;text-decoration:none;display:flex;flex-direction:column;align-items:flex-start}
-:root body :is(.card-title,.group-title,.gr-topic-card h2){font-size:clamp(1.3125rem,2vw,1.6875rem);font-weight:900;letter-spacing:-.03em;line-height:1.12;color:var(--fg);margin:0}
+:root body :is(.card-title,.group-title,.gr-topic-card h2){font-size:clamp(1.3125rem,2vw,1.6875rem);font-weight:900;letter-spacing:-.03em;line-height:1.15;color:var(--fg);margin:0}
 :root body :is(.card-meta,.group-meta,.gr-topic-card p){font-size:1.0625rem;line-height:1.5;color:var(--soft)}
 :root body :is(.activity-card,.group-card):is(:hover,:focus-visible) :is(.card-title,.group-title,h3){background:var(--hi,var(--f));color:#141414}
 :root body :is(.card-tag,.exercise-count,.school-count){background:none;padding:0;margin:0;border-radius:0;font-size:1rem;font-weight:600;letter-spacing:0;text-transform:none;color:var(--fg)}
@@ -121,7 +121,7 @@
 :root body .step-inner{max-width:792px;padding:24px 16px 40px}
 :root body .welcome-hero{margin:-10px max(-4vw,-14px) 28px calc(50% - 50vw);padding:40px 8vw 60px calc(50vw - 50%)}
 :root body .welcome-flag,:root body .ov-icon,:root body .card-icon,:root body .group-icon{display:none}
-:root body .welcome-hero h1{font-size:clamp(2.125rem,5vw,3.5rem);font-weight:900;letter-spacing:-.045em;line-height:1;margin:0;text-wrap:balance;overflow-wrap:break-word}
+:root body .welcome-hero h1{font-size:clamp(2.125rem,5vw,3.5rem);font-weight:900;letter-spacing:-.045em;line-height:1.15;margin:0;text-wrap:balance;overflow-wrap:break-word}
 :root body .welcome-sub{max-width:56ch;margin:16px 0 0;font-size:1.0625rem}
 :root body .exercise-overview{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
 :root body .ov-card{border:0;border-top:2px solid var(--fg);border-radius:0;background:none;padding:12px 0 18px;font-size:1rem;line-height:1.45}
@@ -130,7 +130,7 @@
 :root body :is(.card,.submit-summary,.listen-player){background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:none;padding:clamp(18px,3vw,28px)}
 :root body .card .card-title{font-size:1.3125rem;margin-bottom:12px}
 :root body .ex-badge{background:var(--f);color:#141414;border-radius:4px;font-size:1rem;text-transform:none;letter-spacing:0;padding:4px 12px}
-:root body .ex-title{font-size:clamp(1.75rem,4vw,2.625rem);font-weight:900;letter-spacing:-.035em;line-height:1.08}
+:root body .ex-title{font-size:clamp(1.75rem,4vw,2.625rem);font-weight:900;letter-spacing:-.035em;line-height:1.15}
 :root body .ex-subtitle{font-size:1.125rem;color:var(--fg)}
 :root body .reading-text{font-size:1.125rem;line-height:1.7}
 :root body .gap-text{font-size:1.125rem;line-height:2.5}
@@ -274,7 +274,7 @@
 :root body .th-header{display:none}
 :root body main.wrap{max-width:852px;padding:0 16px}
 :root body main.wrap>.crumbs{font-size:.9375rem;padding:12px 0;margin:0}
-:root body main.wrap>h1{margin:0 max(-4vw,-14px) 24px calc(50% - 50vw);padding:36px 5vw 52px calc(50vw - 50%);font-size:clamp(1.875rem,4.4vw,3.125rem);font-weight:900;letter-spacing:-.04em;line-height:1.04;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
+:root body main.wrap>h1{margin:0 max(-4vw,-14px) 24px calc(50% - 50vw);padding:36px 5vw 52px calc(50vw - 50%);font-size:clamp(1.875rem,4.4vw,3.125rem);font-weight:900;letter-spacing:-.04em;line-height:1.15;text-wrap:balance;overflow-wrap:break-word;hyphens:auto}
 :root body .lede{font-size:1.125rem;color:var(--fg)}
 :root body .card h2{font-size:1.625rem}
 :root body :is(.rules-box,.topic-table th){background:var(--tint)}
