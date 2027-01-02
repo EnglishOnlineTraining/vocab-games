@@ -180,10 +180,11 @@
      "accept": [
       "will be put up",
       "are being put up",
-      "are going to be put up"
+      "are going to be put up",
+      "would be put up"
      ],
      "label": "More warning signs ___ (put up) soon.",
-     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\". So does 'are going to be put up'."
+     "why": "Future passive: will + be + past participle. The present progressive passive \"are being put up\" also works for a planned future with \"soon\". So does 'are going to be put up'. After \"I heard that\", 'would be put up' is right too."
     },
     "g7": {
      "correct": "was killed",
