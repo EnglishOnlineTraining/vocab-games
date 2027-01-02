@@ -1739,7 +1739,43 @@
           "text": "Vocabulary sets",
           "id": "vocabulary-sets"
         },
-        "cards": []
+        "cards": [
+          {
+            "href": "be-consulting-meetings-vocab-practice.html",
+            "icon": "💬",
+            "title": "Consulting English: Meeting Phrases",
+            "meta": "Learn 24 phrases for meetings and teamwork in short sessions. Choose, match, fill the gap, then write; missed words come back.",
+            "tag": "Vocabulary"
+          },
+          {
+            "href": "be-consulting-projects-vocab-practice.html",
+            "icon": "💼",
+            "title": "Consulting English: Projects and Clients Vocabulary",
+            "meta": "Learn 23 consulting words for projects and client meetings in short sessions. Choose, match, fill the gap, then write; missed words come back.",
+            "tag": "Vocabulary"
+          },
+          {
+            "href": "be-consulting-strategy-vocab-practice.html",
+            "icon": "📊",
+            "title": "Consulting English: Strategy and Analysis Vocabulary",
+            "meta": "Learn 24 words for strategy and analysis in short sessions. Choose, match, fill the gap, then write; missed words come back.",
+            "tag": "Vocabulary"
+          },
+          {
+            "href": "be-project-control-vocab-practice.html",
+            "icon": "🚦",
+            "title": "Project Management English: Progress and Risk Vocabulary",
+            "meta": "Learn 24 project words for progress, risk and change in short sessions. Choose, match, fill the gap, then write; missed words come back.",
+            "tag": "Vocabulary"
+          },
+          {
+            "href": "be-project-planning-vocab-practice.html",
+            "icon": "🗂️",
+            "title": "Project Management English: Planning Vocabulary",
+            "meta": "Learn 24 project words for planning, people and money in short sessions. Choose, match, fill the gap, then write; missed words come back.",
+            "tag": "Vocabulary"
+          }
+        ]
       }
     ],
     "pinned": [
