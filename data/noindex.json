@@ -419,6 +419,51 @@
       "file": "be-project-control-vocab-practice.html",
       "indexedInstead": "business-activities.html",
       "group": "low-value"
+    },
+    {
+      "file": "be-company-roles-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-digital-marketing-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-employment-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-leadership-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-marketing-strategy-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-pricing-products-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-recruitment-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-sales-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-staff-performance-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
     }
   ]
 }

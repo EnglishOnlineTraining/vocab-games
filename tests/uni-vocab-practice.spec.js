@@ -10,7 +10,7 @@ const { test, expect } = require('@playwright/test');
  * Artifact: test-results/<page>-end.png for each page in PAGES (end screens).
  */
 
-const PAGES = ['be-project-planning-vocab-practice', 'be-project-control-vocab-practice', 'be-consulting-strategy-vocab-practice', 'be-consulting-meetings-vocab-practice', 'be-consulting-projects-vocab-practice', 'uni-c1-vocab-practice', 'uni-c2-vocab-practice', '10g-south-africa-vocab-practice', '10g-crossing-borders-vocab-practice'];
+const PAGES = ['be-company-roles-vocab-practice', 'be-digital-marketing-vocab-practice', 'be-employment-vocab-practice', 'be-leadership-vocab-practice', 'be-marketing-strategy-vocab-practice', 'be-pricing-products-vocab-practice', 'be-recruitment-vocab-practice', 'be-sales-vocab-practice', 'be-staff-performance-vocab-practice', 'be-project-planning-vocab-practice', 'be-project-control-vocab-practice', 'be-consulting-strategy-vocab-practice', 'be-consulting-meetings-vocab-practice', 'be-consulting-projects-vocab-practice', 'uni-c1-vocab-practice', 'uni-c2-vocab-practice', '10g-south-africa-vocab-practice', '10g-crossing-borders-vocab-practice'];
 
 // The form a student might type: the last "/" alternative, the abbreviation
 // in brackets, then case, hyphen and apostrophe changes. All must count.
