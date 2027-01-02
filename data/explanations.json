@@ -360,7 +360,7 @@
      "why": "Passive, present, plural subject → are + elected."
     },
     "g5": {
-     "label": "5. Last year, a new law ___",
+     "label": "5. Last year, a new law ___ by Parliament",
      "correct": "was passed",
      "why": "Passive, past (last year) → was + passed."
     },
@@ -410,9 +410,9 @@
      "why": "Present perfect passive → have been + increased."
     },
     "g6": {
-     "label": "6. Workers built the Capitol in 1800 →",
-     "correct": "was built",
-     "why": "Past passive → was + built."
+     "label": "6. Workers completed the first part of the Capitol in 1800 →",
+     "correct": "was completed",
+     "why": "Past passive → was + completed."
     },
     "g7": {
      "label": "7. The King opens Parliament every year →",
@@ -962,9 +962,9 @@
      "why": "He/she in the simple present adds ‘-s’: mum cooks."
     },
     "g5": {
-     "label": "5. The family ___ to the lake (drive)",
+     "label": "5. His parents ___ to the lake (drive)",
      "correct": "drive",
-     "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’."
+     "why": "‘His parents’ is plural (they), so it takes the base form ‘drive’."
     },
     "g6": {
      "label": "6. Jake ___ science (like)",
@@ -2390,7 +2390,7 @@
     "g3": {
      "label": "3. Indigenous peoples ___ the land (protect)",
      "correct": "have protected",
-     "why": "‘For thousands of years’ signals an action continuing to now, so the present perfect ‘have protected’ is used."
+     "why": "‘They still do’ shows that the action continues to now, so the present perfect ‘have protected’ is used."
     },
     "g4": {
      "label": "4. The sea ice ___ thinner (become)",
@@ -2405,7 +2405,7 @@
     "g6": {
      "label": "6. Scientists ___ the Arctic (study)",
      "correct": "have studied",
-     "why": "‘For many decades’ signals an action continuing to now, so the present perfect ‘have studied’ is used."
+     "why": "‘Since the 1950s’ signals an action continuing to now, so the present perfect ‘have studied’ is used."
     },
     "g7": {
      "label": "7. So far, the government ___ parks (create)",
@@ -2561,8 +2561,8 @@
    "gaps": {
     "g1": {
      "label": "1. Ice hockey ___ the most popular sport",
-     "correct": "has become",
-     "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used."
+     "correct": "has been",
+     "why": "‘Since 1875’ signals a state continuing to now, so the present perfect ‘has been’ is used."
     },
     "g2": {
      "label": "2. Athletes ___ many medals",
@@ -2971,7 +2971,7 @@
    "prefix": "exC-",
    "gaps": {
     "g1": {
-     "label": "1. Last year, a new law ___",
+     "label": "1. Last year, a new law ___ by the government",
      "correct": "was passed",
      "why": "‘Last year’ is a specific past time, so the simple past passive ‘was passed’ is used."
     },
@@ -7040,7 +7040,7 @@
      "why": "‘Find out’ means to discover or learn something new, matching visiting temples to learn history."
     },
     "g2": {
-     "label": "2. Children ___ Diwali every year",
+     "label": "2. Children ___ Diwali for weeks before it starts",
      "correct": "look forward to",
      "why": "‘Look forward to’ means to feel excited about something coming up."
     },
@@ -11345,9 +11345,9 @@
      "why": "\"Since 2023\" means it started in the past and still continues: present perfect."
     },
     "g4": {
-     "label": "4 — our work experience in May",
+     "label": "4 — our work experience last May",
      "correct": "did",
-     "why": "\"In May\" names a finished point in the past, so use the simple past."
+     "why": "\"Last May\" names a finished point in the past, so use the simple past."
     },
     "g5": {
      "label": "5 — I have never ___ in an office",
@@ -13596,7 +13596,7 @@
      "why": "'Unlike' is a preposition and is followed by a noun, not a clause."
     },
     "g7": {
-     "label": "7. This is ___",
+     "label": "7. This is the ___ example",
      "correct": "best",
      "why": "The superlative of 'good' is 'best' and takes 'the'."
     },
@@ -14796,7 +14796,7 @@
     "g6": {
      "label": "6. Ill: ___ come to school",
      "correct": "don't have to",
-     "why": "Staying home is allowed, so coming is not necessary: 'don't have to'."
+     "why": "You can stay at home, so coming is not necessary: 'don't have to'."
     },
     "g7": {
      "label": "7. ___ use phones in the exam room",
@@ -15020,7 +15020,7 @@
     "g1": {
      "label": "1. The students finished the debate. They felt more confident.",
      "correct": "Having finished the debate",
-     "why": "'Having finished' (having + past participle) shows the debate was completed before they felt confident — a bare past participle ('Finished the debate') would wrongly suggest it was finished by someone else, and the present participle ('Finishing') loses that completed-before meaning."
+     "why": "'Having finished' (having + past participle) shows the debate was completed before they felt confident — a bare past participle ('Finished the debate') would wrongly suggest it was finished by someone else, and 'To finish the debate' would give a purpose, not an earlier action."
     },
     "g2": {
      "label": "2. Marie works at a care home for her FSJ. She listens to residents' stories.",
@@ -17701,7 +17701,7 @@
     "g2": {
      "label": "2. Visitors ___ climb Uluru",
      "correct": "must not",
-     "why": "'Must not' says something is not allowed; local people ask visitors not to climb."
+     "why": "'Must not' says something is not allowed; the climb is closed, so nobody is allowed to climb."
     },
     "g3": {
      "label": "3. Drivers ___ wait",
@@ -19880,7 +19880,7 @@
   "exC": {
    "gaps": {
     "g1": {
-     "label": "1. Wait — I ___ check the date on my phone.",
+     "label": "1. Wait — I ___ the date on my phone.",
      "correct": "will check",
      "why": "A spontaneous decision made at the moment of speaking takes 'will'."
     },
@@ -19890,7 +19890,7 @@
      "why": "'Going to' expresses a plan or intention already decided."
     },
     "g3": {
-     "label": "3. Look at those dark clouds — it ___ rain.",
+     "label": "3. Look at those dark clouds — it ___.",
      "correct": "is going to rain",
      "why": "A prediction based on present evidence takes 'going to'."
     },
@@ -25229,7 +25229,7 @@
         "g1": {"label":"1. The first \"Carols by Candlelight\" ___ in 1938","correct":"was held","why":"A past event with a singular subject takes the past passive was + past participle."},
         "g2": {"label":"2. These Christmas cards ___ by my sister","correct":"were written","why":"A past action with a plural subject takes were + past participle."},
         "g3": {"label":"3. The yacht race ___ by thousands last year","correct":"was watched","why":"Past time and a singular subject: was + past participle."},
-        "g4": {"label":"4. Our tree ___ on Christmas Eve","correct":"was decorated","why":"Past time and a singular subject: was + past participle."},
+        "g4": {"label": "4. Our tree ___ on Christmas Eve last year","correct":"was decorated","why":"Past time and a singular subject: was + past participle."},
         "g5": {"label":"5. The pavlova ___ by my aunt","correct":"was made","why":"Past time and a singular subject: was + past participle (make, made)."},
         "g6": {"label":"6. This photo ___ at the beach","correct":"was taken","why":"Past time and a singular subject: was + past participle (take, taken)."},
         "g7": {"label":"7. Christmas in Australia is in summer, ___?","correct":"isn't it","why":"A positive statement with is gets a negative question tag: isn't it."},
