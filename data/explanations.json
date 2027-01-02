@@ -534,44 +534,53 @@
     "g1": {
      "label": "1. I ___ lived in Arizona",
      "correct": "have",
-     "why": "The subject ‘I’ takes ‘have’ in the present perfect, not ‘has’."
+     "why": "The subject ‘I’ takes ‘have’ in the present perfect, not ‘has’.",
+     "hint": "Which word goes with “I”? One of these words goes only with he, she and it."
     },
     "g2": {
      "label": "2. She ___ visited the Grand Canyon",
      "correct": "has",
-     "why": "He/she/it takes ‘has’ in the present perfect, not ‘have’."
+     "why": "He/she/it takes ‘has’ in the present perfect, not ‘have’.",
+     "hint": "Which word goes with “she”? One of these words goes only with I, you, we and they."
     },
     "g3": {
      "label": "3. We have known each other ___ 2019",
      "correct": "since",
-     "why": "‘Since’ introduces a specific starting point in time; ‘for’ introduces a duration."
+     "why": "‘Since’ introduces a specific starting point in time; ‘for’ introduces a duration.",
+     "hint": "2019 is the start. Or is it how long?"
     },
     "g4": {
      "label": "4. They have lived here ___ ten years",
      "correct": "for",
-     "why": "‘For’ introduces a duration of time; ‘since’ introduces a starting point."
+     "why": "‘For’ introduces a duration of time; ‘since’ introduces a starting point.",
+     "hint": "“Ten years” tells you how long. Or is it the start?"
     },
     "g5": {
      "label": "5. Ellen Ochoa ___ inspired",
      "correct": "has",
-     "why": "He/she/it takes ‘has’ in the present perfect."
+     "why": "He/she/it takes ‘has’ in the present perfect.",
+     "hint": "“Ellen Ochoa” is one person. Which word goes with “she”?"
     },
     "g6": {
      "label": "6. I have ___ been to New Mexico",
      "correct": "never",
-     "why": "‘Never’ (= not at any time) is the standard present perfect word for talking about experience."
+     "why": "‘Never’ (= not at any time) is the standard present perfect word for talking about experience.",
+     "hint": "There is no finished time here. Which word means “not at any time”?"
     },
     "g7": {
      "label": "7. He has worked in the same town ___ he was young",
      "correct": "since",
-     "why": "‘Since’ introduces the starting point of the action, not a duration like ‘for’."
+     "why": "‘Since’ introduces the starting point of the action, not a duration like ‘for’.",
+     "hint": "“He was young” tells you when it started. Or does it tell you how long?"
     },
     "g8": {
      "label": "8. Have you ___ eaten Mexican food?",
      "correct": "ever",
-     "why": "‘Ever’ is used in present perfect questions asking about experience."
+     "why": "‘Ever’ is used in present perfect questions asking about experience.",
+     "hint": "The question is about the whole life of a person, up to now. It is not about a finished time."
     }
-   }
+   },
+   "example": "I have lived here since May. I have lived here for two months."
   }
  },
  "8c-arriving-northeast": {
@@ -616,44 +625,53 @@
     "g1": {
      "label": "1. Lisa ___ to New York (go)",
      "correct": "went",
-     "why": "‘Go’ is irregular: its simple past form is ‘went’, not ‘goed’."
+     "why": "‘Go’ is irregular: its simple past form is ‘went’, not ‘goed’.",
+     "hint": "“Last summer” is over. “Go” is irregular: it does not take -ed."
     },
     "g2": {
      "label": "2. She ___ the Statue of Liberty (see)",
      "correct": "saw",
-     "why": "‘See’ is irregular: its simple past form is ‘saw’."
+     "why": "‘See’ is irregular: its simple past form is ‘saw’.",
+     "hint": "“See” is irregular: it does not take -ed. The third form needs “have”, so it cannot stand alone."
     },
     "g3": {
      "label": "3. They ___ a yellow taxi (take)",
      "correct": "took",
-     "why": "‘Take’ is irregular: its simple past form is ‘took’."
+     "why": "‘Take’ is irregular: its simple past form is ‘took’.",
+     "hint": "“Take” is irregular: it does not take -ed. The third form needs “have”, so it cannot stand alone."
     },
     "g4": {
      "label": "4. She ___ a souvenir (buy)",
      "correct": "bought",
-     "why": "‘Buy’ is irregular: its simple past form is ‘bought’."
+     "why": "‘Buy’ is irregular: its simple past form is ‘bought’.",
+     "hint": "The trip is over. “Buy” is irregular: it does not take -ed."
     },
     "g5": {
      "label": "5. Her brother ___ hot dogs (eat)",
      "correct": "ate",
-     "why": "‘Eat’ is irregular: its simple past form is ‘ate’."
+     "why": "‘Eat’ is irregular: its simple past form is ‘ate’.",
+     "hint": "“Eat” is irregular: it does not take -ed. The third form needs “have”, so it cannot stand alone."
     },
     "g6": {
      "label": "6. They ___ a wonderful time (have)",
      "correct": "had",
-     "why": "‘Have’ is irregular: its simple past form is ‘had’."
+     "why": "‘Have’ is irregular: its simple past form is ‘had’.",
+     "hint": "The trip is over. “Have” is irregular: it does not take -ed."
     },
     "g7": {
      "label": "7. Lisa ___ postcards (write)",
      "correct": "wrote",
-     "why": "‘Write’ is irregular: its simple past form is ‘wrote’."
+     "why": "‘Write’ is irregular: its simple past form is ‘wrote’.",
+     "hint": "“Write” is irregular: it does not take -ed. The third form needs “have”, so it cannot stand alone."
     },
     "g8": {
      "label": "8. She ___ New York was the best city (think)",
      "correct": "thought",
-     "why": "‘Think’ is irregular: its simple past form is ‘thought’."
+     "why": "‘Think’ is irregular: its simple past form is ‘thought’.",
+     "hint": "The trip is over. “Think” is irregular: it does not take -ed."
     }
-   }
+   },
+   "example": "I drank some water. This form stands alone. With “have” you need: I have drunk."
   },
   "exC": {
    "prefix": "exC-",
@@ -753,44 +771,53 @@
     "g1": {
      "label": "1. Jake ___ basketball",
      "correct": "plays",
-     "why": "He/she in the simple present adds ‘-s’: Jake plays."
+     "why": "He/she in the simple present adds ‘-s’: Jake plays.",
+     "hint": "Jake is one person. What does the verb need after he, she or it?"
     },
     "g2": {
      "label": "2. Maria ___ horses",
      "correct": "loves",
-     "why": "He/she in the simple present adds ‘-s’: Maria loves."
+     "why": "He/she in the simple present adds ‘-s’: Maria loves.",
+     "hint": "Maria is one person. What does the verb need after he, she or it?"
     },
     "g3": {
      "label": "3. Emily and her friends ___ surfing",
      "correct": "go",
-     "why": "‘Emily and her friends’ is a plural subject, so it takes the base form ‘go’."
+     "why": "‘Emily and her friends’ is a plural subject, so it takes the base form ‘go’.",
+     "hint": "Count the people: Emily and her friends. Is that “she” or “they”?"
     },
     "g4": {
      "label": "4. Tyler ___ science best",
      "correct": "likes",
-     "why": "He/she in the simple present adds ‘-s’: Tyler likes."
+     "why": "He/she in the simple present adds ‘-s’: Tyler likes.",
+     "hint": "The fact is true now. Tyler is one person. What does the verb need?"
     },
     "g5": {
      "label": "5. Aisha ___ in Florida",
      "correct": "lives",
-     "why": "He/she in the simple present adds ‘-s’: Aisha lives."
+     "why": "He/she in the simple present adds ‘-s’: Aisha lives.",
+     "hint": "Aisha is one person. What does the verb need after he, she or it?"
     },
     "g6": {
      "label": "6. The five teenagers ___ messages",
      "correct": "send",
-     "why": "‘The five teenagers’ is a plural subject, so it takes the base form ‘send’."
+     "why": "‘The five teenagers’ is a plural subject, so it takes the base form ‘send’.",
+     "hint": "Count the people: five teenagers. Is that “he” or “they”?"
     },
     "g7": {
      "label": "7. Jake ___ not live in Texas",
      "correct": "does",
-     "why": "Simple present negatives for he/she/it use ‘does not’, not ‘do not’."
+     "why": "Simple present negatives for he/she/it use ‘does not’, not ‘do not’.",
+     "hint": "Jake is one person. “Not” needs a helping verb. Which one goes with “he”?"
     },
     "g8": {
      "label": "8. ___ Maria want to be a vet?",
      "correct": "Does",
-     "why": "Simple present yes/no questions for he/she/it start with ‘Does’."
+     "why": "Simple present yes/no questions for he/she/it start with ‘Does’.",
+     "hint": "Maria is one person. “Want” needs a helping verb in a question. Which one goes with “she”?"
     }
-   }
+   },
+   "example": "My brother plays football. My friends play football."
   }
  },
  "8c-going-west": {
@@ -835,44 +862,53 @@
     "g1": {
      "label": "1. Plastic bottles ___ in factories (make)",
      "correct": "are made",
-     "why": "‘Plastic bottles’ is plural, so the passive uses ‘are made’, not ‘is made’."
+     "why": "‘Plastic bottles’ is plural, so the passive uses ‘are made’, not ‘is made’.",
+     "hint": "People make the bottles. So you need a form of “be” first. Is “bottles” one or many?"
     },
     "g2": {
      "label": "2. Rubbish ___ by students (collect)",
      "correct": "is collected",
-     "why": "‘Rubbish’ is uncountable/singular, so the passive uses ‘is collected’."
+     "why": "‘Rubbish’ is uncountable/singular, so the passive uses ‘is collected’.",
+     "hint": "The students act, not the rubbish. You need a form of “be” first. “Rubbish” counts as one thing."
     },
     "g3": {
      "label": "3. Old paper ___ to the recycling centre (take)",
      "correct": "is taken",
-     "why": "‘Old paper’ is uncountable/singular, so the passive uses ‘is taken’."
+     "why": "‘Old paper’ is uncountable/singular, so the passive uses ‘is taken’.",
+     "hint": "People take the paper. You need a form of “be” first. “Paper” counts as one thing here."
     },
     "g4": {
      "label": "4. Baby birds ___ three times a day (feed)",
      "correct": "are fed",
-     "why": "‘Baby birds’ is plural, so the passive uses ‘are fed’."
+     "why": "‘Baby birds’ is plural, so the passive uses ‘are fed’.",
+     "hint": "The birds do not give food. They get it. Is “birds” one or many?"
     },
     "g5": {
      "label": "5. The beaches ___ by volunteers (clean)",
      "correct": "are cleaned",
-     "why": "‘The beaches’ is plural, so the passive uses ‘are cleaned’."
+     "why": "‘The beaches’ is plural, so the passive uses ‘are cleaned’.",
+     "hint": "The volunteers act, not the beaches. You need a form of “be” first. Is “beaches” one or many?"
     },
     "g6": {
      "label": "6. New products ___ in shops (sell)",
      "correct": "are sold",
-     "why": "‘New products’ is plural, so the passive uses ‘are sold’."
+     "why": "‘New products’ is plural, so the passive uses ‘are sold’.",
+     "hint": "People sell the products. You need a form of “be” first. Is “products” one or many?"
     },
     "g7": {
      "label": "7. Alaska ___ by millions of tourists (visit)",
      "correct": "is visited",
-     "why": "‘Alaska’ is singular, so the passive uses ‘is visited’."
+     "why": "‘Alaska’ is singular, so the passive uses ‘is visited’.",
+     "hint": "The tourists act, not Alaska. You need a form of “be” first. Alaska is one place."
     },
     "g8": {
      "label": "8. The animal cages ___ every morning (wash)",
      "correct": "are washed",
-     "why": "‘The animal cages’ is plural, so the passive uses ‘are washed’."
+     "why": "‘The animal cages’ is plural, so the passive uses ‘are washed’.",
+     "hint": "The students act, not the cages. You need a form of “be” first. Is “cages” one or many?"
     }
-   }
+   },
+   "example": "The room is cleaned every day. The rooms are cleaned every day."
   },
   "exC": {
    "prefix": "exC-",
@@ -880,44 +916,53 @@
     "g1": {
      "label": "1. ___ rubbish is important (collect)",
      "correct": "Collecting",
-     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence."
+     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence.",
+     "hint": "The verb is the subject here: it stands before “is”. Which form works like a noun?"
     },
     "g2": {
      "label": "2. Maria enjoys ___ (work)",
      "correct": "working",
-     "why": "‘Enjoy’ is always followed by the gerund (-ing) form, not the infinitive."
+     "why": "‘Enjoy’ is always followed by the gerund (-ing) form, not the infinitive.",
+     "hint": "Look at the verb before the gap. “Enjoy” needs one special form after it."
     },
     "g3": {
      "label": "3. ___ in cold water is dangerous (swim)",
      "correct": "Swimming",
-     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence."
+     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence.",
+     "hint": "The verb is the subject here: it stands before “is”. Which form works like a noun?"
     },
     "g4": {
      "label": "4. The students finished ___ (clean)",
      "correct": "cleaning",
-     "why": "‘Finish’ is always followed by the gerund (-ing) form."
+     "why": "‘Finish’ is always followed by the gerund (-ing) form.",
+     "hint": "Look at the verb before the gap. “Finish” needs one special form after it."
     },
     "g5": {
      "label": "5. Maria keeps ___ (talk)",
      "correct": "talking",
-     "why": "‘Keep’ is always followed by the gerund (-ing) form."
+     "why": "‘Keep’ is always followed by the gerund (-ing) form.",
+     "hint": "Look at the verb before the gap. “Keep” needs one special form after it."
     },
     "g6": {
      "label": "6. We should avoid ___ plastic bags (use)",
      "correct": "using",
-     "why": "‘Avoid’ is always followed by the gerund (-ing) form."
+     "why": "‘Avoid’ is always followed by the gerund (-ing) form.",
+     "hint": "Look at the verb before the gap. “Avoid” needs one special form after it."
     },
     "g7": {
      "label": "7. ___ about product life cycles helps (learn)",
      "correct": "Learning",
-     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence."
+     "why": "A gerund (-ing form) is used when a verb acts as the subject of a sentence.",
+     "hint": "The verb is the subject here: it stands before “helps”. This exercise asks for the form that works like a noun."
     },
     "g8": {
      "label": "8. The volunteers suggested ___ (visit)",
      "correct": "visiting",
-     "why": "‘Suggest’ is always followed by the gerund (-ing) form."
+     "why": "‘Suggest’ is always followed by the gerund (-ing) form.",
+     "hint": "Look at the verb before the gap. “Suggest” needs one special form after it."
     }
-   }
+   },
+   "example": "Cooking is fun. I like cooking."
   }
  },
  "8c-off-to-midwest": {
@@ -962,44 +1007,53 @@
     "g1": {
      "label": "1. Jake ___ to school at 7:30 (go)",
      "correct": "goes",
-     "why": "He/she in the simple present adds ‘-s’: Jake goes."
+     "why": "He/she in the simple present adds ‘-s’: Jake goes.",
+     "hint": "Jake is one person. What does the verb need after he, she or it?"
     },
     "g2": {
      "label": "2. His school day ___ at 2:30 (finish)",
      "correct": "finishes",
-     "why": "Verbs ending in -sh add ‘-es’ in the simple present: finishes."
+     "why": "Verbs ending in -sh add ‘-es’ in the simple present: finishes.",
+     "hint": "“His school day” is one thing. What does the verb need after he, she or it?"
     },
     "g3": {
      "label": "3. Jake and his friends ___ basketball (play)",
      "correct": "play",
-     "why": "‘Jake and his friends’ is a plural subject, so it takes the base form ‘play’."
+     "why": "‘Jake and his friends’ is a plural subject, so it takes the base form ‘play’.",
+     "hint": "Count the people: Jake and his friends. Is that “he” or “they”?"
     },
     "g4": {
      "label": "4. His mum ___ a big turkey (cook)",
      "correct": "cooks",
-     "why": "He/she in the simple present adds ‘-s’: mum cooks."
+     "why": "He/she in the simple present adds ‘-s’: mum cooks.",
+     "hint": "“His mum” is one person. What does the verb need after he, she or it?"
     },
     "g5": {
      "label": "5. The family ___ to the lake (drive)",
      "correct": "drive",
-     "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’."
+     "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’.",
+     "hint": "Here “the family” means all the people in it. So think of “they”."
     },
     "g6": {
      "label": "6. Jake ___ science (like)",
      "correct": "likes",
-     "why": "He/she in the simple present adds ‘-s’: Jake likes."
+     "why": "He/she in the simple present adds ‘-s’: Jake likes.",
+     "hint": "Jake is one person. What does the verb need after he, she or it?"
     },
     "g7": {
      "label": "7. The students ___ English, maths and art (study)",
      "correct": "study",
-     "why": "‘The students’ is a plural subject, so it takes the base form ‘study’."
+     "why": "‘The students’ is a plural subject, so it takes the base form ‘study’.",
+     "hint": "Count the people: the students. Is that “he” or “they”?"
     },
     "g8": {
      "label": "8. Jake’s dog Buddy ___ in the garden (run)",
      "correct": "runs",
-     "why": "He/she/it in the simple present adds ‘-s’: Buddy runs."
+     "why": "He/she/it in the simple present adds ‘-s’: Buddy runs.",
+     "hint": "Buddy is one dog. What does the verb need after he, she or it?"
     }
-   }
+   },
+   "example": "My brother reads every evening. My friends read every evening."
   },
   "exC": {
    "prefix": "exC-",
@@ -1007,44 +1061,53 @@
     "g1": {
      "label": "1. Jake’s mum ___ the turkey (prepare)",
      "correct": "is preparing",
-     "why": "A singular subject (mum) takes ‘is’ + verb-ing in the present progressive."
+     "why": "A singular subject (mum) takes ‘is’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Jake's mum is one person."
     },
     "g2": {
      "label": "2. Jake and his brother ___ the table (set)",
      "correct": "are setting",
-     "why": "A plural subject takes ‘are’ + verb-ing in the present progressive."
+     "why": "A plural subject takes ‘are’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Count the people: Jake and his brother."
     },
     "g3": {
      "label": "3. Grandma ___ pumpkin pie (bake)",
      "correct": "is baking",
-     "why": "A singular subject (Grandma) takes ‘is’ + verb-ing in the present progressive."
+     "why": "A singular subject (Grandma) takes ‘is’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Grandma is one person."
     },
     "g4": {
      "label": "4. The cousins ___ a football game (watch)",
      "correct": "are watching",
-     "why": "A plural subject (the cousins) takes ‘are’ + verb-ing in the present progressive."
+     "why": "A plural subject (the cousins) takes ‘are’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Is “the cousins” one or many?"
     },
     "g5": {
      "label": "5. Dad ___ with Uncle Tom (talk)",
      "correct": "is talking",
-     "why": "A singular subject (Dad) takes ‘is’ + verb-ing in the present progressive."
+     "why": "A singular subject (Dad) takes ‘is’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Dad is the subject. He is one person."
     },
     "g6": {
      "label": "6. Buddy the dog ___ under the table (sleep)",
      "correct": "is sleeping",
-     "why": "A singular subject (Buddy) takes ‘is’ + verb-ing in the present progressive."
+     "why": "A singular subject (Buddy) takes ‘is’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Buddy is one dog."
     },
     "g7": {
      "label": "7. Jake ___ cranberry sauce (put)",
      "correct": "is putting",
-     "why": "A singular subject (Jake) takes ‘is’ + verb-ing in the present progressive."
+     "why": "A singular subject (Jake) takes ‘is’ + verb-ing in the present progressive.",
+     "hint": "It happens now, so you need “be” and -ing. Jake is one person."
     },
     "g8": {
      "label": "8. Everyone ___ (smile)",
      "correct": "is smiling",
-     "why": "‘Everyone’ is grammatically singular, so it takes ‘is’ + verb-ing, not ‘are’."
+     "why": "‘Everyone’ is grammatically singular, so it takes ‘is’ + verb-ing, not ‘are’.",
+     "hint": "It happens now, so you need “be” and -ing. “Everyone” means many people, but it goes with the same form as “he”."
     }
-   }
+   },
+   "example": "My dad is reading now. My parents are reading now."
   }
  },
  "8c-settling-south": {
@@ -1099,44 +1162,53 @@
     "g1": {
      "label": "1. New Orleans is a city ___ is famous for jazz",
      "correct": "which",
-     "why": "‘Which’ introduces a defining relative clause about a thing (a city), not a person."
+     "why": "‘Which’ introduces a defining relative clause about a thing (a city), not a person.",
+     "hint": "Look at the word before the gap: a city. It is famous, so it acts like a thing here. Nothing happens in it."
     },
     "g2": {
      "label": "2. Louis Armstrong was a musician ___ came from New Orleans",
      "correct": "who",
-     "why": "‘Who’ introduces a defining relative clause about a person."
+     "why": "‘Who’ introduces a defining relative clause about a person.",
+     "hint": "Look at the word before the gap: a musician. Is that a person, a thing or a place?"
     },
     "g3": {
      "label": "3. Blues is a type of music ___ started in the South",
      "correct": "which",
-     "why": "‘Which’ introduces a defining relative clause about a thing (a type of music)."
+     "why": "‘Which’ introduces a defining relative clause about a thing (a type of music).",
+     "hint": "Look at the word before the gap: a type of music. Is that a person, a thing or a place?"
     },
     "g4": {
      "label": "4. The friendly people ___ live in the South",
      "correct": "who",
-     "why": "‘Who’ introduces a defining relative clause about people."
+     "why": "‘Who’ introduces a defining relative clause about people.",
+     "hint": "Look at the word before the gap: people. Is that a person, a thing or a place?"
     },
     "g5": {
      "label": "5. A person ___ says ‘please’ is polite",
      "correct": "who",
-     "why": "‘Who’ introduces a defining relative clause about a person."
+     "why": "‘Who’ introduces a defining relative clause about a person.",
+     "hint": "Look at the word before the gap: a person. Which word goes with people?"
     },
     "g6": {
      "label": "6. New Orleans is the place ___ jazz was born",
      "correct": "where",
-     "why": "‘Where’ introduces a defining relative clause about a place."
+     "why": "‘Where’ introduces a defining relative clause about a place.",
+     "hint": "Look at the words after the gap: “jazz was born”. This happened in the place."
     },
     "g7": {
      "label": "7. My favourite singer is someone ___ grew up in Georgia",
      "correct": "who",
-     "why": "‘Who’ introduces a defining relative clause about a person."
+     "why": "‘Who’ introduces a defining relative clause about a person.",
+     "hint": "Look at the word before the gap: someone. Is that a person, a thing or a place?"
     },
     "g8": {
      "label": "8. Gumbo is a dish ___ people eat in the South",
      "correct": "which",
-     "why": "‘Which’ introduces a defining relative clause about a thing (a dish)."
+     "why": "‘Which’ introduces a defining relative clause about a thing (a dish).",
+     "hint": "Look at the word before the gap: a dish. Is that a person, a thing or a time?"
     }
-   }
+   },
+   "example": "The girl who sings is my sister. The song which she sings is old. The hall where she sings is big."
   }
  },
  "8g-advertisements": {
@@ -11527,44 +11599,53 @@
     "g1": {
      "label": "1 — Lena ___ her placement last Friday",
      "correct": "finished",
-     "why": "\"Last Friday\" is a finished time in the past, so use the simple past."
+     "why": "\"Last Friday\" is a finished time in the past, so use the simple past.",
+     "hint": "“Last Friday” is a time that is over. Which form goes with it?"
     },
     "g2": {
      "label": "2 — three applications so far",
      "correct": "has written",
-     "why": "\"So far\" means up to now, so the present perfect is needed."
+     "why": "\"So far\" means up to now, so the present perfect is needed.",
+     "hint": "“So far” means: up to now. Which form links the past to now?"
     },
     "g3": {
      "label": "3 — in a garage since 2023",
      "correct": "has worked",
-     "why": "\"Since 2023\" means it started in the past and still continues: present perfect."
+     "why": "\"Since 2023\" means it started in the past and still continues: present perfect.",
+     "hint": "“Since 2023” shows the start. It is still true today. Which form links the past to now?"
     },
     "g4": {
      "label": "4 — our work experience in May",
      "correct": "did",
-     "why": "\"In May\" names a finished point in the past, so use the simple past."
+     "why": "\"In May\" names a finished point in the past, so use the simple past.",
+     "hint": "“In May” says when it happened. This time is finished."
     },
     "g5": {
      "label": "5 — I have never ___ in an office",
      "correct": "worked",
-     "why": "After \"have never\" you need the past participle: worked."
+     "why": "After \"have never\" you need the past participle: worked.",
+     "hint": "After “have never” you need the third form of the verb."
     },
     "g6": {
      "label": "6 — ___ you ever visited a factory?",
      "correct": "Have",
-     "why": "Questions about life experience with \"ever\" use the present perfect."
+     "why": "Questions about life experience with \"ever\" use the present perfect.",
+     "hint": "“Ever” asks about a whole life up to now. And “visited” is the third form here. Which helping verb fits?"
     },
     "g7": {
      "label": "7 — When ___ you start?",
      "correct": "did",
-     "why": "\"When...?\" asks about a finished moment, so use did + infinitive."
+     "why": "\"When...?\" asks about a finished moment, so use did + infinitive.",
+     "hint": "“Start” is the base form. So you need a helping verb for the past. The question asks for one point in time."
     },
     "g8": {
      "label": "8 — Anna ___ already finished",
      "correct": "has",
-     "why": "\"Already\" + past participle needs the present perfect, third person singular: has."
+     "why": "\"Already\" + past participle needs the present perfect, third person singular: has.",
+     "hint": "“Finished” is the third form. Anna is one person. The report is ready now, so link it to now."
     }
-   }
+   },
+   "example": "I saw Tim yesterday. I have seen Tim three times this week."
   },
   "exC": {
    "gaps": {
@@ -11661,44 +11742,53 @@
     "g1": {
      "label": "1 — a man ___ never gave up",
      "correct": "who",
-     "why": "\"A man\" is a person, so use who."
+     "why": "\"A man\" is a person, so use who.",
+     "hint": "Look at the word before the gap: a man. Is that a person, a thing or a place?"
     },
     "g2": {
      "label": "2 — a system ___ separated people",
      "correct": "which",
-     "why": "\"A system\" is a thing, so use which (or that)."
+     "why": "\"A system\" is a thing, so use which (or that).",
+     "hint": "Look at the word before the gap: a system. Is that a person, a thing or a place?"
     },
     "g3": {
      "label": "3 — the place ___ he spent 18 years",
      "correct": "where",
-     "why": "\"The place\" is a location, so use where."
+     "why": "\"The place\" is a location, so use where.",
+     "hint": "Mandela spent 18 years there. Is “the place” a person, a thing or a place?"
     },
     "g4": {
      "label": "4 — the year ___ the election was held",
      "correct": "when",
-     "why": "\"The year\" is a time, so use when."
+     "why": "\"The year\" is a time, so use when.",
+     "hint": "Look at the word before the gap: the year. Is that a person, a place or a time?"
     },
     "g5": {
      "label": "5 — families ___ homes had been destroyed",
      "correct": "whose",
-     "why": "The homes belong to the families, so you need the possessive whose."
+     "why": "The homes belong to the families, so you need the possessive whose.",
+     "hint": "The homes belong to the families. Which word shows that something belongs to someone?"
     },
     "g6": {
      "label": "6 — the party ___ he joined",
      "correct": "which",
-     "why": "The ANC is a thing (a party), so use which."
+     "why": "The ANC is a thing (a party), so use which.",
+     "hint": "Look at the word before the gap: the party. Here it is a political group. Is that a person or a thing?"
     },
     "g7": {
      "label": "7 — Cape Town, ___ lies in the south-west",
      "correct": "which",
-     "why": "After a comma (non-defining clause) English uses which, never that."
+     "why": "After a comma (non-defining clause) English uses which, never that.",
+     "hint": "The part between the commas gives extra information about a thing. One of these words cannot stand after a comma."
     },
     "g8": {
      "label": "8 — the journalist ___ interviewed Mandela",
      "correct": "who",
-     "why": "\"The journalist\" is a person, so use who."
+     "why": "\"The journalist\" is a person, so use who.",
+     "hint": "Look at the word before the gap: the journalist. Is that a person or a thing?"
     }
-   }
+   },
+   "example": "The man who sings is old. The song which he sings is old. The town where he sings is old."
   },
   "exC": {
    "gaps": {
@@ -11795,44 +11885,53 @@
     "g1": {
      "label": "1 — she said she ___ tired",
      "correct": "was",
-     "why": "\"I am\" goes one step back to \"she was\"."
+     "why": "\"I am\" goes one step back to \"she was\".",
+     "hint": "“Said” is in the past, so “am” goes one step back. Then look at “she”: one person."
     },
     "g2": {
      "label": "2 — they ___ videos every evening",
      "correct": "watched",
-     "why": "The simple present \"watch\" goes back to the simple past \"watched\"."
+     "why": "The simple present \"watch\" goes back to the simple past \"watched\".",
+     "hint": "“Said” is in the past, so “watch” goes one step back. What is the past form?"
     },
     "g3": {
      "label": "3 — he ___ the photo",
      "correct": "had deleted",
-     "why": "The present perfect \"have deleted\" goes back to the past perfect \"had deleted\"."
+     "why": "The present perfect \"have deleted\" goes back to the past perfect \"had deleted\".",
+     "hint": "“Said” is in the past, so “have” goes one step back. What is the past form of “have”?"
     },
     "g4": {
      "label": "4 — she ___ call me later",
      "correct": "would",
-     "why": "\"Will\" becomes \"would\" in reported speech."
+     "why": "\"Will\" becomes \"would\" in reported speech.",
+     "hint": "“Said” is in the past, so “will” goes one step back. Which word does “will” change to?"
     },
     "g5": {
      "label": "5 — he ___ find the link",
      "correct": "couldn't",
-     "why": "\"Can't\" becomes \"couldn't\" in reported speech."
+     "why": "\"Can't\" becomes \"couldn't\" in reported speech.",
+     "hint": "“Said” is in the past, so “can” goes one step back. It does not need “did”."
     },
     "g6": {
      "label": "6 — we ___ check the source",
      "correct": "had to",
-     "why": "\"Must\" becomes \"had to\" in reported speech."
+     "why": "\"Must\" becomes \"had to\" in reported speech.",
+     "hint": "“Must” has no past form. Use another verb with the same meaning, and put it in the past."
     },
     "g7": {
      "label": "7 — he ___ a picture",
      "correct": "was posting",
-     "why": "The present progressive \"am posting\" becomes the past progressive \"was posting\"."
+     "why": "The present progressive \"am posting\" becomes the past progressive \"was posting\".",
+     "hint": "“Said” is in the past, so “am” goes one step back. Keep the -ing form."
     },
     "g8": {
      "label": "8 — her phone ___ the day before",
      "correct": "had broken",
-     "why": "The simple past \"broke\" goes one step back to the past perfect \"had broken\"."
+     "why": "The simple past \"broke\" goes one step back to the past perfect \"had broken\".",
+     "hint": "“Broke” is already past. It goes one more step back, with the third form."
     }
-   }
+   },
+   "example": "“I live here.” → He said that he lived there."
   },
   "exC": {
    "gaps": {
@@ -11929,88 +12028,106 @@
     "g1": {
      "label": "1 — if you ___ more water",
      "correct": "drink",
-     "why": "In the if-part of a type I sentence you use the present simple, never will."
+     "why": "In the if-part of a type I sentence you use the present simple, never will.",
+     "hint": "This is the “if” part. The other part has “will”. “Will” never stands in the “if” part."
     },
     "g2": {
      "label": "2 — she ___ so tired tomorrow",
      "correct": "won't be",
-     "why": "The main clause of a type I sentence takes will / won't + infinitive."
+     "why": "The main clause of a type I sentence takes will / won't + infinitive.",
+     "hint": "This is the result, not the “if” part. “Goes” shows a real chance. Which word shows the future?"
     },
     "g3": {
      "label": "3 — if you ___ your phone off",
      "correct": "switch",
-     "why": "After if you use the present simple, even when you mean the future."
+     "why": "After if you use the present simple, even when you mean the future.",
+     "hint": "This is the “if” part. The first part has “will”. “Will” never stands in the “if” part."
     },
     "g4": {
      "label": "4 — if we ___ to school",
      "correct": "cycle",
-     "why": "The if-clause takes the present simple: if we cycle."
+     "why": "The if-clause takes the present simple: if we cycle.",
+     "hint": "This is the “if” part. The other part has “will”. “Will” never stands in the “if” part."
     },
     "g5": {
      "label": "5 — he ___ sleep tonight",
      "correct": "won't",
-     "why": "The result of a real possibility is expressed with will / won't."
+     "why": "The result of a real possibility is expressed with will / won't.",
+     "hint": "This is the result. “Drinks” shows a real chance. Which word shows the future?"
     },
     "g6": {
      "label": "6 — if it ___ tomorrow",
      "correct": "rains",
-     "why": "After if you need the present simple, third person singular: rains."
+     "why": "After if you need the present simple, third person singular: rains.",
+     "hint": "This is the “if” part. It is about tomorrow, but “will” never stands here. Look at “it”."
     },
     "g7": {
      "label": "7 — if you ___ them in the kitchen",
      "correct": "help",
-     "why": "The if-clause takes the present simple: if you help them."
+     "why": "The if-clause takes the present simple: if you help them.",
+     "hint": "This is the “if” part. The first part has “will”. “Will” never stands in the “if” part."
     },
     "g8": {
      "label": "8 — if I ___ time after school",
      "correct": "have",
-     "why": "After if you use the present simple; the will is already in \"I'll come\"."
+     "why": "After if you use the present simple; the will is already in \"I'll come\".",
+     "hint": "This is the “if” part. The other part has “I'll”, which means “I will”. It is a real chance."
     }
-   }
+   },
+   "example": "If it is sunny, we will swim. This is a real chance."
   },
   "exC": {
    "gaps": {
     "g1": {
      "label": "1 — if I ___ more free time",
      "correct": "had",
-     "why": "Type II uses the simple past in the if-clause: if I had more time."
+     "why": "Type II uses the simple past in the if-clause: if I had more time.",
+     "hint": "The other part has “would”. So the speaker does not really have much free time. Which time goes after “if”?"
     },
     "g2": {
      "label": "2 — she ___ so tired",
      "correct": "wouldn't be",
-     "why": "The main clause of a type II sentence takes would / wouldn't + infinitive."
+     "why": "The main clause of a type II sentence takes would / wouldn't + infinitive.",
+     "hint": "This is the result. “Went” shows that it is only an idea. Which helping word goes with an idea?"
     },
     "g3": {
      "label": "3 — if you ___ a personal trainer",
      "correct": "had",
-     "why": "\"What would you do if...?\" needs the simple past in the if-clause."
+     "why": "\"What would you do if...?\" needs the simple past in the if-clause.",
+     "hint": "The question has “would”. So it is only an idea. Which time goes after “if”?"
     },
     "g4": {
      "label": "4 — if we ___ a swimming pool",
      "correct": "had",
-     "why": "The if-clause of a type II sentence takes the simple past, not would."
+     "why": "The if-clause of a type II sentence takes the simple past, not would.",
+     "hint": "The other part has “would”. So there is no pool in the village. “Would” never stands in the “if” part."
     },
     "g5": {
      "label": "5 — if he ___ less television",
      "correct": "watched",
-     "why": "After if you use the simple past: if he watched less television."
+     "why": "After if you use the simple past: if he watched less television.",
+     "hint": "The first part has “would”. So it is only an idea. Which time goes after “if”?"
     },
     "g6": {
      "label": "6 — if I ___ you",
      "correct": "were",
-     "why": "In \"If I were you\" English uses were, not was, for imagined situations."
+     "why": "In \"If I were you\" English uses were, not was, for imagined situations.",
+     "hint": "You can never be another person, so it is only an idea. There is a special form of “be” for this."
     },
     "g7": {
      "label": "7 — if everybody ___ the rules",
      "correct": "followed",
-     "why": "The if-clause takes the simple past — never \"would\" in the if-part."
+     "why": "The if-clause takes the simple past — never \"would\" in the if-part.",
+     "hint": "The other part has “would”. So it is only an idea. “Would” never stands in the “if” part."
     },
     "g8": {
      "label": "8 — she ___ much more energy",
      "correct": "would have",
-     "why": "The main clause of a type II sentence takes would + infinitive."
+     "why": "The main clause of a type II sentence takes would + infinitive.",
+     "hint": "This is the result. “Ate” shows that it is only an idea. Which helping word goes with an idea?"
     }
-   }
+   },
+   "example": "If I lived by the sea, I would swim every day. But I don't live there."
   }
  },
  "9c-future-plans-school": {
@@ -12063,44 +12180,53 @@
     "g1": {
      "label": "1 — it ___ rain",
      "correct": "is going to",
-     "why": "You can see the clouds now, so there is present evidence: going to."
+     "why": "You can see the clouds now, so there is present evidence: going to.",
+     "hint": "You can see the dark clouds. So you know what comes next. Which form shows that?"
     },
     "g2": {
      "label": "2 — I ___ answer it",
      "correct": "will",
-     "why": "The decision is made at the moment of speaking, so use will."
+     "why": "The decision is made at the moment of speaking, so use will.",
+     "hint": "The phone rings now. The person had no plan. They decide at this moment."
     },
     "g3": {
      "label": "3 — she ___ to London next Friday",
      "correct": "is flying",
-     "why": "The ticket is booked: a fixed arrangement takes the present progressive."
+     "why": "The ticket is booked: a fixed arrangement takes the present progressive.",
+     "hint": "The ticket is booked, and there is a date. Which form shows a fixed arrangement?"
     },
     "g4": {
      "label": "4 — robots ___ do many jobs",
      "correct": "will",
-     "why": "\"I think\" plus a prediction about 2050 takes will."
+     "why": "\"I think\" plus a prediction about 2050 takes will.",
+     "hint": "“I think” comes before a prediction. 2050 is far away. After the gap comes “do”, the base form."
     },
     "g5": {
      "label": "5 — we ___ visit the careers fair",
      "correct": "are going to",
-     "why": "They have already registered, so it is an existing plan: going to."
+     "why": "They have already registered, so it is an existing plan: going to.",
+     "hint": "They registered before. So is this a plan, or do they decide it at this moment?"
     },
     "g6": {
      "label": "6 — my train ___ at 7.15",
      "correct": "leaves",
-     "why": "Timetables take the present simple: the train leaves at 7.15."
+     "why": "Timetables take the present simple: the train leaves at 7.15.",
+     "hint": "It is on the timetable. Timetables use the same form as facts."
     },
     "g7": {
      "label": "7 — ___ you help me?",
      "correct": "Will",
-     "why": "A polite request is made with \"Will you...?\""
+     "why": "A polite request is made with \"Will you...?\"",
+     "hint": "You ask someone for help. Which word starts a polite request like this?"
     },
     "g8": {
      "label": "8 — he ___ pass the test",
      "correct": "won't",
-     "why": "This is a prediction based on evidence, so use won't + infinitive."
+     "why": "This is a prediction based on evidence, so use won't + infinitive.",
+     "hint": "This is a prediction about the test. After the gap comes “pass”, the base form."
     }
-   }
+   },
+   "example": "I'm going to buy a bike: I have a plan. I'll help you: I decide it now."
   },
   "exC": {
    "gaps": {
@@ -12417,44 +12543,53 @@
     "g1": {
      "label": "1. New York is ___ than Boston",
      "correct": "bigger",
-     "why": "Short adjectives add -er before 'than': big → bigger."
+     "why": "Short adjectives add -er before 'than': big → bigger.",
+     "hint": "“Than” compares two things. “Big” is a short word. How do short words change?"
     },
     "g2": {
      "label": "2. The subway is ___ than the bus",
      "correct": "faster",
-     "why": "One-syllable adjectives take -er, not 'most' or the plain form."
+     "why": "One-syllable adjectives take -er, not 'most' or the plain form.",
+     "hint": "“Than” compares two things. “Fast” is a short word. How do short words change?"
     },
     "g3": {
      "label": "3. Central Park is ___ than I expected",
      "correct": "more beautiful",
-     "why": "Adjectives of three syllables take 'more', never -er."
+     "why": "Adjectives of three syllables take 'more', never -er.",
+     "hint": "“Than” compares two things. “Beautiful” is a long word. Long words do not change. They get an extra word."
     },
     "g4": {
      "label": "4. Winter in Boston is ___ than Miami",
      "correct": "colder",
-     "why": "Short adjectives form the comparative with -er: cold → colder."
+     "why": "Short adjectives form the comparative with -er: cold → colder.",
+     "hint": "“Than” compares two things. “Cold” is a short word. How do short words change?"
     },
     "g5": {
      "label": "5. This museum is ___ interesting",
      "correct": "more",
-     "why": "Long adjectives take 'more' + adjective + than."
+     "why": "Long adjectives take 'more' + adjective + than.",
+     "hint": "“Than” compares two things. “Interesting” is a long word. Which extra word do you need before it?"
     },
     "g6": {
      "label": "6. The weather today is ___ than yesterday",
      "correct": "better",
-     "why": "'Good' is irregular: good → better → best."
+     "why": "'Good' is irregular: good → better → best.",
+     "hint": "“Than” compares two things. “Good” is irregular: it changes completely."
     },
     "g7": {
      "label": "7. A ferry ticket is ___ than a taxi",
      "correct": "cheaper",
-     "why": "'Than' needs a comparative, so cheap becomes cheaper."
+     "why": "'Than' needs a comparative, so cheap becomes cheaper.",
+     "hint": "“Than” compares two things. “Cheap” is a short word. How do short words change?"
     },
     "g8": {
      "label": "8. The streets here are ___",
      "correct": "noisier",
-     "why": "Adjectives ending in consonant + y change y to i and add -er."
+     "why": "Adjectives ending in consonant + y change y to i and add -er.",
+     "hint": "“Than” compares two things. “Noisy” ends in -y. What happens to the y?"
     }
-   }
+   },
+   "example": "A car is smaller than a bus. A plane is more expensive than a bus."
   },
   "exC": {
    "prefix": "exC-",
@@ -12462,44 +12597,53 @@
     "g1": {
      "label": "1. one of the ___ buildings",
      "correct": "tallest",
-     "why": "Superlatives use 'the' + -est to pick one out of a group."
+     "why": "Superlatives use 'the' + -est to pick one out of a group.",
+     "hint": "“The” shows that you compare with all the others. “Tall” is a short word."
     },
     "g2": {
      "label": "2. the ___ day of our trip",
      "correct": "best",
-     "why": "'Good' is irregular: its superlative is 'best'."
+     "why": "'Good' is irregular: its superlative is 'best'.",
+     "hint": "“The” shows that you compare with all the others. “Good” is irregular: it changes completely."
     },
     "g3": {
      "label": "3. the ___ place in the city",
      "correct": "busiest",
-     "why": "Consonant + y changes to i before -est: busy → busiest."
+     "why": "Consonant + y changes to i before -est: busy → busiest.",
+     "hint": "“The” shows that you compare with all the others. “Busy” ends in -y. What happens to the y?"
     },
     "g4": {
      "label": "4. the ___ museum in Boston",
      "correct": "most famous",
-     "why": "Adjectives of two or more syllables take 'the most', not -est."
+     "why": "Adjectives of two or more syllables take 'the most', not -est.",
+     "hint": "“The” shows that you compare with all the others. “Famous” does not take -er or -est."
     },
     "g5": {
      "label": "5. the ___ pizza I have ever eaten",
      "correct": "biggest",
-     "why": "One-syllable adjectives double the final consonant: big → biggest."
+     "why": "One-syllable adjectives double the final consonant: big → biggest.",
+     "hint": "You compare it with all the pizzas in your life. “Big” is a short word."
     },
     "g6": {
      "label": "6. the ___ month of the year",
      "correct": "coldest",
-     "why": "Short adjectives form the superlative with -est after 'the'."
+     "why": "Short adjectives form the superlative with -est after 'the'.",
+     "hint": "“The” shows that you compare with all the other months. “Cold” is a short word."
     },
     "g7": {
      "label": "7. the ___ way to travel",
      "correct": "quickest",
-     "why": "'Quick' is short, so the superlative is quickest, not 'most quick'."
+     "why": "'Quick' is short, so the superlative is quickest, not 'most quick'.",
+     "hint": "“The” shows that you compare with all the other ways. “Quick” is a short word."
     },
     "g8": {
      "label": "8. the ___ holiday of my life",
      "correct": "most exciting",
-     "why": "Three-syllable adjectives take 'the most' + adjective."
+     "why": "Three-syllable adjectives take 'the most' + adjective.",
+     "hint": "You compare it with all the holidays in your life. “Exciting” is a long word."
     }
-   }
+   },
+   "example": "This is the smallest room. That is the most expensive room."
   }
  },
  "8c-going-west-gerunds": {
@@ -12554,44 +12698,53 @@
     "g1": {
      "label": "1. I enjoy ___ in the mountains",
      "correct": "walking",
-     "why": "'Enjoy' is always followed by the -ing form, never the infinitive."
+     "why": "'Enjoy' is always followed by the -ing form, never the infinitive.",
+     "hint": "Look at the verb before the gap. “Enjoy” is in the list above. Which ending does the next verb need?"
     },
     "g2": {
      "label": "2. She finished ___ the tent",
      "correct": "building",
-     "why": "'Finish' takes a gerund: finish + -ing."
+     "why": "'Finish' takes a gerund: finish + -ing.",
+     "hint": "Look at the verb before the gap. “Finish” is in the list above. Which ending does the next verb need?"
     },
     "g3": {
      "label": "3. Do you mind ___ the dishes?",
      "correct": "washing",
-     "why": "'Mind' is followed by the -ing form."
+     "why": "'Mind' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Mind” is in the list above. Which ending does the next verb need?"
     },
     "g4": {
      "label": "4. Our guide suggested ___",
      "correct": "cleaning",
-     "why": "'Suggest' takes a gerund, not 'to' + infinitive."
+     "why": "'Suggest' takes a gerund, not 'to' + infinitive.",
+     "hint": "Look at the verb before the gap. “Suggest” is in the list above. Which ending does the next verb need?"
     },
     "g5": {
      "label": "5. We avoid ___ plastic bottles",
      "correct": "using",
-     "why": "'Avoid' is always followed by the -ing form."
+     "why": "'Avoid' is always followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Avoid” is in the list above. Which ending does the next verb need?"
     },
     "g6": {
      "label": "6. The volunteers practise ___",
      "correct": "speaking",
-     "why": "'Practise' takes a gerund: practise speaking."
+     "why": "'Practise' takes a gerund: practise speaking.",
+     "hint": "Look at the verb before the gap. “Practise” is in the list above. Which ending does the next verb need?"
     },
     "g7": {
      "label": "7. Keep ___ and we will finish",
      "correct": "working",
-     "why": "'Keep' + -ing means to continue doing something."
+     "why": "'Keep' + -ing means to continue doing something.",
+     "hint": "Look at the verb before the gap. “Keep” is in the list above. Which ending does the next verb need?"
     },
     "g8": {
      "label": "8. He gave up ___ television",
      "correct": "watching",
-     "why": "'Give up' is a phrasal verb, and verbs after it take -ing."
+     "why": "'Give up' is a phrasal verb, and verbs after it take -ing.",
+     "hint": "Look at the verb before the gap. “Give up” is in the list above. Which ending does the next verb need?"
     }
-   }
+   },
+   "example": "I like the sea, so I enjoy swimming."
   },
   "exC": {
    "prefix": "exC-",
@@ -12599,44 +12752,53 @@
     "g1": {
      "label": "1. She is good at ___ maps",
      "correct": "reading",
-     "why": "After a preposition such as 'at', the verb takes the -ing form."
+     "why": "After a preposition such as 'at', the verb takes the -ing form.",
+     "hint": "Look at the small word before the gap: “at”. Which ending does the verb need after it?"
     },
     "g2": {
      "label": "2. interested in ___ the environment",
      "correct": "protecting",
-     "why": "'In' is a preposition, so the verb becomes protecting."
+     "why": "'In' is a preposition, so the verb becomes protecting.",
+     "hint": "Look at the small word before the gap: “in”. Which ending does the verb need after it?"
     },
     "g3": {
      "label": "3. Instead of ___ the bus",
      "correct": "taking",
-     "why": "'Of' is a preposition and is followed by the -ing form."
+     "why": "'Of' is a preposition and is followed by the -ing form.",
+     "hint": "Look at the small word before the gap: “of”. Which ending does the verb need after it?"
     },
     "g4": {
      "label": "4. Thank you for ___ us",
      "correct": "helping",
-     "why": "'For' is a preposition, so the verb takes -ing."
+     "why": "'For' is a preposition, so the verb takes -ing.",
+     "hint": "Look at the small word before the gap: “for”. Which ending does the verb need after it?"
     },
     "g5": {
      "label": "5. Before ___ home",
      "correct": "going",
-     "why": "Before and after take the -ing form when the subject stays the same."
+     "why": "Before and after take the -ing form when the subject stays the same.",
+     "hint": "Look at the word before the gap: “before”. Which ending does the verb need after it?"
     },
     "g6": {
      "label": "6. After ___ the path",
      "correct": "finishing",
-     "why": "'After' + -ing describes what happened first."
+     "why": "'After' + -ing describes what happened first.",
+     "hint": "Look at the word before the gap: “after”. Which ending does the verb need after it?"
     },
     "g7": {
      "label": "7. We look forward to ___",
      "correct": "visiting",
-     "why": "In 'look forward to', 'to' is a preposition, so the -ing form follows."
+     "why": "In 'look forward to', 'to' is a preposition, so the -ing form follows.",
+     "hint": "“Look forward to” is one fixed phrase. Here “to” is a small word like “at” or “in”."
     },
     "g8": {
      "label": "8. left the camp without ___ goodbye",
      "correct": "saying",
-     "why": "'Without' is a preposition and takes the -ing form."
+     "why": "'Without' is a preposition and takes the -ing form.",
+     "hint": "Look at the word before the gap: “without”. Which ending does the verb need after it?"
     }
-   }
+   },
+   "example": "She is good at singing. He left without eating."
   }
  },
  "8c-midwest-festivals": {
@@ -14829,44 +14991,53 @@
     "g1": {
      "label": "1. Jake ___ up every morning",
      "correct": "gets",
-     "why": "Present simple: he/she/it takes -s — 'Jake gets up'."
+     "why": "Present simple: he/she/it takes -s — 'Jake gets up'.",
+     "hint": "Jake is one person. What does the verb need after he, she or it?"
     },
     "g2": {
      "label": "2. His sister ___ to a different school",
      "correct": "goes",
-     "why": "Third person singular: 'go' becomes 'goes'."
+     "why": "Third person singular: 'go' becomes 'goes'.",
+     "hint": "“His sister” is one person. What does the verb need after he, she or it?"
     },
     "g3": {
      "label": "3. ___ your brother play basketball?",
      "correct": "Does",
-     "why": "Questions with he/she/it start with 'Does' + infinitive."
+     "why": "Questions with he/she/it start with 'Does' + infinitive.",
+     "hint": "“Play” needs a helping verb in a question. “Your brother” is one person."
     },
     "g4": {
      "label": "4. We ___ like homework",
      "correct": "don't",
-     "why": "Negatives with I/you/we/they use 'don't' + infinitive."
+     "why": "Negatives with I/you/we/they use 'don't' + infinitive.",
+     "hint": "“Like” needs a helping verb for “not”. Which one goes with “we”?"
     },
     "g5": {
      "label": "5. Jake ___ TV in the evening",
      "correct": "watches",
-     "why": "After he/she/it, 'watch' becomes 'watches' (-es after -ch)."
+     "why": "After he/she/it, 'watch' becomes 'watches' (-es after -ch).",
+     "hint": "Jake is one person. “Watch” ends in -ch. Which ending is easy to say after it?"
     },
     "g6": {
      "label": "6. ___ your friends live near the school?",
      "correct": "Do",
-     "why": "Questions with plural 'they/your friends' start with 'Do'."
+     "why": "Questions with plural 'they/your friends' start with 'Do'.",
+     "hint": "“Live” needs a helping verb in a question. Is “your friends” one or many?"
     },
     "g7": {
      "label": "7. His mum ___ in a hospital",
      "correct": "works",
-     "why": "Third person singular: 'she works' — add -s."
+     "why": "Third person singular: 'she works' — add -s.",
+     "hint": "“His mum” is one person. What does the verb need after he, she or it?"
     },
     "g8": {
      "label": "8. Last Saturday, Jake ___ to a baseball game",
      "correct": "went",
-     "why": "Review from “Arriving in the Northeast — New York”: the simple past of 'go' is 'went'."
+     "why": "Review from “Arriving in the Northeast — New York”: the simple past of 'go' is 'went'.",
+     "hint": "“Last Saturday” is over. This sentence is not in the present."
     }
-   }
+   },
+   "example": "She reads a lot. Does she read comics? They don't read comics."
   },
   "exC": {
    "prefix": "exC-",
@@ -14874,44 +15045,53 @@
     "g1": {
      "label": "1. Jake ___ late for school",
      "correct": "is never",
-     "why": "With 'to be', the adverb comes after it: 'is never late'."
+     "why": "With 'to be', the adverb comes after it: 'is never late'.",
+     "hint": "“Late” needs the verb “be”. Does the adverb go before “be” or after it?"
     },
     "g2": {
      "label": "2. He ___ his homework",
      "correct": "always does",
-     "why": "With a normal verb, the adverb comes before it: 'always does'."
+     "why": "With a normal verb, the adverb comes before it: 'always does'.",
+     "hint": "“Do” is a normal verb here. Does the adverb go before it or after it?"
     },
     "g3": {
      "label": "3. They ___ to the gym",
      "correct": "sometimes go",
-     "why": "Word order: adverb + main verb — 'sometimes go'."
+     "why": "Word order: adverb + main verb — 'sometimes go'.",
+     "hint": "“Go” is a normal verb. Does the adverb go before it or after it? Check the spelling too."
     },
     "g4": {
      "label": "4. She ___ tired on Mondays",
      "correct": "is often",
-     "why": "After 'to be': 'She is often tired'."
+     "why": "After 'to be': 'She is often tired'.",
+     "hint": "“Tired” needs the verb “be”. Does the adverb go before “be” or after it?"
     },
     "g5": {
      "label": "5. We ___ pizza on Fridays",
      "correct": "usually eat",
-     "why": "Before the main verb: 'usually eat'."
+     "why": "Before the main verb: 'usually eat'.",
+     "hint": "“Eat” is a normal verb. Does the adverb go before it or after it? Check the spelling too."
     },
     "g6": {
      "label": "6. My dad ___ coffee",
      "correct": "never drinks",
-     "why": "Before the main verb: 'never drinks' — no extra 'does' needed."
+     "why": "Before the main verb: 'never drinks' — no extra 'does' needed.",
+     "hint": "“Drink” is a normal verb. Does the adverb go before it or after it? You need no extra verb."
     },
     "g7": {
      "label": "7. I ___ my teeth twice a day",
      "correct": "always brush",
-     "why": "Before the main verb: 'always brush'."
+     "why": "Before the main verb: 'always brush'.",
+     "hint": "“Brush” is a normal verb. Does the adverb go before it or after it? You need no extra verb."
     },
     "g8": {
      "label": "8. School ___ open on Saturdays",
      "correct": "is never",
-     "why": "With 'to be', the adverb follows: 'is never open'."
+     "why": "With 'to be', the adverb follows: 'is never open'.",
+     "hint": "“Open” needs the verb “be” here. Does the adverb go before “be” or after it?"
     }
-   }
+   },
+   "example": "He always reads in bed. He is always tired."
   }
  },
  "10c-canada-schools": {
@@ -17108,44 +17288,53 @@
     "g1": {
      "label": "1. English and French ___ in Canada",
      "correct": "are spoken",
-     "why": "Present passive: plural subject (English and French) + are + past participle."
+     "why": "Present passive: plural subject (English and French) + are + past participle.",
+     "hint": "People speak. The languages do not. You need a form of “be” first. Count: English and French."
     },
     "g2": {
      "label": "2. Maple syrup ___ mostly in Quebec",
      "correct": "is produced",
-     "why": "Present passive with a singular subject: is + past participle."
+     "why": "Present passive with a singular subject: is + past participle.",
+     "hint": "The syrup does not make anything. People make it. “Maple syrup” counts as one thing."
     },
     "g3": {
      "label": "3. Many festivals ___",
      "correct": "are celebrated",
-     "why": "'Festivals' is plural, so the present passive is 'are celebrated'."
+     "why": "'Festivals' is plural, so the present passive is 'are celebrated'.",
+     "hint": "People act, not the festivals. You need a form of “be” first. Is “festivals” one or many?"
     },
     "g4": {
      "label": "4. Ice hockey ___",
      "correct": "is played",
-     "why": "Ice hockey doesn't play itself, so use the passive: singular subject + is + played."
+     "why": "Ice hockey doesn't play itself, so use the passive: singular subject + is + played.",
+     "hint": "People play. The game does not act. “Ice hockey” is one game."
     },
     "g5": {
      "label": "5. New immigrants ___",
      "correct": "are welcomed",
-     "why": "'Immigrants' is plural and receives the action, so use 'are welcomed'."
+     "why": "'Immigrants' is plural and receives the action, so use 'are welcomed'.",
+     "hint": "The immigrants do not do this. Others do it to them. Is “immigrants” one or many?"
     },
     "g6": {
      "label": "6. Multiculturalism ___ by Canadian law",
      "correct": "is protected",
-     "why": "'By Canadian law' shows the passive; singular subject + is + protected."
+     "why": "'By Canadian law' shows the passive; singular subject + is + protected.",
+     "hint": "“By Canadian law” tells you who or what acts. You need a form of “be” first. “Multiculturalism” is one thing."
     },
     "g7": {
      "label": "7. Diversity ___ as a strength",
      "correct": "is seen",
-     "why": "Diversity is singular and receives the action, so the present passive is 'is seen'."
+     "why": "Diversity is singular and receives the action, so the present passive is 'is seen'.",
+     "hint": "People see it this way. “Diversity” does not act. It counts as one thing."
     },
     "g8": {
      "label": "8. Different languages ___ at home",
      "correct": "are spoken",
-     "why": "'Languages' is plural, so the present passive is 'are spoken'."
+     "why": "'Languages' is plural, so the present passive is 'are spoken'.",
+     "hint": "“By many families” tells you who acts. You need a form of “be” first. Is “languages” one or many?"
     }
-   }
+   },
+   "example": "The room is cleaned every day. The rooms are cleaned every day."
   },
   "exC": {
    "prefix": "exC-",
@@ -17153,44 +17342,53 @@
     "g1": {
      "label": "1. ___ official policy in 1971",
      "correct": "was made",
-     "why": "'In 1971' needs the past passive; singular subject + was + made."
+     "why": "'In 1971' needs the past passive; singular subject + was + made.",
+     "hint": "“In 1971” is over. Politicians acted. You need “be” in the past. “Multiculturalism” is one thing."
     },
     "g2": {
      "label": "2. Canada ___ in 1867",
      "correct": "was formed",
-     "why": "Past passive with a singular subject: was + past participle."
+     "why": "Past passive with a singular subject: was + past participle.",
+     "hint": "“In 1867” is over. This exercise asks for the passive: “be” in the past + the third form. Canada is one country."
     },
     "g3": {
      "label": "3. Thousands of new immigrants ___",
      "correct": "were welcomed",
-     "why": "'Immigrants' is plural and 'last year' is past, so use 'were welcomed'."
+     "why": "'Immigrants' is plural and 'last year' is past, so use 'were welcomed'.",
+     "hint": "“Last year” is over. Canada acted, not the immigrants. Is “thousands of immigrants” one or many?"
     },
     "g4": {
      "label": "4. The festival ___ by volunteers",
      "correct": "was organised",
-     "why": "'By local volunteers' shows the passive; singular past is 'was organised'."
+     "why": "'By local volunteers' shows the passive; singular past is 'was organised'.",
+     "hint": "“By local volunteers” tells you who acted. You need “be” in the past. Is “the festival” one or many?"
     },
     "g5": {
      "label": "5. The law ___ by parliament",
      "correct": "was passed",
-     "why": "Singular subject + past passive: was + passed."
+     "why": "Singular subject + past passive: was + passed.",
+     "hint": "“By the Canadian parliament” tells you who acted. You need “be” in the past. Is “the law” one or many?"
     },
     "g6": {
      "label": "6. Traditional foods ___",
      "correct": "were shared",
-     "why": "'Foods' is plural, so the past passive is 'were shared'."
+     "why": "'Foods' is plural, so the past passive is 'were shared'.",
+     "hint": "“By every family” tells you who acted. You need “be” in the past. Is “foods” one or many?"
     },
     "g7": {
      "label": "7. The documentary ___",
      "correct": "was filmed",
-     "why": "The documentary is singular and receives the action: was + filmed."
+     "why": "The documentary is singular and receives the action: was + filmed.",
+     "hint": "People filmed. The documentary did not act. You need “be” in the past. Is it one or many?"
     },
     "g8": {
      "label": "8. The new citizens ___",
      "correct": "were invited",
-     "why": "'Citizens' is plural, so the past passive is 'were invited'."
+     "why": "'Citizens' is plural, so the past passive is 'were invited'.",
+     "hint": "The citizens got an invitation. They did not send it. Is “citizens” one or many?"
     }
-   }
+   },
+   "example": "The room was cleaned yesterday. The rooms were cleaned yesterday."
   }
  },
  "9c-life-before-technology": {
@@ -17235,44 +17433,53 @@
     "g1": {
      "label": "1. People ___ write letters",
      "correct": "used to",
-     "why": "'Used to' describes a past habit; people wrote letters regularly before email."
+     "why": "'Used to' describes a past habit; people wrote letters regularly before email.",
+     "hint": "There were no emails then. Did people write letters? Check the -d at the end too."
     },
     "g2": {
      "label": "2. Children ___ have smartphones",
      "correct": "didn't use to",
-     "why": "Smartphones didn't exist, so it's negative; after 'didn't' we write 'use to', not 'used to'."
+     "why": "Smartphones didn't exist, so it's negative; after 'didn't' we write 'use to', not 'used to'.",
+     "hint": "Smartphones “didn't exist”. So is the sentence positive or negative?"
     },
     "g3": {
      "label": "3. Grandad ___ repair his radio",
      "correct": "used to",
-     "why": "A repeated past action is described with 'used to' + infinitive."
+     "why": "A repeated past action is described with 'used to' + infinitive.",
+     "hint": "Grandad did this often in the past. Is the sentence positive or negative? Check the -d at the end too."
     },
     "g4": {
      "label": "4. Families ___ have the internet",
      "correct": "didn't use to",
-     "why": "Before the 1990s they had no internet at home, so use the negative 'didn't use to'."
+     "why": "Before the 1990s they had no internet at home, so use the negative 'didn't use to'.",
+     "hint": "The time is “before the 1990s”. Did families have the internet at home then?"
     },
     "g5": {
      "label": "5. People ___ meet friends in person",
      "correct": "used to",
-     "why": "This was a past habit that is less common now, so use 'used to'."
+     "why": "This was a past habit that is less common now, so use 'used to'.",
+     "hint": "This was normal in the past. Is the sentence positive or negative? Check the -d at the end too."
     },
     "g6": {
      "label": "6. Students ___ type their homework",
      "correct": "didn't use to",
-     "why": "They wrote by hand, so it's negative: 'didn't use to' (no -d after didn't)."
+     "why": "They wrote by hand, so it's negative: 'didn't use to' (no -d after didn't).",
+     "hint": "They wrote their homework by hand. So is the sentence about the computer positive or negative?"
     },
     "g7": {
      "label": "7. My mum ___ listen to the radio",
      "correct": "used to",
-     "why": "'Every morning' shows a past routine, so use 'used to'."
+     "why": "'Every morning' shows a past routine, so use 'used to'.",
+     "hint": "She did this every morning in the past. Is the sentence positive or negative? Check the -d at the end too."
     },
     "g8": {
      "label": "8. Shops ___ accept online payments",
      "correct": "didn't use to",
-     "why": "Everyone paid with cash, so the sentence is negative: 'didn't use to'."
+     "why": "Everyone paid with cash, so the sentence is negative: 'didn't use to'.",
+     "hint": "Everyone paid with cash. So did shops take online payments?"
     }
-   }
+   },
+   "example": "I used to play chess, but I stopped. I didn't use to like fish, but now I do."
   },
   "exC": {
    "prefix": "exC-",
@@ -17280,44 +17487,53 @@
     "g1": {
      "label": "1. My grandmother ___ to school",
      "correct": "used to walk",
-     "why": "'Every day when she was young' is a past habit, so use 'used to walk'."
+     "why": "'Every day when she was young' is a past habit, so use 'used to walk'.",
+     "hint": "“Every day when she was young” shows a habit in the past. It is not true now."
     },
     "g2": {
      "label": "2. Yesterday, she ___ to the shop",
      "correct": "walked",
-     "why": "'Yesterday' is one finished action, so use the simple past, not 'used to'."
+     "why": "'Yesterday' is one finished action, so use the simple past, not 'used to'.",
+     "hint": "“Yesterday” is one finished time. Did she do it once or again and again?"
     },
     "g3": {
      "label": "3. Last week, our class ___ a museum",
      "correct": "visited",
-     "why": "'Last week' is a single past event, so use the simple past."
+     "why": "'Last week' is a single past event, so use the simple past.",
+     "hint": "“Last week” is one finished time. Did the class do it once or again and again?"
     },
     "g4": {
      "label": "4. In the 1980s, people ___ songs",
      "correct": "used to record",
-     "why": "This was a common habit over a period of time, so use 'used to'."
+     "why": "This was a common habit over a period of time, so use 'used to'.",
+     "hint": "People did this often in the 1980s. They do not do it now. Which form shows an old habit?"
     },
     "g5": {
      "label": "5. Grandad ___ every month for years",
      "correct": "used to write",
-     "why": "'Every single month for years' is a repeated past habit: 'used to write'."
+     "why": "'Every single month for years' is a repeated past habit: 'used to write'.",
+     "hint": "“Every single month for years” shows a habit in the past. Which form shows an old habit?"
     },
     "g6": {
      "label": "6. He ___ his last letter in 1995",
      "correct": "wrote",
-     "why": "One action at a specific time (1995) takes the simple past."
+     "why": "One action at a specific time (1995) takes the simple past.",
+     "hint": "“In 1995” is one finished time. He did it once, for the last time."
     },
     "g7": {
      "label": "7. Before computers, workers ___ typewriters",
      "correct": "used to use",
-     "why": "A general past situation that is no longer true takes 'used to' + infinitive."
+     "why": "A general past situation that is no longer true takes 'used to' + infinitive.",
+     "hint": "“Before computers” shows a time that is over. This was normal then, but not now."
     },
     "g8": {
      "label": "8. On that day, the reporter ___",
      "correct": "used a typewriter",
-     "why": "'On that day' is one specific occasion, so use the simple past, not 'used to'."
+     "why": "'On that day' is one specific occasion, so use the simple past, not 'used to'.",
+     "hint": "“On that day” is one day. Did it happen once or again and again?"
     }
-   }
+   },
+   "example": "I used to play chess every week. Yesterday I played football."
   }
  },
  "9c-melbourne-job-application": {
@@ -17509,44 +17725,53 @@
     "g1": {
      "label": "1. You're new here, ___?",
      "correct": "aren't you",
-     "why": "Positive 'you are' takes a negative tag with the same verb: aren't you?"
+     "why": "Positive 'you are' takes a negative tag with the same verb: aren't you?",
+     "hint": "“You're” means “you are”. Use the same verb in the tag, and make it negative."
     },
     "g2": {
      "label": "2. She speaks German, ___?",
      "correct": "doesn't she",
-     "why": "Present simple with he/she/it takes 'doesn't' in the tag."
+     "why": "Present simple with he/she/it takes 'doesn't' in the tag.",
+     "hint": "“Speaks” has no helping verb. Which helping verb goes with “she” in a question?"
     },
     "g3": {
      "label": "3. They live in Berlin, ___?",
      "correct": "don't they",
-     "why": "Present simple with 'they' takes 'don't' in the tag."
+     "why": "Present simple with 'they' takes 'don't' in the tag.",
+     "hint": "“Live” has no helping verb. Which helping verb goes with “they” in a question?"
     },
     "g4": {
      "label": "4. He can swim, ___?",
      "correct": "can't he",
-     "why": "A modal verb is repeated in the tag: can → can't he?"
+     "why": "A modal verb is repeated in the tag: can → can't he?",
+     "hint": "The sentence has a helping verb already. Use the same one in the tag, and make it negative."
     },
     "g5": {
      "label": "5. We're going to the party, ___?",
      "correct": "aren't we",
-     "why": "'We're' means 'we are', so the tag repeats 'are' in the negative: aren't we?"
+     "why": "'We're' means 'we are', so the tag repeats 'are' in the negative: aren't we?",
+     "hint": "“We're” means “we are”. Use the same verb in the tag, and make it negative."
     },
     "g6": {
      "label": "6. You've got a new phone, ___?",
      "correct": "haven't you",
-     "why": "'You've got' uses the auxiliary 'have', so the tag is 'haven't you?'"
+     "why": "'You've got' uses the auxiliary 'have', so the tag is 'haven't you?'",
+     "hint": "“You've got” means “you have got”. Use the same helping verb in the tag, and make it negative."
     },
     "g7": {
      "label": "7. It rained yesterday, ___?",
      "correct": "didn't it",
-     "why": "Simple past without an auxiliary takes 'didn't' in the tag."
+     "why": "Simple past without an auxiliary takes 'didn't' in the tag.",
+     "hint": "“Rained” is in the past and has no helping verb. Which helping verb makes a question in the past?"
     },
     "g8": {
      "label": "8. Tom and Lisa are coming too, ___?",
      "correct": "aren't they",
-     "why": "Tom and Lisa = they, and the verb is 'are', so the tag is 'aren't they?'"
+     "why": "Tom and Lisa = they, and the verb is 'are', so the tag is 'aren't they?'",
+     "hint": "The sentence has “are”. Use the same verb in the tag, and make it negative."
     }
-   }
+   },
+   "example": "She is tired, isn't she? He likes tea, doesn't he?"
   },
   "exC": {
    "prefix": "exC-",
@@ -17554,44 +17779,53 @@
     "g1": {
      "label": "1. You aren't from here, ___?",
      "correct": "are you",
-     "why": "A negative sentence takes a positive tag: aren't → are you?"
+     "why": "A negative sentence takes a positive tag: aren't → are you?",
+     "hint": "The sentence is negative: “aren't”. So the tag is positive. Use the same verb."
     },
     "g2": {
      "label": "2. She doesn't like coffee, ___?",
      "correct": "does she",
-     "why": "Negative 'doesn't' becomes positive 'does' in the tag."
+     "why": "Negative 'doesn't' becomes positive 'does' in the tag.",
+     "hint": "The sentence is negative: “doesn't”. So the tag is positive. Use the same helping verb."
     },
     "g3": {
      "label": "3. They can't come tonight, ___?",
      "correct": "can they",
-     "why": "Negative 'can't' becomes positive 'can' in the tag."
+     "why": "Negative 'can't' becomes positive 'can' in the tag.",
+     "hint": "The sentence is negative: “can't”. So the tag is positive. Use the same helping verb."
     },
     "g4": {
      "label": "4. I'm right, ___?",
      "correct": "aren't I",
-     "why": "The tag for 'I am' is the special form 'aren't I?'; 'amn't I' isn't standard English."
+     "why": "The tag for 'I am' is the special form 'aren't I?'; 'amn't I' isn't standard English.",
+     "hint": "“I am” has a special tag. It uses a form that normally goes with “you”."
     },
     "g5": {
      "label": "5. Let's go to the cinema, ___?",
      "correct": "shall we",
-     "why": "Sentences with 'Let's' always take the tag 'shall we?'"
+     "why": "Sentences with 'Let's' always take the tag 'shall we?'",
+     "hint": "“Let's” has a special tag. It sounds like a polite idea for both of us."
     },
     "g6": {
      "label": "6. Close the door, ___?",
      "correct": "will you",
-     "why": "An imperative (an order or request) usually takes the tag 'will you?'"
+     "why": "An imperative (an order or request) usually takes the tag 'will you?'",
+     "hint": "This tells someone to do something. The special tag asks the person to do it."
     },
     "g7": {
      "label": "7. Nobody called, ___?",
      "correct": "did they",
-     "why": "'Nobody' makes the sentence negative, so the tag is positive; we use 'they' for nobody."
+     "why": "'Nobody' makes the sentence negative, so the tag is positive; we use 'they' for nobody.",
+     "hint": "“Nobody” makes the sentence negative. So the tag is positive. “Called” is in the past."
     },
     "g8": {
      "label": "8. There isn't any milk left, ___?",
      "correct": "is there",
-     "why": "'There isn't' is negative, so the tag is positive and keeps 'there': is there?"
+     "why": "'There isn't' is negative, so the tag is positive and keeps 'there': is there?",
+     "hint": "The sentence is negative: “isn't”. So the tag is positive. Keep the word “there”."
     }
-   }
+   },
+   "example": "She isn't tired, is she? He doesn't like tea, does he?"
   }
  },
  "9c-teen-screen-time": {
@@ -17636,44 +17870,53 @@
     "g1": {
      "label": "1. I really enjoy ___ videos",
      "correct": "watching",
-     "why": "'Enjoy' is always followed by the -ing form."
+     "why": "'Enjoy' is always followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Enjoy” is in the list above. Which form does the next verb need?"
     },
     "g2": {
      "label": "2. She's trying to avoid ___ her phone",
      "correct": "checking",
-     "why": "'Avoid' is followed by the -ing form."
+     "why": "'Avoid' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Avoid” is in the list above. Which form does the next verb need?"
     },
     "g3": {
      "label": "3. He keeps ___ track of time",
      "correct": "losing",
-     "why": "'Keep' meaning 'continue' is followed by the -ing form."
+     "why": "'Keep' meaning 'continue' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Keep” is in the list above. Which form does the next verb need?"
     },
     "g4": {
      "label": "4. Have you finished ___ the photos?",
      "correct": "uploading",
-     "why": "'Finish' is followed by the -ing form."
+     "why": "'Finish' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Finish” is in the list above. Which form does the next verb need?"
     },
     "g5": {
      "label": "5. Our teacher suggested ___ off notifications",
      "correct": "turning",
-     "why": "'Suggest' is followed by the -ing form, not the to-infinitive."
+     "why": "'Suggest' is followed by the -ing form, not the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Suggest” is in the list above. Which form does the next verb need?"
     },
     "g6": {
      "label": "6. Would you mind ___ the volume?",
      "correct": "lowering",
-     "why": "'Would you mind' is followed by the -ing form."
+     "why": "'Would you mind' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Mind” is in the list above. Which form does the next verb need?"
     },
     "g7": {
      "label": "7. I practise ___ English",
      "correct": "speaking",
-     "why": "'Practise' is followed by the -ing form."
+     "why": "'Practise' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Practise” is in the list above. Which form does the next verb need?"
     },
     "g8": {
      "label": "8. My brother gave up ___ that game",
      "correct": "playing",
-     "why": "'Give up' is followed by the -ing form."
+     "why": "'Give up' is followed by the -ing form.",
+     "hint": "Look at the verb before the gap. “Give up” is in the list above. Which form does the next verb need?"
     }
-   }
+   },
+   "example": "I like the sea, so I enjoy swimming."
   },
   "exC": {
    "prefix": "exC-",
@@ -17681,44 +17924,53 @@
     "g1": {
      "label": "1. I want ___ my screen time",
      "correct": "to reduce",
-     "why": "'Want' is followed by the to-infinitive."
+     "why": "'Want' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Want” is in the list above. Which form does the next verb need?"
     },
     "g2": {
      "label": "2. She decided ___ the app",
      "correct": "to delete",
-     "why": "'Decide' is followed by the to-infinitive."
+     "why": "'Decide' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Decide” is in the list above. Which form does the next verb need?"
     },
     "g3": {
      "label": "3. We're planning ___ a screen-free evening",
      "correct": "to have",
-     "why": "'Plan' is followed by the to-infinitive."
+     "why": "'Plan' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Plan” is in the list above. Which form does the next verb need?"
     },
     "g4": {
      "label": "4. He hopes ___ better",
      "correct": "to get",
-     "why": "'Hope' is followed by the to-infinitive."
+     "why": "'Hope' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Hope” is in the list above. Which form does the next verb need?"
     },
     "g5": {
      "label": "5. I promise ___ my phone off",
      "correct": "to switch",
-     "why": "'Promise' is followed by the to-infinitive."
+     "why": "'Promise' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Promise” is in the list above. Which form does the next verb need?"
     },
     "g6": {
      "label": "6. She finally managed ___ her homework",
      "correct": "to finish",
-     "why": "'Manage' is followed by the to-infinitive."
+     "why": "'Manage' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Manage” is in the list above. Which form does the next verb need?"
     },
     "g7": {
      "label": "7. My parents refuse ___ me use my phone",
      "correct": "to let",
-     "why": "'Refuse' is followed by the to-infinitive."
+     "why": "'Refuse' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Refuse” is in the list above. Which form does the next verb need?"
     },
     "g8": {
      "label": "8. We can't afford ___ how much time",
      "correct": "to ignore",
-     "why": "'Can't afford' is followed by the to-infinitive."
+     "why": "'Can't afford' is followed by the to-infinitive.",
+     "hint": "Look at the verb before the gap. “Afford” is in the list above. Which form does the next verb need?"
     }
-   }
+   },
+   "example": "I want to swim. She decided to go home."
   }
  },
  "9c-volunteering-abroad": {
@@ -21307,44 +21559,53 @@
     "g1": {
      "label": "1. Last Halloween, we …",
      "correct": "decorated",
-     "why": "Last Halloween is a finished past time, so use the simple past."
+     "why": "Last Halloween is a finished past time, so use the simple past.",
+     "hint": "“Last Halloween” is a finished time. Which form goes with a finished time?"
     },
     "g2": {
      "label": "2. Three lanterns so far",
      "correct": "has carved",
-     "why": "So far connects an unfinished period to the present, so use the present perfect."
+     "why": "So far connects an unfinished period to the present, so use the present perfect.",
+     "hint": "“So far this week” means: up to now. Which form links the past to now?"
     },
     "g3": {
      "label": "3. In 2024, our neighbours …",
      "correct": "organised",
-     "why": "In 2024 names a finished past year, so use the simple past."
+     "why": "In 2024 names a finished past year, so use the simple past.",
+     "hint": "“In 2024” is a finished time. Which form goes with a finished time?"
     },
     "g4": {
      "label": "4. Never in my life",
      "correct": "have never worn",
-     "why": "In my life describes experience up to now, so use the present perfect."
+     "why": "In my life describes experience up to now, so use the present perfect.",
+     "hint": "“In my life” means: up to now. Which form links the past to now?"
     },
     "g5": {
      "label": "5. The film … ten minutes ago",
      "correct": "started",
-     "why": "Ago names a finished past time, so use the simple past."
+     "why": "Ago names a finished past time, so use the simple past.",
+     "hint": "“Ten minutes ago” is a finished time. Which form goes with a finished time?"
     },
     "g6": {
      "label": "6. In this house since 2020",
      "correct": "have lived",
-     "why": "Since 2020 continues up to now; this reviews Work Experience with the present perfect."
+     "why": "Since 2020 continues up to now; this reviews Work Experience with the present perfect.",
+     "hint": "“Since 2020” shows the start. They still live there. Which form links the past to now?"
     },
     "g7": {
      "label": "7. When I was younger, I …",
      "correct": "told",
-     "why": "When I was younger describes a finished past period, so use the simple past."
+     "why": "When I was younger describes a finished past period, so use the simple past.",
+     "hint": "“When I was younger” is a time that is over. Which form goes with a finished time?"
     },
     "g8": {
      "label": "8. Someone … a bag on our porch",
      "correct": "has left",
-     "why": "The visible result matters now and no finished past time is given, so use the present perfect."
+     "why": "The visible result matters now and no finished past time is given, so use the present perfect.",
+     "hint": "The bag is there now, and you can see it. No time is given. Which form links the past to now?"
     }
-   }
+   },
+   "example": "I saw Tim yesterday. I have seen Tim three times this week."
   }
  },
  "esl-question-formation": {
@@ -21890,44 +22151,53 @@
     "g1": {
      "label": "1. Yesterday we ___ (go)",
      "correct": "went",
-     "why": "'Go' is irregular, so the past is 'went', never 'goed'."
+     "why": "'Go' is irregular, so the past is 'went', never 'goed'.",
+     "hint": "“Yesterday” is over. “Go” is irregular: it does not take -ed."
     },
     "g2": {
      "label": "2. My dad ___ (buy) the tickets",
      "correct": "bought",
-     "why": "'Buy' is irregular: buy → bought."
+     "why": "'Buy' is irregular: buy → bought.",
+     "hint": "The day is over. “Buy” is irregular: it does not take -ed."
     },
     "g3": {
      "label": "3. We ___ (see) the whole city",
      "correct": "saw",
-     "why": "'See' is irregular: see → saw."
+     "why": "'See' is irregular: see → saw.",
+     "hint": "The day is over. “See” is irregular: it does not take -ed."
     },
     "g4": {
      "label": "4. Lena ___ (take) lots of photos",
      "correct": "took",
-     "why": "'Take' is irregular: take → took."
+     "why": "'Take' is irregular: take → took.",
+     "hint": "The day is over. “Take” is irregular: it does not take -ed."
     },
     "g5": {
      "label": "5. Then we ___ (eat) pizza",
      "correct": "ate",
-     "why": "'Eat' is irregular: eat → ate."
+     "why": "'Eat' is irregular: eat → ate.",
+     "hint": "The day is over. “Eat” is irregular: it does not take -ed."
     },
     "g6": {
      "label": "6. I ___ (make) a short video",
      "correct": "made",
-     "why": "'Make' is irregular: make → made."
+     "why": "'Make' is irregular: make → made.",
+     "hint": "The day is over. “Make” is irregular: it does not take -ed."
     },
     "g7": {
      "label": "7. We ___ (come) home at nine",
      "correct": "came",
-     "why": "'Come' is irregular: come → came."
+     "why": "'Come' is irregular: come → came.",
+     "hint": "The day is over. “Come” is irregular: it does not take -ed."
     },
     "g8": {
      "label": "8. I ___ (live) in Brooklyn now",
      "correct": "live",
-     "why": "Review from 'Five teenagers': 'now' needs the simple present, and with 'I' there is no -s."
+     "why": "Review from 'Five teenagers': 'now' needs the simple present, and with 'I' there is no -s.",
+     "hint": "Look at the word “now”. Is this sentence about yesterday? Then look at “I”."
     }
-   }
+   },
+   "example": "Today I drink tea. Yesterday I drank tea."
   },
   "exC": {
    "prefix": "exC-",
@@ -22074,7 +22344,8 @@
      "accept": [
       "had"
      ],
-     "why": "'Have' is irregular: the simple past is 'had'."
+     "why": "'Have' is irregular: the simple past is 'had'.",
+     "hint": "“Have” is irregular: it does not take -ed. The past form is the same for I, she and they."
     },
     "g2": {
      "label": "2. She ___ (feel) sad",
@@ -22082,7 +22353,8 @@
      "accept": [
       "felt"
      ],
-     "why": "'Feel' is irregular: the simple past is 'felt'."
+     "why": "'Feel' is irregular: the simple past is 'felt'.",
+     "hint": "“Feel” is irregular: it does not take -ed. It loses one “e” and ends in -t."
     },
     "g3": {
      "label": "3. At first I ___ (think)",
@@ -22090,7 +22362,8 @@
      "accept": [
       "thought"
      ],
-     "why": "'Think' is irregular: the simple past is 'thought'."
+     "why": "'Think' is irregular: the simple past is 'thought'.",
+     "hint": "“Think” is irregular: it does not take -ed. It ends like “bought”."
     },
     "g4": {
      "label": "4. She ___ (sleep) very well",
@@ -22098,7 +22371,8 @@
      "accept": [
       "slept"
      ],
-     "why": "'Sleep' is irregular: the simple past is 'slept'."
+     "why": "'Sleep' is irregular: the simple past is 'slept'.",
+     "hint": "“Sleep” is irregular: it does not take -ed. It loses one “e” and ends in -t."
     },
     "g5": {
      "label": "5. Maya ___ (run) to the shop",
@@ -22106,7 +22380,8 @@
      "accept": [
       "ran"
      ],
-     "why": "'Run' is irregular: the simple past is 'ran'."
+     "why": "'Run' is irregular: the simple past is 'ran'.",
+     "hint": "“Run” is irregular: it does not take -ed. Only one letter changes."
     },
     "g6": {
      "label": "6. The girls ___ (speak)",
@@ -22114,7 +22389,8 @@
      "accept": [
       "spoke"
      ],
-     "why": "'Speak' is irregular: the simple past is 'spoke'."
+     "why": "'Speak' is irregular: the simple past is 'spoke'.",
+     "hint": "“Speak” is irregular: it does not take -ed. It sounds like “broke”."
     },
     "g7": {
      "label": "7. The plane ___ (leave)",
@@ -22122,7 +22398,8 @@
      "accept": [
       "left"
      ],
-     "why": "'Leave' is irregular: the simple past is 'left'."
+     "why": "'Leave' is irregular: the simple past is 'left'.",
+     "hint": "“Leave” is irregular: it does not take -ed. It ends in -t."
     },
     "g8": {
      "label": "8. The film ___ (begin)",
@@ -22130,9 +22407,11 @@
      "accept": [
       "began"
      ],
-     "why": "'Begin' is irregular: the simple past is 'began'."
+     "why": "'Begin' is irregular: the simple past is 'began'.",
+     "hint": "“Begin” is irregular: it does not take -ed. Only one letter changes."
     }
-   }
+   },
+   "example": "Today I drink tea. Yesterday I drank tea."
   },
   "exG": {
    "prefix": "exG-",
@@ -24681,34 +24960,41 @@
     "g1": {
      "label": "1. When we got to the airport, the plane ___ .",
      "correct": "had already left",
-     "why": "'Leave' is irregular: had left. The plane left before we arrived."
+     "why": "'Leave' is irregular: had left. The plane left before we arrived.",
+     "hint": "The plane was first. We were second. Use “had” + the third form. “Leave” is irregular."
     },
     "g2": {
      "label": "2. Mia was nervous because she ___ on a plane before.",
      "correct": "had never flown",
-     "why": "Past perfect = had + past participle. fly → flown."
+     "why": "Past perfect = had + past participle. fly → flown.",
+     "hint": "Her life before this day is the earlier time. Use “had” + the third form. “Fly” is irregular."
     },
     "g3": {
      "label": "3. Ben ___ his wallet at the hostel, so he could not pay.",
      "correct": "had forgotten",
-     "why": "Past perfect = had + past participle. forget → forgotten."
+     "why": "Past perfect = had + past participle. forget → forgotten.",
+     "hint": "First he made the mistake. Then he could not pay. Use “had” + the third form. “Forget” is irregular."
     },
     "g4": {
      "label": "4. When the teacher came, the students ___ breakfast.",
      "correct": "had already eaten",
-     "why": "Past perfect = had + past participle. eat → eaten."
+     "why": "Past perfect = had + past participle. eat → eaten.",
+     "hint": "Breakfast was first. The teacher was second. Use “had” + the third form. “Eat” is irregular."
     },
     "g5": {
      "label": "5. We were hungry because we ___ lunch.",
      "correct": "hadn't had",
-     "why": "Negative past perfect: hadn't + past participle. have → had."
+     "why": "Negative past perfect: hadn't + past participle. have → had.",
+     "hint": "No lunch was first. Hungry was second. Use “hadn't” + the third form. “Have” is irregular."
     },
     "g6": {
      "label": "6. Before Mia went to bed, she ___ a postcard to her grandma.",
      "correct": "had written",
-     "why": "Past perfect = had + past participle. write → written."
+     "why": "Past perfect = had + past participle. write → written.",
+     "hint": "The postcard was first. Bed was second. Use “had” + the third form. “Write” is irregular."
     }
-   }
+   },
+   "example": "The shop had closed before we came. First it closed. Then we came."
   },
   "exK": {
    "prefix": "exK-",
@@ -24716,34 +25002,41 @@
     "g1": {
      "label": "1. On Friday the class ___ home.",
      "correct": "flew",
-     "why": "'On Friday' is a finished time and the main event: simple past, flew."
+     "why": "'On Friday' is a finished time and the main event: simple past, flew.",
+     "hint": "“On Friday” is a finished time. Is there an earlier and a later action here, or just one?"
     },
     "g2": {
      "label": "2. When we got to the park, the rain ___ .",
      "correct": "had already stopped",
-     "why": "The rain stopped before we arrived: past perfect, had stopped."
+     "why": "The rain stopped before we arrived: past perfect, had stopped.",
+     "hint": "Which was first, the end of the rain or our arrival? The earlier action goes one step back."
     },
     "g3": {
      "label": "3. Last Monday, Mia ___ a photo of the bridge.",
      "correct": "took",
-     "why": "'Last Monday' is a finished time and the main event: simple past, took."
+     "why": "'Last Monday' is a finished time and the main event: simple past, took.",
+     "hint": "“Last Monday” is a finished time. Is there an earlier and a later action here, or just one?"
     },
     "g4": {
      "label": "4. Ben was sad because he ___ his phone in the taxi.",
      "correct": "had left",
-     "why": "Leaving the phone happened before he was sad: past perfect, had left."
+     "why": "Leaving the phone happened before he was sad: past perfect, had left.",
+     "hint": "Which was first, the mistake in the taxi or the sad feeling? The earlier action goes one step back."
     },
     "g5": {
      "label": "5. We ___ pizza in Brooklyn on our last night.",
      "correct": "ate",
-     "why": "A finished event in the story: simple past, ate."
+     "why": "A finished event in the story: simple past, ate.",
+     "hint": "“On our last night” is a finished time. Is there an earlier and a later action here, or just one?"
     },
     "g6": {
      "label": "6. By the time we got back, our friends ___ to bed.",
      "correct": "had already gone",
-     "why": "'By the time' + an earlier action: had already gone."
+     "why": "'By the time' + an earlier action: had already gone.",
+     "hint": "“By the time” means: before we got back. The earlier action goes one step back."
     }
-   }
+   },
+   "example": "The shop had closed when we came. First it closed. Then we came."
   },
   "exL": {
    "prefix": "exL-",
@@ -25517,44 +25810,53 @@
     "g1": {
      "label": "1. Christmas ___ in December",
      "correct": "is celebrated",
-     "why": "Christmas is the thing celebrated, so use the passive: singular is + past participle."
+     "why": "Christmas is the thing celebrated, so use the passive: singular is + past participle.",
+     "hint": "People have the party. Christmas does not act. You need “be” + the third form."
     },
     "g2": {
      "label": "2. Houses ___ with lights",
      "correct": "are decorated",
-     "why": "Houses receive the action; plural subject takes are + past participle."
+     "why": "Houses receive the action; plural subject takes are + past participle.",
+     "hint": "People put up the lights. The houses do not act. Is “houses” one or many?"
     },
     "g3": {
      "label": "3. Carols ___ in churches",
      "correct": "are sung",
-     "why": "Carols are sung by people, so use the plural passive are + past participle."
+     "why": "Carols are sung by people, so use the plural passive are + past participle.",
+     "hint": "People sing. The songs do not act. Is “carols” one or many?"
     },
     "g4": {
      "label": "4. mince pies ___ for Father Christmas",
      "correct": "are left",
-     "why": "Plural subject receiving the action takes the passive are + past participle."
+     "why": "Plural subject receiving the action takes the passive are + past participle.",
+     "hint": "People put the pies there. The pies do not act. Is “mince pies” one or many?"
     },
     "g5": {
      "label": "5. The turkey ___ for hours",
      "correct": "is cooked",
-     "why": "Singular subject receiving the action takes the passive is + past participle."
+     "why": "Singular subject receiving the action takes the passive is + past participle.",
+     "hint": "Someone in the kitchen acts, not the turkey. You need a form of “be” first. Is “the turkey” one or many?"
     },
     "g6": {
      "label": "6. presents ___ on Christmas Day",
      "correct": "are opened",
-     "why": "Plural subject receiving the action takes the passive are + past participle."
+     "why": "Plural subject receiving the action takes the passive are + past participle.",
+     "hint": "People act, not the presents. You need a form of “be” first. Is “presents” one or many?"
     },
     "g7": {
      "label": "7. Christmas cards ___ to friends",
      "correct": "are sent",
-     "why": "Plural subject receiving the action takes the passive are + past participle."
+     "why": "Plural subject receiving the action takes the passive are + past participle.",
+     "hint": "People act, not the cards. You need a form of “be” first. Is “cards” one or many?"
     },
     "g8": {
      "label": "8. A lot of cricket ___ on TV",
      "correct": "is watched",
-     "why": "Cricket is uncountable here, so the singular passive is + past participle is used."
+     "why": "Cricket is uncountable here, so the singular passive is + past participle is used.",
+     "hint": "People sit in front of the TV. “Cricket” is one sport, so “a lot of cricket” counts as one thing."
     }
-   }
+   },
+   "example": "The room is cleaned every day. The rooms are cleaned every day."
   },
   "exC": {
    "prefix": "exC-",
@@ -25562,44 +25864,53 @@
     "g1": {
      "label": "1. The first \"Carols by Candlelight\" ___ in 1938",
      "correct": "was held",
-     "why": "A past event with a singular subject takes the past passive was + past participle."
+     "why": "A past event with a singular subject takes the past passive was + past participle.",
+     "hint": "“In 1938” is over. The event did not act. You need “be” in the past. It is one event."
     },
     "g2": {
      "label": "2. These Christmas cards ___ by my sister",
      "correct": "were written",
-     "why": "A past action with a plural subject takes were + past participle."
+     "why": "A past action with a plural subject takes were + past participle.",
+     "hint": "“By my little sister” tells you who acted. You need “be” in the past. Is “cards” one or many?"
     },
     "g3": {
      "label": "3. The yacht race ___ by thousands last year",
      "correct": "was watched",
-     "why": "Past time and a singular subject: was + past participle."
+     "why": "Past time and a singular subject: was + past participle.",
+     "hint": "“Last year” is over. “By thousands of people” tells you who acted. Is “the race” one or many?"
     },
     "g4": {
      "label": "4. Our tree ___ on Christmas Eve",
      "correct": "was decorated",
-     "why": "Past time and a singular subject: was + past participle."
+     "why": "Past time and a singular subject: was + past participle.",
+     "hint": "The tree did not act. This exercise is about the past, so you need “be” in the past."
     },
     "g5": {
      "label": "5. The pavlova ___ by my aunt",
      "correct": "was made",
-     "why": "Past time and a singular subject: was + past participle (make, made)."
+     "why": "Past time and a singular subject: was + past participle (make, made).",
+     "hint": "“By my aunt” tells you who acted. You need “be” in the past. The pavlova is one cake."
     },
     "g6": {
      "label": "6. This photo ___ at the beach",
      "correct": "was taken",
-     "why": "Past time and a singular subject: was + past participle (take, taken)."
+     "why": "Past time and a singular subject: was + past participle (take, taken).",
+     "hint": "“Last Christmas” is over. The photo did not act. Is “this photo” one or many?"
     },
     "g7": {
      "label": "7. Christmas in Australia is in summer, ___?",
      "correct": "isn't it",
-     "why": "A positive statement with is gets a negative question tag: isn't it."
+     "why": "A positive statement with is gets a negative question tag: isn't it.",
+     "hint": "The sentence is positive and has “is”. Use the same verb in the tag, and make it negative."
     },
     "g8": {
      "label": "8. Australians don't have a white Christmas, ___?",
      "correct": "do they",
-     "why": "A negative statement gets a positive question tag with the same auxiliary: do they."
+     "why": "A negative statement gets a positive question tag with the same auxiliary: do they.",
+     "hint": "The sentence is negative: “don't”. So the tag is positive. Keep the same time."
     }
-   }
+   },
+   "example": "The room was cleaned yesterday. The rooms were cleaned yesterday."
   }
  },
  "be-mercedes-change-turnaround": {
