@@ -3,55 +3,59 @@
  "sections": {
   "ex2": {
    "prefix": "exB-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "was",
      "accept": [
-      "was"
+      "was",
+      "is"
      ],
      "label": "1. The scientist said the reef ___ in danger",
-     "why": "After a past reporting verb, present “is” shifts back to “was”."
+     "why": "After “said”, “is” usually goes one step back to “was”. The reef is still in danger, so “is” is right too."
     },
     "g2": {
-     "correct": "were growing",
+     "correct": "were testing",
      "accept": [
-      "were growing"
+      "were testing"
      ],
-     "label": "2. …they ___ healthy coral",
-     "why": "Present progressive “are growing” backshifts to past progressive “were growing”."
+     "label": "2. In 2019… they ___ a new method at that time",
+     "why": "“In 2019” and “at that time” show that this is over: “are testing” goes back to “were testing”."
     },
     "g3": {
      "correct": "could",
      "accept": [
-      "could"
+      "could",
+      "can"
      ],
      "label": "3. …the reef ___ be seen from space",
-     "why": "“Can” becomes “could” in reported speech."
+     "why": "“Can” usually becomes “could”. This fact is still true, so “can” is right too."
     },
     "g4": {
      "correct": "had never seen",
      "accept": [
       "had never seen"
      ],
-     "label": "4. …he ___ so much bleaching before",
-     "why": "Present perfect “has never seen” backshifts to past perfect “had never seen”."
+     "label": "4. In 1998… he ___ so much bleaching before",
+     "why": "He said this in 1998, so “has never seen” goes back to “had never seen”."
     },
     "g5": {
      "correct": "was",
      "accept": [
-      "was"
+      "was",
+      "is"
      ],
      "label": "5. …climate change ___ the biggest threat",
-     "why": "“Is” backshifts to “was” after the past reporting verb “reported”."
+     "why": "“Is” usually goes back to “was”. It is still the biggest threat, so “is” is right too."
     },
     "g6": {
      "correct": "were not allowed to",
      "accept": [
-      "were not allowed to"
+      "were not allowed to",
+      "must not"
      ],
      "label": "6. …tourists ___ touch the coral",
-     "why": "“Must not” has no past form, so reported speech uses “were not allowed to”."
+     "why": "“Must not” often becomes “were not allowed to”. The rule is still true, so “must not” is right too."
     },
     "g7": {
      "correct": "would go",
@@ -59,15 +63,16 @@
       "would go"
      ],
      "label": "7. …she ___ back the following week",
-     "why": "“Will” becomes “would” in reported speech."
+     "why": "“The following week” counts from the day she spoke, so “will” becomes “would”."
     },
     "g8": {
      "correct": "had lost",
      "accept": [
-      "had lost"
+      "had lost",
+      "has lost"
      ],
      "label": "8. …the reef ___ half its coral since 1985",
-     "why": "Present perfect “has lost” backshifts to past perfect “had lost”."
+     "why": "“Has lost” usually goes back to “had lost”. It is still true today, so “has lost” is right too."
     }
    },
    "scoreKey": "exB"

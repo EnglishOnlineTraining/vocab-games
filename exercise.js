@@ -1934,6 +1934,20 @@ document.addEventListener('copy', function(e) {
    so a screen reader stops reading German with English phonemes. (3.1.2)
 ============================================================ */
 
+/* "5. The reporter said that it 5 [menu]": the sentence already starts with the gap number,
+   so the second one only gets in the way of reading. Hide it. A gap whose number differs from
+   the sentence number, or that stands in running text, keeps its number. */
+document.addEventListener('DOMContentLoaded', function() {
+  Array.prototype.forEach.call(document.querySelectorAll('p > .gap-num, li > .gap-num'), function(el) {
+    var n = el.textContent.replace(/\D/g, '');
+    var lead = /^\s*(\d+)\s*[.)]/.exec(el.parentNode.textContent);
+    // el itself may be the leading number ("(1) Dear ..."): then it is the only one, keep it
+    if (n && lead && lead[1] === n && el.previousSibling && /\d/.test(
+        Array.prototype.slice.call(el.parentNode.childNodes, 0, Array.prototype.indexOf.call(el.parentNode.childNodes, el))
+          .map(function(x) { return x.textContent; }).join(''))) el.hidden = true;
+  });
+});
+
 /* Build an accessible name for one gap from the words around it. */
 function eolGapLabel(sel, idx, total) {
   var parent = sel.parentNode;
