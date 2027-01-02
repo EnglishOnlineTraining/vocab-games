@@ -867,7 +867,11 @@ function eolShowHint(scoreKey, k, ok, tries, given) {
     box.id = id;
     var host = el.closest('p, li, .form-group, tr') || el.parentNode;
     if (host.tagName === 'TR') host.cells[host.cells.length - 1].appendChild(box);
-    else {   // several gaps in one paragraph: keep their hints in gap order
+    else if (host.querySelectorAll('.gap-input, .gap-select').length > 2) {   // a long text: right after the gap and its "(verb)"
+      var at = el;
+      while (at.nextElementSibling && at.nextElementSibling.matches('.gap-cue, .eol-gap-mark')) at = at.nextElementSibling;
+      at.parentNode.insertBefore(box, at.nextSibling);
+    } else {   // two gaps in one paragraph: keep their hints in gap order
       while (host.nextElementSibling && host.nextElementSibling.className === 'gap-hint') host = host.nextElementSibling;
       host.parentNode.insertBefore(box, host.nextSibling);
     }

@@ -57,3 +57,13 @@ test('a section without hints stays as it was', async ({ page }) => {
   await page.evaluate(() => checkExA());
   await expect(page.locator('#step-1 .gap-hint')).toHaveCount(0);
 });
+
+test('in a long text the hint stands right after its gap, not at the end', async ({ page }) => {
+  await open(page, '/9g-australia-passive-forms.html', 2);
+  for (const k of [1, 2, 3, 4, 5, 6, 7]) await page.locator(`#exB-g${k}`).fill('zzz');
+  await page.evaluate(() => checkExB());
+  for (const k of [1, 7]) {
+    const gap = await page.locator(`#exB-g${k}`).boundingBox(), hint = await page.locator(`#exB-g${k}-hint`).boundingBox();
+    expect((hint?.y ?? 9999) - ((gap?.y ?? 0) + (gap?.height ?? 0)), `gap ${k}`).toBeLessThan(60);
+  }
+});
