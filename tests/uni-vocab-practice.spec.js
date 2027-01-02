@@ -178,6 +178,28 @@ test('match round: a wrong pair is a miss and resets the streak', async ({ page 
   await expect(page.locator('#round-badge')).toHaveText('Round 3 — Write');
 });
 
+test('match round: a solved pair leaves the board and is listed with its meaning', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto('/uni-c1-vocab-practice.html');
+  await page.evaluate(() => { startSession(); S.ri = 1; startRound(); });
+  await expect(page.locator('#match .match-h')).toHaveText(['Words', 'Meanings']);
+  const board = await page.evaluate(() => S.boards[0].slice());
+  // Keyboard only: focus must stay on the board after a pair is solved.
+  await page.locator(`#match-w [data-w="${board[0]}"]`).press('Enter');
+  await page.locator(`#match-d [data-w="${board[0]}"]`).press('Enter');
+  await expect(page.locator('.match-opt:visible')).toHaveCount(8);
+  await expect(page.locator('.match-opt:focus')).toHaveCount(1);
+  const def = await page.evaluate(w => DEF[w], board[0]);
+  await expect(page.locator('#match-done li')).toHaveText(['✓ ' + board[0] + def]);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+  for (const w of board.slice(1)) { await page.click(`#match-w [data-w="${w}"]`); await page.click(`#match-d [data-w="${w}"]`); }
+  await expect(page.locator('#match')).toBeHidden();
+  await expect(page.locator('#match-done li')).toHaveCount(5);
+  await page.click('#next-btn');
+  await expect(page.locator('#match-done')).toBeHidden();
+  await expect(page.locator('.match-opt:visible')).toHaveCount(10);
+});
+
 test('gap round uses the example sentence and takes the form in it', async ({ page }) => {
   await page.goto('/10g-crossing-borders-vocab-practice.html');
   await page.evaluate(() => localStorage.clear());
