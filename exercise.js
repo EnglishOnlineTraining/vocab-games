@@ -1761,6 +1761,7 @@ function eolListenText(box) {
     window.speechSynthesis.speak(current);
   }
   function play() {
+    eolPauseText();                 // another text on the page may be speaking: pause it properly
     window.speechSynthesis.cancel();
     eolPauseText = pause;
     var header = document.querySelector('.app-header');
@@ -1981,6 +1982,20 @@ document.addEventListener('copy', function(e) {
    The German chrome also gets lang="de" inside these lang="en" pages,
    so a screen reader stops reading German with English phonemes. (3.1.2)
 ============================================================ */
+
+/* "5. The reporter said that it 5 [menu]": the sentence already starts with the gap number,
+   so the second one only gets in the way of reading. Hide it. A gap whose number differs from
+   the sentence number, or that stands in running text, keeps its number. */
+document.addEventListener('DOMContentLoaded', function() {
+  Array.prototype.forEach.call(document.querySelectorAll('p > .gap-num, li > .gap-num'), function(el) {
+    var n = el.textContent.replace(/\D/g, '');
+    var lead = /^\s*(\d+)\s*[.)]/.exec(el.parentNode.textContent);
+    // el itself may be the leading number ("(1) Dear ..."): then it is the only one, keep it
+    if (n && lead && lead[1] === n && el.previousSibling && /\d/.test(
+        Array.prototype.slice.call(el.parentNode.childNodes, 0, Array.prototype.indexOf.call(el.parentNode.childNodes, el))
+          .map(function(x) { return x.textContent; }).join(''))) el.hidden = true;
+  });
+});
 
 /* Build an accessible name for one gap from the words around it. */
 function eolGapLabel(sel, idx, total) {
@@ -2242,9 +2257,9 @@ function eolInjectChrome() {
     /* --- accessibility + rubric (self-contained: 15 framework pages never load style.css) --- */
     + '.eol-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;'
       + 'clip:rect(0 0 0 0);white-space:nowrap;border:0}'
-    + '.eol-skip{position:absolute;left:.5rem;top:-3rem;z-index:1000;background:var(--gold,#c9a227);'
+    + '.eol-skip{position:absolute;left:.5rem;top:0;transform:translateY(-110%);z-index:1000;background:var(--gold,#c9a227);'
       + 'color:#1a1a1a;font-weight:700;padding:.5rem 1rem;border-radius:8px;text-decoration:none;transition:top .2s}'
-    + '.eol-skip:focus{top:.5rem}'
+    + '.eol-skip:focus{top:.5rem;transform:none}'
     + '.eol-gap-mark{display:inline-block;margin-left:.25rem;font-weight:800;line-height:1}'
     + '.eol-gap-mark.is-ok{color:var(--green,#27ae60)}'
     + '.eol-gap-mark.is-wrong{color:var(--red,#c0392b)}'
@@ -2440,3 +2455,60 @@ if (window.visualViewport) ['resize', 'scroll'].forEach(function(t) {
   visualViewport.addEventListener(t, function() { if (eolCalm) eolCalmWait(200); });
 });
 document.addEventListener('touchmove', function() { eolCalm = null; }, { passive: true });
+
+/* ── Show the text next to the questions (access part 9e: nothing to remember) ──
+   A long reading text scrolls away while the student answers, so they had to scroll up, reread and then find
+   their question again. When the text is out of view, a "Show the text" button opens it in the upper half of the
+   screen; the questions stay usable below. Nothing opens or moves by itself.
+   ponytail: "the text" is every .reading-text in the step without answer fields, or the step before if this step
+   asks about a text. Upgrade path: a data attribute on the page. */
+document.addEventListener('DOMContentLoaded', function() {
+  if (/practice-test/.test(typeof UNIT === 'undefined' ? '' : UNIT)) return;   // test conditions stay as they are
+  var FIELDS = 'select,input:not([type=hidden]),textarea';
+  function texts(step) {
+    var all = step ? Array.prototype.filter.call(step.querySelectorAll('.reading-text'), function(t) {
+      return !t.querySelector(FIELDS) && !t.closest('details,[hidden]') && !t.parentNode.closest('.reading-text');
+    }) : [];
+    return all.reduce(function(n, t) { return n + t.textContent.trim().split(/\s+/).length; }, 0) < 120 ? [] : all;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.step'), function(step, i, steps) {
+    if (!i) return;
+    var fields = step.querySelectorAll(FIELDS), src = texts(step), own = src.length > 0;
+    if (!fields.length) return;
+    if (!own) {
+      var sub = step.querySelector('.ex-subtitle');
+      if (!sub || !/\b(text|article|dialogue|story|passage)\b/i.test(sub.textContent) || steps[i - 1].querySelector(FIELDS)) return;
+      src = texts(steps[i - 1]);
+      if (!src.length) return;
+    } else if (!(src[src.length - 1].compareDocumentPosition(fields[fields.length - 1]) & Node.DOCUMENT_POSITION_FOLLOWING)) return;   // no question after the text
+
+    var btn = document.createElement('button'), panel = document.createElement('div');
+    btn.type = 'button'; btn.className = 'btn show-text-btn'; btn.textContent = 'Show the text'; btn.hidden = own;
+    panel.className = 'show-text'; panel.hidden = true;
+    panel.innerHTML = '<div class="show-text-bar"><strong>Text</strong><button type="button" class="btn btn-outline">Hide the text</button></div>'
+      + '<div class="show-text-body" tabindex="0" role="region" aria-label="Text"></div>';
+    step.appendChild(btn); step.appendChild(panel);
+    var body = panel.lastChild, away = !own;
+    function open(on) {
+      if (on && !body.firstChild) src.forEach(function(t) {
+        var c = t.cloneNode(true);
+        c.removeAttribute('id'); c.removeAttribute('data-listen');
+        Array.prototype.forEach.call(c.querySelectorAll('[id]'), function(x) { x.removeAttribute('id'); });
+        body.appendChild(c);
+      });
+      var h = panel.offsetHeight;
+      panel.hidden = !on; btn.hidden = on || !away;
+      // What was at the top of the screen stays visible, directly under the panel; closing puts it back.
+      window.scrollBy({ top: h - panel.offsetHeight, behavior: 'instant' });
+      (on ? body : btn).focus({ preventScroll: true });
+    }
+    btn.onclick = function() { open(true); };
+    panel.querySelector('button').onclick = function() { open(false); };
+    panel.addEventListener('keydown', function(e) { if (e.key === 'Escape') open(false); });
+    if (own) window.addEventListener('scroll', function() {
+      var r = src[src.length - 1].getBoundingClientRect();
+      away = r.height > 0 && r.bottom < window.innerHeight * 0.45;
+      btn.hidden = !away || !panel.hidden;
+    }, { passive: true });
+  });
+});

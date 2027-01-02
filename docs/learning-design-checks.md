@@ -5,9 +5,12 @@ Klett-textbook series, `esl-grammar-exercise-draft` for the standalone ESL-gramm
 `ielts-exercise-draft` for the IELTS Academic section) apply
 the same nine learning-design requirements while building, and re-verify the same nine items in
 self-review. This file is the single copy; each skill's SKILL.md links here instead of repeating
-the prose, so a wording fix only has to happen once. (`msa-exercise-draft` and the `eol-*` skills
-have their own audiences/lifecycles and are out of scope for this file — do not fold them in
-without checking their SKILL.md first.)
+the prose, so a wording fix only has to happen once.
+
+**Scope.** The nine rules apply to all learning material (`CLAUDE.md`, Shaun, 2026-11-30). The page recipes
+below (field names, files, checklist items) are written for these three skills. Other skills apply the idea of
+each rule in their own format and say which ones do not fit. Exams, such as the `msa-` units and timed tests,
+follow their own format.
 
 These are requirements, not polish. They encode retrieval practice and spacing, multimedia
 principles, action mapping, UDL and feedback design. If one genuinely cannot be met, say which and

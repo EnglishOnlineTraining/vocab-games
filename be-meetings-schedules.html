@@ -143,6 +143,7 @@
 .eol-crumb a{color:var(--teal,#2b7a78);text-decoration:none}
 .eol-crumb a:hover{text-decoration:underline}
 </style>
+<script src="spelling.js" defer></script>
 <link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="film.css">
 <style id="eol-section">:root{--sec:"Business";--f:var(--business);--tint:var(--tB);--cut:var(--business-cut)}</style>
@@ -681,8 +682,10 @@ function buildSummary(show) {
   A_IDS.forEach(function(i) {
     var ans = state.exA['q' + i] || '', accepted = KEY.exA['q' + i];
     var ok = accepted.indexOf(norm(ans)) !== -1;
+    var slip = ok ? '' : eolSpellingSlip(ans, accepted);
+    if (slip) ok = true;
     total++; if (ok) score++;
-    rows.push({ ex: 'A · Company Changes', q: i + '. ' + A_SENT[i], a: ans, ok: ok, correct: accepted[0] });
+    rows.push({ ex: 'A · Company Changes', q: i + '. ' + A_SENT[i], a: ans, ok: ok, correct: accepted[0], slip: slip });
   });
   [1,2,3,4].forEach(function(i) {
     var ans = state.exB['m' + i] || '', corr = KEY.exB['m' + i];
@@ -719,6 +722,7 @@ function buildSummary(show) {
         + '<div class="summary-ex">' + esc(r.ex) + '</div>'
         + '<div class="summary-q">' + esc(r.q) + '</div>'
         + '<div class="summary-a"><span class="mark">' + (r.ok ? '✓' : '✗') + '</span>' + esc(r.a || '(no answer)') + '</div>'
+        + (r.slip ? '<div class="correct-answer">Right word. Check the spelling: <b>' + esc(r.slip) + '</b></div>' : '')
         + (r.ok ? '' : '<div class="correct-answer">Correct answer: <b>' + esc(r.correct) + '</b></div>')
         + '</div>';
     } else {

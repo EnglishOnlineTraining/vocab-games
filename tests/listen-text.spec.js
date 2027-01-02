@@ -98,3 +98,26 @@ test('phone: big targets, nothing scrolls sideways, and the button stays in view
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: 'test-results/listen-text-phone.png' });
 });
+
+test('two texts on one page: starting the second pauses the first', async ({ page }) => {
+  await stubSpeech(page, GB);
+  await page.goto('/be-property-management.html?mode=practise');
+  const bars = page.locator('.listen-text');
+  expect(await bars.count()).toBe(2);
+  const click = n => page.evaluate(i => document.querySelectorAll('.listen-text')[i].children[0].click(), n);
+  await click(0);
+  await click(1);
+  await page.waitForTimeout(50);                                  // late events of the first must not stop the second
+  await expect(bars.nth(0).locator('.btn').first()).toHaveText(/Go on listening/);
+  await expect(bars.nth(1).locator('.btn').first()).toHaveText(/Pause/);
+  await page.evaluate(() => window.__end());
+  expect(await spoken(page)).toHaveLength(3);
+});
+
+test('tests of reading have no button', async ({ page }) => {
+  await stubSpeech(page, GB);
+  for (const f of ['ielts-reading-practice-test', 'ielts-reading-true-false-not-given', 'msa-sample-test', '9g-class-test-9ab']) {
+    await page.goto('/' + f + '.html');
+    await expect(page.locator('.listen-text')).toHaveCount(0);
+  }
+});

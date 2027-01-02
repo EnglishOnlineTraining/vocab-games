@@ -11233,50 +11233,55 @@
     "g1": {
      "label": "1. The scientist said the reef ___ in danger",
      "correct": "was",
-     "why": "After a past reporting verb, present “is” shifts back to “was”.",
-     "hint": "The scientist said: “The reef is in danger.” Now go one step back into the past."
+     "why": "After “said”, “is” usually goes one step back to “was”. The reef is still in danger, so “is” is right too.",
+     "accept": ["was", "is"],
+     "hint": "“The reef”: one thing, not many. Which form of “be” do you need for one thing?"
     },
     "g2": {
-     "label": "2. …they ___ healthy coral",
-     "correct": "were growing",
-     "why": "Present progressive “are growing” backshifts to past progressive “were growing”.",
-     "hint": "The expert said: “We are growing coral.” Now go one step back. Keep the -ing form."
+     "label": "2. In 2019… they ___ a new method at that time",
+     "correct": "were testing",
+     "why": "“In 2019” and “at that time” show that this is over: “are testing” goes back to “were testing”.",
+     "hint": "The doctor said: “We are testing a new method.” That was in 2019. Now go one step back. Keep the -ing form."
     },
     "g3": {
      "label": "3. …the reef ___ be seen from space",
      "correct": "could",
-     "why": "“Can” becomes “could” in reported speech.",
-     "hint": "The guide said: “You can see the reef from space.” What is the past form of “can”?"
+     "why": "“Can” usually becomes “could”. This fact is still true, so “can” is right too.",
+     "accept": ["could", "can"],
+     "hint": "After the gap comes “be”. Do you need “to” before “be” here?"
     },
     "g4": {
-     "label": "4. …he ___ so much bleaching before",
+     "label": "4. In 1998… he ___ so much bleaching before",
      "correct": "had never seen",
-     "why": "Present perfect “has never seen” backshifts to past perfect “had never seen”.",
+     "why": "He said this in 1998, so “has never seen” goes back to “had never seen”.",
      "hint": "The fisherman said: “I have never seen this.” Now go one step back. What is the past of “have”?"
     },
     "g5": {
      "label": "5. …climate change ___ the biggest threat",
      "correct": "was",
-     "why": "“Is” backshifts to “was” after the past reporting verb “reported”.",
-     "hint": "The journalist said: “It is the biggest threat.” Now go one step back into the past."
+     "why": "“Is” usually goes back to “was”. It is still the biggest threat, so “is” is right too.",
+     "accept": ["was", "is"],
+     "hint": "“Climate change”: one thing, not many. Which form of “be” do you need for one thing?"
     },
     "g6": {
      "label": "6. …tourists ___ touch the coral",
      "correct": "were not allowed to",
-     "why": "“Must not” has no past form, so reported speech uses “were not allowed to”.",
-     "hint": "The ranger said: “You must not touch the coral.” “Must not” has no past form. Use other words with the same meaning."
+     "why": "“Must not” often becomes “were not allowed to”. The rule is still true, so “must not” is right too.",
+     "accept": ["were not allowed to", "must not"],
+     "hint": "The ranger gives a rule. After the gap comes “touch”. “Have” cannot stand before “touch”."
     },
     "g7": {
      "label": "7. …she ___ back the following week",
      "correct": "would go",
-     "why": "“Will” becomes “would” in reported speech.",
+     "why": "“The following week” counts from the day she spoke, so “will” becomes “would”.",
      "hint": "The diver said: “I will go back next week.” What does “will” change to?"
     },
     "g8": {
      "label": "8. …the reef ___ half its coral since 1985",
      "correct": "had lost",
-     "why": "Present perfect “has lost” backshifts to past perfect “had lost”.",
-     "hint": "The professor said: “The reef has lost its coral.” Now go one step back. What is the past of “has”?"
+     "why": "“Has lost” usually goes back to “had lost”. It is still true today, so “has lost” is right too.",
+     "accept": ["had lost", "has lost"],
+     "hint": "“The reef”: one thing, not many. Which form of “have” do you need for one thing?"
     }
    },
    "example": "“I work here.” → He said that he worked there. “I have worked here.” → He said that he had worked there."
@@ -11986,8 +11991,9 @@
     "g2": {
      "label": "2 — they ___ videos every evening",
      "correct": "watched",
-     "why": "The simple present \"watch\" goes back to the simple past \"watched\".",
-     "hint": "“Said” is in the past, so “watch” goes one step back. What is the past form?"
+     "why": "The simple present \"watch\" usually goes back to \"watched\". It is a habit that is still true, so \"watch\" is right too.",
+     "accept": ["watched", "watch"],
+     "hint": "They do this “every evening”. It is a habit, not an action at this moment. So you do not need the -ing form."
     },
     "g3": {
      "label": "3 — he ___ the photo",
@@ -13952,8 +13958,9 @@
     "g8": {
      "label": "8. 'We are proud of you' → they ___",
      "correct": "were",
-     "why": "The present simple of 'be' shifts back to the past: are → were.",
-     "hint": "“Said” is in the past. So “are” goes one step back. “They” is more than one person."
+     "why": "The present simple of 'be' usually shifts back: are → were. They are still proud of her, so 'are' is right too.",
+     "accept": ["were", "are"],
+     "hint": "You do not need “have”. You need one word: a form of “be” that goes with “they”."
     }
    },
    "example": "“I live here.” → He said he lived there. “I may come.” → He said he might come."
@@ -14006,8 +14013,9 @@
     "g8": {
      "label": "8. 'The sun always rises…' → reminded her that the sun always ___",
      "correct": "rises",
-     "why": "A general truth keeps the present simple, with no backshift.",
-     "hint": "The sun does this every day. It is always true. So nothing goes one step back."
+     "why": "A general truth usually keeps the present simple: rises. With backshift, 'rose' is right too.",
+     "accept": ["rises", "rose"],
+     "hint": "The sun does this every day. It is always true. So you do not need the form with “had”."
     }
    },
    "example": "“Are you OK?” → She asked me whether I was OK. “Go!” → She asked me to go."
@@ -14476,8 +14484,9 @@
     "g2": {
      "label": "2. 'Do you write your own lyrics?' → if he ___",
      "correct": "wrote",
-     "why": "A yes/no question is reported with 'if' and the tense shifts back.",
-     "hint": "“Asked” is in the past. So “do you write” goes one step back. What is the past form of “write”?"
+     "why": "A yes/no question is reported with 'if' and the tense usually shifts back. It is a habit that is still true, so 'writes' is right too.",
+     "accept": ["wrote", "writes"],
+     "hint": "“Write” goes with “I” and “you”. Now the person is “he”. So the verb must change."
     },
     "g3": {
      "label": "3. 'I have never forgotten…' → he ___",
@@ -14488,8 +14497,9 @@
     "g4": {
      "label": "4. 'Will hip hop still be popular?' → whether hip hop ___",
      "correct": "would",
-     "why": "'Will' becomes 'would' in reported speech.",
-     "hint": "“Asked” is in the past. So “will” goes one step back. Which word does “will” change to?"
+     "why": "'Will' usually becomes 'would'. The ten years are still in the future, so 'will' is right too.",
+     "accept": ["would", "will"],
+     "hint": "The question is about the future: “in ten years”. After the gap comes “be”. Which helping verb can stand before “be”?"
     },
     "g5": {
      "label": "5. 'I recorded this album last year' → he ___",
@@ -15780,7 +15790,8 @@
     "g8": {
      "label": "8. Review — My friend told me that she ___ public Wi-Fi for online banking.",
      "correct": "never used",
-     "why": "This reviews reported speech from 10g-growing-up-black: a present-tense statement (“I never use…”) shifts back to the simple past (“she never used…”) when reported."
+     "why": "This reviews reported speech from 10g-growing-up-black: “I never use…” usually shifts back to “she never used…”. It is a habit that is still true, so “never uses” is right too.",
+     "accept": ["never used", "never uses"]
     }
    }
   }
