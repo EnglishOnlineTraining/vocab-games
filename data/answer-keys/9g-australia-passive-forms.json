@@ -59,10 +59,11 @@
     "g7": {
      "correct": "have been given",
      "accept": [
-      "have been given"
+      "have been given",
+      "are given"
      ],
      "label": "7 — unless you ___ (give) survival training",
-     "why": "The training happens before the trip and leads up to it, so the present perfect passive fits."
+     "why": "The training happens before the trip and leads up to it, so the present perfect passive fits. The simple present 'are given' is right too."
     }
    },
    "typed": true
