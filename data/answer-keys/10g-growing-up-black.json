@@ -57,7 +57,7 @@
   },
   "exB": {
    "prefix": "exB-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "felt",
@@ -118,16 +118,17 @@
     "g8": {
      "correct": "were",
      "accept": [
-      "were"
+      "were",
+      "are"
      ],
      "label": "8. 'We are proud of you' → they ___",
-     "why": "The present simple of 'be' shifts back to the past: are → were."
+     "why": "The present simple of 'be' usually shifts back: are → were. They are still proud of her, so 'are' is right too."
     }
    }
   },
   "exC": {
    "prefix": "exC-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "if",
@@ -188,10 +189,11 @@
     "g8": {
      "correct": "rises",
      "accept": [
-      "rises"
+      "rises",
+      "rose"
      ],
      "label": "8. 'The sun always rises…' → reminded her that the sun always ___",
-     "why": "A general truth keeps the present simple, with no backshift."
+     "why": "A general truth usually keeps the present simple: rises. With backshift, 'rose' is right too."
     }
    }
   }
