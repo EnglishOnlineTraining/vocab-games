@@ -101,6 +101,12 @@ retired (2026-11-20). **eduki and 4teachers must never carry the same material.*
 - **Facts:** if a reading text states real facts (places, dates, figures), run the `fact-check-blogs` skill on it and cite what
   it verified in Quellenangaben. Do not invent statistics.
 
+## Learning design and access
+
+Apply the nine learning-design rules (`docs/learning-design-checks.md`; short list in `CLAUDE.md`) on paper:
+a short recall question first, a model answer as feedback. Before you hand over, tell Shaun which ones do
+not fit and why. For rule 9: plain font of 12 pt or more, left-aligned, no information by colour only.
+
 ## Build
 
 Copy `assets/worksheet-template.html`, fill every `{{...}}`, and keep the structure and order:

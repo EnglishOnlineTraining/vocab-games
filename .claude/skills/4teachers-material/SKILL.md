@@ -90,6 +90,12 @@ If the editors ask for an Autorenbestätigung, tell Shaun and offer to draft the
   facts and cite what it verified.
 - Free of charge.
 
+## Learning design and access
+
+Apply the nine learning-design rules (`docs/learning-design-checks.md`; short list in `CLAUDE.md`) on paper:
+a short recall question first, a model answer as feedback. Before you hand over, tell Shaun which ones do
+not fit and why. For rule 9: plain font of 12 pt or more, left-aligned, no information by colour only.
+
 ## Build
 
 Start from the eduki template (`~/.claude/skills/eduki-worksheet/assets/worksheet-template.html` on the Mac;

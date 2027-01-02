@@ -54,6 +54,12 @@ Confirm with Shaun: topic, CEFR level, grammar focus. Everything else follows co
 When the page is built, set its entry in `topic-pool.json` to `"status": "built"` (add the entry if
 it's a new topic).
 
+## Learning design and access
+
+Apply the nine learning-design rules (`docs/learning-design-checks.md`; short list in `CLAUDE.md`) while
+you build. Before you hand over, go through them once more and tell Shaun which ones do not fit and why.
+For rule 9, test it: use the page with the keyboard only, at 320 px wide, and with one spelling slip.
+
 ## Step 3 — Build from a live page, not from memory
 
 Copy the closest existing `be-` page (e.g. `be-management-approaches.html` for reading +
