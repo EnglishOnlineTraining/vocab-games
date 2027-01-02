@@ -1713,6 +1713,7 @@ function eolListenText(box) {
     window.speechSynthesis.speak(current);
   }
   function play() {
+    eolPauseText();                 // another text on the page may be speaking: pause it properly
     window.speechSynthesis.cancel();
     eolPauseText = pause;
     var header = document.querySelector('.app-header');
