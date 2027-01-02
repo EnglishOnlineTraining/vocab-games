@@ -1041,7 +1041,7 @@
      "label": "5. The family ___ to the lake (drive)",
      "correct": "drive",
      "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’.",
-     "hint": "“The family” is one group here. Is that “it” or “they”?"
+     "hint": "Here “the family” means all the people in it. So think of “they”."
     },
     "g6": {
      "label": "6. Jake ___ science (like)",
@@ -13433,7 +13433,7 @@
      "label": "4. and I definitely ___",
      "correct": "didn't expect",
      "why": "The past simple carries the main action of the story.",
-     "hint": "This is the main time of the story, not an earlier time. Look at “tapped”: which form goes with it?"
+     "hint": "This is the main time of the story, not an earlier time. Look at “worked up” in sentence 1: which form goes with it?"
     },
     "g5": {
      "label": "5. While I ___ a group of older kids",
@@ -13551,7 +13551,7 @@
      "hint": "“Had set” is in the past. “Today” is now. The result is only an idea. Which helping word do you need?"
     }
    },
-   "example": "Ice melts if you heat it: always true. If it rains, I will stay in: a real chance. If I had a car, I would drive: only an idea. If I had had a car, I would have driven: too late."
+   "example": "Ice melts if you heat it: always true. If it rains, I will stay in: a real chance. If I had a car, I would drive: only an idea. If I had seen the bus, I would have run: too late."
   },
   "exC": {
    "prefix": "exC-",
@@ -16828,7 +16828,7 @@
      "label": "3 — his parents ___ (inform)",
      "correct": "have been informed",
      "why": "No past time is given and the news still matters now, so the present perfect passive fits.",
-     "hint": "Somebody told the parents. The parents do not act, so you need the passive. “Parents” is more than one."
+     "hint": "Somebody told the parents. So you need the passive. No time is given, so link it to now. “Parents” is more than one."
     },
     "g4": {
      "label": "4 — a search ___ (call off) at sunset",
@@ -16856,7 +16856,7 @@
      "label": "7 — unless you ___ (give) survival training",
      "correct": "have been given",
      "why": "The training happens before the trip and leads up to it, so the present perfect passive fits.",
-     "hint": "The training comes first, then the trip. Somebody gives you the training. So you need the passive."
+     "hint": "The training must be finished before the trip. Which form shows that? Somebody gives you the training, so you need the passive."
     }
    },
    "example": "I have been asked. I was asked yesterday. I am often asked."
