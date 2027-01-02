@@ -16,6 +16,7 @@
  *     CLAUDE.md's "Ten pages were silently not grading" note
  *   - UNIT not matching the filename slug
  *   - state missing its scores: {} property
+ *   - a menu section whose right answer is always in the same slot
  *   - SHEET_URL still the template's stale default, a placeholder, or not
  *     the webhook its prefix routes to (CLAUDE.md "Classes … and routing")
  *
@@ -36,7 +37,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { matchBracket, splitArgs, unitOf } = require('./extract-graded.js');
+const { matchBracket, splitArgs, unitOf, gradedCalls, gapDetail } = require('./extract-graded.js');
 
 const ROOT = path.join(__dirname, '..');
 
@@ -180,6 +181,18 @@ function checkTimeOrder(sections) {
   return Array.from(new Set(missing));
 }
 
+// Sections where the key sits in the same menu slot in every gap, so a learner can
+// score full marks without reading (61 live sections had this, 2027-01-02).
+// ponytail: sections under 4 gaps are skipped, as one slot can come up by chance there.
+function fixedAnswerSlots(src) {
+  return gradedCalls(src).filter(function (c) {
+    const slots = c.ids.map(function (g) { return gapDetail(src, c, g); })
+      .filter(function (d) { return d && d.opts.length; })
+      .map(function (d) { return d.opts.indexOf([].concat(d.answer)[0]); });
+    return slots.length > 3 && new Set(slots).size === 1;
+  }).map(function (c) { return c.scoreKey; });
+}
+
 function main() {
   const args = process.argv.slice(2);
   if (args.length !== 1) {
@@ -242,6 +255,10 @@ function main() {
         ? bad.map(function (c) { return 'line ' + c.line + ': only ' + c.argCount + ' argument(s), missing scoreKey'; }).join('; ')
         : dd.calls.length + ' call(s), all pass 5 arguments',
   });
+
+  const fixed = fixedAnswerSlots(src);
+  results.push({ name: "the right answer's position varies in every menu section (STYLE.md §2.3)", ok: !fixed.length,
+    detail: fixed.length ? 'always in the same place: ' + fixed.join(', ') : null });
 
   const unit = checkUnit(src, file);
   results.push({ name: 'UNIT matches filename slug', ok: unit.ok,
