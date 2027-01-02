@@ -25,10 +25,11 @@
     "g3": {
      "correct": "were planning",
      "accept": [
-      "were planning"
+      "were planning",
+      "planned"
      ],
      "label": "2. While we ___ (plan) our pitch…",
-     "why": "After while, the longer action in progress takes the past continuous."
+     "why": "Both work after while: the past continuous stresses the longer action, the past simple is also fine."
     },
     "g4": {
      "correct": "stopped",
@@ -41,10 +42,11 @@
     "g5": {
      "correct": "was checking",
      "accept": [
-      "was checking"
+      "was checking",
+      "checked"
      ],
      "label": "3. While she ___ (check) her phone…",
-     "why": "After while, the longer action in progress takes the past continuous."
+     "why": "Both work after while: the past continuous stresses the longer action, the past simple is also fine."
     },
     "g6": {
      "correct": "gave",

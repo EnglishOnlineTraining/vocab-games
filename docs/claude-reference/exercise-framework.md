@@ -149,6 +149,13 @@ data. Concretely:
 - It is explicitly framed as "keine Note", shows the student's word count, and offers a
   Noch nicht / Fast / Ja self-rating that is stored nowhere.
 
+### 5c-2. "Show the text" (added 2027-01-01, no per-page edits)
+
+`exercise.js` adds a button to every step with a `.reading-text` of 120 words or more and a question after it
+(133 steps on 127 pages). It appears when the text has scrolled away and opens a copy in the upper half of the
+screen; the questions stay usable below. A step that asks about the text of the step before gets it too. Not on
+the IELTS practice test. Test: `tests/show-text.spec.js`.
+
 ### 5d. Spaced-review pages — `*-review.html` (generated, added 2026-08-12)
 
 Every exercise in the repo is self-contained: a point is met once, in one unit, and never comes

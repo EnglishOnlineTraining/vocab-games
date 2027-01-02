@@ -112,7 +112,7 @@
      "accept": [
       "was passed"
      ],
-     "label": "5. Last year, a new law ___",
+     "label": "5. Last year, a new law ___ by Parliament",
      "why": "Passive, past (last year) → was + passed."
     },
     "g6": {
@@ -186,12 +186,12 @@
      "why": "Present perfect passive → have been + increased."
     },
     "g6": {
-     "correct": "was built",
+     "correct": "was completed",
      "accept": [
-      "was built"
+      "was completed"
      ],
-     "label": "6. Workers built the Capitol in 1800 →",
-     "why": "Past passive → was + built."
+     "label": "6. Workers completed the first part of the Capitol in 1800 →",
+     "why": "Past passive → was + completed."
     },
     "g7": {
      "correct": "is opened",

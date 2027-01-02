@@ -178,12 +178,12 @@
      "why": "The text describes 2015-2020 as the period of fastest growth."
     },
     "g5": {
-     "correct": "almost doubled",
+     "correct": "rose sharply",
      "accept": [
-      "almost doubled"
+      "rose sharply"
      ],
      "label": "5. Users ___ from 40% to 65%",
-     "why": "The text describes this large increase as the users nearly doubling."
+     "why": "‘Rose sharply’ describes a large, fast increase: from 40% to 65%."
     },
     "g6": {
      "correct": "surged",

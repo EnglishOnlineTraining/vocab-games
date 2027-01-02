@@ -12,3 +12,14 @@ test('the Business page shows its exercises before the extra links and the long 
   expect(await top('main .prose')).toBeGreaterThan(first);
   await expect(page.locator('main a.cta-button')).toHaveCount(8);
 });
+
+// The same problem on four more hubs: the first exercise was 1,297 to 2,677px down on a phone.
+for (const hub of ['uni', 'msa', 'it', 'abitur']) {
+  test(`${hub}-activities shows its exercises before the long text`, async ({ page }) => {
+    await page.goto(`/${hub}-activities.html`);
+    const top = (sel) => page.locator(sel).first().evaluate((e) => e.getBoundingClientRect().top + window.scrollY);
+    const first = await top('.activity-card');
+    expect(first).toBeLessThan(['msa', 'abitur'].includes(hub) ? 1000 : 844);   // these two keep their free checklist button above the list
+    expect(await top('main .prose h3, main .prose ul')).toBeGreaterThan(first);
+  });
+}
