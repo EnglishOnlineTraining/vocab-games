@@ -101,6 +101,24 @@ Object.keys(data).forEach(unit => {
         errors++;
       }
       const opts = selectOptions(html, id);
+      // A hint shows after the first wrong try, so it must not give the answer. It may
+      // name the key only beside another option ("for" or "since"?).
+      if (d.hint != null) {
+        const has = (t, w) => (' ' + t.toLowerCase().replace(/[^a-z0-9'’]+/g, ' ') + ' ').includes(' ' + String(w).toLowerCase().replace(/[^a-z0-9'’]+/g, ' ').trim() + ' ');
+        const hints = typeof d.hint === 'string' ? [d.hint] : Object.values(d.hint);
+        const keys = [].concat(d.accept || d.correct);
+        hints.forEach(h => {
+          if (!String(h).trim()) { console.error('✗ ERROR [' + unit + ' ' + id + ']: empty hint'); errors++; }
+          if (keys.some(a => has(h, a)) && !(opts || []).some(o => !keys.includes(o) && has(h, o))) {
+            console.error('✗ ERROR [' + unit + ' ' + id + ']: the hint gives the answer'); errors++;
+          }
+        });
+        if (typeof d.hint === 'object') {
+          const wrong = (opts || []).filter(o => !keys.includes(o));
+          if (!d.hint['*'] && wrong.some(o => !d.hint[o])) { console.error('✗ ERROR [' + unit + ' ' + id + ']: a wrong option has no hint'); errors++; }
+          Object.keys(d.hint).filter(o => o !== '*' && !wrong.includes(o)).forEach(o => { console.error('✗ ERROR [' + unit + ' ' + id + ']: hint for "' + o + '", which is not a wrong option'); errors++; });
+        }
+      }
       if (opts === null) {
         if (isTemplatedId(html, id)) {
           console.warn('⚠ WARN [' + unit + ' ' + id + ']: element is JS-templated (built in a loop) - cannot statically verify, skipping option check');

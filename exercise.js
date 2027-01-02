@@ -831,7 +831,7 @@ function recordGap(scoreKey, k, ok, given, expected, shown) {
   if (!state.attempts) state.attempts = {};
   var tries = state.attempts[scoreKey] = state.attempts[scoreKey] || {};
   var gap = tries[k] || (tries[k] = { n: 0, earned: 0, done: false });
-  if (gap.done) return;
+  if (gap.done) { eolShowHint(scoreKey, k, ok, gap.n + 1, given); return; }
   gap.n += 1;
   if (gap.n === 1) gap.first = given;   // sent as first_<scoreKey>, see eolFirstTries
   if (ok) { gap.earned = attemptPoints(gap.n); gap.done = true; gap.given = null; }
@@ -840,6 +840,54 @@ function recordGap(scoreKey, k, ok, given, expected, shown) {
   // the only place that reliably knows both, which is why this is not recomputed
   // server-side — see the note on eolWrongSummary.
   else { gap.given = shown != null ? shown : given; gap.expected = expected; }
+  eolShowHint(scoreKey, k, ok, gap.n, given);
+}
+
+/*
+ * Help under a wrong gap: a hint about the rule on the 1st wrong try, an example of
+ * the rule as well on the 2nd, the answer and the reason from the 3rd (points are
+ * then 0, see attemptPoints). Only gaps with a `hint` in data/explanations.json get it:
+ *   { exB: { example: '…', gaps: { g1: { hint: '…' | { 'an option value': '…', '*': '…' } } } } }
+ */
+function eolShowHint(scoreKey, k, ok, tries, given) {
+  var sec = (eolExplainForPage() || {})[scoreKey];
+  var d = sec && sec.gaps && sec.gaps[k];
+  if (!d || !d.hint || typeof document === 'undefined') return;
+  var el = document.getElementById((sec.prefix != null ? sec.prefix : scoreKey + '-') + k);
+  if (!el || !el.closest) return;
+  var id = el.id + '-hint', box = document.getElementById(id);
+  if (ok) {
+    if (box) box.remove();
+    el.removeAttribute('aria-describedby');
+    return;
+  }
+  if (!box) {
+    box = document.createElement('div');
+    box.className = 'gap-hint';
+    box.id = id;
+    var host = el.closest('p, li, .form-group, tr') || el.parentNode;
+    if (host.tagName === 'TR') host.cells[host.cells.length - 1].appendChild(box);
+    else if (host.querySelectorAll('.gap-input, .gap-select').length > 2) {   // a long text: right after the gap and its "(verb)"
+      var at = el;
+      while (at.nextElementSibling && at.nextElementSibling.matches('.gap-cue, .eol-gap-mark')) at = at.nextElementSibling;
+      at.parentNode.insertBefore(box, at.nextSibling);
+    } else {   // two gaps in one paragraph: keep their hints in gap order
+      while (host.nextElementSibling && host.nextElementSibling.className === 'gap-hint') host = host.nextElementSibling;
+      host.parentNode.insertBefore(box, host.nextSibling);
+    }
+    el.setAttribute('aria-describedby', id);
+  }
+  box.textContent = '';
+  var num = String(k).replace(/\D/g, '');
+  var line = function(label, text) {
+    var p = document.createElement('span'), b = document.createElement('b');
+    b.textContent = label + ': ';
+    p.appendChild(b); p.appendChild(document.createTextNode(text));
+    box.appendChild(p);
+  };
+  if (tries > 2) { line('Answer ' + num, d.correct); line('Why', d.why); return; }
+  line('Hint ' + num, typeof d.hint === 'string' ? d.hint : (d.hint[given] || d.hint['*']));
+  if (tries > 1 && sec.example) line('Example', sec.example);
 }
 
 /*
