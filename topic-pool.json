@@ -1410,6 +1410,16 @@
       "file": "9c-australia-vocab-test.html"
     },
     {
+      "id": "9c-school-band-tenses",
+      "category": "9c",
+      "unit": "Revision",
+      "topic": "The school band: a radio interview",
+      "grammar": "Simple past vs present perfect (mixed review)",
+      "angle": "grammar",
+      "status": "built",
+      "file": "9c-school-band-tenses.html"
+    },
+    {
       "id": "9c-halloween",
       "category": "9c",
       "unit": "Seasonal",

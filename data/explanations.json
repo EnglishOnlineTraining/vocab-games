@@ -26184,5 +26184,237 @@
     }
    }
   }
+ },
+ "9c-school-band-tenses": {
+  "exA": {
+   "example": "I saw Tim yesterday. I have seen Tim three times this week.",
+   "gaps": {
+    "g1": {
+     "label": "1 — Jonas ___ the drums since 2024",
+     "correct": "has played",
+     "why": "“Since 2024” started in the past and goes on until now: present perfect.",
+     "hint": {
+      "played": "This form says that the time is over. But he still practises every day.",
+      "plays": "This form is only about now. “Since 2024” starts in the past and goes on until now."
+     }
+    },
+    "g2": {
+     "label": "2 — When ___ your guitar?",
+     "correct": "did you buy",
+     "why": "“When” asks for a finished time, so we use did and the basic form.",
+     "hint": {
+      "have you bought": "“When” asks for a time that is over. This form links the past to now.",
+      "did you bought": "“Did” shows the past already. Which form of the verb comes after it?"
+     }
+    },
+    "g3": {
+     "label": "3 — The concert ___ twenty minutes ago",
+     "correct": "started",
+     "why": "“Twenty minutes ago” is a finished time: simple past.",
+     "hint": {
+      "has started": "“Ago” names a time that is over. This form does not go with it.",
+      "starts": "“Twenty minutes ago” is in the past. This form is about now."
+     }
+    },
+    "g4": {
+     "label": "4 — Nisa ___ four songs so far this year",
+     "correct": "has written",
+     "why": "“So far this year” means up to now, and the year is not over: present perfect.",
+     "hint": {
+      "writes": "The four songs are ready. “So far” links the past to now.",
+      "wrote": "This form says that the time is over. But this year is not over."
+     }
+    },
+    "g5": {
+     "label": "5 — known our bass player ___ three years",
+     "correct": "for",
+     "why": "“Three years” is how long, so we use for. Since needs a starting point.",
+     "hint": {
+      "since": "This word needs a starting point, such as “2024”. “Three years” is how long.",
+      "ago": "This word comes after the time, and it goes with the simple past."
+     }
+    },
+    "g6": {
+     "label": "6 — ___ you ever sung in front of a hundred people?",
+     "correct": "Have",
+     "why": "“Ever” means in your life up to now: have + ever + third form.",
+     "hint": {
+      "Did": "After this word we need the basic form: sing. But here you see “sung”.",
+      "Are": "“Sung” is a third form. Which helping verb links it to your life up to now?"
+     }
+    },
+    "g7": {
+     "label": "7 — Our band ___ in the school hall last Friday",
+     "correct": "played",
+     "why": "“Last Friday” is a finished time: simple past.",
+     "hint": {
+      "has played": "“Last Friday” is over. This form does not go with a finished time.",
+      "plays": "“Last Friday” is in the past. This form is about now."
+     }
+    },
+    "g8": {
+     "label": "8 — I ___ them under the sofa last night",
+     "correct": "left",
+     "why": "The news is present perfect. The details have a finished time, “last night”: simple past.",
+     "hint": {
+      "have left": "The first sentence tells the news. Now look at the time: “last night” is over.",
+      "leave": "“Last night” is in the past. This form is about now."
+     }
+    }
+   }
+  },
+  "exB": {
+   "example": "See, saw, seen: I have seen this film.",
+   "gaps": {
+    "g1": {
+     "label": "1 — Nisa has ___ a new song",
+     "correct": "written",
+     "why": "Write, wrote, written. After has we need the third form.",
+     "hint": {
+      "wrote": "This is the second form. After “has” we need the third form.",
+      "write": "This is the basic form. After “has” we need the third form."
+     }
+    },
+    "g2": {
+     "label": "2 — Somebody has ___ a string",
+     "correct": "broken",
+     "why": "Break, broke, broken. After has we need the third form.",
+     "hint": {
+      "broke": "This is the second form. After “has” we need the third form.",
+      "break": "This is the basic form. After “has” we need the third form."
+     }
+    },
+    "g3": {
+     "label": "3 — We have ___ in this room many times",
+     "correct": "sung",
+     "why": "Sing, sang, sung. After have we need the third form.",
+     "hint": {
+      "sang": "This is the second form. After “have” we need the third form.",
+      "sing": "This is the basic form. After “have” we need the third form."
+     }
+    },
+    "g4": {
+     "label": "4 — He has ___ to the music shop",
+     "correct": "gone",
+     "why": "Go, went, gone. After has we need the third form.",
+     "hint": {
+      "went": "This is the second form. After “has” we need the third form.",
+      "go": "This is the basic form. After “has” we need the third form."
+     }
+    },
+    "g5": {
+     "label": "5 — Our teacher has ___ fifty photos",
+     "correct": "taken",
+     "why": "Take, took, taken. After has we need the third form.",
+     "hint": {
+      "took": "This is the second form. After “has” we need the third form.",
+      "take": "This is the basic form. After “has” we need the third form."
+     }
+    },
+    "g6": {
+     "label": "6 — Jonas’s uncle has ___ us an old piano",
+     "correct": "given",
+     "why": "Give, gave, given. After has we need the third form.",
+     "hint": {
+      "gave": "This is the second form. After “has” we need the third form.",
+      "give": "This is the basic form. After “has” we need the third form."
+     }
+    }
+   }
+  },
+  "exC": {
+   "gaps": {
+    "g1": {
+     "label": "1 — When ___ the band?",
+     "correct": "did you start",
+     "why": "“When” asks for a finished time, so we use did and the basic form.",
+     "hint": {
+      "did you started": "“Did” shows the past already. Which form of the verb comes after it?",
+      "have you started": "“When” asks for a time that is over. This form links the past to now."
+     }
+    },
+    "g2": {
+     "label": "2 — Jonas and I ___ at a birthday party that summer",
+     "correct": "met",
+     "why": "“Two years ago” and “that summer” are finished times: simple past.",
+     "hint": {
+      "have met": "“Two years ago” and “that summer” are over. This form does not go with them.",
+      "meet": "This form is about now. The party was two years ago."
+     }
+    },
+    "g3": {
+     "label": "3 — We ___ six concerts so far",
+     "correct": "have given",
+     "why": "“So far” means up to now, and more concerts are coming: present perfect.",
+     "hint": {
+      "gave": "This form says that the time is over. But the next concert is on Saturday.",
+      "give": "The six concerts are in the past. “So far” links them to now."
+     }
+    },
+    "g4": {
+     "label": "4 — ___ you ever forgotten the words?",
+     "correct": "Have",
+     "why": "“Ever” means in your life up to now: have + ever + third form.",
+     "hint": {
+      "Did": "After this word we need the basic form: forget. But here you see “forgotten”.",
+      "Were": "“Forgotten” is a third form. Which helping verb links it to your life up to now?"
+     }
+    },
+    "g5": {
+     "label": "5 — At our concert in May, I ___ the same line three times",
+     "correct": "sang",
+     "why": "“At our concert in May” is a finished time: simple past.",
+     "hint": {
+      "have sung": "“In May” names a time that is over. This form does not go with it.",
+      "sing": "“In May” is in the past here. This form is about now."
+     }
+    },
+    "g6": {
+     "label": "6 — with us ___ last September",
+     "correct": "since",
+     "why": "“Last September” is the starting point, so we use since.",
+     "hint": {
+      "for": "This word needs a length, for example “four months”. “Last September” is a starting point.",
+      "ago": "This word comes after the time, and it goes with the simple past."
+     }
+    },
+    "g7": {
+     "label": "7 — I ___ on such a big stage in my life",
+     "correct": "have never stood",
+     "why": "“In my life” means up to now: have + never + third form.",
+     "hint": {
+      "never stand": "This form is about what you normally do. “In my life” means up to now.",
+      "am never stood": "“Stood” is a third form here. Which helping verb does “I” need?"
+     }
+    },
+    "g8": {
+     "label": "8 — She ___ it in Spain in 1985",
+     "correct": "bought",
+     "why": "The news is present perfect. The details have a finished time, “in 1985”: simple past.",
+     "hint": {
+      "has bought": "The sentence before tells the news. Now look at the time: “1985” is over.",
+      "buys": "“In 1985” is in the past. This form is about now."
+     }
+    },
+    "g9": {
+     "label": "9 — If it ___ on Saturday, we will play in the gym",
+     "correct": "rains",
+     "why": "From Healthy Living: a real plan has the simple present after if, and will in the other part.",
+     "hint": {
+      "will rain": "The other part has “will” already. Which form comes after “if”?",
+      "rained": "This form goes with “would”. Here you see “will”."
+     }
+    },
+    "g10": {
+     "label": "10 — If I ___ more time, I would learn the piano",
+     "correct": "had",
+     "why": "From Healthy Living: an unreal idea has the simple past after if, and would in the other part.",
+     "hint": {
+      "have": "This form goes with “will”. Here you see “would”, so it is only an idea.",
+      "would have": "The other part has “would” already. Which form comes after “if”?"
+     }
+    }
+   }
+  }
  }
 }

@@ -1,0 +1,215 @@
+{
+ "unit": "9c-school-band-tenses",
+ "sections": {
+  "exA": {
+   "prefix": "exA-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "has played",
+     "accept": [
+      "has played"
+     ],
+     "label": "1 — Jonas ___ the drums since 2024",
+     "why": "“Since 2024” started in the past and goes on until now: present perfect."
+    },
+    "g2": {
+     "correct": "did you buy",
+     "accept": [
+      "did you buy"
+     ],
+     "label": "2 — When ___ your guitar?",
+     "why": "“When” asks for a finished time, so we use did and the basic form."
+    },
+    "g3": {
+     "correct": "started",
+     "accept": [
+      "started"
+     ],
+     "label": "3 — The concert ___ twenty minutes ago",
+     "why": "“Twenty minutes ago” is a finished time: simple past."
+    },
+    "g4": {
+     "correct": "has written",
+     "accept": [
+      "has written"
+     ],
+     "label": "4 — Nisa ___ four songs so far this year",
+     "why": "“So far this year” means up to now, and the year is not over: present perfect."
+    },
+    "g5": {
+     "correct": "for",
+     "accept": [
+      "for"
+     ],
+     "label": "5 — known our bass player ___ three years",
+     "why": "“Three years” is how long, so we use for. Since needs a starting point."
+    },
+    "g6": {
+     "correct": "Have",
+     "accept": [
+      "Have"
+     ],
+     "label": "6 — ___ you ever sung in front of a hundred people?",
+     "why": "“Ever” means in your life up to now: have + ever + third form."
+    },
+    "g7": {
+     "correct": "played",
+     "accept": [
+      "played"
+     ],
+     "label": "7 — Our band ___ in the school hall last Friday",
+     "why": "“Last Friday” is a finished time: simple past."
+    },
+    "g8": {
+     "correct": "left",
+     "accept": [
+      "left"
+     ],
+     "label": "8 — I ___ them under the sofa last night",
+     "why": "The news is present perfect. The details have a finished time, “last night”: simple past."
+    }
+   }
+  },
+  "exB": {
+   "prefix": "exB-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "written",
+     "accept": [
+      "written"
+     ],
+     "label": "1 — Nisa has ___ a new song",
+     "why": "Write, wrote, written. After has we need the third form."
+    },
+    "g2": {
+     "correct": "broken",
+     "accept": [
+      "broken"
+     ],
+     "label": "2 — Somebody has ___ a string",
+     "why": "Break, broke, broken. After has we need the third form."
+    },
+    "g3": {
+     "correct": "sung",
+     "accept": [
+      "sung"
+     ],
+     "label": "3 — We have ___ in this room many times",
+     "why": "Sing, sang, sung. After have we need the third form."
+    },
+    "g4": {
+     "correct": "gone",
+     "accept": [
+      "gone"
+     ],
+     "label": "4 — He has ___ to the music shop",
+     "why": "Go, went, gone. After has we need the third form."
+    },
+    "g5": {
+     "correct": "taken",
+     "accept": [
+      "taken"
+     ],
+     "label": "5 — Our teacher has ___ fifty photos",
+     "why": "Take, took, taken. After has we need the third form."
+    },
+    "g6": {
+     "correct": "given",
+     "accept": [
+      "given"
+     ],
+     "label": "6 — Jonas’s uncle has ___ us an old piano",
+     "why": "Give, gave, given. After has we need the third form."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "multi": false,
+   "gaps": {
+    "g1": {
+     "correct": "did you start",
+     "accept": [
+      "did you start"
+     ],
+     "label": "1 — When ___ the band?",
+     "why": "“When” asks for a finished time, so we use did and the basic form."
+    },
+    "g2": {
+     "correct": "met",
+     "accept": [
+      "met"
+     ],
+     "label": "2 — Jonas and I ___ at a birthday party that summer",
+     "why": "“Two years ago” and “that summer” are finished times: simple past."
+    },
+    "g3": {
+     "correct": "have given",
+     "accept": [
+      "have given"
+     ],
+     "label": "3 — We ___ six concerts so far",
+     "why": "“So far” means up to now, and more concerts are coming: present perfect."
+    },
+    "g4": {
+     "correct": "Have",
+     "accept": [
+      "Have"
+     ],
+     "label": "4 — ___ you ever forgotten the words?",
+     "why": "“Ever” means in your life up to now: have + ever + third form."
+    },
+    "g5": {
+     "correct": "sang",
+     "accept": [
+      "sang"
+     ],
+     "label": "5 — At our concert in May, I ___ the same line three times",
+     "why": "“At our concert in May” is a finished time: simple past."
+    },
+    "g6": {
+     "correct": "since",
+     "accept": [
+      "since"
+     ],
+     "label": "6 — with us ___ last September",
+     "why": "“Last September” is the starting point, so we use since."
+    },
+    "g7": {
+     "correct": "have never stood",
+     "accept": [
+      "have never stood"
+     ],
+     "label": "7 — I ___ on such a big stage in my life",
+     "why": "“In my life” means up to now: have + never + third form."
+    },
+    "g8": {
+     "correct": "bought",
+     "accept": [
+      "bought"
+     ],
+     "label": "8 — She ___ it in Spain in 1985",
+     "why": "The news is present perfect. The details have a finished time, “in 1985”: simple past."
+    },
+    "g9": {
+     "correct": "rains",
+     "accept": [
+      "rains"
+     ],
+     "label": "9 — If it ___ on Saturday, we will play in the gym",
+     "why": "From Healthy Living: a real plan has the simple present after if, and will in the other part."
+    },
+    "g10": {
+     "correct": "had",
+     "accept": [
+      "had"
+     ],
+     "label": "10 — If I ___ more time, I would learn the piano",
+     "why": "From Healthy Living: an unreal idea has the simple past after if, and would in the other part."
+    }
+   }
+  }
+ }
+}
