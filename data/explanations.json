@@ -373,7 +373,7 @@
      "hint": "The people vote. The members do not act here. Use “be” + the third form. Is “members” one or many?"
     },
     "g5": {
-     "label": "5. Last year, a new law ___",
+     "label": "5. Last year, a new law ___ by Parliament",
      "correct": "was passed",
      "why": "Passive, past (last year) → was + passed.",
      "hint": "Parliament acts here, not the law. Use “be” + the third form. “Last year” tells you the time."
@@ -433,10 +433,10 @@
      "hint": "The active sentence has “has increased”. Keep the form of “have”. “Taxes” is more than one."
     },
     "g6": {
-     "label": "6. Workers built the Capitol in 1800 →",
-     "correct": "was built",
-     "why": "Past passive → was + built.",
-     "hint": "The active sentence says “built” and “in 1800”. Keep the past. Use “be” + the third form."
+     "label": "6. Workers completed the first part of the Capitol in 1800 →",
+     "correct": "was completed",
+     "why": "Past passive → was + completed.",
+     "hint": "The active sentence says “completed” and “in 1800”. Keep the past. Use “be” + the third form."
     },
     "g7": {
      "label": "7. The King opens Parliament every year →",
@@ -1038,10 +1038,10 @@
      "hint": "“His mum” is one person. What does the verb need after he, she or it?"
     },
     "g5": {
-     "label": "5. The family ___ to the lake (drive)",
+     "label": "5. His parents ___ to the lake (drive)",
      "correct": "drive",
-     "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’.",
-     "hint": "Here “the family” means all the people in it. So think of “they”."
+     "why": "‘His parents’ is plural (they), so it takes the base form ‘drive’.",
+     "hint": "Count the people: his parents. Is that “he” or “they”?"
     },
     "g6": {
      "label": "6. Jake ___ science (like)",
@@ -2491,7 +2491,7 @@
     "g3": {
      "label": "3. Indigenous peoples ___ the land (protect)",
      "correct": "have protected",
-     "why": "‘For thousands of years’ signals an action continuing to now, so the present perfect ‘have protected’ is used.",
+     "why": "‘They still do’ shows that the action continues to now, so the present perfect ‘have protected’ is used.",
      "hint": "“For thousands of years” goes up to now. You need a form that links the past to now."
     },
     "g4": {
@@ -2509,8 +2509,8 @@
     "g6": {
      "label": "6. Scientists ___ the Arctic (study)",
      "correct": "have studied",
-     "why": "‘For many decades’ signals an action continuing to now, so the present perfect ‘have studied’ is used.",
-     "hint": "“For many decades” goes up to now. You need a form that links the past to now."
+     "why": "‘Since the 1950s’ signals an action continuing to now, so the present perfect ‘have studied’ is used.",
+     "hint": "“Since the 1950s” goes up to now. You need a form that links the past to now."
     },
     "g7": {
      "label": "7. So far, the government ___ parks (create)",
@@ -2687,8 +2687,8 @@
    "gaps": {
     "g1": {
      "label": "1. Ice hockey ___ the most popular sport",
-     "correct": "has become",
-     "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used.",
+     "correct": "has been",
+     "why": "‘Since 1875’ signals a state continuing to now, so the present perfect ‘has been’ is used.",
      "hint": "“Since 1875” starts in the past and goes up to now. Which form links the past to now?"
     },
     "g2": {
@@ -3133,10 +3133,10 @@
    "prefix": "exC-",
    "gaps": {
     "g1": {
-     "label": "1. Last year, a new law ___",
+     "label": "1. Last year, a new law ___ by the government",
      "correct": "was passed",
      "why": "‘Last year’ is a specific past time, so the simple past passive ‘was passed’ is used.",
-     "hint": "“Last year” is over. The exercise asks for the passive: “be” + the third form."
+     "hint": "“Last year” is over. The government acts, not the law. Use “be” + the third form."
     },
     "g2": {
      "label": "2. Today, many clothes ___ in India",
@@ -3693,21 +3693,13 @@
      "label": "1. Aisha ___ home when she remembered",
      "correct": "was cycling",
      "why": "A longer action in progress when something happened uses the past continuous: ‘was cycling’.",
-     "hint": {
-      "cycled": "Look at “when she remembered”. Was she still on her way home at that moment?",
-      "has cycled": "“Has” links the past to now. This story is over.",
-      "cycles": "This form is for now or for habits. The story is in the past."
-     }
+     "hint": {"cycled": "Look at “when she remembered”. Was she still on her way home at that moment?", "has cycled": "“Has” links the past to now. This story is over.", "cycles": "This form is for now or for habits. The story is in the past."}
     },
     "g2": {
      "label": "2. She suddenly ___",
      "correct": "remembered",
      "why": "A short, completed action uses the simple past: ‘remembered’.",
-     "hint": {
-      "was remembering": "Look at “suddenly”. Is this action long or short?",
-      "has remembered": "“Has” links the past to now. This story is over.",
-      "remembers": "This form is for now or for habits. The story is in the past."
-     }
+     "hint": {"was remembering": "Look at “suddenly”. Is this action long or short?", "has remembered": "“Has” links the past to now. This story is over.", "remembers": "This form is for now or for habits. The story is in the past."}
     },
     "g3": {
      "label": "3. Her cousins ___ in the garden",
@@ -3719,31 +3711,19 @@
      "label": "4. The smell ___ through the window",
      "correct": "was drifting",
      "why": "A background, ongoing action uses the past continuous: ‘was drifting’.",
-     "hint": {
-      "drift": "“The smell” is one thing. And the story is in the past.",
-      "has drifted": "“Has” links the past to now. This story is over.",
-      "drifts": "This form is for now or for habits. The story is in the past."
-     }
+     "hint": {"drift": "“The smell” is one thing. And the story is in the past.", "has drifted": "“Has” links the past to now. This story is over.", "drifts": "This form is for now or for habits. The story is in the past."}
     },
     "g5": {
      "label": "5. As she ___ into the room...",
      "correct": "stepped",
      "why": "A short, completed action uses the simple past: ‘stepped’.",
-     "hint": {
-      "is stepping": "“Is” tells you about now. Look at “stopped”: the story is in the past.",
-      "has stepped": "“Has” links the past to now. Look at “stopped”: this story is over.",
-      "steps": "This form is for now or for habits. Look at “stopped”: the story is in the past."
-     }
+     "hint": {"is stepping": "“Is” tells you about now. Look at “stopped”: the story is in the past.", "has stepped": "“Has” links the past to now. Look at “stopped”: this story is over.", "steps": "This form is for now or for habits. Look at “stopped”: the story is in the past."}
     },
     "g6": {
      "label": "6. Her grandmother ___ out of the kitchen",
      "correct": "came",
      "why": "A short, completed action uses the simple past: ‘came’.",
-     "hint": {
-      "was coming": "Look at “and smiled”. Two actions follow each other. Are they long or short?",
-      "has come": "“Has” links the past to now. Look at “smiled”: this story is over.",
-      "comes": "This form is for now or for habits. Look at “smiled”: the story is in the past."
-     }
+     "hint": {"was coming": "Look at “and smiled”. Two actions follow each other. Are they long or short?", "has come": "“Has” links the past to now. Look at “smiled”: this story is over.", "comes": "This form is for now or for habits. Look at “smiled”: the story is in the past."}
     },
     "g7": {
      "label": "7. While the family ___ together",
@@ -3755,11 +3735,7 @@
      "label": "8. The sun ___ while she cycled home",
      "correct": "was shining",
      "why": "A background, ongoing action uses the past continuous: ‘was shining’.",
-     "hint": {
-      "is shining": "“Is” tells you about now. The story is in the past.",
-      "has shone": "“Has” links the past to now. This story is over.",
-      "shines": "This form is for now or for habits. The story is in the past."
-     }
+     "hint": {"is shining": "“Is” tells you about now. The story is in the past.", "has shone": "“Has” links the past to now. This story is over.", "shines": "This form is for now or for habits. The story is in the past."}
     }
    },
    "example": "I was reading when the phone rang. “Was reading” is the long action. “Rang” is the short one."
@@ -7371,10 +7347,10 @@
      "hint": "The tourists visit old places. They want to learn new facts. Which verb means “discover”?"
     },
     "g2": {
-     "label": "2. Children ___ Diwali every year",
+     "label": "2. Children ___ Diwali for weeks before it starts",
      "correct": "look forward to",
      "why": "‘Look forward to’ means to feel excited about something coming up.",
-     "hint": "The children think of the sweets, lights and fireworks. They are happy because the day will come."
+     "hint": "The festival is not here yet. The children are happy and excited before it starts."
     },
     "g3": {
      "label": "3. People ___ the Holi celebrations",
@@ -11734,10 +11710,10 @@
      "hint": "“Since 2023” shows the start. It is still true today. Which form links the past to now?"
     },
     "g4": {
-     "label": "4 — our work experience in May",
+     "label": "4 — our work experience last May",
      "correct": "did",
-     "why": "\"In May\" names a finished point in the past, so use the simple past.",
-     "hint": "“In May” says when it happened. This time is finished."
+     "why": "\"Last May\" names a finished point in the past, so use the simple past.",
+     "hint": "“Last May” says when it happened. This time is finished."
     },
     "g5": {
      "label": "5 — I have never ___ in an office",
@@ -14123,7 +14099,7 @@
      "hint": "The old groups met in the street. The new ones are online. So they are different. Which word means “different from”?"
     },
     "g7": {
-     "label": "7. This is ___",
+     "label": "7. This is the ___ example",
      "correct": "best",
      "why": "The superlative of 'good' is 'best' and takes 'the'.",
      "hint": "“I have ever read” compares one thing with all others. “Good” has special forms. It does not take -est."
@@ -15367,7 +15343,7 @@
     "g6": {
      "label": "6. Ill: ___ come to school",
      "correct": "don't have to",
-     "why": "Staying home is allowed, so coming is not necessary: 'don't have to'.",
+     "why": "You can stay at home, so coming is not necessary: 'don't have to'.",
      "hint": "You are ill, so you can stay at home. Is school forbidden, or is it just not necessary?"
     },
     "g7": {
@@ -15595,7 +15571,7 @@
     "g1": {
      "label": "1. The students finished the debate. They felt more confident.",
      "correct": "Having finished the debate",
-     "why": "'Having finished' (having + past participle) shows the debate was completed before they felt confident — a bare past participle ('Finished the debate') would wrongly suggest it was finished by someone else, and the present participle ('Finishing') loses that completed-before meaning.",
+     "why": "'Having finished' (having + past participle) shows the debate was completed before they felt confident — a bare past participle ('Finished the debate') would wrongly suggest it was finished by someone else, and 'To finish the debate' would give a purpose, not an earlier action.",
      "hint": "First the debate ended. Then the students felt better. Which form shows that one action was first?"
     },
     "g2": {
@@ -18414,8 +18390,8 @@
     "g2": {
      "label": "2. Visitors ___ climb Uluru",
      "correct": "must not",
-     "why": "'Must not' says something is not allowed; local people ask visitors not to climb.",
-     "hint": "The sentence says “not to”. So it is not allowed here. Which words say “do not do it”?"
+     "why": "'Must not' says something is not allowed; the climb is closed, so nobody is allowed to climb.",
+     "hint": "The climb is closed. So it is not allowed. Which words say “do not do it”?"
     },
     "g3": {
      "label": "3. Drivers ___ wait",
@@ -20655,7 +20631,7 @@
   "exC": {
    "gaps": {
     "g1": {
-     "label": "1. Wait — I ___ check the date on my phone.",
+     "label": "1. Wait — I ___ the date on my phone.",
      "correct": "will check",
      "why": "A spontaneous decision made at the moment of speaking takes 'will'.",
      "hint": "“Wait” shows that the speaker has a new idea now. It is not an old plan."
@@ -20667,7 +20643,7 @@
      "hint": "“We’ve decided” shows that the plan already exists. Which form shows a plan?"
     },
     "g3": {
-     "label": "3. Look at those dark clouds — it ___ rain.",
+     "label": "3. Look at those dark clouds — it ___.",
      "correct": "is going to rain",
      "why": "A prediction based on present evidence takes 'going to'.",
      "hint": "You can see the dark clouds. So you know what comes next. Which form shows that?"
@@ -24414,91 +24390,27 @@
   "exA": {
    "prefix": "exA-",
    "gaps": {
-    "g1": {
-     "label": "1. What time does the workshop start?",
-     "correct": "1:15",
-     "why": "The recording says the workshop starts at one fifteen."
-    },
-    "g2": {
-     "label": "2. Where is the workshop?",
-     "correct": "library",
-     "why": "The recording says the workshop takes place in the library."
-    },
-    "g3": {
-     "label": "3. Who leads the workshop?",
-     "correct": "police expert",
-     "why": "The recording says Ms Carter is an expert from a local police team."
-    },
-    "g4": {
-     "label": "4. What to bring",
-     "correct": "phone or tablet",
-     "why": "The recording says students should bring their own phone or tablet, not laptops."
-    },
-    "g5": {
-     "label": "5. How to sign up",
-     "correct": "office list",
-     "why": "The recording says to put your name on the list in the school office before Monday."
-    },
-    "g6": {
-     "label": "6. What happened to Sam last month",
-     "correct": "strangers messaged",
-     "why": "Sam says someone he did not know sent him messages."
-    },
-    "g7": {
-     "label": "7. What Sam did",
-     "correct": "blocked",
-     "why": "Sam says he blocked the account but did not tell anyone."
-    },
-    "g8": {
-     "label": "8. The girl's mistake",
-     "correct": "same password",
-     "why": "The girl says she uses the same password for everything, and Ms Carter says that is a big mistake."
-    }
+    "g1": {"label": "1. What time does the workshop start?", "correct": "1:15", "why": "The recording says the workshop starts at one fifteen."},
+    "g2": {"label": "2. Where is the workshop?", "correct": "library", "why": "The recording says the workshop takes place in the library."},
+    "g3": {"label": "3. Who leads the workshop?", "correct": "police expert", "why": "The recording says Ms Carter is an expert from a local police team."},
+    "g4": {"label": "4. What to bring", "correct": "phone or tablet", "why": "The recording says students should bring their own phone or tablet, not laptops."},
+    "g5": {"label": "5. How to sign up", "correct": "office list", "why": "The recording says to put your name on the list in the school office before Monday."},
+    "g6": {"label": "6. What happened to Sam last month", "correct": "strangers messaged", "why": "Sam says someone he did not know sent him messages."},
+    "g7": {"label": "7. What Sam did", "correct": "blocked", "why": "Sam says he blocked the account but did not tell anyone."},
+    "g8": {"label": "8. The girl's mistake", "correct": "same password", "why": "The girl says she uses the same password for everything, and Ms Carter says that is a big mistake."}
    }
   },
   "exB": {
    "prefix": "exB-",
    "gaps": {
-    "g1": {
-     "label": "1. Jonas — one password everywhere",
-     "correct": "Strong passwords",
-     "why": "The text says you should never use the same password twice."
-    },
-    "g2": {
-     "label": "2. Priya — public profile",
-     "correct": "Privacy settings",
-     "why": "The text says to set your profile to private so only friends can look at it."
-    },
-    "g3": {
-     "label": "3. Tom — picture of a classmate",
-     "correct": "Think before you post",
-     "why": "The text says to always ask before you post a photo of someone else."
-    },
-    "g4": {
-     "label": "4. Ella — rude message",
-     "correct": "Block and report",
-     "why": "The text says to block the account, report it and tell an adult."
-    },
-    "g5": {
-     "label": "5. Club meets after school",
-     "correct": "False",
-     "why": "The text says the club meets at lunchtime."
-    },
-    "g6": {
-     "label": "6. Members pay a fee",
-     "correct": "False",
-     "why": "The text says the club is free."
-    },
-    "g7": {
-     "label": "7. No sign-up needed",
-     "correct": "True",
-     "why": "The text says you do not need to sign up."
-    },
-    "g8": {
-     "label": "8. Monthly poster",
-     "correct": "True",
-     "why": "The text says members make a poster each month."
-    }
+    "g1": {"label": "1. Jonas — one password everywhere", "correct": "Strong passwords", "why": "The text says you should never use the same password twice."},
+    "g2": {"label": "2. Priya — public profile", "correct": "Privacy settings", "why": "The text says to set your profile to private so only friends can look at it."},
+    "g3": {"label": "3. Tom — picture of a classmate", "correct": "Think before you post", "why": "The text says to always ask before you post a photo of someone else."},
+    "g4": {"label": "4. Ella — rude message", "correct": "Block and report", "why": "The text says to block the account, report it and tell an adult."},
+    "g5": {"label": "5. Club meets after school", "correct": "False", "why": "The text says the club meets at lunchtime."},
+    "g6": {"label": "6. Members pay a fee", "correct": "False", "why": "The text says the club is free."},
+    "g7": {"label": "7. No sign-up needed", "correct": "True", "why": "The text says you do not need to sign up."},
+    "g8": {"label": "8. Monthly poster", "correct": "True", "why": "The text says members make a poster each month."}
    }
   }
  },
@@ -26094,151 +26006,47 @@
    }
   }
  },
- "9c-christmas-australia": {
-  "exA": {
-   "prefix": "exA-",
-   "gaps": {
-    "g1": {
-     "label": "1. sing ___ together",
-     "correct": "carols",
-     "why": "Carols are Christmas songs; the text says people sing them by candlelight."
+  "9c-christmas-australia": {
+    "exA": {
+      "prefix": "exA-",
+      "gaps": {
+        "g1": {"label":"1. sing ___ together","correct":"carols","why":"Carols are Christmas songs; the text says people sing them by candlelight."},
+        "g2": {"label":"2. have a ___ at the beach","correct":"barbecue","why":"The text says prawns and steak, not roast turkey, so the meal is a barbecue."},
+        "g3": {"label":"3. Santa arrives on a ___","correct":"surfboard","why":"Surfboard fits the summer beach setting; snow-related words do not."},
+        "g4": {"label":"4. The 26th of December ___ Boxing Day","correct":"is called","why":"The day receives its name, so we use the passive: is + past participle."},
+        "g5": {"label":"5. a famous ___ match","correct":"cricket","why":"The Boxing Day Test is a cricket match, as the next sentence confirms."},
+        "g6": {"label":"6. The cricket ___ by millions","correct":"is watched","why":"Cricket is watched by people, so the passive is + past participle is needed."}
+      }
     },
-    "g2": {
-     "label": "2. have a ___ at the beach",
-     "correct": "barbecue",
-     "why": "The text says prawns and steak, not roast turkey, so the meal is a barbecue."
+    "exB": {
+      "prefix": "exB-",
+      "gaps": {
+        "g1": {"label":"1. Christmas ___ in December","correct":"is celebrated","why":"Christmas is the thing celebrated, so use the passive: singular is + past participle.", "hint": "People have the party. Christmas does not act. You need “be” + the third form."},
+        "g2": {"label":"2. Houses ___ with lights","correct":"are decorated","why":"Houses receive the action; plural subject takes are + past participle.", "hint": "People put up the lights. The houses do not act. Is “houses” one or many?"},
+        "g3": {"label":"3. Carols ___ in churches","correct":"are sung","why":"Carols are sung by people, so use the plural passive are + past participle.", "hint": "People sing. The songs do not act. Is “carols” one or many?"},
+        "g4": {"label":"4. mince pies ___ for Father Christmas","correct":"are left","why":"Plural subject receiving the action takes the passive are + past participle.", "hint": "People put the pies there. The pies do not act. Is “mince pies” one or many?"},
+        "g5": {"label":"5. The turkey ___ for hours","correct":"is cooked","why":"Singular subject receiving the action takes the passive is + past participle.", "hint": "Someone in the kitchen acts, not the turkey. You need a form of “be” first. Is “the turkey” one or many?"},
+        "g6": {"label":"6. presents ___ on Christmas Day","correct":"are opened","why":"Plural subject receiving the action takes the passive are + past participle.", "hint": "People act, not the presents. You need a form of “be” first. Is “presents” one or many?"},
+        "g7": {"label":"7. Christmas cards ___ to friends","correct":"are sent","why":"Plural subject receiving the action takes the passive are + past participle.", "hint": "People act, not the cards. You need a form of “be” first. Is “cards” one or many?"},
+        "g8": {"label":"8. A lot of cricket ___ on TV","correct":"is watched","why":"Cricket is uncountable here, so the singular passive is + past participle is used.", "hint": "People sit in front of the TV. “Cricket” is one sport, so “a lot of cricket” counts as one thing."}
+      },
+      "example": "The room is cleaned every day. The rooms are cleaned every day."
     },
-    "g3": {
-     "label": "3. Santa arrives on a ___",
-     "correct": "surfboard",
-     "why": "Surfboard fits the summer beach setting; snow-related words do not."
-    },
-    "g4": {
-     "label": "4. The 26th of December ___ Boxing Day",
-     "correct": "is called",
-     "why": "The day receives its name, so we use the passive: is + past participle."
-    },
-    "g5": {
-     "label": "5. a famous ___ match",
-     "correct": "cricket",
-     "why": "The Boxing Day Test is a cricket match, as the next sentence confirms."
-    },
-    "g6": {
-     "label": "6. The cricket ___ by millions",
-     "correct": "is watched",
-     "why": "Cricket is watched by people, so the passive is + past participle is needed."
+    "exC": {
+      "prefix": "exC-",
+      "gaps": {
+        "g1": {"label":"1. The first \"Carols by Candlelight\" ___ in 1938","correct":"was held","why":"A past event with a singular subject takes the past passive was + past participle.", "hint": "“In 1938” is over. The event did not act. You need “be” in the past. It is one event."},
+        "g2": {"label":"2. These Christmas cards ___ by my sister","correct":"were written","why":"A past action with a plural subject takes were + past participle.", "hint": "“By my little sister” tells you who acted. You need “be” in the past. Is “cards” one or many?"},
+        "g3": {"label":"3. The yacht race ___ by thousands last year","correct":"was watched","why":"Past time and a singular subject: was + past participle.", "hint": "“Last year” is over. “By thousands of people” tells you who acted. Is “the race” one or many?"},
+        "g4": {"label": "4. Our tree ___ on Christmas Eve last year","correct":"was decorated","why":"Past time and a singular subject: was + past participle.", "hint": "“Last year” is over. The tree did not act. You need “be” in the past."},
+        "g5": {"label":"5. The pavlova ___ by my aunt","correct":"was made","why":"Past time and a singular subject: was + past participle (make, made).", "hint": "“By my aunt” tells you who acted. You need “be” in the past. The pavlova is one cake."},
+        "g6": {"label":"6. This photo ___ at the beach","correct":"was taken","why":"Past time and a singular subject: was + past participle (take, taken).", "hint": "“Last Christmas” is over. The photo did not act. Is “this photo” one or many?"},
+        "g7": {"label":"7. Christmas in Australia is in summer, ___?","correct":"isn't it","why":"A positive statement with is gets a negative question tag: isn't it.", "hint": "The sentence is positive and has “is”. Use the same verb in the tag, and make it negative."},
+        "g8": {"label":"8. Australians don't have a white Christmas, ___?","correct":"do they","why":"A negative statement gets a positive question tag with the same auxiliary: do they.", "hint": "The sentence is negative: “don't”. So the tag is positive. Keep the same time."}
+      },
+      "example": "The room was cleaned yesterday. The rooms were cleaned yesterday."
     }
-   }
   },
-  "exB": {
-   "prefix": "exB-",
-   "gaps": {
-    "g1": {
-     "label": "1. Christmas ___ in December",
-     "correct": "is celebrated",
-     "why": "Christmas is the thing celebrated, so use the passive: singular is + past participle.",
-     "hint": "People have the party. Christmas does not act. You need “be” + the third form."
-    },
-    "g2": {
-     "label": "2. Houses ___ with lights",
-     "correct": "are decorated",
-     "why": "Houses receive the action; plural subject takes are + past participle.",
-     "hint": "People put up the lights. The houses do not act. Is “houses” one or many?"
-    },
-    "g3": {
-     "label": "3. Carols ___ in churches",
-     "correct": "are sung",
-     "why": "Carols are sung by people, so use the plural passive are + past participle.",
-     "hint": "People sing. The songs do not act. Is “carols” one or many?"
-    },
-    "g4": {
-     "label": "4. mince pies ___ for Father Christmas",
-     "correct": "are left",
-     "why": "Plural subject receiving the action takes the passive are + past participle.",
-     "hint": "People put the pies there. The pies do not act. Is “mince pies” one or many?"
-    },
-    "g5": {
-     "label": "5. The turkey ___ for hours",
-     "correct": "is cooked",
-     "why": "Singular subject receiving the action takes the passive is + past participle.",
-     "hint": "Someone in the kitchen acts, not the turkey. You need a form of “be” first. Is “the turkey” one or many?"
-    },
-    "g6": {
-     "label": "6. presents ___ on Christmas Day",
-     "correct": "are opened",
-     "why": "Plural subject receiving the action takes the passive are + past participle.",
-     "hint": "People act, not the presents. You need a form of “be” first. Is “presents” one or many?"
-    },
-    "g7": {
-     "label": "7. Christmas cards ___ to friends",
-     "correct": "are sent",
-     "why": "Plural subject receiving the action takes the passive are + past participle.",
-     "hint": "People act, not the cards. You need a form of “be” first. Is “cards” one or many?"
-    },
-    "g8": {
-     "label": "8. A lot of cricket ___ on TV",
-     "correct": "is watched",
-     "why": "Cricket is uncountable here, so the singular passive is + past participle is used.",
-     "hint": "People sit in front of the TV. “Cricket” is one sport, so “a lot of cricket” counts as one thing."
-    }
-   },
-   "example": "The room is cleaned every day. The rooms are cleaned every day."
-  },
-  "exC": {
-   "prefix": "exC-",
-   "gaps": {
-    "g1": {
-     "label": "1. The first \"Carols by Candlelight\" ___ in 1938",
-     "correct": "was held",
-     "why": "A past event with a singular subject takes the past passive was + past participle.",
-     "hint": "“In 1938” is over. The event did not act. You need “be” in the past. It is one event."
-    },
-    "g2": {
-     "label": "2. These Christmas cards ___ by my sister",
-     "correct": "were written",
-     "why": "A past action with a plural subject takes were + past participle.",
-     "hint": "“By my little sister” tells you who acted. You need “be” in the past. Is “cards” one or many?"
-    },
-    "g3": {
-     "label": "3. The yacht race ___ by thousands last year",
-     "correct": "was watched",
-     "why": "Past time and a singular subject: was + past participle.",
-     "hint": "“Last year” is over. “By thousands of people” tells you who acted. Is “the race” one or many?"
-    },
-    "g4": {
-     "label": "4. Our tree ___ on Christmas Eve",
-     "correct": "was decorated",
-     "why": "Past time and a singular subject: was + past participle.",
-     "hint": "The tree did not act. This exercise is about the past, so you need “be” in the past."
-    },
-    "g5": {
-     "label": "5. The pavlova ___ by my aunt",
-     "correct": "was made",
-     "why": "Past time and a singular subject: was + past participle (make, made).",
-     "hint": "“By my aunt” tells you who acted. You need “be” in the past. The pavlova is one cake."
-    },
-    "g6": {
-     "label": "6. This photo ___ at the beach",
-     "correct": "was taken",
-     "why": "Past time and a singular subject: was + past participle (take, taken).",
-     "hint": "“Last Christmas” is over. The photo did not act. Is “this photo” one or many?"
-    },
-    "g7": {
-     "label": "7. Christmas in Australia is in summer, ___?",
-     "correct": "isn't it",
-     "why": "A positive statement with is gets a negative question tag: isn't it.",
-     "hint": "The sentence is positive and has “is”. Use the same verb in the tag, and make it negative."
-    },
-    "g8": {
-     "label": "8. Australians don't have a white Christmas, ___?",
-     "correct": "do they",
-     "why": "A negative statement gets a positive question tag with the same auxiliary: do they.",
-     "hint": "The sentence is negative: “don't”. So the tag is positive. Keep the same time."
-    }
-   },
-   "example": "The room was cleaned yesterday. The rooms were cleaned yesterday."
-  }
- },
  "be-mercedes-change-turnaround": {
   "exA": {
    "prefix": "exA-",
