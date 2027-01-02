@@ -1,5 +1,5 @@
 # .github/workflows/ai-kimi-fix.yml
-# Trigger: comment on an ISSUE:  /kimi fix <short description>
+# Trigger: comment by the repo owner on an ISSUE:  /kimi fix <short description>
 # Behavior: Kimi (author-model) implements the task on a branch and opens a PR.
 # Repo: EnglishOnlineTraining/vocab-games — see STYLE.md (the canonical contract)
 # and docs/ai-workflow.md for setup (secrets) and usage.
@@ -16,7 +16,9 @@ permissions:
 
 jobs:
   implement:
-    if: ${{ !github.event.issue.pull_request && startsWith(github.event.comment.body, '/kimi fix') }}
+    # Public repo: anyone can comment, and this job holds a write token and the Kimi key.
+    # Only the repo owner's own comments may start it.
+    if: ${{ github.event.comment.user.login == github.repository_owner && !github.event.issue.pull_request && startsWith(github.event.comment.body, '/kimi fix') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
