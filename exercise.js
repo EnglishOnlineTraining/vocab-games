@@ -2194,9 +2194,9 @@ function eolInjectChrome() {
     /* --- accessibility + rubric (self-contained: 15 framework pages never load style.css) --- */
     + '.eol-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;'
       + 'clip:rect(0 0 0 0);white-space:nowrap;border:0}'
-    + '.eol-skip{position:absolute;left:.5rem;top:-3rem;z-index:1000;background:var(--gold,#c9a227);'
+    + '.eol-skip{position:absolute;left:.5rem;top:0;transform:translateY(-110%);z-index:1000;background:var(--gold,#c9a227);'
       + 'color:#1a1a1a;font-weight:700;padding:.5rem 1rem;border-radius:8px;text-decoration:none;transition:top .2s}'
-    + '.eol-skip:focus{top:.5rem}'
+    + '.eol-skip:focus{top:.5rem;transform:none}'
     + '.eol-gap-mark{display:inline-block;margin-left:.25rem;font-weight:800;line-height:1}'
     + '.eol-gap-mark.is-ok{color:var(--green,#27ae60)}'
     + '.eol-gap-mark.is-wrong{color:var(--red,#c0392b)}'
