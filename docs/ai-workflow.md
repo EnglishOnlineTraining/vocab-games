@@ -2,7 +2,7 @@
 
 One GitHub Actions workflow brings the author half of the loop into this repo:
 
-- **`/kimi fix <task>`** on an **issue** → Kimi (author-model) drafts a patch, applies it
+- **`/kimi fix <task>`** on an **issue** (repo owner only; anyone else's comment is skipped) → Kimi (author-model) drafts a patch, applies it
   on a branch, runs the repo's own validators (`verify-exercise.js` + the full
   `scripts/build.js` graph), and opens a PR labelled `ai-authored`.
 
