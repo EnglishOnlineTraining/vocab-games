@@ -73,7 +73,7 @@
   },
   "exB": {
    "prefix": "exB-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "was",
@@ -86,10 +86,11 @@
     "g2": {
      "correct": "watched",
      "accept": [
-      "watched"
+      "watched",
+      "watch"
      ],
      "label": "2 — they ___ videos every evening",
-     "why": "The simple present \"watch\" goes back to the simple past \"watched\"."
+     "why": "The simple present \"watch\" usually goes back to \"watched\". It is a habit that is still true, so \"watch\" is right too."
     },
     "g3": {
      "correct": "had deleted",

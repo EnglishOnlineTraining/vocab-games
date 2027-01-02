@@ -127,7 +127,7 @@
   },
   "exC": {
    "prefix": "exC-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "accept",
@@ -188,10 +188,11 @@
     "g8": {
      "correct": "never used",
      "accept": [
-      "never used"
+      "never used",
+      "never uses"
      ],
      "label": "8. Review — My friend told me that she ___ public Wi-Fi for online banking.",
-     "why": "This reviews reported speech from 10g-growing-up-black: a present-tense statement (“I never use…”) shifts back to the simple past (“she never used…”) when reported."
+     "why": "This reviews reported speech from 10g-growing-up-black: “I never use…” usually shifts back to “she never used…”. It is a habit that is still true, so “never uses” is right too."
     }
    }
   }

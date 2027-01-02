@@ -57,7 +57,7 @@
   },
   "exB": {
    "prefix": "exB-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "wanted",
@@ -70,10 +70,11 @@
     "g2": {
      "correct": "wrote",
      "accept": [
-      "wrote"
+      "wrote",
+      "writes"
      ],
      "label": "2. 'Do you write your own lyrics?' → if he ___",
-     "why": "A yes/no question is reported with 'if' and the tense shifts back."
+     "why": "A yes/no question is reported with 'if' and the tense usually shifts back. It is a habit that is still true, so 'writes' is right too."
     },
     "g3": {
      "correct": "had",
@@ -86,10 +87,11 @@
     "g4": {
      "correct": "would",
      "accept": [
-      "would"
+      "would",
+      "will"
      ],
      "label": "4. 'Will hip hop still be popular?' → whether hip hop ___",
-     "why": "'Will' becomes 'would' in reported speech."
+     "why": "'Will' usually becomes 'would'. The ten years are still in the future, so 'will' is right too."
     },
     "g5": {
      "correct": "had",

@@ -3,7 +3,7 @@
  "sections": {
   "exA": {
    "prefix": "exA-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "said",
@@ -43,7 +43,8 @@
     "g6": {
      "correct": "didn't",
      "accept": [
-      "didn't"
+      "didn't",
+      "doesn't"
      ],
      "label": "6 And Leon said he"
     }
@@ -51,7 +52,7 @@
   },
   "exB": {
    "prefix": "exB-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "was",
@@ -84,7 +85,8 @@
     "g5": {
      "correct": "could",
      "accept": [
-      "could"
+      "could",
+      "can"
      ],
      "label": "5 \"I can drive,\" she said. → She said she"
     },
@@ -113,12 +115,13 @@
   },
   "exC": {
    "prefix": "exC-",
-   "multi": false,
+   "multi": true,
    "gaps": {
     "g1": {
      "correct": "lived",
      "accept": [
-      "lived"
+      "lived",
+      "live"
      ],
      "label": "1 \"Where do you live?\" → She asked me where I"
     },
@@ -153,7 +156,8 @@
     "g6": {
      "correct": "left",
      "accept": [
-      "left"
+      "left",
+      "leaves"
      ],
      "label": "6 \"When does the train leave?\" → She asked when the train"
     }
