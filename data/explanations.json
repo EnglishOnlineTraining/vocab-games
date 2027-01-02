@@ -376,7 +376,7 @@
      "label": "5. Last year, a new law ___",
      "correct": "was passed",
      "why": "Passive, past (last year) → was + passed.",
-     "hint": "The law does not act. Use “be” + the third form. “Last year” tells you the time."
+     "hint": "Parliament acts here, not the law. Use “be” + the third form. “Last year” tells you the time."
     },
     "g6": {
      "label": "6. The American President ___ every four years",
@@ -544,31 +544,31 @@
      "label": "1. I ___ lived in Arizona",
      "correct": "have",
      "why": "The subject ‘I’ takes ‘have’ in the present perfect, not ‘has’.",
-     "hint": "Which word goes with “I”? One of these words goes only with he, she and it."
+     "hint": "“Lived” is the third form here, and “be” does not fit. Which other helping verb do you need? Now look at “I”."
     },
     "g2": {
      "label": "2. She ___ visited the Grand Canyon",
      "correct": "has",
      "why": "He/she/it takes ‘has’ in the present perfect, not ‘have’.",
-     "hint": "Which word goes with “she”? One of these words goes only with I, you, we and they."
+     "hint": "“Visited” is the third form here, and “be” does not fit. Which other helping verb do you need? Now look at “she”."
     },
     "g3": {
      "label": "3. We have known each other ___ 2019",
      "correct": "since",
      "why": "‘Since’ introduces a specific starting point in time; ‘for’ introduces a duration.",
-     "hint": "2019 is the start. Or is it how long?"
+     "hint": "Look at 2019. Is it the start, or does it tell you how long?"
     },
     "g4": {
      "label": "4. They have lived here ___ ten years",
      "correct": "for",
      "why": "‘For’ introduces a duration of time; ‘since’ introduces a starting point.",
-     "hint": "“Ten years” tells you how long. Or is it the start?"
+     "hint": "Look at “ten years”. Is it the start, or does it tell you how long?"
     },
     "g5": {
      "label": "5. Ellen Ochoa ___ inspired",
      "correct": "has",
      "why": "He/she/it takes ‘has’ in the present perfect.",
-     "hint": "“Ellen Ochoa” is one person. Which word goes with “she”?"
+     "hint": "“Inspired” is the third form here, and “be” does not fit. Which other helping verb do you need? Ellen is one person."
     },
     "g6": {
      "label": "6. I have ___ been to New Mexico",
@@ -580,7 +580,7 @@
      "label": "7. He has worked in the same town ___ he was young",
      "correct": "since",
      "why": "‘Since’ introduces the starting point of the action, not a duration like ‘for’.",
-     "hint": "“He was young” tells you when it started. Or does it tell you how long?"
+     "hint": "Look at “he was young”. Is it the start, or does it tell you how long?"
     },
     "g8": {
      "label": "8. Have you ___ eaten Mexican food?",
@@ -589,7 +589,7 @@
      "hint": "The question is about the whole life of a person, up to now. It is not about a finished time."
     }
    },
-   "example": "I have lived here since May. I have lived here for two months."
+   "example": "I have lived here since May. She has lived here for two months. I have never seen snow."
   }
  },
  "8c-arriving-northeast": {
@@ -817,13 +817,13 @@
      "label": "7. Jake ___ not live in Texas",
      "correct": "does",
      "why": "Simple present negatives for he/she/it use ‘does not’, not ‘do not’.",
-     "hint": "Jake is one person. “Not” needs a helping verb. Which one goes with “he”?"
+     "hint": "“Live” is a normal verb, so “be” cannot help it here. Jake is one person. Which other helping verb goes with “he”?"
     },
     "g8": {
      "label": "8. ___ Maria want to be a vet?",
      "correct": "Does",
      "why": "Simple present yes/no questions for he/she/it start with ‘Does’.",
-     "hint": "Maria is one person. “Want” needs a helping verb in a question. Which one goes with “she”?"
+     "hint": "“Want” is a normal verb, so “be” cannot help it here. Maria is one person. Which other helping verb goes with “she”?"
     }
    },
    "example": "My brother reads books. My friends read books."
@@ -1041,7 +1041,7 @@
      "label": "5. The family ___ to the lake (drive)",
      "correct": "drive",
      "why": "‘The family’ is treated here as a group of people, so it takes the base form ‘drive’.",
-     "hint": "Here “the family” means all the people in it. So think of “they”."
+     "hint": "“The family” is one group here. Is that “it” or “they”?"
     },
     "g6": {
      "label": "6. Jake ___ science (like)",
@@ -1172,7 +1172,7 @@
      "label": "1. New Orleans is a city ___ is famous for jazz",
      "correct": "which",
      "why": "‘Which’ introduces a defining relative clause about a thing (a city), not a person.",
-     "hint": "Look at the word before the gap: a city. It is famous, so it acts like a thing here. Nothing happens in it."
+     "hint": "The next word is a verb: “is”. The city itself is famous. Is the city a person or a thing here?"
     },
     "g2": {
      "label": "2. Louis Armstrong was a musician ___ came from New Orleans",
@@ -2480,7 +2480,7 @@
      "label": "1. Temperatures ___ sharply (rise)",
      "correct": "have risen",
      "why": "‘In recent years’ signals an action continuing to now, so the present perfect ‘have risen’ is used.",
-     "hint": "“In recent years” goes up to now. Is the action finished, or does it link to now?"
+     "hint": "“In recent years” starts in the past and goes up to now. Which form links the past to now?"
     },
     "g2": {
      "label": "2. In 2019, Canada ___ (declare)",
@@ -2534,7 +2534,7 @@
      "label": "1. The ice has ___ started to melt",
      "correct": "already",
      "why": "‘Already’ is used in positive present perfect sentences to show something has happened sooner than expected.",
-     "hint": "The sentence is positive, and the thing is earlier than you expect. One word goes only at the end. One needs a finished time."
+     "hint": "The ice melts earlier than you expect. Which word means “earlier than you expect”?"
     },
     "g2": {
      "label": "2. Have you ___ visited a park?",
@@ -2579,7 +2579,7 @@
      "hint": "After “the warmest”, you need the word for “at any time”."
     }
    },
-   "example": "I have lived here for two years. I have lived here since 2020."
+   "example": "We have just eaten. They have not eaten yet. I have lived here since 2020, for a few years."
   }
  },
  "10c-discover-canada": {
@@ -2689,19 +2689,19 @@
      "label": "1. Ice hockey ___ the most popular sport",
      "correct": "has become",
      "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used.",
-     "hint": "“Since 1875” starts in the past and goes up to now. You need a form of “have” + the third form."
+     "hint": "“Since 1875” starts in the past and goes up to now. Which form links the past to now?"
     },
     "g2": {
      "label": "2. Athletes ___ many medals",
      "correct": "have won",
      "why": "‘Over the years’ signals an action continuing to now, so the present perfect ‘have won’ is used.",
-     "hint": "“Over the years” goes up to now. You need a form of “have” + the third form."
+     "hint": "“Over the years” goes up to now. Which form links the past to now?"
     },
     "g3": {
      "label": "3. My cousin ___ ice hockey since he was five",
      "correct": "has played",
      "why": "‘Since he was five’ signals an action continuing to now, so the present perfect ‘has played’ is used.",
-     "hint": "“Since he was five” goes up to now. You need a form of “have” + the third form."
+     "hint": "“Since he was five” goes up to now. Which form links the past to now?"
     },
     "g4": {
      "label": "4. The team ___ in every Olympics since 1998",
@@ -2713,25 +2713,25 @@
      "label": "5. \"I ___ curling\"",
      "correct": "have never tried",
      "why": "‘Never’ with the present perfect describes an experience up to now.",
-     "hint": "The speaker talks about their whole life up to now. You need “have” + the third form."
+     "hint": "The speaker talks about their whole life up to now. Which form links the past to now?"
     },
     "g6": {
      "label": "6. Canada ___ the Winter Olympics twice",
      "correct": "has hosted",
      "why": "‘Twice so far’ signals an action continuing to now, so the present perfect ‘has hosted’ is used.",
-     "hint": "“So far” means: up to now. You need a form of “have” + the third form."
+     "hint": "“So far” means: up to now. Which form links the past to now?"
     },
     "g7": {
      "label": "7. Millions of children ___ to skate",
      "correct": "have learned",
      "why": "‘Over the decades’ signals an action continuing to now, so the present perfect ‘have learned’ is used.",
-     "hint": "“Over the decades” goes up to now. You need a form of “have” + the third form."
+     "hint": "“Over the decades” goes up to now. Which form links the past to now?"
     },
     "g8": {
      "label": "8. Our school ___ a new club",
      "correct": "has just started",
      "why": "‘Just’ with the present perfect shows something happened a very short time ago.",
-     "hint": "The club is new, a very short time old. You need a form of “have” + the third form."
+     "hint": "The club is new. It opened a very short time ago, and it is open now. Which form links the two?"
     }
    },
    "example": "She has lived here since 2019. She started in 2019, and she still lives here."
@@ -3136,7 +3136,7 @@
      "label": "1. Last year, a new law ___",
      "correct": "was passed",
      "why": "‘Last year’ is a specific past time, so the simple past passive ‘was passed’ is used.",
-     "hint": "“Last year” is over. The law does not act, so you need “be” + the third form."
+     "hint": "“Last year” is over. The exercise asks for the passive: “be” + the third form."
     },
     "g2": {
      "label": "2. Today, many clothes ___ in India",
@@ -3267,7 +3267,7 @@
      "label": "6. If I ___ a Bollywood director... (Type II)",
      "correct": "were",
      "why": "Type II conditionals with ‘be’ traditionally use ‘were’ for all subjects, matching ‘would make’.",
-     "hint": "The other part has “would”. It is only an idea, because the speaker has another job."
+     "hint": "The other part has “would”. It is only an idea. The speaker is not a director."
     },
     "g7": {
      "label": "7. ...if you ___ a volunteer programme. (Type I)",
@@ -3580,7 +3580,7 @@
      "label": "8. The city ___ slowly (completed action)",
      "correct": "recovered",
      "why": "A completed past process uses the simple past: ‘recovered’.",
-     "hint": "The brackets say: the action is complete. The years after the earthquake are over. No other action comes later."
+     "hint": "The brackets say: the action is complete. The sentence has only one time in the past. Which form shows a finished action?"
     }
    },
    "example": "I was cooking when she called. I had cooked before she came."
@@ -3592,13 +3592,13 @@
      "label": "1. If the earthquake ___ Christchurch...",
      "correct": "hadn't struck",
      "why": "Type III conditionals use the past perfect after ‘if’, paired with ‘would (not) have’.",
-     "hint": "The other part has “would not have lost”. So this is the past, and it is not real. Use “had” after “if”."
+     "hint": "The other part has “would not have lost”. So this is the past, and it is not real. What goes after “if”?"
     },
     "g2": {
      "label": "2. If NZ ___ chosen as the location...",
      "correct": "hadn't been",
      "why": "Type III conditionals use the past perfect passive after ‘if’.",
-     "hint": "The other part has “would not have become”. Use “had” after “if”. And other people chose New Zealand."
+     "hint": "The other part has “would not have become”. So this is the past, and it is not real. What goes after “if”?"
     },
     "g3": {
      "label": "3. ...if the earthquake ___ at night",
@@ -3616,7 +3616,7 @@
      "label": "5. Tourism ___ if the films had failed",
      "correct": "wouldn't have grown",
      "why": "The Type III result clause uses ‘would (not) have’ + past participle.",
-     "hint": "This is the result, not the “if” part. It is about the past. Use “would” + “have”."
+     "hint": "This is the result, not the “if” part. It is about the past. Look at the grammar box, under “Type III”."
     },
     "g6": {
      "label": "6. If the government ___ in rebuilding...",
@@ -3628,7 +3628,7 @@
      "label": "7. The language ___ if schools hadn't taught it",
      "correct": "would have disappeared",
      "why": "The Type III result clause uses ‘would have’ + past participle.",
-     "hint": "This is the result, not the “if” part. It is about the past. Use “would” + “have”."
+     "hint": "This is the result, not the “if” part. It is about the past. Look at the grammar box, under “Type III”."
     },
     "g8": {
      "label": "8. If rescue workers ___ quickly...",
@@ -3771,7 +3771,7 @@
      "label": "1. Before that day, Aisha ___ jeans there",
      "correct": "had never worn",
      "why": "An action true before an earlier point in the story uses the past perfect.",
-     "hint": "“Before that day” goes further back than the story. Use “had” + the third form."
+     "hint": "“Before that day” goes further back than the story. Which form goes one step back in the past?"
     },
     "g2": {
      "label": "2. Earlier that week, she ___",
@@ -3813,7 +3813,7 @@
      "label": "8. Her grandmother ___ about the jeans",
      "correct": "had never cared",
      "why": "Consistent with the past-perfect backstory frame used throughout this narrative.",
-     "hint": "This was true before Aisha started to worry, and all the time after. Which form goes one step back in the past?"
+     "hint": "This was true before the lunch started. Which form goes one step back in the past?"
     }
    },
    "example": "I was hungry because I had missed lunch. First I missed lunch. Then I was hungry."
@@ -4462,7 +4462,7 @@
      "label": "2. \"That evening, I ___ by the shore\"",
      "correct": "was sitting",
      "why": "A background scene-setting action uses the past continuous: ‘was sitting’.",
-     "hint": "The person sat there for some time, and the light went away. This is the background of the story. Which form has -ing?"
+     "hint": "The person sat there for some time, and the light went away. Which form shows a long action in the background?"
     },
     "g3": {
      "label": "3. \"I ___ such complete silence before\"",
@@ -4480,7 +4480,7 @@
      "label": "5. \"While I ___ at the ripples...\"",
      "correct": "was staring",
      "why": "A background action happening at the same time as another event uses the past continuous.",
-     "hint": "“While” shows a longer action in the background. Then the shape appeared. Which form has -ing?"
+     "hint": "“While” shows a longer action. Then the shape appeared. Which form shows a long action in the background?"
     },
     "g6": {
      "label": "6. \"...stories my grandmother ___ me\"",
@@ -4498,7 +4498,7 @@
      "label": "8. \"'That ___ probably just an otter'\"",
      "correct": "was",
      "why": "A simple statement about a past event uses the simple past.",
-     "hint": "The owner talks about one thing at the loch. It is a simple fact in the past. Use the shortest past form."
+     "hint": "The owner talks about one thing at the loch. It is a simple fact in the past. Is there an earlier time here, or just one?"
     }
    },
    "example": "I was reading when the phone rang. I had read the book before."
@@ -4784,7 +4784,7 @@
      "hint": "She studied at the university. “She” is the subject after the gap. Which word means “at this place”?"
     }
    },
-   "example": "The boy who sings. The bag which is red. The shop where I work. The girl whose bag is red."
+   "example": "The boy who sings is my friend. The bag which is red is old. The shop where I work is big. The girl whose bag is red is here."
   },
   "exC": {
    "prefix": "exC-",
@@ -7374,7 +7374,7 @@
      "label": "2. Children ___ Diwali every year",
      "correct": "look forward to",
      "why": "‘Look forward to’ means to feel excited about something coming up.",
-     "hint": "The festival is not here yet. The children are happy and excited before it starts."
+     "hint": "The children think of the sweets, lights and fireworks. They are happy because the day will come."
     },
     "g3": {
      "label": "3. People ___ the Holi celebrations",
@@ -7398,7 +7398,7 @@
      "label": "6. Diwali celebrations ___ for five days",
      "correct": "go on",
      "why": "‘Go on’ means to continue happening.",
-     "hint": "The gap says how long Diwali is. Which verb means “continue”?"
+     "hint": "“For five days” says how long Diwali is. Which verb means “continue”?"
     },
     "g7": {
      "label": "7. Villages have ___ modern cities",
@@ -11221,7 +11221,7 @@
      "label": "4. If we ___ Indigenous languages (Type 1)",
      "correct": "don't protect",
      "why": "Type 1 needs a present-simple negative after “if”: \"don't protect\".",
-     "hint": "Type 1: a real chance. The gap is in the “if” part. You need the present, with “not”."
+     "hint": "Type 1: a real chance. The gap is in the “if” part. Which time goes after “if”? The word “will” never stands here."
     },
     "g5": {
      "label": "5. If Canada ___ a smaller country (Type 2)",
@@ -11761,7 +11761,7 @@
      "label": "8 — Anna ___ already finished",
      "correct": "has",
      "why": "\"Already\" + past participle needs the present perfect, third person singular: has.",
-     "hint": "“Finished” is the third form. Anna is one person. The report is ready now, so link it to now."
+     "hint": "“Finished” is the third form here. Which helping verb links the past to now? Then count: Anna is one person."
     }
    },
    "example": "I saw Tim yesterday. I have seen Tim three times this week."
@@ -11874,7 +11874,7 @@
      "label": "3 — the place ___ he spent 18 years",
      "correct": "where",
      "why": "\"The place\" is a location, so use where.",
-     "hint": "Mandela spent 18 years there. Is “the place” a person, a thing or a place?"
+     "hint": "Mandela spent 18 years there. Which word can stand for “there”?"
     },
     "g4": {
      "label": "4 — the year ___ the election was held",
@@ -13433,13 +13433,13 @@
      "label": "4. and I definitely ___",
      "correct": "didn't expect",
      "why": "The past simple carries the main action of the story.",
-     "hint": "This is the main time of the story. Use the simple past with “not”."
+     "hint": "This is the main time of the story, not an earlier time. Look at “tapped”: which form goes with it?"
     },
     "g5": {
      "label": "5. While I ___ a group of older kids",
      "correct": "was watching",
      "why": "Past progressive sets the longer background action after 'while'.",
-     "hint": "“While” shows a longer action in the background. Which form has -ing?"
+     "hint": "“While” shows a longer action. Which form shows a long action in the background?"
     },
     "g6": {
      "label": "6. someone ___",
@@ -13551,7 +13551,7 @@
      "hint": "“Had set” is in the past. “Today” is now. The result is only an idea. Which helping word do you need?"
     }
    },
-   "example": "Ice melts if you heat it: this is always true. If it rains, I will stay in: this is a real chance."
+   "example": "Ice melts if you heat it: always true. If it rains, I will stay in: a real chance. If I had a car, I would drive: only an idea. If I had had a car, I would have driven: too late."
   },
   "exC": {
    "prefix": "exC-",
@@ -14235,7 +14235,7 @@
      "label": "2. Since leaving office, he ___",
      "correct": "has continued",
      "why": "'Since' with a period reaching the present takes the present perfect.",
-     "hint": "“Since” goes from the past up to now. Use “has” and the third form."
+     "hint": "“Since” goes from the past up to now. Which form links the past to now?"
     },
     "g3": {
      "label": "3. Kaepernick ___",
@@ -14247,13 +14247,13 @@
      "label": "4. Many athletes ___",
      "correct": "have used",
      "why": "Present perfect for actions in a period that is still open.",
-     "hint": "“Ever since” goes from the past up to now. Use “have” and the third form."
+     "hint": "“Ever since” goes from the past up to now. Which form links the past to now?"
     },
     "g5": {
      "label": "5. The Black Lives Matter movement ___",
      "correct": "has grown",
      "why": "The growth continues up to now, so the present perfect is used.",
-     "hint": "“It is still active today.” So the action goes up to now. Use “has” and the third form."
+     "hint": "“It is still active today.” So the action goes up to now. Which form links the past to now?"
     },
     "g6": {
      "label": "6. The 2008 financial crisis ___",
@@ -14265,7 +14265,7 @@
      "label": "7. Historians ___",
      "correct": "have debated",
      "why": "The debate is still going on, so the present perfect fits.",
-     "hint": "“For years now” goes from the past up to now. Use “have” and the third form."
+     "hint": "“For years now” goes from the past up to now. Which form links the past to now?"
     },
     "g8": {
      "label": "8. Obama ___",
@@ -15195,13 +15195,13 @@
      "label": "3. ___ your brother play basketball?",
      "correct": "Does",
      "why": "Questions with he/she/it start with 'Does' + infinitive.",
-     "hint": "“Play” needs a helping verb in a question. “Your brother” is one person."
+     "hint": "“Play” is a normal verb, so “be” cannot help it here. “Your brother” is one person. Which other helping verb fits?"
     },
     "g4": {
      "label": "4. We ___ like homework",
      "correct": "don't",
      "why": "Negatives with I/you/we/they use 'don't' + infinitive.",
-     "hint": "“Like” needs a helping verb for “not”. Which one goes with “we”?"
+     "hint": "“Like” is a normal verb, so “be” cannot help it here. Which other helping verb goes with “we”?"
     },
     "g5": {
      "label": "5. Jake ___ TV in the evening",
@@ -15213,7 +15213,7 @@
      "label": "6. ___ your friends live near the school?",
      "correct": "Do",
      "why": "Questions with plural 'they/your friends' start with 'Do'.",
-     "hint": "“Live” needs a helping verb in a question. Is “your friends” one or many?"
+     "hint": "“Live” is a normal verb, so “be” cannot help it here. Is “your friends” one or many?"
     },
     "g7": {
      "label": "7. His mum ___ in a hospital",
@@ -15243,7 +15243,7 @@
      "label": "2. He ___ his homework",
      "correct": "always does",
      "why": "With a normal verb, the adverb comes before it: 'always does'.",
-     "hint": "“Do” is a normal verb here. Does the adverb go before it or after it?"
+     "hint": "“Do” is a normal verb here. Does the adverb go before it or after it? Check the spelling too."
     },
     "g3": {
      "label": "3. They ___ to the gym",
@@ -15261,7 +15261,7 @@
      "label": "5. We ___ pizza on Fridays",
      "correct": "usually eat",
      "why": "Before the main verb: 'usually eat'.",
-     "hint": "“Eat” is a normal verb. Does the adverb go before it or after it? Check the spelling too."
+     "hint": "“Eat” is a normal verb. Does the adverb go before it or after it? Look at the end of the word too: this adverb ends in -ly."
     },
     "g6": {
      "label": "6. My dad ___ coffee",
@@ -16098,49 +16098,49 @@
      "label": "1. ___ discrimination in sport should be everyone's responsibility, not just the referee's.",
      "correct": "Reporting",
      "why": "The -ing form (gerund) can be the subject of a sentence: \"Reporting discrimination …\".",
-     "hint": "The gap is the subject: it stands before “should”. A verb needs a special ending to be the subject."
+     "hint": "The gap is the subject: it stands before “should”. Which form of the verb works like a noun?"
     },
     "g2": {
      "label": "2. The whole team is committed to ___ against racism at every match.",
      "correct": "fighting",
      "why": "\"Committed to\" is followed by a gerund, because \"to\" here is a preposition, not part of an infinitive — compare \"good at fighting\", \"keen on fighting\".",
-     "hint": "After “committed to” comes a noun or a verb with an ending. This “to” is not part of the verb."
+     "hint": "After “committed to” comes a noun. This “to” is not part of the verb. Which form of the verb works like a noun?"
     },
     "g3": {
      "label": "3. Instead of ___ silent, Amara told her coach exactly what had happened.",
      "correct": "staying",
      "why": "\"Instead of\" is a preposition, and a gerund always follows a preposition — \"staying\", not the base form \"stay\" or the past form \"stayed\".",
-     "hint": "“Of” stands before the gap. After a word like “of”, a verb needs a special ending."
+     "hint": "“Of” stands before the gap. Which form of the verb can follow a word like “of”?"
     },
     "g4": {
      "label": "4. The charity is responsible for ___ workshops in local schools and clubs.",
      "correct": "organising",
      "why": "\"Responsible for\" is followed by a gerund because \"for\" is a preposition — \"organising\", not the infinitive \"to organise\".",
-     "hint": "“For” stands before the gap. After a word like “for”, a verb needs a special ending."
+     "hint": "“For” stands before the gap. Which form of the verb can follow a word like “for”?"
     },
     "g5": {
      "label": "5. ___ up against injustice takes real courage, especially in front of a crowd.",
      "correct": "Standing",
      "why": "The -ing form (gerund) can be the subject of a sentence: \"Standing up against injustice …\".",
-     "hint": "The gap is the subject: it stands before “takes”. A verb needs a special ending to be the subject."
+     "hint": "The gap is the subject: it stands before “takes”. Which form of the verb works like a noun?"
     },
     "g6": {
      "label": "6. After ___ the incident, the referee spoke to both team captains.",
      "correct": "reporting",
      "why": "\"After\" is a preposition here, so it takes a gerund — \"reporting\", not the base form \"report\" or the infinitive \"to report\".",
-     "hint": "“After” stands before the gap. Here a verb needs a special ending."
+     "hint": "“After” stands before the gap. Which form of the verb can follow a word like “after”?"
     },
     "g7": {
      "label": "7. The club is proud of ___ a zero-tolerance policy this season.",
      "correct": "introducing",
      "why": "\"Proud of\" is followed by a gerund because \"of\" is a preposition — \"introducing\", not the infinitive \"to introduce\".",
-     "hint": "“Of” stands before the gap. After a word like “of”, a verb needs a special ending."
+     "hint": "“Of” stands before the gap. Which form of the verb can follow a word like “of”?"
     },
     "g8": {
      "label": "8. Without ___ their voices, fans and players cannot help change the culture of the game.",
      "correct": "raising",
      "why": "\"Without\" is a preposition and takes a gerund — \"raising\" (a transitive verb meaning to lift something up), not \"rise\" (intransitive, cannot take an object like \"their voices\") or the base form \"raise\".",
-     "hint": "“Without” stands before the gap. Here a verb needs a special ending."
+     "hint": "“Without” stands before the gap. Which form can follow it? Be careful: two of these verbs look alike."
     }
    },
    "example": "Swimming is fun. I am good at swimming."
@@ -16816,7 +16816,7 @@
       "has not been seen",
       "hasn’t been seen"
      ],
-     "hint": "“Since” goes from Thursday up to now. Use “has”, “not”, a form of “be” and the third form."
+     "hint": "“Since” goes from Thursday up to now. Which form links the past to now? Nobody has seen the student. So you need the passive."
     },
     "g2": {
      "label": "2 — his mobile phone ___ (find)",
@@ -16828,7 +16828,7 @@
      "label": "3 — his parents ___ (inform)",
      "correct": "have been informed",
      "why": "No past time is given and the news still matters now, so the present perfect passive fits.",
-     "hint": "This is news. The text gives no time. Link it to now with “have”. “Parents” is more than one."
+     "hint": "Somebody told the parents. The parents do not act, so you need the passive. “Parents” is more than one."
     },
     "g4": {
      "label": "4 — a search ___ (call off) at sunset",
@@ -16856,7 +16856,7 @@
      "label": "7 — unless you ___ (give) survival training",
      "correct": "have been given",
      "why": "The training happens before the trip and leads up to it, so the present perfect passive fits.",
-     "hint": "The training must be finished before the trip. Use “have”, a form of “be” and the third form."
+     "hint": "The training comes first, then the trip. Somebody gives you the training. So you need the passive."
     }
    },
    "example": "I have been asked. I was asked yesterday. I am often asked."
@@ -17140,13 +17140,13 @@
      "label": "1. When we arrived, the barbecue ___ by Mike’s dad.",
      "correct": "was being prepared",
      "why": "\"When we arrived\" sets a past moment; the action was in progress then → past progressive passive: was + being + prepared.",
-     "hint": "“When we arrived” is in the past. The cooking was not finished. You need “being” and the past of “be”."
+     "hint": "“When we arrived” is in the past. The cooking was not finished. Which form shows an action that was not finished then?"
     },
     "g2": {
      "label": "2. A new immigration museum ___ in Sydney right now.",
      "correct": "is being built",
      "why": "\"Right now\" means the action is in progress at this moment → present progressive passive: is + being + built.",
-     "hint": "“Right now” shows the time. The work is not finished. You need “being” and the present of “be”."
+     "hint": "“Right now” shows the time. The work is not finished. Which form shows an action that is not finished now?"
     },
     "g3": {
      "label": "3. While we were visiting, the refugees ___ by journalists.",
@@ -17164,13 +17164,13 @@
      "label": "5. When Bill bumped into the thief, the man ___ by a police officer.",
      "correct": "was being chased",
      "why": "The chasing was already in progress when Bill bumped into him → past progressive passive: was + being + chased.",
-     "hint": "“Bumped” is in the past. The chase was not over at that moment. You need “being” and the past of “be”."
+     "hint": "“Bumped” is in the past. The chase was not over at that moment. Which form shows an action that was not finished then?"
     },
     "g6": {
      "label": "6. Don’t go to the Museum of Sydney yet — it ___ at the moment.",
      "correct": "is being renovated",
      "why": "\"At the moment\" means the renovation is happening now → present progressive passive: is + being + renovated.",
-     "hint": "“At the moment” means now. The work is not finished. You need “being” and the present of “be”."
+     "hint": "“At the moment” means now. The work is not finished. Which form shows an action that is not finished now?"
     }
    },
    "example": "Now: The car is being washed. Then: The car was being washed when I came."
@@ -17333,7 +17333,7 @@
      "label": "2. This time tomorrow, we ___ banners in the courtyard.",
      "correct": "will be painting",
      "why": "This time tomorrow marks an action in progress at a future moment — future continuous.",
-     "hint": "“This time tomorrow” is one moment. The work is not finished then. Which form has -ing?"
+     "hint": "“This time tomorrow” is one moment. The work is not finished then. Which form shows an action in the middle?"
     },
     "g3": {
      "label": "3. By 2050, sea levels ___ by another 20 centimetres.",
@@ -17345,7 +17345,7 @@
      "label": "4. At eight tomorrow evening, I ___ my speech.",
      "correct": "will be rehearsing",
      "why": "An action in progress at a stated future time takes the future continuous.",
-     "hint": "“At eight tomorrow evening” is one moment. The speaker is in the middle of something. Which form has -ing?"
+     "hint": "“At eight tomorrow evening” is one moment. The speaker is busy then. Which form shows an action in the middle?"
     },
     "g5": {
      "label": "5. When the council votes, we ___ 2,000 signatures.",
@@ -17357,19 +17357,19 @@
      "label": "6. At midday on Friday, students ___ in the streets.",
      "correct": "will be protesting",
      "why": "At midday on Friday marks an ongoing action at a future moment — future continuous.",
-     "hint": "“At midday on Friday” is one moment. The students are in the middle of the protest. Which form has -ing?"
+     "hint": "“At midday on Friday” is one moment. The protest is not over then. Which form shows an action in the middle?"
     },
     "g7": {
      "label": "7. In June, the new bike racks ___ by the caretaker.",
      "correct": "will have been installed",
      "why": "By the June visit the work is complete, and the racks receive the action — future perfect passive.",
-     "hint": "The racks are ready before the visit. And racks cannot do this work. So you need “been”."
+     "hint": "The racks are ready before the visit. The racks do not act: somebody puts them there. Which form shows both?"
     },
     "g8": {
      "label": "8. This time next year, I ___ my bike to school every day.",
      "correct": "will be riding",
      "why": "This time next year marks an action in progress around a future moment — future continuous.",
-     "hint": "“This time next year” is one moment. The bike trips go on then. Which form has -ing?"
+     "hint": "“This time next year” is one moment. The bike trips go on then. Which form shows an action in the middle?"
     }
    },
    "example": "By Friday, I will have read the book: it is finished. At six, I will be reading: I am in the middle of it."
@@ -17605,7 +17605,7 @@
      "label": "2. Canada ___ in 1867",
      "correct": "was formed",
      "why": "Past passive with a singular subject: was + past participle.",
-     "hint": "“In 1867” is over. This exercise asks for the passive: “be” in the past + the third form. Canada is one country."
+     "hint": "“In 1867” is over. Canada did not act: people formed it. You need “be” in the past."
     },
     "g3": {
      "label": "3. Thousands of new immigrants ___",
@@ -17988,13 +17988,13 @@
      "label": "2. She speaks German, ___?",
      "correct": "doesn't she",
      "why": "Present simple with he/she/it takes 'doesn't' in the tag.",
-     "hint": "“Speaks” has no helping verb. Which helping verb goes with “she” in a question?"
+     "hint": "Make a question first: “___ she speak German?” Use the same helping verb in the tag, and make it negative."
     },
     "g3": {
      "label": "3. They live in Berlin, ___?",
      "correct": "don't they",
      "why": "Present simple with 'they' takes 'don't' in the tag.",
-     "hint": "“Live” has no helping verb. Which helping verb goes with “they” in a question?"
+     "hint": "Make a question first: “___ they live in Berlin?” Use the same helping verb in the tag, and make it negative."
     },
     "g4": {
      "label": "4. He can swim, ___?",
@@ -18018,7 +18018,7 @@
      "label": "7. It rained yesterday, ___?",
      "correct": "didn't it",
      "why": "Simple past without an auxiliary takes 'didn't' in the tag.",
-     "hint": "“Rained” is in the past and has no helping verb. Which helping verb makes a question in the past?"
+     "hint": "Make a question first: “___ it rain yesterday?” Use the same helping verb in the tag, and make it negative."
     },
     "g8": {
      "label": "8. Tom and Lisa are coming too, ___?",
@@ -18415,7 +18415,7 @@
      "label": "2. Visitors ___ climb Uluru",
      "correct": "must not",
      "why": "'Must not' says something is not allowed; local people ask visitors not to climb.",
-     "hint": "The local people do not want this. So it is not allowed. Which words say “do not do it”?"
+     "hint": "The sentence says “not to”. So it is not allowed here. Which words say “do not do it”?"
     },
     "g3": {
      "label": "3. Drivers ___ wait",
@@ -18830,19 +18830,19 @@
      "label": "1. Languages ___ again",
      "correct": "are being taught",
      "why": "Present progressive passive (are being + past participle) for something happening now.",
-     "hint": "Languages cannot teach. People teach them. It happens now. Look for a form of “be” and the third form."
+     "hint": "Languages cannot teach. People teach them, and it happens now. Do you need the active or the passive?"
     },
     "g2": {
      "label": "2. The orange shirt ___",
      "correct": "is worn",
      "why": "Present passive with a singular subject: is + past participle.",
-     "hint": "A shirt cannot wear anything. People wear it. Use a form of “be” and the third form."
+     "hint": "A shirt cannot wear anything. People wear it. Do you need the active or the passive?"
     },
     "g3": {
      "label": "3. Land acknowledgements ___",
      "correct": "are used",
      "why": "Plural subject, general fact: present passive 'are used'.",
-     "hint": "People use these words at events. Use a form of “be” and the third form. “Acknowledgements” is more than one."
+     "hint": "People use these words at events. The words do nothing. Do you need the active or the passive?"
     },
     "g4": {
      "label": "4. Stories ___ from elders",
@@ -18854,25 +18854,25 @@
      "label": "5. More resources ___",
      "correct": "should be provided",
      "why": "Passive after a modal: should + be + past participle.",
-     "hint": "Resources cannot give anything. People give them. After “should” you need “be” and the third form."
+     "hint": "Resources cannot give anything. People give them. What goes after “should” in the passive?"
     },
     "g6": {
      "label": "6. Students ___ to listen",
      "correct": "were encouraged",
      "why": "Past passive with a plural subject: were + past participle.",
-     "hint": "Somebody tells the students to do this. Use a form of “be” and the third form. “Students” is more than one."
+     "hint": "Somebody tells the students to do this. Do you need the active or the passive? “Students” is more than one."
     },
     "g7": {
      "label": "7. A cultural centre ___ last year",
      "correct": "was opened",
      "why": "'Last year' needs the past passive; singular subject + was opened.",
-     "hint": "A centre cannot open itself here. “Last year” is over. Use the past of “be” and the third form."
+     "hint": "Somebody opened the centre. “Last year” is over. Do you need the active or the passive?"
     },
     "g8": {
      "label": "8. Difficult history ___",
      "correct": "must be discussed",
      "why": "Passive after a modal: must + be + past participle.",
-     "hint": "History cannot talk. People talk about it. After “must” you need “be” and the third form."
+     "hint": "History cannot talk. People talk about it. What goes after “must” in the passive?"
     }
    },
    "example": "The song is sung. The song is being sung now. The song must be sung."
@@ -18931,37 +18931,37 @@
      "label": "1. By the end of the famine, families ___",
      "correct": "had left",
      "why": "'By the end of' + past needs the past perfect: had + past participle.",
-     "hint": "“By the end” means: before this time. So the action is earlier. Use “had” and the third form."
+     "hint": "“By the end” means: before this time. So the action is earlier. Which form goes one step back in the past?"
     },
     "g2": {
      "label": "2. By 1900, millions ___",
      "correct": "had emigrated",
      "why": "'By 1900' shows an action completed before a past time: past perfect.",
-     "hint": "“By 1900” means: before this year. So the action is earlier. Use “had” and the third form."
+     "hint": "“By 1900” means: before this year. So the action is earlier. Which form goes one step back in the past?"
     },
     "g3": {
      "label": "3. When the ship ___ in New York",
      "correct": "arrived",
      "why": "A single past event in a 'when' clause takes the simple past.",
-     "hint": "This is one short event in the past. Use the simple past, with one word only."
+     "hint": "This is one short event in the past. Which form do we use for that?"
     },
     "g4": {
      "label": "4. Because they ___ for better work",
      "correct": "were hoping",
      "why": "Past progressive describes their ongoing wish at the time they left.",
-     "hint": "This wish was in their heads for some time in the past. It was not finished. Which form has -ing?"
+     "hint": "This wish was in their heads for some time in the past. Which form shows a long action?"
     },
     "g5": {
      "label": "5. After emigrants ___ new communities",
      "correct": "had formed",
      "why": "The communities came first, so use the past perfect for the earlier action.",
-     "hint": "First there were new communities. Then the music became popular. Use “had” and the third form for the first action."
+     "hint": "First there were new communities. Then the music became popular. Which form shows the first action?"
     },
     "g6": {
      "label": "6. Modern Ireland ___ a lot since",
      "correct": "has changed",
      "why": "'Since' + a change continuing to now takes the present perfect.",
-     "hint": "“Since” goes from the past up to now. Use “has” and the third form."
+     "hint": "“Since” goes from the past up to now. Which form links the past to now?"
     },
     "g7": {
      "label": "7. If young people moved abroad today, they ___",
@@ -18973,7 +18973,7 @@
      "label": "8. The writer ___ family stories before she visited",
      "correct": "had heard",
      "why": "She heard the stories before her visit, so the earlier action is past perfect.",
-     "hint": "First she knew the stories. Then she visited Ireland. Use “had” and the third form for the first action."
+     "hint": "First she knew the stories. Then she visited Ireland. Which form shows the first action?"
     }
    },
    "example": "The bus had gone when I came. First the bus went. Then I came."
@@ -19077,7 +19077,7 @@
      "hint": "The language belongs to the speaker. Which word shows that something belongs to somebody?"
     }
    },
-   "example": "The boy who sings. The bag which is red. The shop where I work. The girl whose bag is red."
+   "example": "The boy who sings is my friend. The bag which is red is old. The shop where I work is big. The girl whose bag is red is here."
   }
  },
  "10g-apartheid-history": {
@@ -19539,43 +19539,43 @@
      "label": "2 — the title to Uluru ___ back",
      "correct": "was handed",
      "why": "The title (singular) receives the action — 'was handed back'.",
-     "hint": "Somebody gave the title back. The title did not do it. Use a form of “be” and the third form."
+     "hint": "Somebody gave the title back. The title did not do it. Do you need the active or the passive?"
     },
     "g3": {
      "label": "3 — the Stolen Generations ___ an apology",
      "correct": "were offered",
      "why": "The receiver becomes the subject — plural past passive 'were offered'.",
-     "hint": "The people got the apology. They did not make it. Use the past of “be” and the third form."
+     "hint": "The people got the apology. They did not make it. Do you need the active or the passive?"
     },
     "g4": {
      "label": "4 — visitors ___ the story",
      "correct": "are shown",
      "why": "A general present situation; visitors receive the action — 'are shown'.",
-     "hint": "The visitors see and hear the story. Somebody does this for them. Use the present of “be” and the third form."
+     "hint": "The visitors see and hear the story. Somebody does this for them. Do you need the active or the passive?"
     },
     "g5": {
      "label": "5 — children ___ English",
      "correct": "were taught",
      "why": "Past passive with the receiver as subject — 'were taught'.",
-     "hint": "The children did not teach. They had lessons. Use the past of “be” and the third form."
+     "hint": "The children had lessons. They did not give lessons. Do you need the active or the passive?"
     },
     "g6": {
      "label": "6 — maps ___ to every visitor",
      "correct": "are given",
      "why": "The thing becomes the subject; the receiver follows 'to' — 'are given'.",
-     "hint": "A map cannot give anything. Visitors get the maps. Use the present of “be” and the third form."
+     "hint": "A map cannot give anything. Visitors get the maps. Do you need the active or the passive?"
     },
     "g7": {
      "label": "7 — ___ for the land for thousands of years (review)",
      "correct": "had cared",
      "why": "Review from 'Into the Red Centre': 'by the time' + duration before a past event needs the past perfect.",
-     "hint": "“By the time” shows two times in the past. This action started first. Use “had” and the third form."
+     "hint": "“By the time” shows two times in the past. This action started first. Which form goes one step back?"
     },
     "g8": {
      "label": "8 — the didgeridoo ___ last night (review)",
      "correct": "was played",
      "why": "Review from 'Just Me and My Backpack': 'last night' + a received action — simple past passive.",
-     "hint": "A didgeridoo cannot play. Somebody played it. “Last night” is over. Use the past of “be”."
+     "hint": "A didgeridoo cannot play. Somebody played it. Do you need the active or the passive?"
     }
    },
    "example": "My parents gave me a bike. → I was given a bike."
@@ -20676,13 +20676,13 @@
      "label": "4. The concert ___ at eight.",
      "correct": "starts",
      "why": "A scheduled start time (a timetable) takes the present simple.",
-     "hint": "This is a fixed time, like a bus time. Which time do we use for a timetable? Look at “the concert”: one thing."
+     "hint": "This is a fixed time, like a bus time. Which form do we use for a timetable? Look at “the concert”: one thing."
     },
     "g5": {
      "label": "5. I ___ San Francisco next month.",
      "correct": "am visiting",
      "why": "A fixed arrangement (flights and hotel booked) takes the present progressive.",
-     "hint": "The flights and the hotel are booked. So it is a fixed arrangement. Which form has -ing?"
+     "hint": "The flights and the hotel are booked. Which form shows a fixed arrangement?"
     },
     "g6": {
      "label": "6. I ___ you a lift to school.",
@@ -21919,7 +21919,7 @@
      "label": "8. Someone … a bag on our porch",
      "correct": "has left",
      "why": "The visible result matters now and no finished past time is given, so use the present perfect.",
-     "hint": "The bag is there now, and you can see it. No time is given. Which form links the past to now?"
+     "hint": "The bag is there now, and you can see it. Which form links the past to now? “Someone” goes with the same form as “he”."
     }
    },
    "example": "I saw Tim yesterday. I have seen Tim three times this week."
@@ -22662,7 +22662,7 @@
       "had"
      ],
      "why": "'Have' is irregular: the simple past is 'had'.",
-     "hint": "“Have” is irregular: it does not take -ed. The past form is the same for I, she and they."
+     "hint": "“Have” is irregular: it does not take -ed. The past form has three letters."
     },
     "g2": {
      "label": "2. She ___ (feel) sad",
@@ -22671,7 +22671,7 @@
       "felt"
      ],
      "why": "'Feel' is irregular: the simple past is 'felt'.",
-     "hint": "“Feel” is irregular: it does not take -ed. It loses one “e” and ends in -t."
+     "hint": "“Feel” is irregular: it does not take -ed. It changes like “sleep”."
     },
     "g3": {
      "label": "3. At first I ___ (think)",
@@ -22689,7 +22689,7 @@
       "slept"
      ],
      "why": "'Sleep' is irregular: the simple past is 'slept'.",
-     "hint": "“Sleep” is irregular: it does not take -ed. It loses one “e” and ends in -t."
+     "hint": "“Sleep” is irregular: it does not take -ed. It changes like “keep”."
     },
     "g5": {
      "label": "5. Maya ___ (run) to the shop",
@@ -24006,7 +24006,7 @@
      "label": "2. If I had known…, I ___ such an expensive present",
      "correct": "wouldn’t have bought",
      "why": "Third conditional: if + past perfect, then would have + past participle.",
-     "hint": "This is the result. “Had known” shows that it is too late: both parts are in the past. Which form has “would” and the third form?"
+     "hint": "This is the result. It is too late: both parts are in the past. Which result goes with “if I had known”?"
     },
     "g3": {
      "label": "3. If she ___ more attention…, she would learn",
@@ -24024,7 +24024,7 @@
      "label": "5. If they had warned me…, I ___ so nervous",
      "correct": "wouldn’t have felt",
      "why": "Third conditional: if + past perfect, then would have + past participle.",
-     "hint": "This is the result. “Had warned” shows that it is too late: both parts are in the past. Which form has “would” and the third form?"
+     "hint": "This is the result. It is too late: both parts are in the past. Which result goes with “if they had warned me”?"
     },
     "g6": {
      "label": "6. If you ___ homesick, call a friend",
@@ -24036,7 +24036,7 @@
      "label": "7. We ___ the festival if our host brother hadn’t explained",
      "correct": "would have missed",
      "why": "Third conditional: if + past perfect (hadn’t explained), then would have + past participle.",
-     "hint": "This is the result. “Hadn’t explained” is in the past. So the result is about the past too. Which form has “would” and the third form?"
+     "hint": "This is the result. It is too late: both parts are in the past. Which result goes with “if he hadn’t explained it”?"
     },
     "g8": {
      "label": "8. If I could give one piece of advice, it ___ this",
@@ -25311,7 +25311,7 @@
      "label": "5. We were hungry because we ___ lunch.",
      "correct": "hadn't had",
      "why": "Negative past perfect: hadn't + past participle. have → had.",
-     "hint": "No lunch was first. Hungry was second. Use “hadn't” + the third form. “Have” is irregular."
+     "hint": "First they missed lunch. Then they were hungry. Use “hadn't” + the third form. “Have” is irregular."
     },
     "g6": {
      "label": "6. Before Mia went to bed, she ___ a postcard to her grandma.",
