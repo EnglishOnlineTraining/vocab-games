@@ -16831,8 +16831,9 @@
     "g7": {
      "label": "7 — unless you ___ (give) survival training",
      "correct": "have been given",
-     "why": "The training happens before the trip and leads up to it, so the present perfect passive fits.",
-     "hint": "The training must be finished before the trip. Which form shows that? Somebody gives you the training, so you need the passive."
+     "why": "The training happens before the trip and leads up to it, so the present perfect passive fits. The simple present 'are given' is right too.",
+     "accept": ["have been given", "are given"],
+     "hint": "The training comes first, then the trip. You do not give the training. Somebody gives it to you. So you need the passive."
     }
    },
    "example": "I have been asked. I was asked yesterday. I am often asked."
