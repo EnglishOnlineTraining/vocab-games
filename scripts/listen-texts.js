@@ -30,9 +30,9 @@ function decode(s) {
   });
 }
 
-/** The paragraphs of every data-listen box in the page, as plain text. */
+/** The paragraphs of every data-listen box in the page, as plain text. For a recording and a
+    check only: never put the result back into a page as HTML. */
 function listenTexts(html) {
-  html = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, '');
   const out = [];
   const open = /<div\b[^>]*\bdata-listen\b[^>]*>/g;
   let m;
@@ -42,7 +42,7 @@ function listenTexts(html) {
     let depth = 1, t, end = html.length;
     while (depth && (t = tag.exec(html))) { depth += t[1] ? -1 : 1; end = t.index; }
     const ps = html.slice(open.lastIndex, end).match(/<p\b[^>]*>[\s\S]*?<\/p>/g) || [];
-    out.push(ps.map(p => decode(p.replace(/<br\s*\/?>/gi, '\u0001').replace(/<[^>]+>/g, ''))
+    out.push(ps.map(p => decode(p.replace(/<br\s*\/?>/gi, '\u0001').split(/<[^>]+>/).join(''))
       .replace(/\s+/g, ' ').replace(/ ?\u0001 ?/g, '\n').trim()).filter(Boolean));
   }
   return out;
