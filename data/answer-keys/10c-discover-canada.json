@@ -146,12 +146,12 @@
    "multi": false,
    "gaps": {
     "g1": {
-     "correct": "has become",
+     "correct": "has been",
      "accept": [
-      "has become"
+      "has been"
      ],
      "label": "1. Ice hockey ___ the most popular sport",
-     "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used."
+     "why": "‘Since 1875’ signals a state continuing to now, so the present perfect ‘has been’ is used."
     },
     "g2": {
      "correct": "have won",
