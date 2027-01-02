@@ -134,6 +134,9 @@ html.no-voices .say-btn { display: none; }
 .gap-select:focus { outline: none; border-color: var(--blue); }
 .gap-correct { background: #d4edda; border-color: var(--green); color: #155724; }
 .gap-wrong   { background: #fde8e8; border-color: var(--red);   color: #721c24; }
+.gap-hint { margin: 4px 0 16px; padding: 12px 14px; background: var(--info, #eef4fb); border-radius: 5px; font-size: 1rem; line-height: 1.6; max-width: 58ch; }
+.gap-hint span { display: block; }
+.gap-hint span + span { margin-top: 8px; }
 .gap-num { font-size: .68rem; color: var(--muted); vertical-align: super; margin-right: 1px; }
 
 /* ── Word bank ── */

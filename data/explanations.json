@@ -342,44 +342,53 @@
     "g1": {
      "label": "1. In the UK, laws ___ by Parliament",
      "correct": "are made",
-     "why": "Passive, present: laws receive the action → are + made."
+     "why": "Passive, present: laws receive the action → are + made.",
+     "hint": "The laws do nothing. Parliament acts. Use a form of “be” + the third form. Is “laws” one or many?"
     },
     "g2": {
      "label": "2. The US Constitution ___ in 1787",
      "correct": "was signed",
-     "why": "Passive, past (1787) → was + signed."
+     "why": "Passive, past (1787) → was + signed.",
+     "hint": "The Constitution did not write its own name. Use “be” + the third form. “In 1787” tells you the time."
     },
     "g3": {
      "label": "3. The Prime Minister ___ by the King",
      "correct": "is asked",
-     "why": "Passive, present → is + asked."
+     "why": "Passive, present → is + asked.",
+     "hint": "Who asks? The King does. So the Prime Minister does not act here. Use “be” + the third form."
     },
     "g4": {
      "label": "4. Members of the House of Commons ___ by the people",
      "correct": "are elected",
-     "why": "Passive, present, plural subject → are + elected."
+     "why": "Passive, present, plural subject → are + elected.",
+     "hint": "The people vote. The members do not act here. Use “be” + the third form. Is “members” one or many?"
     },
     "g5": {
      "label": "5. Last year, a new law ___",
      "correct": "was passed",
-     "why": "Passive, past (last year) → was + passed."
+     "why": "Passive, past (last year) → was + passed.",
+     "hint": "The law does not act. Use “be” + the third form. “Last year” tells you the time."
     },
     "g6": {
      "label": "6. The American President ___ every four years",
      "correct": "is elected",
-     "why": "Passive, present, singular subject → is + elected."
+     "why": "Passive, present, singular subject → is + elected.",
+     "hint": "The voters choose. The President does not act here. Use “be” + the third form. “Every four years” tells you the time."
     },
     "g7": {
      "label": "7. Many important decisions ___ in Washington",
      "correct": "are made",
-     "why": "Passive, present, plural subject → are + made."
+     "why": "Passive, present, plural subject → are + made.",
+     "hint": "People in Washington act, not the decisions. Use “be” + the third form. Is “decisions” one or many?"
     },
     "g8": {
      "label": "8. The White House ___ in the late 18th century",
      "correct": "was built",
-     "why": "Passive, past → was + built."
+     "why": "Passive, past → was + built.",
+     "hint": "The White House did not act. Use “be” + the third form. “18th century” tells you the time."
     }
-   }
+   },
+   "example": "Cars are washed here every day. This car was washed yesterday."
   },
   "exC": {
    "prefix": "exC-",
@@ -387,44 +396,53 @@
     "g1": {
      "label": "1. The people elect the President →",
      "correct": "is elected",
-     "why": "Present passive: is + elected."
+     "why": "Present passive: is + elected.",
+     "hint": "“Elect” is in the present. Keep that time. Use a form of “be” + the third form."
     },
     "g2": {
      "label": "2. Parliament makes the laws →",
      "correct": "are made",
-     "why": "Present passive, plural → are + made."
+     "why": "Present passive, plural → are + made.",
+     "hint": "“Makes” is in the present. Keep that time. Now look at “the laws”: one or many?"
     },
     "g3": {
      "label": "3. Congress passed the law in 2020 →",
      "correct": "was passed",
-     "why": "Past passive → was + passed."
+     "why": "Past passive → was + passed.",
+     "hint": "The active sentence says “passed” and “in 2020”. Keep the past. Use “be” + the third form."
     },
     "g4": {
      "label": "4. They will hold an election next year →",
      "correct": "will be held",
-     "why": "Future passive → will be + held."
+     "why": "Future passive → will be + held.",
+     "hint": "The active sentence has “will”. Keep “will”. Then you need “be” + the third form."
     },
     "g5": {
      "label": "5. The government has increased taxes →",
      "correct": "have been increased",
-     "why": "Present perfect passive → have been + increased."
+     "why": "Present perfect passive → have been + increased.",
+     "hint": "The active sentence has “has increased”. Keep the form of “have”. “Taxes” is more than one."
     },
     "g6": {
      "label": "6. Workers built the Capitol in 1800 →",
      "correct": "was built",
-     "why": "Past passive → was + built."
+     "why": "Past passive → was + built.",
+     "hint": "The active sentence says “built” and “in 1800”. Keep the past. Use “be” + the third form."
     },
     "g7": {
      "label": "7. The King opens Parliament every year →",
      "correct": "is opened",
-     "why": "Present passive → is + opened."
+     "why": "Present passive → is + opened.",
+     "hint": "“Opens” is in the present. Keep that time. Use a form of “be” + the third form."
     },
     "g8": {
      "label": "8. People speak English in both countries →",
      "correct": "is spoken",
-     "why": "Present passive → is + spoken."
+     "why": "Present passive → is + spoken.",
+     "hint": "“Speak” is in the present. Keep that time. “English” is one language."
     }
-   }
+   },
+   "example": "My dad cooks dinner. Dinner is cooked by my dad."
   }
  },
  "7g-london-landmarks": {
@@ -2380,44 +2398,53 @@
     "g1": {
      "label": "1. Temperatures ___ sharply (rise)",
      "correct": "have risen",
-     "why": "‘In recent years’ signals an action continuing to now, so the present perfect ‘have risen’ is used."
+     "why": "‘In recent years’ signals an action continuing to now, so the present perfect ‘have risen’ is used.",
+     "hint": "“In recent years” goes up to now. Is the action finished, or does it link to now?"
     },
     "g2": {
      "label": "2. In 2019, Canada ___ (declare)",
      "correct": "declared",
-     "why": "‘In 2019’ is a finished, specific past time, so the simple past ‘declared’ is used."
+     "why": "‘In 2019’ is a finished, specific past time, so the simple past ‘declared’ is used.",
+     "hint": "“In 2019” is a finished time. Which form goes with a finished time?"
     },
     "g3": {
      "label": "3. Indigenous peoples ___ the land (protect)",
      "correct": "have protected",
-     "why": "‘For thousands of years’ signals an action continuing to now, so the present perfect ‘have protected’ is used."
+     "why": "‘For thousands of years’ signals an action continuing to now, so the present perfect ‘have protected’ is used.",
+     "hint": "“For thousands of years” goes up to now. You need a form that links the past to now."
     },
     "g4": {
      "label": "4. The sea ice ___ thinner (become)",
      "correct": "has become",
-     "why": "‘Since the 1980s’ signals an action continuing to now, so the present perfect ‘has become’ is used."
+     "why": "‘Since the 1980s’ signals an action continuing to now, so the present perfect ‘has become’ is used.",
+     "hint": "“Since the 1980s” starts in the past and goes up to now. You need a form that links the two."
     },
     "g5": {
      "label": "5. Last summer, wildfires ___ (destroy)",
      "correct": "destroyed",
-     "why": "‘Last summer’ is a finished, specific past time, so the simple past ‘destroyed’ is used."
+     "why": "‘Last summer’ is a finished, specific past time, so the simple past ‘destroyed’ is used.",
+     "hint": "“Last summer” is over. Which form goes with a finished time?"
     },
     "g6": {
      "label": "6. Scientists ___ the Arctic (study)",
      "correct": "have studied",
-     "why": "‘For many decades’ signals an action continuing to now, so the present perfect ‘have studied’ is used."
+     "why": "‘For many decades’ signals an action continuing to now, so the present perfect ‘have studied’ is used.",
+     "hint": "“For many decades” goes up to now. You need a form that links the past to now."
     },
     "g7": {
      "label": "7. So far, the government ___ parks (create)",
      "correct": "has created",
-     "why": "‘So far’ signals an action continuing to now, so the present perfect ‘has created’ is used."
+     "why": "‘So far’ signals an action continuing to now, so the present perfect ‘has created’ is used.",
+     "hint": "“So far” means: up to now. You need a form that links the past to now."
     },
     "g8": {
      "label": "8. Two years ago, she ___ (join)",
      "correct": "joined",
-     "why": "‘Two years ago’ is a finished, specific past time, so the simple past ‘joined’ is used."
+     "why": "‘Two years ago’ is a finished, specific past time, so the simple past ‘joined’ is used.",
+     "hint": "“Two years ago” is a finished time. Which form goes with a finished time?"
     }
-   }
+   },
+   "example": "I lost my key yesterday. I have lost three keys since May."
   },
   "exC": {
    "prefix": "exC-",
@@ -2425,44 +2452,53 @@
     "g1": {
      "label": "1. The ice has ___ started to melt",
      "correct": "already",
-     "why": "‘Already’ is used in positive present perfect sentences to show something has happened sooner than expected."
+     "why": "‘Already’ is used in positive present perfect sentences to show something has happened sooner than expected.",
+     "hint": "The sentence is positive, and the thing is earlier than you expect. One word goes only at the end. One needs a finished time."
     },
     "g2": {
      "label": "2. Have you ___ visited a park?",
      "correct": "ever",
-     "why": "‘Ever’ is used in present perfect questions asking about experience."
+     "why": "‘Ever’ is used in present perfect questions asking about experience.",
+     "hint": "The question means: at any time in your life?"
     },
     "g3": {
      "label": "3. I have ___ seen the lights",
      "correct": "never",
-     "why": "‘Never’ (= not at any time) is the standard present perfect word for talking about experience."
+     "why": "‘Never’ (= not at any time) is the standard present perfect word for talking about experience.",
+     "hint": "The word stands between “have” and the verb. The person did not see the lights at any time."
     },
     "g4": {
      "label": "4. Protected these forests ___ 1885",
      "correct": "since",
-     "why": "‘Since’ introduces a specific starting point in time, not a duration like ‘for’."
+     "why": "‘Since’ introduces a specific starting point in time, not a duration like ‘for’.",
+     "hint": "1885 is a year. Is it the start, or is it how long?"
     },
     "g5": {
      "label": "5. Studied the ice ___ a century",
      "correct": "for",
-     "why": "‘For’ introduces a duration of time, not a starting point like ‘since’."
+     "why": "‘For’ introduces a duration of time, not a starting point like ‘since’.",
+     "hint": "“Over a century” tells you how long. It is not a start date."
     },
     "g6": {
      "label": "6. Has not reached its goals ___",
      "correct": "yet",
-     "why": "‘Yet’ is used at the end of negative present perfect sentences to show something hasn't happened."
+     "why": "‘Yet’ is used at the end of negative present perfect sentences to show something hasn't happened.",
+     "hint": "The sentence is negative. Which word goes at the end and means “up to now”?"
     },
     "g7": {
      "label": "7. We have ___ finished planting",
      "correct": "just",
-     "why": "‘Just’ shows an action finished a very short time ago."
+     "why": "‘Just’ shows an action finished a very short time ago.",
+     "hint": "They finished a very short time ago. Which word says that?"
     },
     "g8": {
      "label": "8. The warmest winter they have ___ recorded",
      "correct": "ever",
-     "why": "‘Ever’ is used after superlatives in the present perfect."
+     "why": "‘Ever’ is used after superlatives in the present perfect.",
+     "hint": "After “the warmest”, you need the word for “at any time”."
     }
-   }
+   },
+   "example": "I have lived here for two years. I have lived here since 2020."
   }
  },
  "10c-discover-canada": {
@@ -2517,44 +2553,53 @@
     "g1": {
      "label": "1. Every winter, caribou ___",
      "correct": "migrate",
-     "why": "‘Every winter’ signals a habitual action, so the simple present ‘migrate’ is used."
+     "why": "‘Every winter’ signals a habitual action, so the simple present ‘migrate’ is used.",
+     "hint": "“Every winter” shows a habit. Then look at “thousands of caribou”: one or many?"
     },
     "g2": {
      "label": "2. \"Look! A polar bear ___\"",
      "correct": "is swimming",
-     "why": "‘Look!’ signals something happening right now, so the present continuous ‘is swimming’ is used."
+     "why": "‘Look!’ signals something happening right now, so the present continuous ‘is swimming’ is used.",
+     "hint": "“Look!” means: it happens at this moment. Which form shows that?"
     },
     "g3": {
      "label": "3. Students usually ___ school",
      "correct": "start",
-     "why": "‘Usually’ signals a habitual action, so the simple present ‘start’ is used."
+     "why": "‘Usually’ signals a habitual action, so the simple present ‘start’ is used.",
+     "hint": "“Usually” shows a habit. Then look at “students”: one or many?"
     },
     "g4": {
      "label": "4. Right now, scientists ___",
      "correct": "are studying",
-     "why": "‘Right now’ signals something happening at this moment, so the present continuous ‘are studying’ is used."
+     "why": "‘Right now’ signals something happening at this moment, so the present continuous ‘are studying’ is used.",
+     "hint": "“Right now” means: at this moment. Which form shows that?"
     },
     "g5": {
      "label": "5. The Arctic fox ___ colour twice a year",
      "correct": "changes",
-     "why": "‘Twice a year’ signals a habitual action, so the simple present ‘changes’ is used."
+     "why": "‘Twice a year’ signals a habitual action, so the simple present ‘changes’ is used.",
+     "hint": "“Twice a year” shows a habit. Then look at “the fox”: one or many?"
     },
     "g6": {
      "label": "6. \"It ___ heavily outside\"",
      "correct": "is snowing",
-     "why": "The context (‘we can't go for a walk today’) signals something happening right now, so the present continuous ‘is snowing’ is used."
+     "why": "The context (‘we can't go for a walk today’) signals something happening right now, so the present continuous ‘is snowing’ is used.",
+     "hint": "Why can't we go for a walk today? Think of the weather at this moment."
     },
     "g7": {
      "label": "7. Many Canadians ___ outdoor activities",
      "correct": "enjoy",
-     "why": "A general truth about Canadians' habits uses the simple present ‘enjoy’."
+     "why": "A general truth about Canadians' habits uses the simple present ‘enjoy’.",
+     "hint": "This is true in general, not only at this moment. Is “many Canadians” one or many?"
     },
     "g8": {
      "label": "8. Temperatures sometimes ___ below -50°",
      "correct": "drop",
-     "why": "‘Sometimes… in winter’ signals a habitual/general truth, so the simple present ‘drop’ is used."
+     "why": "‘Sometimes… in winter’ signals a habitual/general truth, so the simple present ‘drop’ is used.",
+     "hint": "“Sometimes” shows a habit. Is “temperatures” one or many?"
     }
-   }
+   },
+   "example": "I play football every Friday. Look, I am playing now! I have played since 2020."
   },
   "exC": {
    "prefix": "exC-",
@@ -2562,44 +2607,53 @@
     "g1": {
      "label": "1. Ice hockey ___ the most popular sport",
      "correct": "has become",
-     "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used."
+     "why": "‘Since 1875’ signals an action continuing to now, so the present perfect ‘has become’ is used.",
+     "hint": "“Since 1875” starts in the past and goes up to now. You need a form of “have” + the third form."
     },
     "g2": {
      "label": "2. Athletes ___ many medals",
      "correct": "have won",
-     "why": "‘Over the years’ signals an action continuing to now, so the present perfect ‘have won’ is used."
+     "why": "‘Over the years’ signals an action continuing to now, so the present perfect ‘have won’ is used.",
+     "hint": "“Over the years” goes up to now. You need a form of “have” + the third form."
     },
     "g3": {
      "label": "3. My cousin ___ ice hockey since he was five",
      "correct": "has played",
-     "why": "‘Since he was five’ signals an action continuing to now, so the present perfect ‘has played’ is used."
+     "why": "‘Since he was five’ signals an action continuing to now, so the present perfect ‘has played’ is used.",
+     "hint": "“Since he was five” goes up to now. You need a form of “have” + the third form."
     },
     "g4": {
      "label": "4. The team ___ in every Olympics since 1998",
      "correct": "has competed",
-     "why": "‘Since 1998’ signals an action continuing to now, so the present perfect ‘has competed’ is used."
+     "why": "‘Since 1998’ signals an action continuing to now, so the present perfect ‘has competed’ is used.",
+     "hint": "“Since 1998” goes up to now. The team is one group here."
     },
     "g5": {
      "label": "5. \"I ___ curling\"",
      "correct": "have never tried",
-     "why": "‘Never’ with the present perfect describes an experience up to now."
+     "why": "‘Never’ with the present perfect describes an experience up to now.",
+     "hint": "The speaker talks about their whole life up to now. You need “have” + the third form."
     },
     "g6": {
      "label": "6. Canada ___ the Winter Olympics twice",
      "correct": "has hosted",
-     "why": "‘Twice so far’ signals an action continuing to now, so the present perfect ‘has hosted’ is used."
+     "why": "‘Twice so far’ signals an action continuing to now, so the present perfect ‘has hosted’ is used.",
+     "hint": "“So far” means: up to now. You need a form of “have” + the third form."
     },
     "g7": {
      "label": "7. Millions of children ___ to skate",
      "correct": "have learned",
-     "why": "‘Over the decades’ signals an action continuing to now, so the present perfect ‘have learned’ is used."
+     "why": "‘Over the decades’ signals an action continuing to now, so the present perfect ‘have learned’ is used.",
+     "hint": "“Over the decades” goes up to now. You need a form of “have” + the third form."
     },
     "g8": {
      "label": "8. Our school ___ a new club",
      "correct": "has just started",
-     "why": "‘Just’ with the present perfect shows something happened a very short time ago."
+     "why": "‘Just’ with the present perfect shows something happened a very short time ago.",
+     "hint": "The club is new, a very short time old. You need a form of “have” + the third form."
     }
-   }
+   },
+   "example": "She has lived here since 2019. She started in 2019, and she still lives here."
   }
  },
  "10c-eu-and-uk": {
@@ -2654,44 +2708,53 @@
     "g1": {
      "label": "1. Since 1957, countries ___ the EU",
      "correct": "have joined",
-     "why": "‘Since 1957’ signals an action continuing to now, so the present perfect ‘have joined’ is used."
+     "why": "‘Since 1957’ signals an action continuing to now, so the present perfect ‘have joined’ is used.",
+     "hint": "“Since 1957” goes up to now. Which form links the past to now?"
     },
     "g2": {
      "label": "2. The UK ___ in 1973",
      "correct": "joined",
-     "why": "‘In 1973’ is a finished, specific past time, so the simple past ‘joined’ is used."
+     "why": "‘In 1973’ is a finished, specific past time, so the simple past ‘joined’ is used.",
+     "hint": "“In 1973” is a finished time. There is no earlier and later action here."
     },
     "g3": {
      "label": "3. Many students ___ abroad since the first exchange programmes began.",
      "correct": "have studied",
-     "why": "‘Since’ + a starting point needs the present perfect: ‘have studied’."
+     "why": "‘Since’ + a starting point needs the present perfect: ‘have studied’.",
+     "hint": "“Since” shows the start. It goes up to now. Which form links the past to now?"
     },
     "g4": {
      "label": "4. In 2016, the British people ___",
      "correct": "voted",
-     "why": "‘In 2016’ is a finished, specific past time, so the simple past ‘voted’ is used."
+     "why": "‘In 2016’ is a finished, specific past time, so the simple past ‘voted’ is used.",
+     "hint": "“In 2016” is a finished time. Which form goes with a finished time?"
     },
     "g5": {
      "label": "5. Over the years, the EU ___",
      "correct": "has grown",
-     "why": "‘Over the years’ signals an action continuing to now, so the present perfect ‘has grown’ is used."
+     "why": "‘Over the years’ signals an action continuing to now, so the present perfect ‘has grown’ is used.",
+     "hint": "“Over the years” goes up to now. Which form links the past to now?"
     },
     "g6": {
      "label": "6. The UK ___ the EU in 2020",
      "correct": "left",
-     "why": "‘In 2020’ is a finished, specific past time, so the simple past ‘left’ is used."
+     "why": "‘In 2020’ is a finished, specific past time, so the simple past ‘left’ is used.",
+     "hint": "“In 2020” is a finished time. There is no earlier and later action here."
     },
     "g7": {
      "label": "7. Since Brexit, the trade rules ___",
      "correct": "have changed",
-     "why": "‘Since Brexit’ signals an action continuing to now, so the present perfect ‘have changed’ is used."
+     "why": "‘Since Brexit’ signals an action continuing to now, so the present perfect ‘have changed’ is used.",
+     "hint": "“Since Brexit” goes up to now. Is “rules” one or many?"
     },
     "g8": {
      "label": "8. \"I ___ to Brussels\"",
      "correct": "have never been",
-     "why": "‘Never’ with the present perfect describes an experience up to now."
+     "why": "‘Never’ with the present perfect describes an experience up to now.",
+     "hint": "The speaker talks about their whole life up to now. Which form links the past to now?"
     }
-   }
+   },
+   "example": "I visited Rome in 2022. I have visited Rome twice since 2022."
   },
   "exC": {
    "prefix": "exC-",
@@ -2791,44 +2854,53 @@
     "g1": {
      "label": "1. Priya ___ (ongoing now)",
      "correct": "is training",
-     "why": "‘At the moment’ signals an action happening right now, so the present continuous ‘is training’ is used."
+     "why": "‘At the moment’ signals an action happening right now, so the present continuous ‘is training’ is used.",
+     "hint": "“At the moment” means: it goes on now. Which form shows that?"
     },
     "g2": {
      "label": "2. Bollywood ___ (permanent fact)",
      "correct": "produces",
-     "why": "A permanent fact or general truth uses the simple present ‘produces’."
+     "why": "A permanent fact or general truth uses the simple present ‘produces’.",
+     "hint": "This is a fact. It is true all the time, not only at this moment."
     },
     "g3": {
      "label": "3. Jake ___ his weekends (regular habit)",
      "correct": "spends",
-     "why": "A regular habit uses the simple present ‘spends’."
+     "why": "A regular habit uses the simple present ‘spends’.",
+     "hint": "This is a habit. He does it again and again."
     },
     "g4": {
      "label": "4. Jake's friends ___ the haka (ability/fact)",
      "correct": "can perform",
-     "why": "‘Can’ expresses a general ability or fact."
+     "why": "‘Can’ expresses a general ability or fact.",
+     "hint": "This is something they know how to do. Which small word shows that?"
     },
     "g5": {
      "label": "5. Amara's school ___ at seven (schedule)",
      "correct": "starts",
-     "why": "A regular schedule uses the simple present ‘starts’."
+     "why": "A regular schedule uses the simple present ‘starts’.",
+     "hint": "“Every day” shows that it happens again and again. Is “the school” one or many?"
     },
     "g6": {
      "label": "6. Kenyan athletes ___ medals",
      "correct": "have won",
-     "why": "An achievement built up over time with present relevance uses the present perfect ‘have won’."
+     "why": "An achievement built up over time with present relevance uses the present perfect ‘have won’.",
+     "hint": "The athletes did this many times, and the result counts today. Which form links the past to now?"
     },
     "g7": {
      "label": "7. \"Look — Jake ___\" (this moment)",
      "correct": "is surfing",
-     "why": "‘Look’ signals something happening right now, so the present continuous ‘is surfing’ is used."
+     "why": "‘Look’ signals something happening right now, so the present continuous ‘is surfing’ is used.",
+     "hint": "“Look” and “right now” mean: at this moment. Which form shows that?"
     },
     "g8": {
      "label": "8. Amara ___ her mother since she was twelve",
      "correct": "has been helping",
-     "why": "‘Since’ with an action that started in the past and continues now uses the present perfect continuous."
+     "why": "‘Since’ with an action that started in the past and continues now uses the present perfect continuous.",
+     "hint": "“Since she was twelve” starts in the past. She still does it today. Which form links the two?"
     }
-   }
+   },
+   "example": "He plays tennis every week. He is playing now. He has won five games so far."
   },
   "exC": {
    "prefix": "exC-",
@@ -2928,44 +3000,53 @@
     "g1": {
      "label": "1. Many products ___ in workshops",
      "correct": "are made",
-     "why": "‘Products’ is plural, so the passive uses ‘are made’, not ‘is made’."
+     "why": "‘Products’ is plural, so the passive uses ‘are made’, not ‘is made’.",
+     "hint": "The products do nothing. People act. Use “be” + the third form. Is “products” one or many?"
     },
     "g2": {
      "label": "2. Mumbai ___ the financial capital",
      "correct": "is called",
-     "why": "‘Mumbai’ is singular, so the passive uses ‘is called’."
+     "why": "‘Mumbai’ is singular, so the passive uses ‘is called’.",
+     "hint": "People call the city this. The city does not act. Mumbai is one city."
     },
     "g3": {
      "label": "3. Skyscrapers ___ next to slums",
      "correct": "are built",
-     "why": "‘Skyscrapers’ is plural, so the passive uses ‘are built’."
+     "why": "‘Skyscrapers’ is plural, so the passive uses ‘are built’.",
+     "hint": "The skyscrapers do not act. Use “be” + the third form. Is “skyscrapers” one or many?"
     },
     "g4": {
      "label": "4. The workers ___ very little",
      "correct": "are paid",
-     "why": "‘The workers’ is plural, so the passive uses ‘are paid’."
+     "why": "‘The workers’ is plural, so the passive uses ‘are paid’.",
+     "hint": "The workers get the money. They do not give it. Use “be” + the third form."
     },
     "g5": {
      "label": "5. Clothes and jewellery ___ around the world",
      "correct": "are sold",
-     "why": "Two subjects joined by ‘and’ take a plural passive: ‘are sold’."
+     "why": "Two subjects joined by ‘and’ take a plural passive: ‘are sold’.",
+     "hint": "“Clothes and jewellery” are two things. People act, not the clothes. Use “be” + the third form."
     },
     "g6": {
      "label": "6. A fair wage ___ to workers",
      "correct": "is given",
-     "why": "‘A fair wage’ is singular, so the passive uses ‘is given’."
+     "why": "‘A fair wage’ is singular, so the passive uses ‘is given’.",
+     "hint": "“A fair wage” is one thing. Someone gives it. Use “be” + the third form."
     },
     "g7": {
      "label": "7. Poor factories ___ in the news",
      "correct": "are criticised",
-     "why": "‘Factories’ is plural, so the passive uses ‘are criticised’."
+     "why": "‘Factories’ is plural, so the passive uses ‘are criticised’.",
+     "hint": "The news does this to the factories. Use “be” + the third form. Is “factories” one or many?"
     },
     "g8": {
      "label": "8. Workers ___ with respect",
      "correct": "are treated",
-     "why": "‘Workers’ is plural, so the passive uses ‘are treated’."
+     "why": "‘Workers’ is plural, so the passive uses ‘are treated’.",
+     "hint": "The workers get respect from others. Use “be” + the third form. Is “workers” one or many?"
     }
-   }
+   },
+   "example": "The room is cleaned every day. The rooms are cleaned every day."
   },
   "exC": {
    "prefix": "exC-",
@@ -2973,44 +3054,53 @@
     "g1": {
      "label": "1. Last year, a new law ___",
      "correct": "was passed",
-     "why": "‘Last year’ is a specific past time, so the simple past passive ‘was passed’ is used."
+     "why": "‘Last year’ is a specific past time, so the simple past passive ‘was passed’ is used.",
+     "hint": "“Last year” is over. The law does not act, so you need “be” + the third form."
     },
     "g2": {
      "label": "2. Today, many clothes ___ in India",
      "correct": "are made",
-     "why": "‘Today’ signals a general present fact, so the present passive ‘are made’ is used."
+     "why": "‘Today’ signals a general present fact, so the present passive ‘are made’ is used.",
+     "hint": "“Today” tells you the time. “Clothes” is more than one. They do not act."
     },
     "g3": {
      "label": "3. In 2013, one factory ___",
      "correct": "was closed",
-     "why": "‘In 2013’ is a specific past time, so the simple past passive ‘was closed’ is used."
+     "why": "‘In 2013’ is a specific past time, so the simple past passive ‘was closed’ is used.",
+     "hint": "“In 2013” is over. The government acts, not the factory."
     },
     "g4": {
      "label": "4. These days, fair-trade labels ___",
      "correct": "are seen",
-     "why": "‘These days’ signals the present, so the present passive ‘are seen’ is used."
+     "why": "‘These days’ signals the present, so the present passive ‘are seen’ is used.",
+     "hint": "“These days” means now. “Labels” is more than one. They do not act."
     },
     "g5": {
      "label": "5. Yesterday, the report ___",
      "correct": "was presented",
-     "why": "‘Yesterday’ is a specific past time, so the simple past passive ‘was presented’ is used."
+     "why": "‘Yesterday’ is a specific past time, so the simple past passive ‘was presented’ is used.",
+     "hint": "“Yesterday” is over. The report does not act, so you need “be” + the third form."
     },
     "g6": {
      "label": "6. Every day, thousands of items ___",
      "correct": "are produced",
-     "why": "‘Every day’ signals a habitual present fact, so the present passive ‘are produced’ is used."
+     "why": "‘Every day’ signals a habitual present fact, so the present passive ‘are produced’ is used.",
+     "hint": "“Every day” tells you the time. “Thousands of items” is more than one."
     },
     "g7": {
      "label": "7. Recently, one brand ___",
      "correct": "was criticised",
-     "why": "A finished, recent event is described with the simple past passive ‘was criticised’."
+     "why": "A finished, recent event is described with the simple past passive ‘was criticised’.",
+     "hint": "The news story is finished. The brand did not speak. Others spoke about it."
     },
     "g8": {
      "label": "8. These days, workers' rights ___ seriously",
      "correct": "are taken",
-     "why": "‘These days’ signals the present, so the present passive ‘are taken’ is used."
+     "why": "‘These days’ signals the present, so the present passive ‘are taken’ is used.",
+     "hint": "“These days” means now. “Rights” is more than one. They do not act."
     }
-   }
+   },
+   "example": "The bus is cleaned every day. It was cleaned yesterday."
   }
  },
  "10c-inside-india": {
@@ -3065,44 +3155,53 @@
     "g1": {
      "label": "1. If you ___ Mumbai... (Type I)",
      "correct": "visit",
-     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause."
+     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause.",
+     "hint": "The other part has “will”. This is a real chance. There is no “will” after “if”."
     },
     "g2": {
      "label": "2. If I ___ for a fair trade organisation...",
      "correct": "worked",
-     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would help’."
+     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would help’.",
+     "hint": "The other part has “would”. It is only an idea. Which time goes after “if” then?"
     },
     "g3": {
      "label": "3. ...if they ___ fair wages. (Type I)",
      "correct": "pay",
-     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause."
+     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause.",
+     "hint": "The first part has “will”. This is a real chance. There is no “will” after “if”."
     },
     "g4": {
      "label": "4. If every student ___...",
      "correct": "volunteered",
-     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would make’."
+     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would make’.",
+     "hint": "The other part has “would”. It is only an idea. Which time goes after “if” then?"
     },
     "g5": {
      "label": "5. If the government ___ more... (Type I)",
      "correct": "invests",
-     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause."
+     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause.",
+     "hint": "The other part has “will”. This is a real chance. “The government” is one."
     },
     "g6": {
      "label": "6. If I ___ a Bollywood director... (Type II)",
      "correct": "were",
-     "why": "Type II conditionals with ‘be’ traditionally use ‘were’ for all subjects, matching ‘would make’."
+     "why": "Type II conditionals with ‘be’ traditionally use ‘were’ for all subjects, matching ‘would make’.",
+     "hint": "The other part has “would”. It is only an idea, because the speaker has another job."
     },
     "g7": {
      "label": "7. ...if you ___ a volunteer programme. (Type I)",
      "correct": "join",
-     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause."
+     "why": "Type I conditionals use the present simple after ‘if’, with ‘will’ in the result clause.",
+     "hint": "The first part has “will”. This is a real chance. There is no “will” after “if”."
     },
     "g8": {
      "label": "8. If all consumers ___ only fair trade products...",
      "correct": "bought",
-     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would earn’."
+     "why": "Type II conditionals use the past simple after ‘if’, matching the result ‘would earn’.",
+     "hint": "The other part has “would”. It is only an idea. Which time goes after “if” then?"
     }
-   }
+   },
+   "example": "If it rains, I will stay here. If it rained, I would stay here."
   },
   "exC": {
    "prefix": "exC-",
@@ -3110,44 +3209,53 @@
     "g1": {
      "label": "1. Bollywood films ___ every year",
      "correct": "are produced",
-     "why": "‘Films’ is plural and the sentence is a habitual fact, so the present passive ‘are produced’ is used."
+     "why": "‘Films’ is plural and the sentence is a habitual fact, so the present passive ‘are produced’ is used.",
+     "hint": "People make the films. Use “be” + the third form. Is “films” one or many?"
     },
     "g2": {
      "label": "2. Fair trade tea ___",
      "correct": "is exported",
-     "why": "‘Tea’ is uncountable/singular, so the present passive ‘is exported’ is used."
+     "why": "‘Tea’ is uncountable/singular, so the present passive ‘is exported’ is used.",
+     "hint": "The tea does not act. Use “be” + the third form. Tea is one thing, not many."
     },
     "g3": {
      "label": "3. Thousands of children ___ every weekend",
      "correct": "are helped",
-     "why": "‘Children’ is plural and the sentence is habitual, so the present passive ‘are helped’ is used."
+     "why": "‘Children’ is plural and the sentence is habitual, so the present passive ‘are helped’ is used.",
+     "hint": "The teachers act. The children get help. Use “be” + the third form. Is “children” one or many?"
     },
     "g4": {
      "label": "4. The Taj Mahal ___ in the 17th century",
      "correct": "was built",
-     "why": "A specific past time (‘the 17th century’) takes the simple past passive ‘was built’."
+     "why": "A specific past time (‘the 17th century’) takes the simple past passive ‘was built’.",
+     "hint": "“In the 17th century” is over. The Taj Mahal is one building."
     },
     "g5": {
      "label": "5. Many new schools ___ right now",
      "correct": "are being built",
-     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used."
+     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used.",
+     "hint": "“Right now” means: people are at work at this moment. Is “schools” one or many?"
     },
     "g6": {
      "label": "6. The workers ___ fairly last year",
      "correct": "were not paid",
-     "why": "‘Last year’ is a specific past time, so the simple past passive negative is used."
+     "why": "‘Last year’ is a specific past time, so the simple past passive negative is used.",
+     "hint": "“Last year” is over. Is “workers” one or many? Keep a form of “be” before “not”."
     },
     "g7": {
      "label": "7. Indian spices ___ for hundreds of years",
      "correct": "have been traded",
-     "why": "‘For hundreds of years’ signals a duration up to now, so the present perfect passive is used."
+     "why": "‘For hundreds of years’ signals a duration up to now, so the present perfect passive is used.",
+     "hint": "“For hundreds of years” goes up to now. Is “spices” one or many? The spices do not act."
     },
     "g8": {
      "label": "8. A new community centre ___ last month",
      "correct": "was opened",
-     "why": "‘Last month’ is a specific past time, so the simple past passive ‘was opened’ is used."
+     "why": "‘Last month’ is a specific past time, so the simple past passive ‘was opened’ is used.",
+     "hint": "“Last month” is over. The centre is one building. It does not act."
     }
-   }
+   },
+   "example": "The car is washed every week. It is being washed now. It was washed yesterday."
   }
  },
  "10c-mlk-biography": {
@@ -3202,44 +3310,53 @@
     "g1": {
      "label": "1. Rosa Parks ___ (simple past passive)",
      "correct": "was arrested",
-     "why": "A single completed past event takes the simple past passive: ‘was arrested’."
+     "why": "A single completed past event takes the simple past passive: ‘was arrested’.",
+     "hint": "The police acted, not Rosa Parks. Look at the time in brackets. Which form of “be” fits?"
     },
     "g2": {
      "label": "2. The speech ___ (simple past passive)",
      "correct": "was delivered",
-     "why": "A single completed past event takes the simple past passive: ‘was delivered’."
+     "why": "A single completed past event takes the simple past passive: ‘was delivered’.",
+     "hint": "King acted, not the speech. Look at the time in brackets. Which form of “be” fits?"
     },
     "g3": {
      "label": "3. Passengers ___ to sit at the back (past perfect passive)",
      "correct": "had been forced",
-     "why": "An action true before another past point (the boycott) takes the past perfect passive."
+     "why": "An action true before another past point (the boycott) takes the past perfect passive.",
+     "hint": "This was true before the boycott. Go one step back in the past. The passengers did not choose it."
     },
     "g4": {
      "label": "4. The Civil Rights Act ___ (simple past passive)",
      "correct": "was signed",
-     "why": "A single completed past event takes the simple past passive: ‘was signed’."
+     "why": "A single completed past event takes the simple past passive: ‘was signed’.",
+     "hint": "“In 1964” is over. The president acted, not the law. Use “be” + the third form."
     },
     "g5": {
      "label": "5. MLK Day ___ today (simple present passive)",
      "correct": "is celebrated",
-     "why": "A regular present-day event takes the simple present passive: ‘is celebrated’."
+     "why": "A regular present-day event takes the simple present passive: ‘is celebrated’.",
+     "hint": "“Today” tells you the time. The day does not act. People do."
     },
     "g6": {
      "label": "6. King ___ the Nobel Prize (simple past passive)",
      "correct": "was awarded",
-     "why": "A single completed past event takes the simple past passive: ‘was awarded’."
+     "why": "A single completed past event takes the simple past passive: ‘was awarded’.",
+     "hint": "King got the prize. He did not give it. “In 1964” is over."
     },
     "g7": {
      "label": "7. Leaders ___ by Gandhi (past perfect passive)",
      "correct": "had been inspired",
-     "why": "An action true before another past point (King's movement) takes the past perfect passive."
+     "why": "An action true before another past point (King's movement) takes the past perfect passive.",
+     "hint": "This came before King's movement. Go one step back in the past. Gandhi's ideas did this to them."
     },
     "g8": {
      "label": "8. His speeches ___ today (simple present passive)",
      "correct": "are still studied",
-     "why": "A regular present-day fact takes the simple present passive: ‘are still studied’."
+     "why": "A regular present-day fact takes the simple present passive: ‘are still studied’.",
+     "hint": "“Today” tells you the time. The students act, not the speeches. Use “be” + the third form."
     }
-   }
+   },
+   "example": "The door is locked now. It was locked yesterday. It had been locked before I came."
   },
   "exC": {
    "prefix": "exC-",
@@ -3339,44 +3456,53 @@
     "g1": {
      "label": "1. The earthquake ___ (completed action)",
      "correct": "struck",
-     "why": "A single completed past action uses the simple past: ‘struck’."
+     "why": "A single completed past action uses the simple past: ‘struck’.",
+     "hint": "There is one date and one short action. Nothing comes before it or goes on around it."
     },
     "g2": {
      "label": "2. People ___ when it began (interrupted)",
      "correct": "were working",
-     "why": "An action in progress when another action happened uses the past continuous: ‘were working’."
+     "why": "An action in progress when another action happened uses the past continuous: ‘were working’.",
+     "hint": "They started work before the earthquake, and they were not finished. Which form shows a long action?"
     },
     "g3": {
      "label": "3. Christchurch ___ beautiful (state before)",
      "correct": "had been",
-     "why": "A state true before another past reference point uses the past perfect: ‘had been’."
+     "why": "A state true before another past reference point uses the past perfect: ‘had been’.",
+     "hint": "There are two times in the past. The brackets say: this one is the earlier time. Which form goes one step back?"
     },
     "g4": {
      "label": "4. The Māori ___ for centuries (before Europeans)",
      "correct": "had lived",
-     "why": "An action completed before another past event (Europeans arriving) uses the past perfect."
+     "why": "An action completed before another past event (Europeans arriving) uses the past perfect.",
+     "hint": "There are two times in the past. Europeans arrived later. Which form goes one step back?"
     },
     "g5": {
      "label": "5. Jackson ___ for a location (ongoing)",
      "correct": "was searching",
-     "why": "An action in progress when something else happened uses the past continuous."
+     "why": "An action in progress when something else happened uses the past continuous.",
+     "hint": "His search was not finished when he found the place. Which form shows a long action?"
     },
     "g6": {
      "label": "6. Buildings ___ by the time rescuers arrived",
      "correct": "had collapsed",
-     "why": "‘By the time’ signals an action completed before another past point, so the past perfect is used."
+     "why": "‘By the time’ signals an action completed before another past point, so the past perfect is used.",
+     "hint": "“By the time” means: before the teams arrived. Which form goes one step back in the past?"
     },
     "g7": {
      "label": "7. After the films ___ tourists...",
      "correct": "had brought",
-     "why": "‘After’ + past perfect shows one past action completed before another past action."
+     "why": "‘After’ + past perfect shows one past action completed before another past action.",
+     "hint": "First the tourists came. Then the government paid. Which form shows the first action?"
     },
     "g8": {
      "label": "8. The city ___ slowly (completed action)",
      "correct": "recovered",
-     "why": "A completed past process uses the simple past: ‘recovered’."
+     "why": "A completed past process uses the simple past: ‘recovered’.",
+     "hint": "The brackets say: the action is complete. The years after the earthquake are over. No other action comes later."
     }
-   }
+   },
+   "example": "I was cooking when she called. I had cooked before she came."
   },
   "exC": {
    "prefix": "exC-",
@@ -3384,44 +3510,53 @@
     "g1": {
      "label": "1. If the earthquake ___ Christchurch...",
      "correct": "hadn't struck",
-     "why": "Type III conditionals use the past perfect after ‘if’, paired with ‘would (not) have’."
+     "why": "Type III conditionals use the past perfect after ‘if’, paired with ‘would (not) have’.",
+     "hint": "The other part has “would not have lost”. So this is the past, and it is not real. Use “had” after “if”."
     },
     "g2": {
      "label": "2. If NZ ___ chosen as the location...",
      "correct": "hadn't been",
-     "why": "Type III conditionals use the past perfect passive after ‘if’."
+     "why": "Type III conditionals use the past perfect passive after ‘if’.",
+     "hint": "The other part has “would not have become”. Use “had” after “if”. And other people chose New Zealand."
     },
     "g3": {
      "label": "3. ...if the earthquake ___ at night",
      "correct": "had happened",
-     "why": "Type III conditionals use the past perfect after ‘if’, even when the if-clause comes second."
+     "why": "Type III conditionals use the past perfect after ‘if’, even when the if-clause comes second.",
+     "hint": "The first part has “would have died”. So this is the past, and it is not real. What goes after “if”?"
     },
     "g4": {
      "label": "4. If Jackson ___ Matamata...",
      "correct": "hadn't discovered",
-     "why": "Type III conditionals use the past perfect after ‘if’."
+     "why": "Type III conditionals use the past perfect after ‘if’.",
+     "hint": "The other part has “would never have existed”. What goes after “if” then?"
     },
     "g5": {
      "label": "5. Tourism ___ if the films had failed",
      "correct": "wouldn't have grown",
-     "why": "The Type III result clause uses ‘would (not) have’ + past participle."
+     "why": "The Type III result clause uses ‘would (not) have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. Use “would” + “have”."
     },
     "g6": {
      "label": "6. If the government ___ in rebuilding...",
      "correct": "hadn't invested",
-     "why": "A past condition (‘hadn't invested’) leading to a present result (‘would still be’) is a mixed conditional."
+     "why": "A past condition (‘hadn't invested’) leading to a present result (‘would still be’) is a mixed conditional.",
+     "hint": "The action is in the past, and it is not real. What goes after “if” then?"
     },
     "g7": {
      "label": "7. The language ___ if schools hadn't taught it",
      "correct": "would have disappeared",
-     "why": "The Type III result clause uses ‘would have’ + past participle."
+     "why": "The Type III result clause uses ‘would have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. Use “would” + “have”."
     },
     "g8": {
      "label": "8. If rescue workers ___ quickly...",
      "correct": "hadn't arrived",
-     "why": "Type III conditionals use the past perfect after ‘if’."
+     "why": "Type III conditionals use the past perfect after ‘if’.",
+     "hint": "The other part has “would have been”. So this is the past, and it is not real. What goes after “if”?"
     }
-   }
+   },
+   "example": "If I had seen you, I would have said hello. I did not see you."
   }
  },
  "10c-pair-of-jeans": {
@@ -3476,44 +3611,77 @@
     "g1": {
      "label": "1. Aisha ___ home when she remembered",
      "correct": "was cycling",
-     "why": "A longer action in progress when something happened uses the past continuous: ‘was cycling’."
+     "why": "A longer action in progress when something happened uses the past continuous: ‘was cycling’.",
+     "hint": {
+      "cycled": "Look at “when she remembered”. Was she still on her way home at that moment?",
+      "has cycled": "“Has” links the past to now. This story is over.",
+      "cycles": "This form is for now or for habits. The story is in the past."
+     }
     },
     "g2": {
      "label": "2. She suddenly ___",
      "correct": "remembered",
-     "why": "A short, completed action uses the simple past: ‘remembered’."
+     "why": "A short, completed action uses the simple past: ‘remembered’.",
+     "hint": {
+      "was remembering": "Look at “suddenly”. Is this action long or short?",
+      "has remembered": "“Has” links the past to now. This story is over.",
+      "remembers": "This form is for now or for habits. The story is in the past."
+     }
     },
     "g3": {
      "label": "3. Her cousins ___ in the garden",
      "correct": "were playing",
-     "why": "An action already in progress when she arrived uses the past continuous: ‘were playing’."
+     "why": "An action already in progress when she arrived uses the past continuous: ‘were playing’.",
+     "hint": "The story is in the past. Did the game start before she arrived, or after?"
     },
     "g4": {
      "label": "4. The smell ___ through the window",
      "correct": "was drifting",
-     "why": "A background, ongoing action uses the past continuous: ‘was drifting’."
+     "why": "A background, ongoing action uses the past continuous: ‘was drifting’.",
+     "hint": {
+      "drift": "“The smell” is one thing. And the story is in the past.",
+      "has drifted": "“Has” links the past to now. This story is over.",
+      "drifts": "This form is for now or for habits. The story is in the past."
+     }
     },
     "g5": {
      "label": "5. As she ___ into the room...",
      "correct": "stepped",
-     "why": "A short, completed action uses the simple past: ‘stepped’."
+     "why": "A short, completed action uses the simple past: ‘stepped’.",
+     "hint": {
+      "is stepping": "“Is” tells you about now. Look at “stopped”: the story is in the past.",
+      "has stepped": "“Has” links the past to now. Look at “stopped”: this story is over.",
+      "steps": "This form is for now or for habits. Look at “stopped”: the story is in the past."
+     }
     },
     "g6": {
      "label": "6. Her grandmother ___ out of the kitchen",
      "correct": "came",
-     "why": "A short, completed action uses the simple past: ‘came’."
+     "why": "A short, completed action uses the simple past: ‘came’.",
+     "hint": {
+      "was coming": "Look at “and smiled”. Two actions follow each other. Are they long or short?",
+      "has come": "“Has” links the past to now. Look at “smiled”: this story is over.",
+      "comes": "This form is for now or for habits. Look at “smiled”: the story is in the past."
+     }
     },
     "g7": {
      "label": "7. While the family ___ together",
      "correct": "were eating",
-     "why": "A background action happening at the same time uses the past continuous: ‘were eating’."
+     "why": "A background action happening at the same time uses the past continuous: ‘were eating’.",
+     "hint": "Look at “while”. The meal is the background of the story. Is the background the long action or the short one?"
     },
     "g8": {
      "label": "8. The sun ___ while she cycled home",
      "correct": "was shining",
-     "why": "A background, ongoing action uses the past continuous: ‘was shining’."
+     "why": "A background, ongoing action uses the past continuous: ‘was shining’.",
+     "hint": {
+      "is shining": "“Is” tells you about now. The story is in the past.",
+      "has shone": "“Has” links the past to now. This story is over.",
+      "shines": "This form is for now or for habits. The story is in the past."
+     }
     }
-   }
+   },
+   "example": "I was reading when the phone rang. “Was reading” is the long action. “Rang” is the short one."
   },
   "exC": {
    "prefix": "exC-",
@@ -3521,44 +3689,53 @@
     "g1": {
      "label": "1. Before that day, Aisha ___ jeans there",
      "correct": "had never worn",
-     "why": "An action true before an earlier point in the story uses the past perfect."
+     "why": "An action true before an earlier point in the story uses the past perfect.",
+     "hint": "“Before that day” goes further back than the story. Use “had” + the third form."
     },
     "g2": {
      "label": "2. Earlier that week, she ___",
      "correct": "had promised",
-     "why": "An action completed before the main story time uses the past perfect."
+     "why": "An action completed before the main story time uses the past perfect.",
+     "hint": "The story is about the day of the lunch. “Earlier that week” is before it. Which form goes one step back?"
     },
     "g3": {
      "label": "3. She realised she ___ about the lunch",
      "correct": "had forgotten",
-     "why": "An earlier action revealed later in the story uses the past perfect."
+     "why": "An earlier action revealed later in the story uses the past perfect.",
+     "hint": "First something went wrong. Later she realised it. Which form shows the first action?"
     },
     "g4": {
      "label": "4. She ___ that her aunts were visiting",
      "correct": "had not known",
-     "why": "A fact true before the main story event uses the past perfect."
+     "why": "A fact true before the main story event uses the past perfect.",
+     "hint": "This was true before she got there. Which form goes one step back in the past?"
     },
     "g5": {
      "label": "5. She was sure she ___ everything",
      "correct": "had ruined",
-     "why": "An earlier belief about a past action uses the past perfect."
+     "why": "An earlier belief about a past action uses the past perfect.",
+     "hint": "She was sure about something that was already done. Which form goes one step back in the past?"
     },
     "g6": {
      "label": "6. She ___ to make a good impression",
      "correct": "had wanted",
-     "why": "A motive that existed before the main story event uses the past perfect."
+     "why": "A motive that existed before the main story event uses the past perfect.",
+     "hint": "Her wish came before this moment in the story. Which form goes one step back in the past?"
     },
     "g7": {
      "label": "7. By the time lunch ended, Aisha ___",
      "correct": "had realised",
-     "why": "‘By the time’ signals an action completed by a later past point, so the past perfect is used."
+     "why": "‘By the time’ signals an action completed by a later past point, so the past perfect is used.",
+     "hint": "“By the time lunch ended” means: before the end of lunch. Which form goes one step back?"
     },
     "g8": {
      "label": "8. Her grandmother ___ about the jeans",
      "correct": "had never cared",
-     "why": "Consistent with the past-perfect backstory frame used throughout this narrative."
+     "why": "Consistent with the past-perfect backstory frame used throughout this narrative.",
+     "hint": "This was true before Aisha started to worry, and all the time after. Which form goes one step back in the past?"
     }
-   }
+   },
+   "example": "I was hungry because I had missed lunch. First I missed lunch. Then I was hungry."
   }
  },
  "10c-stereotypes": {
@@ -3613,44 +3790,53 @@
     "g1": {
      "label": "1. Stereotypes ___ by films and TV",
      "correct": "are often reinforced",
-     "why": "‘Stereotypes’ is plural, so the passive uses ‘are often reinforced’."
+     "why": "‘Stereotypes’ is plural, so the passive uses ‘are often reinforced’.",
+     "hint": "Films do this to stereotypes. Use “be” + the third form. Is “stereotypes” one or many?"
     },
     "g2": {
      "label": "2. Cultural awareness ___ right now",
      "correct": "is being taught",
-     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used."
+     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used.",
+     "hint": "“Right now” means: it goes on at this moment. Teachers act, not “awareness”. “Awareness” is one thing."
     },
     "g3": {
      "label": "3. Students ___ last year",
      "correct": "were bullied",
-     "why": "‘Last year’ is a specific past time, so the simple past passive ‘were bullied’ is used."
+     "why": "‘Last year’ is a specific past time, so the simple past passive ‘were bullied’ is used.",
+     "hint": "“Last year” is over. Is “several students” one or many? Others did this to them."
     },
     "g4": {
      "label": "4. People ___ based on stereotypes alone",
      "correct": "should not be judged",
-     "why": "‘Should’ + passive expresses a recommendation about how people ought to be treated."
+     "why": "‘Should’ + passive expresses a recommendation about how people ought to be treated.",
+     "hint": "Is it a good thing to do this? Then check the word order: “should” + “not” + “be” + the third form."
     },
     "g5": {
      "label": "5. The exchange programme ___ in 2023",
      "correct": "was organised",
-     "why": "‘In 2023’ is a specific past time, so the simple past passive ‘was organised’ is used."
+     "why": "‘In 2023’ is a specific past time, so the simple past passive ‘was organised’ is used.",
+     "hint": "“In 2023” is over. “The programme” is one thing. The schools acted."
     },
     "g6": {
      "label": "6. False assumptions ___ over decades",
      "correct": "have been spread",
-     "why": "‘Over the past decades’ signals a duration up to now, so the present perfect passive is used."
+     "why": "‘Over the past decades’ signals a duration up to now, so the present perfect passive is used.",
+     "hint": "“Over the past decades” goes up to now. Is “assumptions” one or many?"
     },
     "g7": {
      "label": "7. New laws ___ right now",
      "correct": "are being discussed",
-     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used."
+     "why": "‘Right now’ signals an action in progress, so the present continuous passive is used.",
+     "hint": "“Right now” means: it goes on at this moment. Is “laws” one or many?"
     },
     "g8": {
      "label": "8. Applicants ___ because of bias",
      "correct": "are sometimes rejected",
-     "why": "‘Applicants’ is plural, so the passive uses ‘are sometimes rejected’."
+     "why": "‘Applicants’ is plural, so the passive uses ‘are sometimes rejected’.",
+     "hint": "The companies act, not the applicants. Use “be” + the third form. Is “applicants” one or many?"
     }
-   }
+   },
+   "example": "The room is cleaned every day. It is being cleaned now. It has been cleaned three times this week."
   },
   "exC": {
    "prefix": "exC-",
@@ -3658,44 +3844,53 @@
     "g1": {
      "label": "1. If the school ___ a course...",
      "correct": "had offered",
-     "why": "Type III conditionals use the past perfect after ‘if’, paired with ‘would have’."
+     "why": "Type III conditionals use the past perfect after ‘if’, paired with ‘would have’.",
+     "hint": "The other part has “would have learned”. So this is the past, and it is not real. What goes after “if”?"
     },
     "g2": {
      "label": "2. ...she ___ that her stereotypes were wrong",
      "correct": "would have discovered",
-     "why": "The Type III result clause uses ‘would have’ + past participle."
+     "why": "The Type III result clause uses ‘would have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. You need “would” and two more parts."
     },
     "g3": {
      "label": "3. The company ___ the applicant",
      "correct": "would not have rejected",
-     "why": "The Type III result clause uses ‘would (not) have’ + past participle."
+     "why": "The Type III result clause uses ‘would (not) have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. You need “would not” and two more parts."
     },
     "g4": {
      "label": "4. If the film ___ a balanced picture...",
      "correct": "had shown",
-     "why": "Type III conditionals use the past perfect after ‘if’."
+     "why": "Type III conditionals use the past perfect after ‘if’.",
+     "hint": "The other part has “would not have reinforced”. What goes after “if” then?"
     },
     "g5": {
      "label": "5. ...he ___ that his assumptions were wrong",
      "correct": "would have realised",
-     "why": "The Type III result clause uses ‘would have’ + past participle."
+     "why": "The Type III result clause uses ‘would have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. You need “would” and two more parts."
     },
     "g6": {
      "label": "6. The class ___ the problem better",
      "correct": "would have understood",
-     "why": "The Type III result clause uses ‘would have’ + past participle."
+     "why": "The Type III result clause uses ‘would have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. You need “would” and two more parts."
     },
     "g7": {
      "label": "7. If the journalist ___ the facts...",
      "correct": "had checked",
-     "why": "Type III conditionals use the past perfect after ‘if’."
+     "why": "Type III conditionals use the past perfect after ‘if’.",
+     "hint": "The other part has “would not have been”. So this is the past, and it is not real. What goes after “if”?"
     },
     "g8": {
      "label": "8. ...we ___ much more about their cultures",
      "correct": "would have learned",
-     "why": "The Type III result clause uses ‘would have’ + past participle."
+     "why": "The Type III result clause uses ‘would have’ + past participle.",
+     "hint": "This is the result, not the “if” part. It is about the past. You need “would” and two more parts."
     }
-   }
+   },
+   "example": "If I had seen you, I would have said hello. I did not see you."
   }
  },
  "10g-cultural-diversity": {
@@ -14771,44 +14966,53 @@
     "g1": {
      "label": "1. Children ___ go to school",
      "correct": "have to",
-     "why": "A law = external obligation: 'have to' (here interchangeable with 'must')."
+     "why": "A law = external obligation: 'have to' (here interchangeable with 'must').",
+     "hint": "It is the law. Can the children choose?"
     },
     "g2": {
      "label": "2. ___ wear a uniform",
      "correct": "don't have to",
-     "why": "Uniforms are not required, so it is not necessary: 'don't have to'."
+     "why": "Uniforms are not required, so it is not necessary: 'don't have to'.",
+     "hint": "“They can if they want to.” Is the uniform forbidden, or is it just not necessary?"
     },
     "g3": {
      "label": "3. ___ be late for class",
      "correct": "mustn't",
-     "why": "Being late is not allowed — a prohibition takes 'mustn't'."
+     "why": "Being late is not allowed — a prohibition takes 'mustn't'.",
+     "hint": "The school takes this seriously. Is it all right to be late?"
     },
     "g4": {
      "label": "4. ___ learn in French",
      "correct": "have to",
-     "why": "The law says that most children in Quebec learn in French, so it is necessary: 'have to'."
+     "why": "The law says that most children in Quebec learn in French, so it is necessary: 'have to'.",
+     "hint": "Only some families can choose. What about all the others?"
     },
     "g5": {
      "label": "5. ___ respect the code of conduct",
      "correct": "must",
-     "why": "'No exceptions' signals a strict rule: 'must'."
+     "why": "'No exceptions' signals a strict rule: 'must'.",
+     "hint": "“No exceptions” means: it is a strict rule. Is it a rule to do it or not to do it?"
     },
     "g6": {
      "label": "6. Ill: ___ come to school",
      "correct": "don't have to",
-     "why": "Staying home is allowed, so coming is not necessary: 'don't have to'."
+     "why": "Staying home is allowed, so coming is not necessary: 'don't have to'.",
+     "hint": "You are ill, so you can stay at home. Is school forbidden, or is it just not necessary?"
     },
     "g7": {
      "label": "7. ___ use phones in the exam room",
      "correct": "mustn't",
-     "why": "'Strictly forbidden' is a prohibition: 'mustn't'."
+     "why": "'Strictly forbidden' is a prohibition: 'mustn't'.",
+     "hint": "“Strictly forbidden” tells you the answer. Which word means “it is not allowed”?"
     },
     "g8": {
      "label": "8. ___ stay until sixteen",
      "correct": "have to",
-     "why": "A legal obligation up to age sixteen: 'have to'."
+     "why": "A legal obligation up to age sixteen: 'have to'.",
+     "hint": "Can you leave school at fifteen there? Read “until you are at least sixteen” again."
     }
-   }
+   },
+   "example": "You mustn't smoke here: it is forbidden. You don't have to pay: it is free."
   },
   "exC": {
    "prefix": "exC-",
@@ -18629,44 +18833,53 @@
     "g1": {
      "label": "1 — millions of Canadians ___ ice hockey",
      "correct": "play",
-     "why": "A repeated habit ('every winter') takes the present simple."
+     "why": "A repeated habit ('every winter') takes the present simple.",
+     "hint": "“Every winter” shows a habit. Is “millions of Canadians” one or many?"
     },
     "g2": {
      "label": "2 — the children ___ right now",
      "correct": "are skating",
-     "why": "'Right now' signals an action in progress — present continuous."
+     "why": "'Right now' signals an action in progress — present continuous.",
+     "hint": "“Look!” and “right now” mean: at this moment. Which form shows that?"
     },
     "g3": {
      "label": "3 — Lacrosse ___ from an Indigenous game",
      "correct": "comes",
-     "why": "A general fact about the sport's origin — present simple."
+     "why": "A general fact about the sport's origin — present simple.",
+     "hint": "This is a fact about the sport. It is always true. Is “Lacrosse” one or many?"
     },
     "g4": {
      "label": "4 — the workers ___ the rink now",
      "correct": "are flooding",
-     "why": "'Right now' — the action is happening at this moment: present continuous."
+     "why": "'Right now' — the action is happening at this moment: present continuous.",
+     "hint": "“Right now” means: at this moment. Which form shows that?"
     },
     "g5": {
      "label": "5 — Water ___ at 0°C",
      "correct": "freezes",
-     "why": "A scientific fact that is always true — present simple."
+     "why": "A scientific fact that is always true — present simple.",
+     "hint": "This is a fact. It is always true, not only at this moment. Is “water” one or many?"
     },
     "g6": {
      "label": "6 — my partner ___ for a marathon",
      "correct": "is training",
-     "why": "'At the moment' marks a temporary action in progress."
+     "why": "'At the moment' marks a temporary action in progress.",
+     "hint": "“At the moment” means: it goes on now. Which form shows that?"
     },
     "g7": {
      "label": "7 — fans ___ the NHL every Saturday",
      "correct": "watch",
-     "why": "A regular routine ('every Saturday night') — present simple."
+     "why": "A regular routine ('every Saturday night') — present simple.",
+     "hint": "“Every Saturday night” shows a habit. Is “fans” one or many?"
     },
     "g8": {
      "label": "8 — the final ___ right now",
      "correct": "is starting",
-     "why": "Something beginning at this moment — present continuous."
+     "why": "Something beginning at this moment — present continuous.",
+     "hint": "“Right now” means: at this moment. Is “the final” one or many?"
     }
-   }
+   },
+   "example": "I drink tea every day. Look, I am drinking tea now!"
   },
   "exC": {
    "prefix": "exC-",
@@ -23596,27 +23809,91 @@
   "exA": {
    "prefix": "exA-",
    "gaps": {
-    "g1": {"label": "1. What time does the workshop start?", "correct": "1:15", "why": "The recording says the workshop starts at one fifteen."},
-    "g2": {"label": "2. Where is the workshop?", "correct": "library", "why": "The recording says the workshop takes place in the library."},
-    "g3": {"label": "3. Who leads the workshop?", "correct": "police expert", "why": "The recording says Ms Carter is an expert from a local police team."},
-    "g4": {"label": "4. What to bring", "correct": "phone or tablet", "why": "The recording says students should bring their own phone or tablet, not laptops."},
-    "g5": {"label": "5. How to sign up", "correct": "office list", "why": "The recording says to put your name on the list in the school office before Monday."},
-    "g6": {"label": "6. What happened to Sam last month", "correct": "strangers messaged", "why": "Sam says someone he did not know sent him messages."},
-    "g7": {"label": "7. What Sam did", "correct": "blocked", "why": "Sam says he blocked the account but did not tell anyone."},
-    "g8": {"label": "8. The girl's mistake", "correct": "same password", "why": "The girl says she uses the same password for everything, and Ms Carter says that is a big mistake."}
+    "g1": {
+     "label": "1. What time does the workshop start?",
+     "correct": "1:15",
+     "why": "The recording says the workshop starts at one fifteen."
+    },
+    "g2": {
+     "label": "2. Where is the workshop?",
+     "correct": "library",
+     "why": "The recording says the workshop takes place in the library."
+    },
+    "g3": {
+     "label": "3. Who leads the workshop?",
+     "correct": "police expert",
+     "why": "The recording says Ms Carter is an expert from a local police team."
+    },
+    "g4": {
+     "label": "4. What to bring",
+     "correct": "phone or tablet",
+     "why": "The recording says students should bring their own phone or tablet, not laptops."
+    },
+    "g5": {
+     "label": "5. How to sign up",
+     "correct": "office list",
+     "why": "The recording says to put your name on the list in the school office before Monday."
+    },
+    "g6": {
+     "label": "6. What happened to Sam last month",
+     "correct": "strangers messaged",
+     "why": "Sam says someone he did not know sent him messages."
+    },
+    "g7": {
+     "label": "7. What Sam did",
+     "correct": "blocked",
+     "why": "Sam says he blocked the account but did not tell anyone."
+    },
+    "g8": {
+     "label": "8. The girl's mistake",
+     "correct": "same password",
+     "why": "The girl says she uses the same password for everything, and Ms Carter says that is a big mistake."
+    }
    }
   },
   "exB": {
    "prefix": "exB-",
    "gaps": {
-    "g1": {"label": "1. Jonas — one password everywhere", "correct": "Strong passwords", "why": "The text says you should never use the same password twice."},
-    "g2": {"label": "2. Priya — public profile", "correct": "Privacy settings", "why": "The text says to set your profile to private so only friends can look at it."},
-    "g3": {"label": "3. Tom — picture of a classmate", "correct": "Think before you post", "why": "The text says to always ask before you post a photo of someone else."},
-    "g4": {"label": "4. Ella — rude message", "correct": "Block and report", "why": "The text says to block the account, report it and tell an adult."},
-    "g5": {"label": "5. Club meets after school", "correct": "False", "why": "The text says the club meets at lunchtime."},
-    "g6": {"label": "6. Members pay a fee", "correct": "False", "why": "The text says the club is free."},
-    "g7": {"label": "7. No sign-up needed", "correct": "True", "why": "The text says you do not need to sign up."},
-    "g8": {"label": "8. Monthly poster", "correct": "True", "why": "The text says members make a poster each month."}
+    "g1": {
+     "label": "1. Jonas — one password everywhere",
+     "correct": "Strong passwords",
+     "why": "The text says you should never use the same password twice."
+    },
+    "g2": {
+     "label": "2. Priya — public profile",
+     "correct": "Privacy settings",
+     "why": "The text says to set your profile to private so only friends can look at it."
+    },
+    "g3": {
+     "label": "3. Tom — picture of a classmate",
+     "correct": "Think before you post",
+     "why": "The text says to always ask before you post a photo of someone else."
+    },
+    "g4": {
+     "label": "4. Ella — rude message",
+     "correct": "Block and report",
+     "why": "The text says to block the account, report it and tell an adult."
+    },
+    "g5": {
+     "label": "5. Club meets after school",
+     "correct": "False",
+     "why": "The text says the club meets at lunchtime."
+    },
+    "g6": {
+     "label": "6. Members pay a fee",
+     "correct": "False",
+     "why": "The text says the club is free."
+    },
+    "g7": {
+     "label": "7. No sign-up needed",
+     "correct": "True",
+     "why": "The text says you do not need to sign up."
+    },
+    "g8": {
+     "label": "8. Monthly poster",
+     "correct": "True",
+     "why": "The text says members make a poster each month."
+    }
    }
   }
  },
@@ -25198,45 +25475,133 @@
    }
   }
  },
-  "9c-christmas-australia": {
-    "exA": {
-      "prefix": "exA-",
-      "gaps": {
-        "g1": {"label":"1. sing ___ together","correct":"carols","why":"Carols are Christmas songs; the text says people sing them by candlelight."},
-        "g2": {"label":"2. have a ___ at the beach","correct":"barbecue","why":"The text says prawns and steak, not roast turkey, so the meal is a barbecue."},
-        "g3": {"label":"3. Santa arrives on a ___","correct":"surfboard","why":"Surfboard fits the summer beach setting; snow-related words do not."},
-        "g4": {"label":"4. The 26th of December ___ Boxing Day","correct":"is called","why":"The day receives its name, so we use the passive: is + past participle."},
-        "g5": {"label":"5. a famous ___ match","correct":"cricket","why":"The Boxing Day Test is a cricket match, as the next sentence confirms."},
-        "g6": {"label":"6. The cricket ___ by millions","correct":"is watched","why":"Cricket is watched by people, so the passive is + past participle is needed."}
-      }
+ "9c-christmas-australia": {
+  "exA": {
+   "prefix": "exA-",
+   "gaps": {
+    "g1": {
+     "label": "1. sing ___ together",
+     "correct": "carols",
+     "why": "Carols are Christmas songs; the text says people sing them by candlelight."
     },
-    "exB": {
-      "prefix": "exB-",
-      "gaps": {
-        "g1": {"label":"1. Christmas ___ in December","correct":"is celebrated","why":"Christmas is the thing celebrated, so use the passive: singular is + past participle."},
-        "g2": {"label":"2. Houses ___ with lights","correct":"are decorated","why":"Houses receive the action; plural subject takes are + past participle."},
-        "g3": {"label":"3. Carols ___ in churches","correct":"are sung","why":"Carols are sung by people, so use the plural passive are + past participle."},
-        "g4": {"label":"4. mince pies ___ for Father Christmas","correct":"are left","why":"Plural subject receiving the action takes the passive are + past participle."},
-        "g5": {"label":"5. The turkey ___ for hours","correct":"is cooked","why":"Singular subject receiving the action takes the passive is + past participle."},
-        "g6": {"label":"6. presents ___ on Christmas Day","correct":"are opened","why":"Plural subject receiving the action takes the passive are + past participle."},
-        "g7": {"label":"7. Christmas cards ___ to friends","correct":"are sent","why":"Plural subject receiving the action takes the passive are + past participle."},
-        "g8": {"label":"8. A lot of cricket ___ on TV","correct":"is watched","why":"Cricket is uncountable here, so the singular passive is + past participle is used."}
-      }
+    "g2": {
+     "label": "2. have a ___ at the beach",
+     "correct": "barbecue",
+     "why": "The text says prawns and steak, not roast turkey, so the meal is a barbecue."
     },
-    "exC": {
-      "prefix": "exC-",
-      "gaps": {
-        "g1": {"label":"1. The first \"Carols by Candlelight\" ___ in 1938","correct":"was held","why":"A past event with a singular subject takes the past passive was + past participle."},
-        "g2": {"label":"2. These Christmas cards ___ by my sister","correct":"were written","why":"A past action with a plural subject takes were + past participle."},
-        "g3": {"label":"3. The yacht race ___ by thousands last year","correct":"was watched","why":"Past time and a singular subject: was + past participle."},
-        "g4": {"label":"4. Our tree ___ on Christmas Eve","correct":"was decorated","why":"Past time and a singular subject: was + past participle."},
-        "g5": {"label":"5. The pavlova ___ by my aunt","correct":"was made","why":"Past time and a singular subject: was + past participle (make, made)."},
-        "g6": {"label":"6. This photo ___ at the beach","correct":"was taken","why":"Past time and a singular subject: was + past participle (take, taken)."},
-        "g7": {"label":"7. Christmas in Australia is in summer, ___?","correct":"isn't it","why":"A positive statement with is gets a negative question tag: isn't it."},
-        "g8": {"label":"8. Australians don't have a white Christmas, ___?","correct":"do they","why":"A negative statement gets a positive question tag with the same auxiliary: do they."}
-      }
+    "g3": {
+     "label": "3. Santa arrives on a ___",
+     "correct": "surfboard",
+     "why": "Surfboard fits the summer beach setting; snow-related words do not."
+    },
+    "g4": {
+     "label": "4. The 26th of December ___ Boxing Day",
+     "correct": "is called",
+     "why": "The day receives its name, so we use the passive: is + past participle."
+    },
+    "g5": {
+     "label": "5. a famous ___ match",
+     "correct": "cricket",
+     "why": "The Boxing Day Test is a cricket match, as the next sentence confirms."
+    },
+    "g6": {
+     "label": "6. The cricket ___ by millions",
+     "correct": "is watched",
+     "why": "Cricket is watched by people, so the passive is + past participle is needed."
     }
+   }
   },
+  "exB": {
+   "prefix": "exB-",
+   "gaps": {
+    "g1": {
+     "label": "1. Christmas ___ in December",
+     "correct": "is celebrated",
+     "why": "Christmas is the thing celebrated, so use the passive: singular is + past participle."
+    },
+    "g2": {
+     "label": "2. Houses ___ with lights",
+     "correct": "are decorated",
+     "why": "Houses receive the action; plural subject takes are + past participle."
+    },
+    "g3": {
+     "label": "3. Carols ___ in churches",
+     "correct": "are sung",
+     "why": "Carols are sung by people, so use the plural passive are + past participle."
+    },
+    "g4": {
+     "label": "4. mince pies ___ for Father Christmas",
+     "correct": "are left",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
+    },
+    "g5": {
+     "label": "5. The turkey ___ for hours",
+     "correct": "is cooked",
+     "why": "Singular subject receiving the action takes the passive is + past participle."
+    },
+    "g6": {
+     "label": "6. presents ___ on Christmas Day",
+     "correct": "are opened",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
+    },
+    "g7": {
+     "label": "7. Christmas cards ___ to friends",
+     "correct": "are sent",
+     "why": "Plural subject receiving the action takes the passive are + past participle."
+    },
+    "g8": {
+     "label": "8. A lot of cricket ___ on TV",
+     "correct": "is watched",
+     "why": "Cricket is uncountable here, so the singular passive is + past participle is used."
+    }
+   }
+  },
+  "exC": {
+   "prefix": "exC-",
+   "gaps": {
+    "g1": {
+     "label": "1. The first \"Carols by Candlelight\" ___ in 1938",
+     "correct": "was held",
+     "why": "A past event with a singular subject takes the past passive was + past participle."
+    },
+    "g2": {
+     "label": "2. These Christmas cards ___ by my sister",
+     "correct": "were written",
+     "why": "A past action with a plural subject takes were + past participle."
+    },
+    "g3": {
+     "label": "3. The yacht race ___ by thousands last year",
+     "correct": "was watched",
+     "why": "Past time and a singular subject: was + past participle."
+    },
+    "g4": {
+     "label": "4. Our tree ___ on Christmas Eve",
+     "correct": "was decorated",
+     "why": "Past time and a singular subject: was + past participle."
+    },
+    "g5": {
+     "label": "5. The pavlova ___ by my aunt",
+     "correct": "was made",
+     "why": "Past time and a singular subject: was + past participle (make, made)."
+    },
+    "g6": {
+     "label": "6. This photo ___ at the beach",
+     "correct": "was taken",
+     "why": "Past time and a singular subject: was + past participle (take, taken)."
+    },
+    "g7": {
+     "label": "7. Christmas in Australia is in summer, ___?",
+     "correct": "isn't it",
+     "why": "A positive statement with is gets a negative question tag: isn't it."
+    },
+    "g8": {
+     "label": "8. Australians don't have a white Christmas, ___?",
+     "correct": "do they",
+     "why": "A negative statement gets a positive question tag with the same auxiliary: do they."
+    }
+   }
+  }
+ },
  "be-mercedes-change-turnaround": {
   "exA": {
    "prefix": "exA-",
