@@ -1667,8 +1667,6 @@ document.addEventListener('DOMContentLoaded', function() {
   function check() {
     var voices = window.speechSynthesis.getVoices() || [];
     html.classList.toggle('no-voices', !voices.length);
-    // A German voice can say one word badly; a whole English text it makes useless.
-    html.classList.toggle('no-en-voice', !voices.some(function(v) { return /^en(-|_|$)/i.test(v.lang); }));
   }
   setTimeout(check, 2000);
   if (window.speechSynthesis.addEventListener) window.speechSynthesis.addEventListener('voiceschanged', check);
@@ -1677,19 +1675,22 @@ document.addEventListener('DOMContentLoaded', function() {
 /* ── Listen to a whole text ──
    <div class="reading-text" data-listen> gets a "Listen to the text" button above it.
    Opt-in per page, and only for practice texts: where reading itself is tested, the
-   sound would change the task. One button: listen, pause, go on from the same sentence.
-   It speaks one sentence at a time, because Chrome can stop a long text after about
-   15 s, and speechSynthesis.pause() does not work on Android. Nothing is sent or stored.
-   ponytail: sentences end at . ! or ? plus a space, so "Dr. Smith" gets a short extra
-   pause. Upgrade path: Intl.Segmenter. */
+   sound would change the task. One button: listen, pause, go on. Nothing is sent or stored.
+   It plays audio/listen/<page>-N.mp3 (N = 1 for the first text on the page), made by
+   scripts/build-listen-audio.py. The file loads only after a tap. If it does not load, the
+   device's own voice reads instead, one sentence at a time, because Chrome can stop a long
+   text after about 15 s, and speechSynthesis.pause() does not work on Android.
+   ponytail: for that voice, sentences end at . ! or ? plus a space, so "Dr. Smith" gets a
+   short extra pause. Upgrade path: Intl.Segmenter. */
 var eolPauseText = function() {};   // the text being read, if any, puts its pause here
 
-function eolListenText(box) {
-  var parts = [], i = 0, run = 0, current = null;
+function eolListenText(box, n) {
+  var parts = [], i = 0, run = 0, playing = false, current = null, audio = null, ownVoice = false;
   Array.prototype.forEach.call(box.querySelectorAll('p'), function(p) {
     parts = parts.concat(p.textContent.replace(/\s+/g, ' ').trim().replace(/([.!?]["\u201d\u2019]?) /g, '$1\n').split('\n').filter(Boolean));
   });
   if (!parts.length) return;
+  var page = location.pathname.split('/').pop().replace(/\.html$/, '');
   var bar = document.createElement('div');
   bar.className = 'listen-text';
   bar.innerHTML = '<button type="button" class="btn btn-outline">🔊 Listen to the text</button>'
@@ -1697,36 +1698,62 @@ function eolListenText(box) {
   box.parentNode.insertBefore(bar, box);
   var main = bar.children[0], again = bar.children[1];
 
-  function label(text) { main.textContent = text; again.hidden = i === 0; }
+  function label(text) { main.textContent = text; again.hidden = ownVoice ? i === 0 : !audio || !audio.currentTime; }
   function pause() {
-    if (!current) return;
-    run++; current = null;          // run: late events from a cancelled sentence are ignored
-    window.speechSynthesis.cancel();
+    if (!playing) return;
+    run++; playing = false; current = null;   // run: late events are ignored
+    if (ownVoice) window.speechSynthesis.cancel();
+    else { audio.pause(); audio.currentTime = Math.max(0, audio.currentTime - 2); }   // go on a few words earlier
     label('▶ Go on listening');
   }
+  function finish() { playing = false; current = null; i = 0; if (audio) audio.currentTime = 0; label('🔊 Listen to the text'); }
   function next(r) {
     if (r !== run) return;
-    if (i >= parts.length) { i = 0; current = null; label('🔊 Listen to the text'); return; }
+    if (i >= parts.length) { finish(); return; }
     current = eolUtterance(parts[i]);   // kept in a variable: Chrome can lose onend otherwise
     current.onend = function() { if (r === run) { i++; next(r); } };
     current.onerror = function() { if (r === run) pause(); };
     window.speechSynthesis.speak(current);
   }
-  function play() {
+  function failed(r) {
+    if (r !== run || !playing) return;
+    if (audio.currentTime) { pause(); return; }   // the connection broke in the middle: the next tap goes on
+    // A German voice would make an English text useless. No list of voices yet: try.
+    var voices = eolCanSpeak() ? window.speechSynthesis.getVoices() || [] : null;
+    ownVoice = !!voices && (!voices.length || voices.some(function(v) { return /^en(-|_|$)/i.test(v.lang); }));
+    r = ++run;                      // the file tells us twice that it failed: once is enough
+    if (ownVoice) { next(r); return; }
+    playing = false;
+    label('The sound did not load. Try again');
+  }
+  function play(fromStart) {
     eolPauseText();                 // another text on the page may be speaking: pause it properly
-    window.speechSynthesis.cancel();
     eolPauseText = pause;
     var header = document.querySelector('.app-header');
     bar.style.top = (header ? header.offsetHeight : 0) + 'px';   // stays in view under the sticky header
-    run++; next(run);
+    var r = ++run;
+    playing = true;
+    if (ownVoice) {
+      if (fromStart) i = 0;
+      window.speechSynthesis.cancel();
+      next(r);
+    } else {
+      var at = fromStart || !audio ? 0 : audio.currentTime;
+      if (!audio || audio.error) audio = new Audio('audio/listen/' + page + '-' + (n + 1) + '.mp3');
+      if (audio.currentTime !== at) audio.currentTime = at;
+      audio.onended = function() { if (r === run) finish(); };
+      audio.onerror = function() { failed(r); };
+      // Without an error on the file, the browser itself said no: show "Go on", not a wrong "Pause".
+      var started = audio.play();
+      if (started) started.catch(function() { if (audio.error) failed(r); else if (r === run) pause(); });
+    }
     label('⏸ Pause');
   }
-  main.onclick = function() { if (current) pause(); else play(); };
-  again.onclick = function() { i = 0; play(); main.focus(); };
+  main.onclick = function() { if (playing) pause(); else play(); };
+  again.onclick = function() { pause(); play(true); main.focus(); };
 }
 
 document.addEventListener('DOMContentLoaded', function() {
-  if (!eolCanSpeak()) return;
   Array.prototype.forEach.call(document.querySelectorAll('.reading-text[data-listen]'), eolListenText);
   window.addEventListener('pagehide', function() { eolPauseText(); });
 });

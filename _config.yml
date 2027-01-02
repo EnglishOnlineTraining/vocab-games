@@ -32,6 +32,7 @@ exclude:
   - data/hub-cards.json
   - data/item-changes.json
   - data/lastmod.json
+  - data/listen-audio.json
   - data/noindex.json
   - data/quizzes.json
   - data/review-eval.json

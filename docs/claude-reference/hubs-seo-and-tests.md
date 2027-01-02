@@ -167,8 +167,10 @@ has no voice. Covered by `tests/listen-buttons.spec.js`.
 
 **🔊 Listen to the text** (added 2027-01-01; on all long practice texts since 2027-01-02, with Shaun's yes). Add
 `data-listen` to a `.reading-text` and `exercise.js` puts a listen / pause / go on button above it.
-Practice texts only, never a test of reading. Hidden when the device has no English voice. Nothing
-is counted or sent. Covered by `tests/listen-text.spec.js`. Use it on every new practice text of 120 words or more, if the text stands in `<p>` and has no gaps inside. Not on IELTS, MSA sample or class tests.
+It plays `audio/listen/<page>-N.mp3` (the AI voice Kokoro "Emma", chosen by Shaun on 2 January 2027) and uses
+the device's own voice only if the file does not load. Practice texts only, never a test of reading. Nothing
+is counted or sent. **New or changed text: make its recording with `scripts/build-listen-audio.py` (set-up at
+the top of the file) and listen to it.** `node scripts/listen-texts.js` fails if a recording is missing or old, and the tests run it. Covered by `tests/listen-text.spec.js`. Use it on every new practice text of 120 words or more, if the text stands in `<p>` and has no gaps inside. Not on IELTS, MSA sample or class tests.
 
 `tests/exam-pages.spec.js` sits every test through to submission with fixed random and a
 paused clock and compares what it sends (sheet, email, copy) against a recorded copy, so a
