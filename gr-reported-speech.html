@@ -239,7 +239,7 @@
   <div class="step-inner">
     <span class="ex-badge">Exercise B</span>
     <h2 class="ex-title">Report the Statements</h2>
-    <p class="ex-subtitle">Each quote goes one step back in time. Choose the correct reported form.</p>
+    <p class="ex-subtitle">Each quote goes one step back in time. Choose the correct reported form. A fact or habit that is still true can stay in the present, so both forms are right there.</p>
 
     <div class="card">
       <div class="card-title">Task</div>
@@ -544,25 +544,25 @@ var EXPLAIN = {
     g3: { label: 'they ___ a film when the teacher called', correct: 'were watching', why: 'Present progressive → past progressive: were watching.' },
     g4: { label: 'he ___ cake for the party', correct: 'would bring', why: 'will → would: would bring.' },
     g5: { label: 'she ___ such a boring film before', correct: 'had never seen', why: 'Present perfect → past perfect: had never seen.' },
-    g6: { label: 'he ___ like surveys', correct: "didn't", why: "Present simple → past simple: didn't like." }
+    g6: { label: 'he ___ like surveys', correct: "didn't", accept: ["didn't", "doesn't"], why: "Present simple → past simple: didn't like. It is still true, so doesn't like is right too." }
   }},
   exB: { prefix: 'exB-', gaps: {
     g1: { label: 'am → ___', correct: 'was', why: 'Present simple → past simple: was.' },
     g2: { label: 'will → ___', correct: 'would', why: 'will → would.' },
     g3: { label: 'have lost → ___', correct: 'had lost', why: 'Present perfect → past perfect: had lost.' },
     g4: { label: 'are playing → ___', correct: 'were playing', why: 'Present progressive → past progressive: were playing.' },
-    g5: { label: 'can → ___', correct: 'could', why: 'can → could.' },
+    g5: { label: 'can → ___', correct: 'could', accept: ['could', 'can'], why: 'can → could. She can still drive, so can is right too.' },
     g6: { label: 'went → ___', correct: 'had gone', why: 'Past simple → past perfect: had gone.' },
     g7: { label: 'must → ___', correct: 'had to', why: 'must → had to.' },
     g8: { label: 'may → ___', correct: 'might', why: 'may → might.' }
   }},
   exC: { prefix: 'exC-', gaps: {
-    g1: { label: 'asked where I ___', correct: 'lived', why: 'Reported questions have statement word order: where I lived.' },
+    g1: { label: 'asked where I ___', correct: 'lived', accept: ['lived', 'live'], why: 'Reported questions have statement word order: where I lived. If you still live there, where I live is right too.' },
     g2: { label: 'asked ___ I liked coffee', correct: 'if', why: 'Yes/no questions are reported with if or whether.' },
     g3: { label: 'told us ___ talk', correct: 'not to', why: 'Negative command: told us not to + verb.' },
     g4: { label: 'asked me ___ help her', correct: 'to', why: 'A polite request: asked me to + verb.' },
     g5: { label: 'told me ___ touch it', correct: 'not to', why: 'Negative command: told me not to + verb.' },
-    g6: { label: 'asked when the train ___', correct: 'left', why: 'No did, statement order: when the train left.' }
+    g6: { label: 'asked when the train ___', correct: 'left', accept: ['left', 'leaves'], why: 'No did, statement order: when the train left. A timetable is still true, so leaves is right too.' }
   }}
 };
 
@@ -570,16 +570,16 @@ var EXPLAIN = {
    CHECK ANSWERS
 ============================================================ */
 function checkExA() {
-  var answers = { g1: 'said', g2: 'had finished', g3: 'were watching', g4: 'would bring', g5: 'had never seen', g6: "didn't" };
-  checkDropdowns(['g1','g2','g3','g4','g5','g6'], 'exA-', answers, 'step1-fb', 'exA');
+  var answers = { g1: 'said', g2: 'had finished', g3: 'were watching', g4: 'would bring', g5: 'had never seen', g6: ["didn't", "doesn't"] };
+  checkDropdownsMulti(['g1','g2','g3','g4','g5','g6'], 'exA-', answers, 'step1-fb', 'exA');
 }
 function checkExB() {
-  var answers = { g1: 'was', g2: 'would', g3: 'had lost', g4: 'were playing', g5: 'could', g6: 'had gone', g7: 'had to', g8: 'might' };
-  checkDropdowns(['g1','g2','g3','g4','g5','g6','g7','g8'], 'exB-', answers, 'step2-fb', 'exB');
+  var answers = { g1: 'was', g2: 'would', g3: 'had lost', g4: 'were playing', g5: ['could', 'can'], g6: 'had gone', g7: 'had to', g8: 'might' };
+  checkDropdownsMulti(['g1','g2','g3','g4','g5','g6','g7','g8'], 'exB-', answers, 'step2-fb', 'exB');
 }
 function checkExC() {
-  var answers = { g1: 'lived', g2: 'if', g3: 'not to', g4: 'to', g5: 'not to', g6: 'left' };
-  checkDropdowns(['g1','g2','g3','g4','g5','g6'], 'exC-', answers, 'step3-fb', 'exC');
+  var answers = { g1: ['lived', 'live'], g2: 'if', g3: 'not to', g4: 'to', g5: 'not to', g6: ['left', 'leaves'] };
+  checkDropdownsMulti(['g1','g2','g3','g4','g5','g6'], 'exC-', answers, 'step3-fb', 'exC');
 }
 
 /* ============================================================
