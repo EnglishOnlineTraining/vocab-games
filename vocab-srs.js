@@ -41,9 +41,9 @@
     '.match-opt.paired{display:none}',
     // Phones keep :hover on the last spot tapped, which looks like a hint on the next card.
     '@media (hover:none){.mc-opt.match-opt:hover:not(:disabled):not([aria-pressed="true"]):not(.wrong){border-color:var(--border)}}',
-    '#match-done{margin-top:1.2rem;padding-top:.9rem;border-top:1px solid var(--border)}',
-    '#match-done ul{list-style:none;margin:.5rem 0 0;padding:0;display:grid;gap:.5rem}',
-    '#match-done li{display:grid;grid-template-columns:1fr 2fr;gap:.2rem .8rem;padding:.6rem .8rem;border-left:4px solid var(--green);background:var(--inset)}',
+    '#match-done{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}',
+    '#match-done ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}',
+    '#match-done li{display:grid;grid-template-columns:1fr 2fr;gap:4px 12px;padding:8px 12px;border-left:4px solid var(--green);background:var(--inset)}',
     '#match-done strong{color:var(--green-text)}',
     '.gap-hint{display:block;font-size:.88rem;color:var(--muted);margin-top:.5rem}',
     '.sent-box{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--border)}',
@@ -53,7 +53,7 @@
     '.wl-mine{color:var(--teal);font-size:.88rem}',
     '#fb{min-height:1.6rem;margin-top:.8rem;font-weight:600}',
     '#fb.ok{color:var(--green-text)}#fb.err{color:var(--red-text)}',
-    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}#match-done li{grid-template-columns:1fr}.match{grid-template-columns:1fr;gap:1.2rem}#match-w{display:flex;flex-wrap:wrap}#match-w .match-h{flex-basis:100%}.wl td:first-child{white-space:normal}}'
+    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}#match-done li{grid-template-columns:1fr}.match{grid-template-columns:1fr;gap:16px}#match-w{display:flex;flex-wrap:wrap}#match-w .match-h{flex-basis:100%}.wl td:first-child{white-space:normal}}'
   ].join('\n');
   document.head.appendChild(st);
 })();

@@ -394,6 +394,31 @@
       "file": "quiz-grammar-hardest.html",
       "indexedInstead": "grammar-activities.html",
       "group": "low-value"
+    },
+    {
+      "file": "be-consulting-projects-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-consulting-meetings-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-consulting-strategy-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-project-planning-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
+    },
+    {
+      "file": "be-project-control-vocab-practice.html",
+      "indexedInstead": "business-activities.html",
+      "group": "low-value"
     }
   ]
 }
