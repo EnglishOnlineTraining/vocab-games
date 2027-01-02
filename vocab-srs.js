@@ -34,7 +34,17 @@
     '.match{display:grid;grid-template-columns:1fr 2fr;gap:.6rem;margin-top:1rem}',
     '.match-col{display:grid;gap:.5rem;align-content:start}',
     '.match-opt{padding:.6rem .8rem;font-size:.95rem}',
-    '.match-opt[aria-pressed="true"]{border-color:var(--teal);background:var(--info)}',
+    // Words are bold tinted tags, meanings are plain full-width cards, a solved pair is one joined row.
+    '.match-h{font-size:.95rem;font-weight:700;margin:0}',
+    '#match-w .match-opt{background:var(--info);font-weight:700}',
+    '.match-opt[aria-pressed="true"],#match-w .match-opt[aria-pressed="true"]{background:var(--text);border-color:var(--text);color:var(--card)}',
+    '.match-opt.paired{display:none}',
+    // Phones keep :hover on the last spot tapped, which looks like a hint on the next card.
+    '@media (hover:none){.mc-opt.match-opt:hover:not(:disabled):not([aria-pressed="true"]):not(.wrong){border-color:var(--border)}}',
+    '#match-done{margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}',
+    '#match-done ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}',
+    '#match-done li{display:grid;grid-template-columns:1fr 2fr;gap:4px 12px;padding:8px 12px;border-left:4px solid var(--green);background:var(--inset)}',
+    '#match-done strong{color:var(--green-text)}',
     '.gap-hint{display:block;font-size:.88rem;color:var(--muted);margin-top:.5rem}',
     '.sent-box{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--border)}',
     '.sent-box textarea{width:100%;margin-bottom:.5rem}',
@@ -43,7 +53,7 @@
     '.wl-mine{color:var(--teal);font-size:.88rem}',
     '#fb{min-height:1.6rem;margin-top:.8rem;font-weight:600}',
     '#fb.ok{color:var(--green-text)}#fb.err{color:var(--red-text)}',
-    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}.match{grid-template-columns:1fr}.wl td:first-child{white-space:normal}}'
+    '@media (max-width:480px){.levels{grid-template-columns:repeat(2,1fr)}#match-done li{grid-template-columns:1fr}.match{grid-template-columns:1fr;gap:16px}#match-w{display:flex;flex-wrap:wrap}#match-w .match-h{flex-basis:100%}.wl td:first-child{white-space:normal}}'
   ].join('\n');
   document.head.appendChild(st);
 })();
@@ -202,7 +212,8 @@ function chunk(a, n) { var out = []; for (var i = 0; i < a.length; i += n) out.p
 function ensureExtras() {
   if (document.getElementById('match')) return;
   document.getElementById('mc').insertAdjacentHTML('afterend',
-    '<div id="match" class="match" style="display:none"><div class="match-col" id="match-w"></div><div class="match-col" id="match-d"></div></div>');
+    '<div id="match" class="match" style="display:none"><div class="match-col" id="match-w"></div><div class="match-col" id="match-d"></div></div>'
+    + '<div id="match-done" style="display:none"><p class="match-h">Matched pairs</p><ul></ul></div>');
   document.getElementById('fb').insertAdjacentHTML('afterend',
     '<form id="sentence" class="sent-box" style="display:none" onsubmit="checkSentence();return false">'
     + '<label class="form-label" for="own-sent" id="own-sent-label"></label>'
@@ -237,6 +248,7 @@ function showCard() {
   document.getElementById('sentence').style.display = 'none';
   document.getElementById('mc').style.display = r === 'choose' ? '' : 'none';
   document.getElementById('match').style.display = r === 'match' ? '' : 'none';
+  document.getElementById('match-done').style.display = 'none';
   document.getElementById('typing').style.display = typing ? '' : 'none';
 
   if (r === 'match') return showBoard();
@@ -271,8 +283,10 @@ function showBoard() {
   var board = S.boards[0];
   S.pick = null;
   function btn(w, side, text) { return '<button type="button" class="mc-opt match-opt" data-w="' + esc(w) + '" data-side="' + side + '" aria-pressed="false">' + esc(text) + '</button>'; }
-  document.getElementById('match-w').innerHTML = shuffle(board).map(function(w) { return btn(w, 'w', w); }).join('');
-  document.getElementById('match-d').innerHTML = shuffle(board).map(function(w) { return btn(w, 'd', DEF[w]); }).join('');
+  document.querySelector('#match-done ul').innerHTML = '';
+  document.getElementById('match').style.display = '';
+  document.getElementById('match-w').innerHTML = '<p class="match-h">Words</p>' + shuffle(board).map(function(w) { return btn(w, 'w', w); }).join('');
+  document.getElementById('match-d').innerHTML = '<p class="match-h">Meanings</p>' + shuffle(board).map(function(w) { return btn(w, 'd', DEF[w]); }).join('');
   Array.prototype.forEach.call(document.querySelectorAll('.match-opt'), function(b) { b.onclick = function() { matchTap(b); }; });
 }
 
@@ -288,11 +302,16 @@ function matchTap(b) {
   S.pick = null;
   var firstTry = !S.missed.match[w];
   if (b.getAttribute('data-w') === w) {
-    [first, b].forEach(function(x) { x.classList.add('right'); x.disabled = true; });
+    [first, b].forEach(function(x) { x.classList.add('paired'); x.disabled = true; });
+    document.getElementById('match-done').style.display = '';
+    document.querySelector('#match-done ul').insertAdjacentHTML('beforeend', '<li><strong>✓ ' + esc(w) + '</strong><span>' + esc(DEF[w]) + '</span></li>');
     S.cleared++;
     tally(firstTry);
     fb.className = 'ok'; fb.innerHTML = '✓ ' + esc(w) + ' ' + eolSayBtn(w);
-    if (!document.querySelector('.match-opt:not(:disabled)')) {
+    var left = document.querySelector('.match-opt:not(:disabled)');
+    if (left) left.focus({ preventScroll: true });   // the solved buttons are hidden, so keep the keyboard on the board
+    else {
+      document.getElementById('match').style.display = 'none';
       S.boards.shift();
       document.getElementById('next-btn').style.display = '';
       document.getElementById('next-btn').focus();

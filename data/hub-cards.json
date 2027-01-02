@@ -1733,6 +1733,13 @@
             "tag": "Reading & Writing"
           }
         ]
+      },
+      {
+        "heading": {
+          "text": "Vocabulary sets",
+          "id": "vocabulary-sets"
+        },
+        "cards": []
       }
     ],
     "pinned": [
