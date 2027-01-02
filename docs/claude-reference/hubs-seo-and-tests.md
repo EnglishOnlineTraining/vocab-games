@@ -146,6 +146,7 @@ table. It is never on screen and never in the email or copy backups. Self-declar
 extra time. Spelling slips that passed are marked `[correct, spelling not marked: <word>]`
 in the vocab tests' answer columns. The edit-distance rule itself is `eolSpellingClose` in
 `spelling.js`, which `build-head.js` adds to every page that loads `exam.js` or `vocab-srs.js`.
+It also adds it to pages that call `eolSpellingSlip`: typed vocabulary gaps accept a small slip with "Easier to read" on, never grammar gaps (Shaun, 2027-01-02).
 
 **Easier-to-read option on practice pages** (added 2026-11-01). `exercise.js` adds an
 "Aa Easier to read" button to the header of every framework page. It loads `exam.css` and
